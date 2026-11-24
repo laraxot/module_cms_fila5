@@ -9,23 +9,16 @@ use Modules\Tenant\Actions\Config\SaveTenantConfigAction;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
-<<<<<<< HEAD
- * @contract docs/contracts/save-footer-config-action.md
- * @see docs/contracts/save-footer-config-action.md
-=======
  * Salva il piede del sito nella config appearance del tenant.
  *
  * @contract docs/contracts/save-footer-config-action.md
->>>>>>> laraxot/dev
+ * @see docs/contracts/save-footer-config-action.md
  */
 class SaveFooterConfigAction
 {
     use QueueableAction;
 
-<<<<<<< HEAD
     /** @see docs/contracts/save-footer-config-action.md */
-=======
->>>>>>> laraxot/dev
     public function execute(FooterData $data): void
     {
         $config = ['footer' => $data->toArray()];

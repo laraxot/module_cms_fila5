@@ -3,7 +3,6 @@
 declare(strict_types=1);
 
 use Modules\Cms\Filament\Clusters\Appearance\Pages\Breadcrumb;
-<<<<<<< HEAD
 use Modules\Cms\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
@@ -14,10 +13,6 @@ use PHPUnit\Framework\Assert;
 // (base_quaeris_fila5#228).
 uses(TestCase::class);
 
-=======
-use PHPUnit\Framework\Assert;
-
->>>>>>> laraxot/dev
 test('Breadcrumb page uses correct view', function () {
     $page = new Breadcrumb;
     // Access protected property via reflection

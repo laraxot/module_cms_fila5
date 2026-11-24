@@ -61,10 +61,7 @@ Questo documento **non** sostituisce [head-component-adoption-plan.md](./head-co
 - Rimuovere `@filamentStyles` / `@filamentScripts` “per alleggerire” il FO
 - Mettere notifications solo per utenti autenticati
 - Duplicare le direttive nei temi che già includono `x-cms::head` / `x-cms::foot`
-<<<<<<< HEAD
 - Aggiungere una prop `panelAssets` che non viene valorizzata dai caller
-=======
->>>>>>> laraxot/dev
 - Aggiungere `@filamentStyles` in `metatags` **e** in `head` sulla stessa pagina (una sola fonte)
 
 ## Verifica

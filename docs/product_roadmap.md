@@ -1,19 +1,10 @@
 ---
-<<<<<<< HEAD
 title: "product roadmap"
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
 qmd: "product roadmap"
-=======
-title: "Product Roadmap"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "Product Roadmap"
->>>>>>> laraxot/dev
 issues: []
 discussions: []
 ---

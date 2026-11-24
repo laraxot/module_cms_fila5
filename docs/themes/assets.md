@@ -7,23 +7,17 @@ updated: 2026-09-26
 qmd: "assets"
 issues: []
 discussions: []
-<<<<<<< HEAD
-=======
 status: draft
->>>>>>> laraxot/dev
 ---
 
 # Gestione degli Assets dei Temi
 
-<<<<<<< HEAD
 > **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
 > arrivano nella document root con un symlink, non con una copia. Per il
 > procedimento valido vedi
 > [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
 > Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
 
-=======
->>>>>>> laraxot/dev
 ## Documentazione Dettagliata
 
 - [Tema One - Gestione Assets](../../../themes/one/docs/theme-assets.md)

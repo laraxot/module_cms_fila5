@@ -5,7 +5,6 @@ declare(strict_types=1);
 namespace Modules\Cms\Tests\Unit\Http\Volt;
 
 use Modules\Cms\Http\Volt\RegisterComponent;
-<<<<<<< HEAD
 use Modules\Cms\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
@@ -16,10 +15,6 @@ use PHPUnit\Framework\Assert;
 // (base_quaeris_fila5#228).
 uses(TestCase::class);
 
-=======
-use PHPUnit\Framework\Assert;
-
->>>>>>> laraxot/dev
 describe('Register Component', function (): void {
     test('register component extends volt component', function (): void {
         $component = new RegisterComponent;

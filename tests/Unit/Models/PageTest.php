@@ -5,7 +5,6 @@ declare(strict_types=1);
 namespace Modules\Cms\Tests\Unit\Models;
 
 use Modules\Cms\Models\Page;
-<<<<<<< HEAD
 use Modules\Cms\Tests\TestCase;
 use Modules\Tenant\Models\Traits\SushiToJsons;
 use PHPUnit\Framework\Assert;
@@ -17,11 +16,6 @@ use PHPUnit\Framework\Assert;
 // (base_quaeris_fila5#228).
 uses(TestCase::class);
 
-=======
-use Modules\Tenant\Models\Traits\SushiToJsons;
-use PHPUnit\Framework\Assert;
-
->>>>>>> laraxot/dev
 describe('Page', function (): void {
     test('page model can be instantiated', function (): void {
         $page = new Page;

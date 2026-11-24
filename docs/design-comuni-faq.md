@@ -7,23 +7,17 @@ updated: 2026-09-26
 qmd: "design comuni faq"
 issues: []
 discussions: []
-<<<<<<< HEAD
-=======
 status: draft
->>>>>>> laraxot/dev
 ---
 
 # Design Comuni - Domande Frequenti (FAQ)
 
-<<<<<<< HEAD
 > **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
 > arrivano nella document root con un symlink, non con una copia. Per il
 > procedimento valido vedi
 > [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
 > Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
 
-=======
->>>>>>> laraxot/dev
 ## Panoramica
 
 Implementazione della pagina FAQ del progetto Design Comuni Italia nel modulo Cms.
@@ -240,7 +234,6 @@ Icone utilizzate:
 - `#it-search` - Icona search input
 
 ---
-<<<<<<< HEAD
 
 title: "design comuni faq"
 type: note
@@ -250,8 +243,6 @@ updated: 2026-09-26
 qmd: "design comuni faq"
 issues: []
 discussions: []
-=======
->>>>>>> laraxot/dev
 **Ultimo Aggiornamento**: 2026-04-03  
 **Stato**: ✅ 90% Completato  
 **Responsabile**: AI Agent Team

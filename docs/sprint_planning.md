@@ -1,19 +1,10 @@
 ---
-<<<<<<< HEAD
 title: "sprint planning"
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
 qmd: "sprint planning"
-=======
-title: "Sprint Planning"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "Sprint Planning"
->>>>>>> laraxot/dev
 issues: []
 discussions: []
 ---

@@ -10,7 +10,6 @@ use Illuminate\Support\Facades\Session;
 use Livewire\Component;
 use Livewire\Features\SupportTesting\Testable;
 use Livewire\Volt\Volt as LivewireVolt;
-<<<<<<< HEAD
 use Modules\Cms\Tests\TestCase;
 use Modules\User\Models\User;
 use PHPUnit\Framework\Assert;
@@ -22,11 +21,6 @@ use PHPUnit\Framework\Assert;
 // (base_quaeris_fila5#228).
 uses(TestCase::class);
 
-=======
-use Modules\User\Models\User;
-use PHPUnit\Framework\Assert;
-
->>>>>>> laraxot/dev
 // ---- Volt Component Rendering ----
 
 it('renders the volt login component', function (): void {

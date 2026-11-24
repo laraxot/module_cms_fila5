@@ -5,7 +5,6 @@ declare(strict_types=1);
 use Modules\Cms\Models\Policies\MenuPolicy;
 use Modules\Cms\Models\Policies\PagePolicy;
 use Modules\Cms\Models\Policies\SectionPolicy;
-<<<<<<< HEAD
 use Modules\Cms\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
@@ -16,10 +15,6 @@ use PHPUnit\Framework\Assert;
 // (base_quaeris_fila5#228).
 uses(TestCase::class);
 
-=======
-use PHPUnit\Framework\Assert;
-
->>>>>>> laraxot/dev
 test('PagePolicy can be instantiated', function () {
     $policy = new PagePolicy;
     Assert::assertSame(PagePolicy::class, $policy::class);

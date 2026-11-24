@@ -5,7 +5,6 @@ declare(strict_types=1);
 use Modules\Cms\Actions\ListInstalledThemesAction;
 use Modules\Cms\Datas\CmsConfigData;
 use Modules\Cms\Filament\Pages\SettingPage;
-<<<<<<< HEAD
 use Modules\Cms\Tests\TestCase;
 use Webmozart\Assert\Assert;
 
@@ -16,10 +15,6 @@ use Webmozart\Assert\Assert;
 // (base_quaeris_fila5#228).
 uses(TestCase::class);
 
-=======
-use Webmozart\Assert\Assert;
-
->>>>>>> laraxot/dev
 test('cms settings live in the xra tenant file because XotData reads the theme from there', function (): void {
     expect(CmsConfigData::tenantConfigName())->toBe('xra')
         ->and(SettingPage::getConfigName())->toBe('xra');

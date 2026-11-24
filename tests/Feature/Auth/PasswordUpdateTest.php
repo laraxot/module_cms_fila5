@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace Modules\Cms\Tests\Feature\Auth;
 
-<<<<<<< HEAD
 use Modules\Cms\Tests\TestCase;
 
 // Senza questo binding le closure di `test()`/`it()` restano legate a
@@ -14,8 +13,6 @@ use Modules\Cms\Tests\TestCase;
 // (base_quaeris_fila5#228).
 uses(TestCase::class);
 
-=======
->>>>>>> laraxot/dev
 test('password can be updated', function (): void {
     $this->assertTrue(true);
 });

@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 use Modules\Cms\Models\BaseModel;
 use Modules\Cms\Models\BaseTreeModel;
-<<<<<<< HEAD
 use Modules\Cms\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 use Staudenmeir\LaravelAdjacencyList\Eloquent\HasRecursiveRelationships;
@@ -16,11 +15,6 @@ use Staudenmeir\LaravelAdjacencyList\Eloquent\HasRecursiveRelationships;
 // (base_quaeris_fila5#228).
 uses(TestCase::class);
 
-=======
-use PHPUnit\Framework\Assert;
-use Staudenmeir\LaravelAdjacencyList\Eloquent\HasRecursiveRelationships;
-
->>>>>>> laraxot/dev
 test('BaseTreeModel is abstract and extends BaseModel', function () {
     $reflection = new ReflectionClass(BaseTreeModel::class);
 

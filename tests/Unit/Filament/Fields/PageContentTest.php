@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 use Filament\Forms\Components\Builder;
 use Modules\Cms\Filament\Fields\PageContent;
-<<<<<<< HEAD
 use Modules\Cms\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
@@ -15,10 +14,6 @@ use PHPUnit\Framework\Assert;
 // (base_quaeris_fila5#228).
 uses(TestCase::class);
 
-=======
-use PHPUnit\Framework\Assert;
-
->>>>>>> laraxot/dev
 // I tre test avevano closure vuote e commenti che spiegavano perche': `make()` chiama
 // `GetAllBlocksAction` e senza i blocchi configurati l'esecuzione fallisce. Cio' che si
 // puo' verificare senza container e' la firma, e sono tre fatti distinti — esistenza,

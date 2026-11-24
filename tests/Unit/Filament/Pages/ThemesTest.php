@@ -3,7 +3,6 @@
 declare(strict_types=1);
 
 use Modules\Cms\Filament\Pages\Themes;
-<<<<<<< HEAD
 use Modules\Cms\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
@@ -14,10 +13,6 @@ use PHPUnit\Framework\Assert;
 // (base_quaeris_fila5#228).
 uses(TestCase::class);
 
-=======
-use PHPUnit\Framework\Assert;
-
->>>>>>> laraxot/dev
 test('Themes page can be instantiated', function () {
     Assert::assertSame(Themes::class, (new Themes)::class);
 

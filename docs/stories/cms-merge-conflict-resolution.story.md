@@ -1,15 +1,9 @@
 ---
 title: "cms merge conflict resolution.story"
 type: note
-<<<<<<< HEAD
 tags: [documentation, coordinamento]
 created: 2026-09-26
 updated: 2026-11-23
-=======
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
->>>>>>> laraxot/dev
 qmd: "cms merge conflict resolution.story"
 issues: []
 discussions: []

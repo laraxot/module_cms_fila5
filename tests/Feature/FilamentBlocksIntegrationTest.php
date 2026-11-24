@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace Modules\Cms\Tests\Feature;
 
-<<<<<<< HEAD
 use Modules\Cms\Tests\TestCase;
 
 use function Pest\Laravel\get;
@@ -16,10 +15,6 @@ use function Pest\Laravel\get;
 // (base_quaeris_fila5#228).
 uses(TestCase::class);
 
-=======
-use function Pest\Laravel\get;
-
->>>>>>> laraxot/dev
 describe('Filament Blocks Integration', function () {
     it('integrates with PageContentBuilder correctly', function () {
         $response = get('/');

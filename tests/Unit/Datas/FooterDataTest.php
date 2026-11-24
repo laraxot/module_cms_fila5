@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 use Livewire\Wireable;
 use Modules\Cms\Datas\FooterData;
-<<<<<<< HEAD
 use Modules\Cms\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 use Spatie\LaravelData\Data;
@@ -16,11 +15,6 @@ use Spatie\LaravelData\Data;
 // (base_quaeris_fila5#228).
 uses(TestCase::class);
 
-=======
-use PHPUnit\Framework\Assert;
-use Spatie\LaravelData\Data;
-
->>>>>>> laraxot/dev
 test('FooterData can be instantiated', function (): void {
     $footerData = new FooterData;
 

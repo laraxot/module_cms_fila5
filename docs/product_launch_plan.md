@@ -1,19 +1,10 @@
 ---
-<<<<<<< HEAD
 title: "product launch plan"
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
 qmd: "product launch plan"
-=======
-title: "Product Launch Plan"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "Product Launch Plan"
->>>>>>> laraxot/dev
 issues: []
 discussions: []
 ---

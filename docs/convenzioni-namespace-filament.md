@@ -3,31 +3,20 @@ title: "convenzioni namespace filament"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
 qmd: "convenzioni namespace filament"
 issues: []
 discussions: []
-=======
-updated: 2026-09-26
-qmd: "convenzioni namespace filament"
-issues: []
-discussions: []
-status: draft
->>>>>>> laraxot/dev
 ---
 
 # Convenzioni Namespace per Filament
 
-<<<<<<< HEAD
 > **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
 > arrivano nella document root con un symlink, non con una copia. Per il
 > procedimento valido vedi
 > [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
 > Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
 
-=======
->>>>>>> laraxot/dev
 > **Regola fondamentale:** Il namespace dei componenti Filament è sempre `Modules\<NomeModulo>\Filament`, anche se i file si trovano fisicamente in `app/Filament`. **Non va mai aggiunto `App` nel namespace.**
 
 ## Struttura Corretta dei File
@@ -156,7 +145,6 @@ Section::make('Anteprima')
 - [Filament Widgets in Blade](./filament-widgets-in-blade.md) - Uso dei widget in Blade
 
 ---
-<<<<<<< HEAD
 
 title: "convenzioni namespace filament"
 type: note
@@ -166,6 +154,4 @@ updated: 2026-09-26
 qmd: "convenzioni namespace filament"
 issues: []
 discussions: []
-=======
->>>>>>> laraxot/dev
 > **Nota**: Questo documento è linkato anche dal README di Xot per garantire coerenza tra i moduli.

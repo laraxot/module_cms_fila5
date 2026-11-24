@@ -7,23 +7,17 @@ updated: 2026-09-26
 qmd: "assets troubleshooting"
 issues: []
 discussions: []
-<<<<<<< HEAD
-=======
 status: draft
->>>>>>> laraxot/dev
 ---
 
 # Risoluzione Problemi con Assets dei Temi
 
-<<<<<<< HEAD
 > **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
 > arrivano nella document root con un symlink, non con una copia. Per il
 > procedimento valido vedi
 > [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
 > Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
 
-=======
->>>>>>> laraxot/dev
 > [!NOTE]
 > Questo documento è collegato alla documentazione principale in `/docs/VITE_ASSETS_TROUBLESHOOTING.md`
 
@@ -45,10 +39,6 @@ Questo errore è uno dei più comuni nella gestione dei temi. Per la risoluzione
 
 ## Collegamenti Rilevanti
 
-<<<<<<< HEAD
-- [Processo di Build dei Temi](theme-build-process.md)
-- [Compilazione dei Temi](theme_compilation.md)
-=======
 <<<<<<< .merge_file_5gOiOu
 - [Processo di Build dei Temi](../theme-build-process.md)
 - [Compilazione dei Temi](../theme-compilation.md)
@@ -56,7 +46,6 @@ Questo errore è uno dei più comuni nella gestione dei temi. Per la risoluzione
 - [Processo di Build dei Temi](theme-build-process.md)
 - [Compilazione dei Temi](theme_compilation.md)
 >>>>>>> .merge_file_g28oZb
->>>>>>> laraxot/dev
 - [Documentazione Principale Vite](/docs/vite_assets_troubleshooting.md)
 
 ## Comandi Utili

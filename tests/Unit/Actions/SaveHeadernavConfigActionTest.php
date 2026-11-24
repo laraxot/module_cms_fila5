@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 use Modules\Cms\Actions\SaveHeadernavConfigAction;
 use Modules\Cms\Datas\HeadernavData;
-<<<<<<< HEAD
 use Modules\Cms\Tests\TestCase;
 use Modules\Tenant\Actions\Config\SaveTenantConfigAction;
 use PHPUnit\Framework\Assert;
@@ -15,12 +14,6 @@ use PHPUnit\Framework\Assert;
 // 94 fallimenti «Target class [config] does not exist» nel modulo
 // (base_quaeris_fila5#228).
 uses(TestCase::class);
-=======
-use Modules\Tenant\Actions\Config\SaveTenantConfigAction;
-use PHPUnit\Framework\Assert;
-
-uses(\Modules\Cms\Tests\TestCase::class);
->>>>>>> laraxot/dev
 
 test('SaveHeadernavConfigAction can be instantiated', function () {
     Assert::assertTrue((new ReflectionClass(SaveHeadernavConfigAction::class))->isInstantiable());
@@ -37,8 +30,4 @@ test('SaveHeadernavConfigAction saves headernav data in the appearance tenant co
     app()->instance(SaveTenantConfigAction::class, $save);
 
     (new SaveHeadernavConfigAction)->execute($data);
-<<<<<<< HEAD
-});
-=======
 })->group('CMS-HEADERNAV-SAVE-INV-1');
->>>>>>> laraxot/dev

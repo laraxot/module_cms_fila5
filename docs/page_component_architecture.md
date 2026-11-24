@@ -1,19 +1,10 @@
 ---
-<<<<<<< HEAD
 title: "page component architecture"
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
 qmd: "page component architecture"
-=======
-title: "Page Component Architecture"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "Page Component Architecture"
->>>>>>> laraxot/dev
 issues: []
 discussions: []
 ---

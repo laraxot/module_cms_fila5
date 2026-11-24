@@ -9,7 +9,6 @@ declare(strict_types=1);
  * @see Modules/Cms/docs/bmad/folio-volt-sole-owner.md
  */
 
-<<<<<<< HEAD
 use Modules\Cms\Providers\FolioVoltServiceProvider;
 use Modules\Cms\Tests\TestCase;
 use PHPUnit\Framework\Assert;
@@ -20,11 +19,6 @@ use PHPUnit\Framework\Assert;
 // 94 fallimenti «Target class [config] does not exist» nel modulo
 // (base_quaeris_fila5#228).
 uses(TestCase::class);
-=======
-use PHPUnit\Framework\Assert;
-
-uses(\Modules\Cms\Tests\TestCase::class);
->>>>>>> laraxot/dev
 
 test('app providers must not define FolioServiceProvider', function (): void {
     $path = base_path('app/Providers/FolioServiceProvider.php');
@@ -33,9 +27,5 @@ test('app providers must not define FolioServiceProvider', function (): void {
 });
 
 test('Cms FolioVoltServiceProvider class exists and is the mount owner', function (): void {
-<<<<<<< HEAD
     Assert::assertTrue(class_exists(FolioVoltServiceProvider::class));
-=======
-    Assert::assertTrue(class_exists(\Modules\Cms\Providers\FolioVoltServiceProvider::class));
->>>>>>> laraxot/dev
 });

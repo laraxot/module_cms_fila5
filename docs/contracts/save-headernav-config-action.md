@@ -1,16 +1,10 @@
 ---
 title: "Contratto — SaveHeadernavConfigAction"
 type: contract
-<<<<<<< HEAD
-action: "Modules\\Cms\\Actions\\SaveHeadernavConfigAction"
-created: 2026-11-23
-updated: 2026-11-23
-=======
 action: "Modules\Cms\Actions\SaveHeadernavConfigAction"
 tags: [contract, action, cms, appearance, tenant-config]
 created: 2026-11-24
 updated: 2026-11-24
->>>>>>> laraxot/dev
 ---
 
 # SaveHeadernavConfigAction

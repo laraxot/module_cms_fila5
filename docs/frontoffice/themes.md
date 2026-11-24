@@ -7,23 +7,17 @@ updated: 2026-09-26
 qmd: "themes"
 issues: []
 discussions: []
-<<<<<<< HEAD
-=======
 status: draft
->>>>>>> laraxot/dev
 ---
 
 # Gestione Temi - Linee Guida e Riflessioni
 
-<<<<<<< HEAD
 > **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
 > arrivano nella document root con un symlink, non con una copia. Per il
 > procedimento valido vedi
 > [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
 > Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
 
-=======
->>>>>>> laraxot/dev
 ## Introduzione
 
 Questa sezione descrive come gestire, compilare e pubblicare i temi del CMS, con particolare attenzione al tema One.
@@ -186,13 +180,9 @@ npm run build
 
 ## Collegamenti tra versioni di themes.md
 * [themes.md](docs/rules/themes.md)
-<<<<<<< HEAD
-* [themes.md](laravel/modules/xot/docs/themes.md)
-=======
 <<<<<<< .merge_file_Y3mFfB
 * [themes.md](../../../Xot/docs/themes.md)
 =======
 * [themes.md](laravel/modules/xot/docs/themes.md)
 >>>>>>> .merge_file_hD5dBj
->>>>>>> laraxot/dev
 * [themes.md](laravel/modules/cms/docs/frontoffice/themes.md)

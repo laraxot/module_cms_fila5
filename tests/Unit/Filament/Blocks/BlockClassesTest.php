@@ -11,7 +11,6 @@ use Modules\Cms\Filament\Blocks\LinksBlock;
 use Modules\Cms\Filament\Blocks\LogoBlock;
 use Modules\Cms\Filament\Blocks\NewsletterBlock;
 use Modules\Cms\Filament\Blocks\ParagraphBlock;
-<<<<<<< HEAD
 use Modules\Cms\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
@@ -22,10 +21,6 @@ use PHPUnit\Framework\Assert;
 // (base_quaeris_fila5#228).
 uses(TestCase::class);
 
-=======
-use PHPUnit\Framework\Assert;
-
->>>>>>> laraxot/dev
 test('ActionsBlock can be instantiated', function (): void {
     Assert::assertTrue(class_exists(ActionsBlock::class));
 });

@@ -1,19 +1,10 @@
 ---
-<<<<<<< HEAD
 title: "user research"
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
 qmd: "user research"
-=======
-title: "User Research"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "User Research"
->>>>>>> laraxot/dev
 issues: []
 discussions: []
 ---

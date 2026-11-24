@@ -1,19 +1,10 @@
 ---
-<<<<<<< HEAD
 title: "design comuni index"
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-11-23
 qmd: "design comuni index"
-=======
-title: "Design Comuni Index"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "Design Comuni Index"
->>>>>>> laraxot/dev
 issues: []
 discussions: []
 ---

@@ -7,23 +7,17 @@ updated: 2026-09-26
 qmd: "create theme volt folio filament"
 issues: []
 discussions: []
-<<<<<<< HEAD
-=======
 status: draft
->>>>>>> laraxot/dev
 ---
 
 # Creazione di un Tema con Volt, Folio e Filament
 
-<<<<<<< HEAD
 > **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
 > arrivano nella document root con un symlink, non con una copia. Per il
 > procedimento valido vedi
 > [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
 > Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
 
-=======
->>>>>>> laraxot/dev
 ## Introduzione
 
 Questa guida descrive come creare un nuovo tema per il CMS utilizzando una combinazione di tecnologie moderne tra cui Volt, Folio, Filament, Flowbite e Tailwind CSS. Questa soluzione offre un approccio full-stack Laravel con componenti reattivi e un'interfaccia amministrativa potente.
@@ -475,11 +469,6 @@ npm run preview
 ## Alternative
 
 Se preferisci utilizzare un framework frontend moderno, puoi consultare le guide per:
-<<<<<<< HEAD
-- [Creazione di un tema con Vue.js](create_theme_vue.md)
-- [Creazione di un tema con React](create_theme_react.md)
-- [Creazione di un tema con Laravel](create_theme.md)
-=======
 <<<<<<< .merge_file_qQ0zOI
 - [Creazione di un tema con Vue.js](create-theme-vue.md)
 - [Creazione di un tema con React](create-theme-react.md)
@@ -489,4 +478,3 @@ Se preferisci utilizzare un framework frontend moderno, puoi consultare le guide
 - [Creazione di un tema con React](create_theme_react.md)
 - [Creazione di un tema con Laravel](create_theme.md)
 >>>>>>> .merge_file_IVTm2U
->>>>>>> laraxot/dev
