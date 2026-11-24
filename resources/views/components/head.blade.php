@@ -5,10 +5,7 @@
   OBBLIGATORIO in <head>: @filamentStyles (prima del CSS Vite del tema).
   Senza di esso i componenti Filament/Livewire fuori pannello non hanno CSS.
   @livewireStyles non si ripete: gli asset Livewire sono già coperti da Filament + inject_assets.
-<<<<<<< HEAD
   @see Modules/Cms/docs/bmad/filament-layout-styles-scripts.md
-=======
->>>>>>> laraxot/dev
 --}}
 <head>
     <meta charset="utf-8">
@@ -22,9 +19,6 @@
     </script>
     @filamentStyles
     @vite(['resources/css/app.css'], 'themes/'.$pubTheme)
-<<<<<<< HEAD
-=======
     {{-- Stili dei blocchi della pagina (@push('styles'), per esempio content.simple): senza lo stack non arrivavano mai. --}}
     @stack('styles')
->>>>>>> laraxot/dev
 </head>

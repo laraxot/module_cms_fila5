@@ -8,10 +8,7 @@
   3. @vite JS del tema
 
   @livewireScripts non serve: config('livewire.inject_assets') = true.
-<<<<<<< HEAD
   @see Modules/Cms/docs/bmad/filament-layout-styles-scripts.md
-=======
->>>>>>> laraxot/dev
 --}}
 @livewire('notifications')
 
