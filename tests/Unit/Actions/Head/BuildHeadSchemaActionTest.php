@@ -124,14 +124,9 @@ test('the first breadcrumb falls back to the brand and an existing isPartOf is k
     Assert::assertSame(['@id' => 'https://other.test/#website'], schemaArray($schemas[0])['isPartOf']);
 });
 
-<<<<<<< .merge_file_KCfZlw
-test('business data turn the home organization into a local business', function (): void {
-    $schemas = (new BuildHeadSchemaAction())->execute(
-=======
 /** @see Modules/Cms/docs/bmad/head-component-adoption-plan.md */
 test('business data turn the home organization into a local business', function (): void {
     $schemas = (new BuildHeadSchemaAction)->execute(
->>>>>>> .merge_file_2EQmtT
         isHome: true,
         brand: 'Example',
         homeUrl: 'https://example.test/it',
@@ -168,14 +163,9 @@ test('business data turn the home organization into a local business', function 
     Assert::assertArrayNotHasKey('sameAs', $organization);
 });
 
-<<<<<<< .merge_file_KCfZlw
-test('without business data the home organization stays a plain Organization', function (): void {
-    $schemas = (new BuildHeadSchemaAction())->execute(
-=======
 /** @see Modules/Cms/docs/bmad/head-component-adoption-plan.md */
 test('without business data the home organization stays a plain Organization', function (): void {
     $schemas = (new BuildHeadSchemaAction)->execute(
->>>>>>> .merge_file_2EQmtT
         isHome: true,
         brand: 'Example',
         homeUrl: 'https://example.test/it',

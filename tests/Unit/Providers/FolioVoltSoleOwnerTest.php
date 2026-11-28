@@ -14,16 +14,12 @@ use Modules\Cms\Providers\FolioVoltServiceProvider;
 use Modules\Cms\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
-<<<<<<< .merge_file_l7WmLs
-uses(\Modules\Cms\Tests\TestCase::class);
-=======
 // Senza questo binding le closure di `test()`/`it()` restano legate a
 // PHPUnit\Framework\TestCase, cioe' a un caso di test SENZA applicazione
 // Laravel: `app()`, `config()` e le facade non si risolvono. Era la causa di
 // 94 fallimenti «Target class [config] does not exist» nel modulo
 // (base_quaeris_fila5#228).
 uses(TestCase::class);
->>>>>>> .merge_file_C9OHJt
 
 test('app providers must not define FolioServiceProvider', function (): void {
     $path = base_path('app/Providers/FolioServiceProvider.php');

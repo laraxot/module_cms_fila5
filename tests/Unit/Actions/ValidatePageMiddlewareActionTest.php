@@ -7,9 +7,6 @@ use Modules\Cms\Actions\ValidatePageMiddlewareAction;
 use Modules\Cms\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
-<<<<<<< .merge_file_EWJesC
-uses(\Modules\Cms\Tests\TestCase::class);
-=======
 /** @see docs/wiki/concepts/cms-page-middleware-json-ssot.md */
 
 // Senza questo binding le closure di `test()`/`it()` restano legate a
@@ -18,7 +15,6 @@ uses(\Modules\Cms\Tests\TestCase::class);
 // 94 fallimenti «Target class [config] does not exist» nel modulo
 // (base_quaeris_fila5#228).
 uses(TestCase::class);
->>>>>>> .merge_file_2FSduA
 
 /*
  * DCP-283 (C-03): dal campo `middleware` del JSON si accettano solo i nomi in allowlist

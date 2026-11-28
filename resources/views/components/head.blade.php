@@ -14,15 +14,6 @@
     <meta name="csrf-token" content="{{ csrf_token() }}">
     @head
     <style>[x-cloak] { display: none !important; }</style>
-<<<<<<< .merge_file_xluHC1
-    <script>
-        if (typeof Storage !== 'undefined' && localStorage.getItem('dark_mode') === 'true') {
-            document.documentElement.classList.add('dark');
-        }
-    </script>
-    @filamentStyles
-    @vite(['resources/css/app.css'], 'themes/'.$pubTheme)
-=======
     @if ($panelAssets)
         <script>
             if (typeof Storage !== 'undefined' && localStorage.getItem('dark_mode') === 'true') {
@@ -34,7 +25,6 @@
     @vite([$stylesheet], 'themes/'.$pubTheme)
     {{-- Tag aggiunti dalle pagine e dai layout (@push('head'): JSON-LD dell'evento, JS del tema). --}}
     @stack('head')
->>>>>>> .merge_file_mbTOF7
     {{-- Stili dei blocchi della pagina (@push('styles'), per esempio content.simple): senza lo stack non arrivavano mai. --}}
     @stack('styles')
 </head>
