@@ -150,3 +150,6 @@ docs/visual-comparison/
 tests/coverage-*.*
 docs/screenshots/
 tests/graphify-out/
+# Dipendenze: mai nel repo di un modulo/tema, a qualsiasi profondita' (ADR Xot 0044)
+node_modules/
+vendor/
