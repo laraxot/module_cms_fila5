@@ -104,15 +104,12 @@ return [
         'delete' => [
             'label' => 'Elimina Sections',
         ],
-<<<<<<< HEAD
-=======
         'layout' => [
             'label' => 'layout',
         ],
         'view' => [
             'label' => 'view',
         ],
->>>>>>> laraxot/dev
     ],
     'preview' => [
         'empty' => 'Nessun contenuto disponibile per questa sezione',

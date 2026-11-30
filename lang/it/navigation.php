@@ -5,30 +5,6 @@ declare(strict_types=1);
 return [
     'fields' => [
         'items' => [
-            'tooltip' => '',
-<<<<<<< HEAD
-        ],
-        'label' => [
-            'tooltip' => '',
-        ],
-        'url' => [
-            'tooltip' => '',
-        ],
-        'type' => [
-            'tooltip' => '',
-        ],
-        'style' => [
-            'tooltip' => '',
-        ],
-        'children' => [
-            'tooltip' => '',
-        ],
-        'alignment' => [
-            'tooltip' => '',
-        ],
-        'orientation' => [
-            'tooltip' => '',
-=======
             'label' => 'items',
         ],
         'label' => [
@@ -58,7 +34,6 @@ return [
         'orientation' => [
             'tooltip' => '',
             'label' => 'orientation',
->>>>>>> laraxot/dev
         ],
     ],
     'label' => 'Navigation',

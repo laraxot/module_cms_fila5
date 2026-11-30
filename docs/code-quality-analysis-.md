@@ -22,18 +22,6 @@ discussions: []
 
 ---
 
-<<<<<<< HEAD
-title: "code quality analysis "
-=======
-title: "code quality analysis"
->>>>>>> laraxot/dev
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "code quality analysis cms 2025-11-24"
-issues: []
-discussions: []
 ## 🚨 Status Critico
 
 ### ❌ PHPStan Errors (6)

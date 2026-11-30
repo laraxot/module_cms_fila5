@@ -10,7 +10,7 @@ return [
             'name' => 'Gestione Contenuti',
             'description' => 'Gestione delle pagine del sito',
         ],
-        'label' => 'Pagine',
+        'label' => 'Pagina',
         'sort' => 5,
         'icon' => 'heroicon-o-document',
     ],
@@ -203,12 +203,7 @@ return [
             'label' => 'Esci',
         ],
         'profile' => [
-            'tooltip' => 'profile',
-            'icon' => 'profile',
-<<<<<<< HEAD
-=======
             'label' => 'profile',
->>>>>>> laraxot/dev
         ],
     ],
     'messages' => [
@@ -242,11 +237,6 @@ return [
             'heading' => 'Footer',
         ],
     ],
-<<<<<<< HEAD
-    'label' => 'Page',
-    'plural_label' => 'Page (Plurale)',
-=======
     'label' => 'Pagina',
     'plural_label' => 'Pagine',
->>>>>>> laraxot/dev
 ];

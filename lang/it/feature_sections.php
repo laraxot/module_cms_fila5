@@ -5,18 +5,6 @@ declare(strict_types=1);
 return [
     'fields' => [
         'title' => [
-            'tooltip' => '',
-<<<<<<< HEAD
-        ],
-        'sections' => [
-            'tooltip' => '',
-        ],
-        'description' => [
-            'tooltip' => '',
-        ],
-        'icon' => [
-            'tooltip' => '',
-=======
             'label' => 'title',
         ],
         'sections' => [
@@ -30,7 +18,6 @@ return [
         'icon' => [
             'tooltip' => '',
             'label' => 'icon',
->>>>>>> laraxot/dev
         ],
     ],
     'navigation' => [

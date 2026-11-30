@@ -444,15 +444,12 @@ return [
         'activeLocale' => [
             'label' => 'Lingua Attiva',
         ],
-<<<<<<< HEAD
-=======
         'profile' => [
             'label' => 'profile',
         ],
         'logout' => [
             'label' => 'logout',
         ],
->>>>>>> laraxot/dev
     ],
     'messages' => [
         'created' => 'Sezione creata con successo',

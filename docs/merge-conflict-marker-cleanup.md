@@ -26,7 +26,6 @@ Risolti ~300 file Cms (PHP + docs). Pattern tipici:
 
 Verifica: `php -l` su tutti i `.php` non-blade; `analyse Modules` a zero.
 
-<<<<<<< HEAD
 ## Sessione docs Cms+Geo 2026-11-23
 
 - **Cms/docs**: 58 file `.md` ripuliti; preferenza lowercase nei link; FO = sempre Filament styles/scripts.
@@ -40,13 +39,10 @@ Verifica: `php -l` su tutti i `.php` non-blade; `analyse Modules` a zero.
 /bin/grep -rE '^<{7}|^={7}|^>{7}' laravel/Modules/Cms/docs --include='*.md'
 /bin/grep -rE '^<{7}|^={7}|^>{7}' laravel/Modules/Geo/docs --include='*.md'
 # atteso: 0 righe per entrambi
-=======
-## Verification
 
-```bash
+# marker residui in tutto il modulo Cms (inclusi PHP) e lint dei non-blade
 /bin/grep -rIln --exclude-dir=vendor '^<<<<<<< ' Modules/Cms
 find Modules/Cms -name '*.php' ! -name '*.blade.php' -print0 | xargs -0 -n1 php -l
->>>>>>> laraxot/dev
 ```
 
 Vedi anche: [no-conflict-markers-anywhere](../../../../docs/rules/no-conflict-markers-anywhere.md),

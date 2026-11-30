@@ -12,15 +12,12 @@ status: draft
 
 # Risoluzione Problemi con Assets dei Temi
 
-<<<<<<< HEAD
 > **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
 > arrivano nella document root con un symlink, non con una copia. Per il
 > procedimento valido vedi
 > [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
 > Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
 
-=======
->>>>>>> laraxot/dev
 > [!NOTE]
 > Questo documento è collegato alla documentazione principale in `/docs/VITE_ASSETS_TROUBLESHOOTING.md`
 
@@ -32,11 +29,7 @@ Illuminate\Foundation\ViteException
 Unable to locate file in Vite manifest: resources/css/app.css.
 ```
 
-<<<<<<< HEAD
-Questo errore è uno dei più comuni nella gestione dei temi. Per la risoluzione dettagliata, consultare la [documentazione principale sulla risoluzione problemi Vite](/docs/vite_assets_troubleshooting.md).
-=======
 Questo errore è uno dei più comuni nella gestione dei temi. Per la risoluzione dettagliata, consultare il [workflow del manifest Vite](../theme-vite-manifest-workflow.md).
->>>>>>> laraxot/dev
 
 ## Perché documentare qui?
 
@@ -46,20 +39,9 @@ Questo errore è uno dei più comuni nella gestione dei temi. Per la risoluzione
 
 ## Collegamenti Rilevanti
 
-<<<<<<< HEAD
-<<<<<<< .merge_file_5gOiOu
-- [Processo di Build dei Temi](../theme-build-process.md)
-- [Compilazione dei Temi](../theme-compilation.md)
-=======
-- [Processo di Build dei Temi](theme-build-process.md)
-- [Compilazione dei Temi](theme_compilation.md)
->>>>>>> .merge_file_g28oZb
-- [Documentazione Principale Vite](/docs/vite_assets_troubleshooting.md)
-=======
 - [Processo di Build dei Temi](../theme-build-process.md)
 - [Compilazione dei Temi](../theme-compilation.md)
 - [Workflow del manifest Vite](../theme-vite-manifest-workflow.md)
->>>>>>> laraxot/dev
 
 ## Comandi Utili
 
@@ -87,18 +69,6 @@ Per maggiori dettagli sul funzionamento interno, consultare:
 
 3. **Ambiente di Sviluppo**
    - In sviluppo: utilizzare `npm run dev`
-<<<<<<< HEAD
-<<<<<<< HEAD
-   - niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
-
-   - In produzione: utilizzare `npm run copy` (dismesso: `public_html/themes/<Tema>` e' un symlink a `laravel/Themes/<Tema>/public`)
-=======
-   - In produzione: `npm run build`; `public_html/themes/<Tema>` è un symlink, niente copia
->>>>>>> laraxot/dev
-
-Per una guida completa sulla risoluzione dei problemi, consultare la [documentazione principale](/docs/vite_assets_troubleshooting.md).
-=======
    - In produzione: `npm run build`; `public_html/themes/<Tema>` è un symlink, niente copia
 
 Per una guida completa sulla risoluzione dei problemi, consultare il [workflow del manifest Vite](../theme-vite-manifest-workflow.md).
->>>>>>> laraxot/dev

@@ -29,9 +29,5 @@ discussions: []
 
 ## Notes
 
-<<<<<<< HEAD
 - Inventory generated from `rg -l "^(CONFLICT_START|-------|CONFLICT_END)"`.
-=======
-- Inventory generated from `rg -l "^(<<<<<<<|=======|>>>>>>>)"`.
->>>>>>> laraxot/dev
 - Use this list as a volatile coordination map; re-open each file before editing because other agents may resolve items in parallel.

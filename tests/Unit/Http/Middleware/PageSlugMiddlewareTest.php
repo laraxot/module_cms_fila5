@@ -48,11 +48,7 @@ test('handle returns next response when cms page slug cannot be resolved', funct
     Assert::assertSame(200, $response->getStatusCode());
 
     Assert::assertSame('ok', $response->getContent());
-<<<<<<< HEAD
-});
-=======
 })->group('CMS-PAGE-SLUG-INV-5');
->>>>>>> laraxot/dev
 
 test('resolveCmsPageSlug prefers folio route name when it matches a cms page', function (): void {
     $middleware = new PageSlugMiddleware;
@@ -95,11 +91,7 @@ test('handle wraps non-response next value into 500 response when slug is not a 
     Assert::assertSame(500, $response->getStatusCode());
 
     Assert::assertSame('Internal Server Error', $response->getContent());
-<<<<<<< HEAD
-});
-=======
 })->group('CMS-PAGE-SLUG-INV-9');
->>>>>>> laraxot/dev
 
 test('parseMiddleware splits name and parameters', function (): void {
     $middleware = new PageSlugMiddleware;
@@ -141,11 +133,7 @@ test('executeMiddlewareChain returns 500 when final closure does not return resp
     Assert::assertSame(500, $response->getStatusCode());
 
     Assert::assertSame('Internal Server Error', $response->getContent());
-<<<<<<< HEAD
-});
-=======
 })->group('CMS-PAGE-SLUG-INV-9');
->>>>>>> laraxot/dev
 
 test('executeMiddlewareChain treats the web group as already applied by the folio stack', function (): void {
     $middleware = new PageSlugMiddleware;
@@ -159,11 +147,7 @@ test('executeMiddlewareChain treats the web group as already applied by the foli
 
     Assert::assertSame(200, $response->getStatusCode());
     Assert::assertSame('reached', $response->getContent());
-<<<<<<< HEAD
-});
-=======
 })->group('CMS-PAGE-SLUG-INV-5');
->>>>>>> laraxot/dev
 
 test('executeMiddlewareChain refuses an unresolvable middleware name with a clear message', function (): void {
     $middleware = new PageSlugMiddleware;
@@ -178,8 +162,4 @@ test('executeMiddlewareChain refuses an unresolvable middleware name with a clea
         ['auht'],
         fn (Request $req): Response => new Response('must not be reached', 200),
     ]))->toThrow(InvalidArgumentException::class, "'auht'");
-<<<<<<< HEAD
-});
-=======
 })->group('CMS-PAGE-SLUG-INV-2');
->>>>>>> laraxot/dev

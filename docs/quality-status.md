@@ -112,8 +112,6 @@ discussions: []
 - `Menu`, `LimeQuestion` e i `BaseTreeModel` di Cms/Xot utilizzano ora il trait tipizzato (non più quello del vendor), evitando i fatal error di compatibilità riscontrati da PHPStan.
 - Aggiornati i test `MenuBusinessLogicTest` per verificare la presenza del nuovo trait e ripristinato l'uso di `SushiToJsons` nel modello.
 - Prossimi passi: eliminare le chiamate di debug `dddx()` e centralizzare l'helper `authId()` per ridurre gli errori residui (613) emersi dall’ultima esecuzione completa di PHPStan.
-<<<<<<< HEAD
-=======
 
 
 ## Storico unito da `quality-status.md`
@@ -220,4 +218,3 @@ discussions: []
 - `Menu`, `LimeQuestion` e i `BaseTreeModel` di Cms/Xot utilizzano ora il trait tipizzato (non più quello del vendor), evitando i fatal error di compatibilità riscontrati da PHPStan.
 - Aggiornati i test `MenuBusinessLogicTest` per verificare la presenza del nuovo trait e ripristinato l'uso di `SushiToJsons` nel modello.
 - Prossimi passi: eliminare le chiamate di debug `dddx()` e centralizzare l'helper `authId()` per ridurre gli errori residui (613) emersi dall’ultima esecuzione completa di PHPStan.
->>>>>>> laraxot/dev

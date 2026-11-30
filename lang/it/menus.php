@@ -15,8 +15,6 @@ return [
         'delete' => [
             'tooltip' => '',
             'icon' => 'delete',
-<<<<<<< HEAD
-=======
             'label' => 'delete',
         ],
         'create' => [
@@ -30,7 +28,6 @@ return [
         ],
         'edit' => [
             'label' => 'edit',
->>>>>>> laraxot/dev
         ],
     ],
 ];

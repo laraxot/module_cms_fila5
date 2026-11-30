@@ -10,10 +10,12 @@ discussions: []
 ---
 
 # Story: Cms module merge conflict resolution + phpstan
-<<<<<<< HEAD
 
 Status: docs-markers-done (PHP/test conflicts: vedi anche `6.1.resolve-git-conflicts-and-phpstan.story.md`)
-Module: Modules/Cms
+Module: Modules/Cms (independent .git)
+Context: 6 files modified; merge conflict with laraxot/dev on: DownloadAttachmentPlaceHolder.php, PublicProfileRouteTest.php, HeaderNavJsonTest.php, HomepageContentManagementTest.php. Resolve conflicts keeping both modifications, then full quality gate.
+Dependencies: None (already merged from remote)
+Owner: AI Agent (BMAD sprint)
 
 ## Coordinamento 2026-11-23 — docs markers
 
@@ -30,11 +32,3 @@ Module: Modules/Cms
 
 - [x] Marker merge assenti in `docs/**/*.md`
 - [ ] PHPStan 0 / Pest / push — fuori scope di questa sweep docs
-=======
-Status: in-progress
-Module: Modules/Cms (independent .git)
-Context: 6 files modified; merge conflict with laraxot/dev on: DownloadAttachmentPlaceHolder.php, PublicProfileRouteTest.php, HeaderNavJsonTest.php, HomepageContentManagementTest.php. Resolve conflicts keeping both modifications, then full quality gate.
-Dependencies: None (already merged from remote)
-Accept Criteria: Merge conflict resolved; PHPStan 0 errors; PHPMD clean; phpinsights passes; pest passes; docs/ updated; git push -u origin dev done.
-Owner: AI Agent (BMAD sprint)
->>>>>>> laraxot/dev

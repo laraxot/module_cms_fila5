@@ -168,9 +168,5 @@ class TailkitAssetManager
 
 ## Collegamenti
 - [Tailkit Components](tailkit-components.md)
-<<<<<<< HEAD
 - [Theme System](../themes/readme.md)
-=======
-- [Theme System](../themes/README.md)
->>>>>>> laraxot/dev
 - [Performance Guidelines](../performance.md)

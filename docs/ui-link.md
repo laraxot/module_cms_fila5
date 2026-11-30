@@ -21,11 +21,7 @@ Secondo le regole di organizzazione della documentazione:
 
 ## Collegamenti Principali
 
-<<<<<<< HEAD
-- [Componenti UI](../../ui/project_docs/readme.md) - Panoramica dei componenti UI disponibili
-=======
 - [Componenti UI](../../ui/project_docs/README.md) - Panoramica dei componenti UI disponibili
->>>>>>> laraxot/dev
 - [Componenti Filament](../../ui/project_docs/filament-components.md) - Componenti personalizzati per Filament
 - [Componenti Blade](../../ui/project_docs/blade-components.md) - Componenti Blade riutilizzabili
 

@@ -517,11 +517,7 @@ CREATE TABLE cms_navigation (
 
 ### 12.3 Related PRDs
 - [Blog Module PRD](../../Blog/docs/PRD.md)
-<<<<<<< HEAD
-- [Media Module PRD](../../Media/docs/PRD.md)
-=======
 - [Media Module PRD](../../Media/docs/prd.md)
->>>>>>> laraxot/dev
 - [Seo Module PRD](../../Seo/docs/PRD.md)
 - [Lang Module PRD](../../Lang/docs/PRD.md)
 

@@ -1,5 +1,4 @@
 ---
-<<<<<<< HEAD
 title: "ADR del modulo Cms"
 type: index
 tags: [adr, decisioni, cms]
@@ -56,32 +55,12 @@ Un ADR "sostanziale" aggiunge `## Driver della decisione` e `## Conferma`.
 
 ## Decisioni
 
-- [CMS e Folio risolvono le pagine tramite slug](cms-owns-page-resolution.md) — il Cms possiede slug, contenuto e middleware di pagina; il tema e' una shell senza logica di dominio.
-- [FolioVoltServiceProvider e' l'unico owner di Folio e Volt](folio-volt-sole-owner.md) — niente `App\Providers\FolioServiceProvider`, niente `Folio::path` nei moduli.
-- [Modelli da URL solo da un elenco esplicito e con la policy view](container0-model-allowlist.md) — `cms.config.container0_models`, nessuna euristica, nessun oracolo di esistenza.
-- [Middleware dei JSON di pagina da un'allowlist](page-middleware-allowlist.md) — solo nomi in `cms.config.page_middleware_allowlist`; protezione incerta = 503.
-=======
-title: "Decisioni architetturali — Cms"
-type: documentation
-module: Cms
-status: active
----
+- [CMS e Folio risolvono le pagine tramite slug](0001-cms-owns-page-resolution.md) — il Cms possiede slug, contenuto e middleware di pagina; il tema e' una shell senza logica di dominio.
+- [FolioVoltServiceProvider e' l'unico owner di Folio e Volt](0003-folio-volt-sole-owner.md) — niente `App\Providers\FolioServiceProvider`, niente `Folio::path` nei moduli.
+- [Modelli da URL solo da un elenco esplicito e con la policy view](0002-container0-model-allowlist.md) — `cms.config.container0_models`, nessuna euristica, nessun oracolo di esistenza.
+- [Middleware dei JSON di pagina da un'allowlist](0004-page-middleware-allowlist.md) — solo nomi in `cms.config.page_middleware_allowlist`; protezione incerta = 503.
 
-# Decisioni architetturali — Cms
-
-Gli ADR registrano decisioni difficili da invertire sul modulo CMS. L'indice
-è [index.md](./index.md); il modello è [0000-template.md](./0000-template.md).
-
-Ogni decisione documenta contesto, driver, alternative scartate, scelta,
-conseguenze e conferma verificabile. Le configurazioni specifiche
-dell'applicazione ospitante non appartengono a questo modulo.
-
-## Decisioni
-
-- [0001-cms-owns-page-resolution.md](0001-cms-owns-page-resolution.md) — CMS e middleware possiedono la risoluzione delle pagine Folio.
-- [0002-container0-model-allowlist.md](0002-container0-model-allowlist.md) — Le rotte `/{container0}/{slug0}` caricano un modello solo da un elenco esplicito e con la policy `view`.
-- [0003-folio-volt-sole-owner.md](0003-folio-volt-sole-owner.md) — `FolioVoltServiceProvider` del modulo Cms è l'unico punto che monta Folio e Volt.
-- [0004-page-middleware-allowlist.md](0004-page-middleware-allowlist.md) — I middleware dichiarati nel JSON di una pagina passano da un'allowlist di configurazione.
+L'indice machine-readable con stato e titoli e' in [index.md](index.md); il modello e' [0000-template.md](0000-template.md).
 
 ## Harness minimo: ownership, evidenza e recupero (2026-11-27)
 
@@ -91,4 +70,3 @@ Questo indice appartiene a **module_cms_fila5**: ogni decisione su codice, domin
 - **BMAD**: la story owner-local conserva `scope`, `must_not_change`, `evidence`, `approval_required` nei cambi rischiosi.
 - **ECC**: nessun marker di merge; distinguere la prova eseguita dal semplice riferimento a un test; se la conferma non è disponibile segnare `non eseguita`.
 - **Second Brain**: QMD/Graphify e `.harness/memory/{facts,lessons}.md` sono puntatori a evidenza datata, non copie degli ADR. [Runbook](https://github.com/laraxot/base_ptvx_fila5/blob/dev/docs/harness/README.md) · [Rollout #15](https://github.com/laraxot/base_ptvx_fila5/issues/15).
->>>>>>> laraxot/dev

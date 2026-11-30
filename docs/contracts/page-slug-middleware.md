@@ -1,12 +1,5 @@
 ---
 title: "Contratto PageSlugMiddleware"
-<<<<<<< HEAD
-type: middleware-contract
-contract: Modules\\Cms\\Http\\Middleware\\PageSlugMiddleware
-owner: Cms
-status: accepted
-updated: 2026-11-23
-=======
 type: contract
 action: "Modules\\Cms\\Http\\Middleware\\PageSlugMiddleware"
 tags: [contract, middleware, folio, sicurezza, dcp-283]
@@ -15,47 +8,10 @@ owner: Cms
 status: accepted
 created: 2026-11-23
 updated: 2026-11-26
->>>>>>> laraxot/dev
 ---
 
 # Contratto `PageSlugMiddleware`
 
-<<<<<<< HEAD
-## Input
-
-Una richiesta Folio con i parametri di rotta (`container0`, `slug0`,
-`container1`) e lo slug CMS eventualmente presente nel JSON della pagina.
-
-## Output
-
-La richiesta prosegue verso la pagina Folio dopo l'esecuzione dei middleware
-dichiarati dal contenuto CMS, oppure riceve un 404 per le route legacy di profilo
-non risolvibili. I redirect di dominio sono middleware del modulo owner, non
-responsabilità del Cms.
-
-## Invarianti
-
-- I middleware CMS sono validati tramite `ValidatePageMiddlewareAction`.
-- Un profilo, utente o users non risolvibile non diventa una pagina pubblica.
-- I parametri Folio non vengono ricalcolati nella Blade.
-- I middleware dichiarati dal JSON restano estendibili senza importare moduli
-  applicativi nel Cms.
-- I moduli applicativi registrano i propri middleware nell'allowlist tramite i
-  loro service provider; il Cms non contiene riferimenti a Ticket o Fixcity.
-
-## Effetti collaterali
-
-- Esegue i middleware dichiarati dal JSON CMS.
-- Può produrre una risposta HTTP 404 prima del rendering.
-- Registra errori di configurazione CMS come 503 secondo il comportamento
-  fail-closed esistente.
-
-## Errori
-
-- 404 per una route legacy di profilo senza modello autorizzato.
-- 503 se lo slug o la catena middleware CMS non è determinabile.
-- Errore di risoluzione se un middleware dichiarato non è consentito o risolvibile.
-=======
 Contratto di comportamento di un middleware (non è un'Action, ma segue lo stesso formato: regola
 `Modules/Xot/docs/rules/action-behavioral-contract.md`). Applica la protezione dichiarata dal JSON CMS sulle rotte Folio senza
 conoscere domini applicativi. Sorgente: `app/Http/Middleware/PageSlugMiddleware.php`. Perché esiste: [ADR
@@ -121,20 +77,10 @@ Nell'ordine in cui avvengono (`handle()`, righe 31-38):
 - Le eccezioni dei middleware dichiarati (`AuthenticationException` di `auth`) risalgono invariate — INV-7.
 - Risposta 500 con corpo `Internal Server Error` se `$next` della pagina restituisce qualcosa che non è una `Response`
   (righe 242-248) — INV-9.
->>>>>>> laraxot/dev
 
 ## Non fa
 
 - Non renderizza Blade o componenti visuali.
-<<<<<<< HEAD
-- Non calcola titoli, meta description o layout.
-- Non contiene markup, query di presentazione o branch speciali del tema.
-
-## Verifica
-
-- `Modules/Cms/tests/Feature/ResolvePageModelExposureTest.php`
-- `Modules/Cms/tests/Unit/Http/Middleware/PageSlugMiddlewareFailClosedTest.php`
-=======
 - Non calcola titoli, meta description o layout (vedi [page-meta-resolution-action.md](page-meta-resolution-action.md)).
 - Non contiene markup, query di presentazione o branch speciali del tema.
 - Non applica la protezione a una pagina Folio che non lo attacca: il campo `middleware` di quel JSON viene ignorato.
@@ -170,4 +116,3 @@ Nell'ordine in cui avvengono (`handle()`, righe 31-38):
   `-INV-5` ... `-INV-9`): file `PageSlugMiddlewareFailClosedTest.php` e `PageSlugMiddlewareTest.php`.
 - `cd laravel && vendor/bin/pest Modules/Cms/tests/Feature/ResolvePageModelExposureTest.php --group=CMS-PAGE-SLUG-INV-4`:
   richiede il DB del modulo User; in sviluppo si lancia con `bash bashscripts/tools/pest-scratch-db.sh` dalla radice del repo.
->>>>>>> laraxot/dev

@@ -1,10 +1,6 @@
 ---
 tags: [documentation]
-<<<<<<< HEAD
 created: 2026-09-26
-=======
-created: 2026-09-11
->>>>>>> laraxot/dev
 updated: 2026-09-26
 qmd: "continuation 2026 09 11.story"
 issues: []

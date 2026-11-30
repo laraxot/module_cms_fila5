@@ -62,11 +62,7 @@ cd /var/www/html/_bases/base_predict_fila3_mono/laravel/Themes/[NomeTema]
 npm install
 
 # Compilazione tema
-<<<<<<< HEAD
-# niente npm run copy: public_html/themes/<Tema> è un symlink a ../../laravel/Themes/<Tema>/public
-=======
-# public_html/themes/<Tema> è un symlink a laravel/Themes/<Tema>/public: niente copia (Modules/Xot/docs/wiki/concepts/public-html-symlink-assets.md)
->>>>>>> laraxot/dev
+# public_html/themes/<Tema> è un symlink a laravel/Themes/<Tema>/public: niente npm run copy (Modules/Xot/docs/wiki/concepts/public-html-symlink-assets.md)
 ```
 
 ### 3. Verifica Post-Compilazione

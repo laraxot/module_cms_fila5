@@ -137,15 +137,9 @@ use function Pest\Laravel\{get, actingAs};
 
 uses(\Modules\Xot\Tests\TestCase::class);
 
-<<<<<<< HEAD
-// -----------------------------------------------------------------------------
-// {PAGE_NAME} PAGE TESTS - Laravel Folio Page
-// -----------------------------------------------------------------------------
-=======
 // =============================================================================
 // {PAGE_NAME} PAGE TESTS - Laravel Folio Page
 // =============================================================================
->>>>>>> laraxot/dev
 
 test('page can be rendered', function () {
     get('/route')
@@ -173,15 +167,9 @@ beforeEach(function (): void {
     mockXotData();
 });
 
-<<<<<<< HEAD
-// -----------------------------------------------------------------------------
-// {WIDGET_NAME} WIDGET TESTS - Filament Component
-// -----------------------------------------------------------------------------
-=======
 // =============================================================================
 // {WIDGET_NAME} WIDGET TESTS - Filament Component
 // =============================================================================
->>>>>>> laraxot/dev
 
 test('widget can be rendered', function () {
     Livewire::test({Widget}::class)

@@ -5,14 +5,10 @@ declare(strict_types=1);
 /**
  * Contratto Filament 5.x layout: le Blade Cms head/foot devono contenere
  * le direttive filamentStyles / filamentScripts (Configuring your layout).
-<<<<<<< HEAD
- * Le direttive sono sempre emesse dal contratto del front office. L'ordine resta quello di Filament.
-=======
  *
  * Le direttive stanno dentro `@if ($panelAssets)`: un sito pubblico senza componenti Filament
  * le spegne con `:panel-assets="false"` (meno CSS/JS su telefono). L'ordine resta quello di Filament.
  * Test puro sul testo delle Blade: non avvia l'applicazione Laravel (nessun `uses(TestCase::class)`).
->>>>>>> laraxot/dev
  *
  * @see https://filamentphp.com/docs/5.x/introduction/installation#configuring-your-layout
  * @see Modules/Cms/docs/bmad/filament-layout-styles-scripts.md
@@ -22,23 +18,16 @@ use PHPUnit\Framework\Assert;
 
 use function Safe\file_get_contents;
 
-<<<<<<< HEAD
 // This is a pure Blade contract test; it does not boot the Laravel application.
-=======
->>>>>>> laraxot/dev
 /** @see Modules/Cms/docs/bmad/filament-layout-styles-scripts.md */
 test('cms head blade contains @filamentStyles before theme vite css', function (): void {
     $path = dirname(__DIR__, 3).'/resources/views/components/head.blade.php';
     Assert::assertFileExists($path);
     $blade = file_get_contents($path);
     Assert::assertStringContainsString('@filamentStyles', $blade);
-<<<<<<< HEAD
-    Assert::assertMatchesRegularExpression('/@filamentStyles\s*\n\s*@vite\(\[\'resources\/css\/app\.css\'\]/', $blade);
-=======
     Assert::assertMatchesRegularExpression('/@if \(\$panelAssets\)[\s\S]*@filamentStyles\s*\n\s*@endif\s*\n\s*@vite\(\[\$stylesheet\]/', $blade);
     // Il foglio di stile è una prop del componente (default `resources/css/app.css`) e le pagine aggiungono tag con @push('head').
     Assert::assertStringContainsString('@stack(\'head\')', $blade);
->>>>>>> laraxot/dev
 });
 
 /** @see Modules/Cms/docs/bmad/filament-layout-styles-scripts.md */
@@ -50,9 +39,5 @@ test('cms foot blade contains notifications then @filamentScripts then theme vit
     // Nessun wrapp auth attorno alle notifications (contratto Filament layout).
     Assert::assertDoesNotMatchRegularExpression('/@auth\s*\n\s*@livewire\(\'notifications\'\)/', $blade);
     Assert::assertStringContainsString('@filamentScripts', $blade);
-<<<<<<< HEAD
-    Assert::assertMatchesRegularExpression("/@livewire\\('notifications'\\)\\s*\\n\\s*\\n@filamentScripts\\s*\\n@vite\\(\\['resources\\/js\\/app\\.js'\\]/", $blade);
-=======
     Assert::assertMatchesRegularExpression("/@if \\(\\\$panelAssets\\)\\s*\\n\\s*@livewire\\('notifications'\\)\\s*\\n\\s*\\n\\s*@filamentScripts\\s*\\n@endif\\s*\\n@vite\\(\\['resources\\/js\\/app\\.js'\\]/", $blade);
->>>>>>> laraxot/dev
 });

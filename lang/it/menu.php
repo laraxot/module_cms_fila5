@@ -153,13 +153,9 @@ return [
         ],
     ],
     'actions' => [
-<<<<<<< HEAD
-        'create' => 'Crea Menu',
-=======
         'create' => [
             'label' => 'create',
         ],
->>>>>>> laraxot/dev
         'edit' => 'Modifica Menu',
         'delete' => 'Elimina Menu',
         'sort' => 'Ordina Voci',
@@ -167,13 +163,10 @@ return [
         'logout' => [
             'tooltip' => '',
             'icon' => 'logout',
-<<<<<<< HEAD
-=======
             'label' => 'logout',
         ],
         'profile' => [
             'label' => 'profile',
->>>>>>> laraxot/dev
         ],
     ],
     'messages' => [

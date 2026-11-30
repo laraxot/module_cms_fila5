@@ -12,25 +12,12 @@ discussions: []
 # Indice della Documentazione - Blocchi CMS
 
 ## Collegamenti Correlati
-<<<<<<< HEAD
 - [Indice CMS](../index.md)
 - [README CMS](../README.md)
 - [Blocchi](../blocks.md)
 - [Componenti Blocchi Contenuto](../componenti-blocchi-contenuto.md)
 - [Namespace Componenti Blocchi](../namespace-componenti-blocchi.md)
-=======
-- [Indice CMS](../../archive/docs-legacy/docs/index.md)
-- [README CMS](../README.md)
-- [Blocchi](../blocks.md)
-- [Componenti Blocchi Contenuto](../../archive/docs-legacy/docs/componenti-blocchi-contenuto.md)
-- [Namespace Componenti Blocchi](../../archive/docs-legacy/docs/namespace-componenti-blocchi.md)
->>>>>>> laraxot/dev
 - [Documentazione Generale](../../../../../docs/README.md)
-- [Collegamenti Documentazione](../../../../../../docs/collegamenti-documentazione.md)
-
-## Panoramica
-I blocchi sono componenti riutilizzabili che compongono le sezioni del sito. Ogni blocco ha uno scopo specifico e può essere inserito in diverse sezioni tramite i file JSON di configurazione.
-- [Documentazione Generale <nome progetto>](../../../../../docs/README.md)
 - [Collegamenti Documentazione](../../../../../../docs/collegamenti-documentazione.md)
 
 ## Panoramica
@@ -40,7 +27,6 @@ I blocchi sono componenti riutilizzabili che compongono le sezioni del sito <nom
 
 ### Navigazione e Layout
 - [Header](./header.md) - Blocco header con logo, navigazione e dropdown utente
-<<<<<<< HEAD
 - [Footer](./footer.md) - Blocco footer con copyright, link e contatti
 - [Navigation](./navigation.md) - Blocco di navigazione personalizzabile
 - [Container](./container.md) - Blocco container per strutturare il layout
@@ -49,16 +35,6 @@ I blocchi sono componenti riutilizzabili che compongono le sezioni del sito <nom
 - [Hero](./hero.md) - Blocco hero per sezioni in evidenza
 - [Text](./text.md) - Blocco testo per contenuti testuali
 - [CTA](./cta.md) - Blocco call-to-action per conversioni
-=======
-- [Footer](../../archive/docs-legacy/docs/blocks/footer.md) - Blocco footer con copyright, link e contatti
-- [Navigation](../../archive/docs-legacy/docs/blocks/navigation.md) - Blocco di navigazione personalizzabile
-- [Container](./container.md) - Blocco container per strutturare il layout
-
-### Contenuti
-- [Hero](../../archive/docs-legacy/docs/blocks/hero.md) - Blocco hero per sezioni in evidenza
-- [Text](./text.md) - Blocco testo per contenuti testuali
-- [CTA](../../archive/docs-legacy/docs/blocks/cta.md) - Blocco call-to-action per conversioni
->>>>>>> laraxot/dev
 - [Features](./features.md) - Blocco per elencare caratteristiche/servizi
 - [Testimonials](./testimonials.md) - Blocco per testimonianze
 - [Team](./team.md) - Blocco per presentare il team
@@ -74,11 +50,7 @@ I blocchi sono componenti riutilizzabili che compongono le sezioni del sito <nom
 ### Interattivi
 - [Form](./form.md) - Blocco per form di contatto
 - [Map](./map.md) - Blocco per mappe
-<<<<<<< HEAD
 - [Social](./social.md) - Blocco per link social
-=======
-- [Social](../../archive/docs-legacy/docs/blocks/social.md) - Blocco per link social
->>>>>>> laraxot/dev
 - [Search](./search.md) - Blocco per ricerca
 
 ## Struttura dei Blocchi

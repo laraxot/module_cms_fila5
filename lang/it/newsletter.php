@@ -5,24 +5,6 @@ declare(strict_types=1);
 return [
     'fields' => [
         'title' => [
-            'tooltip' => '',
-<<<<<<< HEAD
-        ],
-        'description' => [
-            'tooltip' => '',
-        ],
-        'button_text' => [
-            'tooltip' => '',
-        ],
-        'placeholder' => [
-            'tooltip' => '',
-        ],
-        'success_message' => [
-            'tooltip' => '',
-        ],
-        'error_message' => [
-            'tooltip' => '',
-=======
             'label' => 'title',
         ],
         'description' => [
@@ -44,7 +26,6 @@ return [
         'error_message' => [
             'tooltip' => '',
             'label' => 'error_message',
->>>>>>> laraxot/dev
         ],
     ],
     'label' => 'Newsletter',

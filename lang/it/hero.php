@@ -5,30 +5,6 @@ declare(strict_types=1);
 return [
     'fields' => [
         'title' => [
-            'tooltip' => '',
-<<<<<<< HEAD
-        ],
-        'subtitle' => [
-            'tooltip' => '',
-        ],
-        'image' => [
-            'tooltip' => '',
-        ],
-        'cta_text' => [
-            'tooltip' => '',
-        ],
-        'cta_link' => [
-            'tooltip' => '',
-        ],
-        'background_color' => [
-            'tooltip' => '',
-        ],
-        'text_color' => [
-            'tooltip' => '',
-        ],
-        'cta_color' => [
-            'tooltip' => '',
-=======
             'label' => 'title',
         ],
         'subtitle' => [
@@ -58,7 +34,6 @@ return [
         'cta_color' => [
             'tooltip' => '',
             'label' => 'cta_color',
->>>>>>> laraxot/dev
         ],
     ],
     'label' => 'Hero',

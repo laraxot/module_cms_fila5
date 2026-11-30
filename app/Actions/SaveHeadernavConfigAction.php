@@ -12,10 +12,7 @@ use Spatie\QueueableAction\QueueableAction;
  * Salva la testata del sito nella config appearance del tenant.
  *
  * @contract docs/contracts/save-headernav-config-action.md
-<<<<<<< HEAD
-=======
  *
->>>>>>> laraxot/dev
  * @see docs/contracts/save-headernav-config-action.md
  */
 class SaveHeadernavConfigAction

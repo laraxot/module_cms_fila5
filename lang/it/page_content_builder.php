@@ -9,14 +9,6 @@ return [
         ],
         'content_blocks' => [
             'tooltip' => '',
-<<<<<<< HEAD
-        ],
-        'sidebar_blocks' => [
-            'tooltip' => '',
-        ],
-        'footer_blocks' => [
-            'tooltip' => '',
-=======
             'label' => 'content_blocks',
         ],
         'sidebar_blocks' => [
@@ -26,17 +18,13 @@ return [
         'footer_blocks' => [
             'tooltip' => '',
             'label' => 'footer_blocks',
->>>>>>> laraxot/dev
         ],
         'content' => [
             'tooltip' => '',
         ],
-<<<<<<< HEAD
-=======
         'view' => [
             'label' => 'view',
         ],
->>>>>>> laraxot/dev
     ],
     'label' => 'Page Content Builder',
     'plural_label' => 'Page Content Builder (Plurale)',

@@ -12,12 +12,9 @@ use Modules\Xot\Datas\MetatagData;
 use Modules\Xot\Datas\XotData;
 use Spatie\QueueableAction\QueueableAction;
 
-<<<<<<< HEAD
-=======
 /**
  * @see docs/schema-org-web-pages.md
  */
->>>>>>> laraxot/dev
 final class BuildPageSchemaAction
 {
     use QueueableAction;
@@ -65,12 +62,7 @@ final class BuildPageSchemaAction
             && is_string($routeParameters['slug0'])
             && $routeParameters['slug0'] !== ''
         ) {
-<<<<<<< HEAD
-            $schema['mainEntity'] = [
-                '@type' => 'Event',
-                'url' => $this->localizedUrl('/events/'.$routeParameters['slug0']),
-=======
-            $eventUrl = $this->localizedUrl('/events/'.$routeParameters['slug0']);
+$eventUrl = $this->localizedUrl('/events/'.$routeParameters['slug0']);
 
             // @type e url sono il contratto coperto da PageSchemaBuilderTest; l'@id permette alla pagina evento di
             // pubblicare il nodo completo (nome, date, luogo) con lo stesso identificatore e collegarlo a questo.
@@ -78,7 +70,6 @@ final class BuildPageSchemaAction
                 '@type' => 'Event',
                 '@id' => $eventUrl.'#event',
                 'url' => $eventUrl,
->>>>>>> laraxot/dev
             ];
         }
 

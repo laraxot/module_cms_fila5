@@ -60,8 +60,6 @@ private const BASE_URL = 'https://maps.googleapis.com/maps/api/directions/json';
 ## Test Corrections (Pest)
 - Nei test, la connessione `user` usa SQLite in-memory: la tabella `users` deve esistere (altrimenti le factory falliscono con `no such table: users`).
 - Evitare assert fragili su stringhe hardcoded di localizzazione (il sito funziona): preferire stringhe realmente presenti nel markup o key/valori di traduzione attuali.
-<<<<<<< HEAD
-=======
 
 
 ## Storico unito da `phpstan-corrections.md`
@@ -191,4 +189,3 @@ public function sendEmailVerificationNotification(): void;
 - [DataCollection Best Practices](../../xot/docs/spatie-data-best-practices.md)
 
 ---
->>>>>>> laraxot/dev

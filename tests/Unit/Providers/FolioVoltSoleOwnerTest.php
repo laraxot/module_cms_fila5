@@ -6,16 +6,10 @@ declare(strict_types=1);
  * Contratto: unico owner Folio = Cms FolioVoltServiceProvider.
  * Non deve esistere App\Providers\FolioServiceProvider.
  *
-<<<<<<< HEAD
  * @see Modules/Cms/docs/bmad/folio-volt-sole-owner.md
  */
 
-=======
- * @see Modules/Cms/docs/bmad/0003-folio-volt-sole-owner.md
- */
-
 use App\Providers\FolioServiceProvider;
->>>>>>> laraxot/dev
 use Modules\Cms\Providers\FolioVoltServiceProvider;
 use Modules\Cms\Tests\TestCase;
 use PHPUnit\Framework\Assert;
@@ -30,11 +24,7 @@ uses(TestCase::class);
 test('app providers must not define FolioServiceProvider', function (): void {
     $path = base_path('app/Providers/FolioServiceProvider.php');
     Assert::assertFileDoesNotExist($path);
-<<<<<<< HEAD
-    Assert::assertFalse(class_exists(\App\Providers\FolioServiceProvider::class, false));
-=======
     Assert::assertFalse(class_exists(FolioServiceProvider::class, false));
->>>>>>> laraxot/dev
 });
 
 test('Cms FolioVoltServiceProvider class exists and is the mount owner', function (): void {

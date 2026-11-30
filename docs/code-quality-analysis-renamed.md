@@ -9,14 +9,7 @@ issues: []
 discussions: []
 module: theme
 topic: code-quality-analysis-renamed
-<<<<<<< HEAD
-canonical: ../../../Themes/docs/shared-components/code-quality-analysis-.md
----
-
-See canonical documentation: ../../../Themes/docs/shared-components/code-quality-analysis-.md
-=======
 canonical: ../../../Themes/docs/shared-components/code-quality-analysis.md
 ---
 
 See canonical documentation: ../../../Themes/docs/shared-components/code-quality-analysis.md
->>>>>>> laraxot/dev

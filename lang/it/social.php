@@ -5,18 +5,6 @@ declare(strict_types=1);
 return [
     'fields' => [
         'title' => [
-            'tooltip' => '',
-<<<<<<< HEAD
-        ],
-        'social_links' => [
-            'tooltip' => '',
-        ],
-        'platform' => [
-            'tooltip' => '',
-        ],
-        'url' => [
-            'tooltip' => '',
-=======
             'label' => 'title',
         ],
         'social_links' => [
@@ -30,7 +18,6 @@ return [
         'url' => [
             'tooltip' => '',
             'label' => 'url',
->>>>>>> laraxot/dev
         ],
     ],
     'label' => 'Social',

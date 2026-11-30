@@ -102,20 +102,12 @@ Documentazione del modulo Cms per il progetto Design Comuni Italia.
 
 ---
 
-<<<<<<< HEAD
-title: "design comuni index"
-=======
 title: "DESIGN COMUNI INDEX"
->>>>>>> laraxot/dev
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
-<<<<<<< HEAD
-qmd: "design comuni index"
-=======
 qmd: "DESIGN COMUNI INDEX"
->>>>>>> laraxot/dev
 issues: []
 discussions: []
 **Data**: 2026-04-03  

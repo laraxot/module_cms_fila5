@@ -24,10 +24,6 @@ return [
             'label' => 'Elimina',
         ],
         'edit' => [
-            'tooltip' => 'edit',
-            'icon' => 'edit',
-<<<<<<< HEAD
-=======
             'label' => 'edit',
         ],
         'create' => [
@@ -38,7 +34,6 @@ return [
         ],
         'view' => [
             'label' => 'view',
->>>>>>> laraxot/dev
         ],
     ],
 ];

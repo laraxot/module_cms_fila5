@@ -29,11 +29,6 @@ test('GuestLayout component can be instantiated', function () {
     Assert::assertSame(GuestLayout::class, $component::class);
 });
 
-<<<<<<< HEAD
-test('Metatags component can be instantiated', function () {
-    $component = new Metatags;
-    Assert::assertSame(Metatags::class, $component::class);
-=======
 test('Metatags component compose title and description on render', function () {
     $view = (new Metatags('Titolo SEO', 'Descrizione pagina di prova'))->render();
     $data = $view->getData();
@@ -44,5 +39,4 @@ test('Metatags component compose title and description on render', function () {
     Assert::assertIsString($data['description']);
     Assert::assertStringContainsString('Titolo SEO', $data['title']);
     Assert::assertStringContainsString('Descrizione pagina di prova', $data['description']);
->>>>>>> laraxot/dev
 });

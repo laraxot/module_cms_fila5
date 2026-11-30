@@ -17,20 +17,12 @@ discussions: []
 
 ---
 
-<<<<<<< HEAD
 title: "product strategy"
-=======
-title: "PRODUCT STRATEGY"
->>>>>>> laraxot/dev
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
-<<<<<<< HEAD
 qmd: "product strategy"
-=======
-qmd: "PRODUCT STRATEGY"
->>>>>>> laraxot/dev
 issues: []
 discussions: []
 ## Executive Summary

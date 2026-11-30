@@ -12,8 +12,4 @@ topic: algolia-docsearch-old2
 canonical: ../../../Themes/docs/shared-components/algolia-docsearch-1.md
 ---
 
-<<<<<<< HEAD
-See canonical documentation: ../../../Themes/docs/shared-components/algolia-docsearch.md
-=======
 See canonical documentation: ../../../Themes/docs/shared-components/algolia-docsearch-1.md
->>>>>>> laraxot/dev

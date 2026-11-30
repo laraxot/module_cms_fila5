@@ -3,9 +3,6 @@
 declare(strict_types=1);
 
 return [
-<<<<<<< HEAD
-    'navigation' => ['group' => 'Aspetto'],
-=======
     'navigation' => [
         'group' => 'Aspetto',
     ],
@@ -17,5 +14,4 @@ return [
             'label' => 'logout',
         ],
     ],
->>>>>>> laraxot/dev
 ];

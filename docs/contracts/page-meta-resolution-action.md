@@ -3,59 +3,14 @@ title: "Contratto — ResolvePageMetaAction"
 type: contract
 action: "Modules\\Cms\\Actions\\ResolvePageMetaAction"
 tags: [contract, action, metadata, seo]
-<<<<<<< HEAD
-created: 2026-11-23
-updated: 2026-11-23
-=======
 module: Cms
 status: accepted
 created: 2026-11-23
 updated: 2026-11-26
->>>>>>> laraxot/dev
 ---
 
 # ResolvePageMetaAction
 
-<<<<<<< HEAD
-Contratto per titolo e descrizione della pagina in corso di rendering.
-
-## Input
-
-- Slug CMS della pagina.
-- Iterable di `BlockData`.
-- Data bag opaco, con eventuale `item` Eloquent.
-
-## Output
-
-`execute()` restituisce `array{title: string|null, description: string|null}`.
-`remember()` registra gli stessi valori negli attributi della richiesta
-`cms.meta.title` e `cms.meta.description`.
-
-## Invarianti
-
-- Priorità del titolo: modello (`title`, poi `name`), pagina CMS.
-- Priorità della descrizione: modello (`description`, poi `content`), primo
-  blocco con `description` o `subtitle`.
-- Le descrizioni derivate da un modello sono ripulite e limitate a 160 caratteri.
-- Un valore già registrato nella richiesta non viene sovrascritto da un
-  rendering successivo dello stesso ciclo.
-
-## Effetti collaterali
-
-- Solo `remember()` modifica gli attributi della richiesta corrente.
-- `execute()` è una lettura e non scrive dati persistenti.
-
-## Errori
-
-- Dati non stringa o vuoti vengono ignorati come metadata assenti.
-- L'assenza di pagina, modello o blocco produce valori `null`, non un'eccezione.
-
-## Non fa
-
-- Non determina la visibilità del modello.
-- Non esegue query di dominio oltre alla pagina CMS indicata dallo slug.
-- Non genera il markup HTML dell'head.
-=======
 Contratto per titolo e descrizione della pagina in corso di rendering (regola:
 `Modules/Xot/docs/rules/action-behavioral-contract.md`). Sorgente: `app/Actions/ResolvePageMetaAction.php`; spiegazione
 estesa in [page-title-and-description.md](../../archive/docs-legacy/docs/page-title-and-description.md). Chiamante: `<x-page>`
@@ -124,4 +79,3 @@ titolo e noindex sono dei tenant nei file `head.php` e vivono in `Head/*`, non q
   `PageSlugMiddleware`, che con slug duplicati risponde 503 (`Page::findUniqueBySlug`).
 - `remember()` controlla solo la chiave del titolo: il primo scrittore fissa insieme titolo e descrizione, anche se la
   descrizione era `null` e un rendering successivo ne avrebbe una.
->>>>>>> laraxot/dev

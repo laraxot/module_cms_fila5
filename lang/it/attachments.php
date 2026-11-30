@@ -2,9 +2,6 @@
 
 declare(strict_types=1);
 
-<<<<<<< HEAD
-return [];
-=======
 return [
     'fields' => [
         'title' => [
@@ -38,4 +35,3 @@ return [
         ],
     ],
 ];
->>>>>>> laraxot/dev

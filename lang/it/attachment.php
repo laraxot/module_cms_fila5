@@ -101,19 +101,13 @@ return [
         ],
     ],
     'actions' => [
-<<<<<<< HEAD
-        'create' => 'Nuovo allegato',
-=======
         'create' => [
             'label' => 'Crea',
         ],
->>>>>>> laraxot/dev
         'edit' => 'Modifica allegato',
         'delete' => 'Elimina allegato',
         'view' => 'Visualizza allegato',
         'download' => 'Scarica file',
-<<<<<<< HEAD
-=======
         'activeLocale' => [
             'label' => 'activeLocale',
         ],
@@ -123,7 +117,6 @@ return [
         'logout' => [
             'label' => 'logout',
         ],
->>>>>>> laraxot/dev
     ],
     'messages' => [
         'created' => 'Allegato creato con successo',
@@ -196,11 +189,6 @@ return [
     'model' => [
         'label' => 'attachment.model',
     ],
-<<<<<<< HEAD
-    'label' => 'Attachment',
-    'plural_label' => 'Attachment (Plurale)',
-=======
     'label' => 'Allegato',
     'plural_label' => 'Allegati',
->>>>>>> laraxot/dev
 ];

@@ -18,22 +18,6 @@ discussions: []
 
 ---
 
-<<<<<<< HEAD
-title: "page component architecture"
-=======
-title: "PAGE COMPONENT ARCHITECTURE"
->>>>>>> laraxot/dev
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-<<<<<<< HEAD
-qmd: "page component architecture"
-=======
-qmd: "PAGE COMPONENT ARCHITECTURE"
->>>>>>> laraxot/dev
-issues: []
-discussions: []
 ## 🎯 Scopo
 
 Questo documento spiega l'architettura del componente `Page` nel modulo Cms e come i temi devono (o non devono) overridearlo.

@@ -110,8 +110,6 @@ return [
         'view' => 'Visualizza Contenuto',
         'edit' => 'Modifica Contenuto',
         'delete' => 'Elimina Contenuto',
-<<<<<<< HEAD
-=======
         'create' => [
             'label' => 'create',
         ],
@@ -124,7 +122,6 @@ return [
         'logout' => [
             'label' => 'logout',
         ],
->>>>>>> laraxot/dev
     ],
     'messages' => [
         'created' => 'Contenuto creato con successo',

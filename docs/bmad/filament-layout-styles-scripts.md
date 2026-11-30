@@ -33,11 +33,7 @@ Questo documento **non** sostituisce [head-component-adoption-plan.md](./head-co
 |---|---|---|
 | Head FO | `resources/views/components/head.blade.php` | `@filamentStyles` |
 | Foot FO | `resources/views/components/foot.blade.php` | `@filamentScripts` |
-<<<<<<< HEAD
 | Componenti | `app/View/Components/Head.php`, `Foot.php` | renderano sempre le view sopra |
-=======
-| Componenti | `app/View/Components/Head.php`, `Foot.php` | renderano le view sopra |
->>>>>>> laraxot/dev
 | Temi | es. Trattoria `layouts/main` | usano `<x-cms::head />` + `<x-cms::foot />` — **non** duplicare né omettere |
 
 ## Ordine canonico (KISS)

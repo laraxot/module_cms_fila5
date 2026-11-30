@@ -18,20 +18,12 @@ discussions: []
 
 ---
 
-<<<<<<< HEAD
 title: "product roadmap"
-=======
-title: "PRODUCT ROADMAP"
->>>>>>> laraxot/dev
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
-<<<<<<< HEAD
 qmd: "product roadmap"
-=======
-qmd: "PRODUCT ROADMAP"
->>>>>>> laraxot/dev
 issues: []
 discussions: []
 ## Vision Statement

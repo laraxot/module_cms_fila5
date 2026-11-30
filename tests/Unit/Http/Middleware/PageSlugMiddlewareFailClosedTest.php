@@ -10,17 +10,10 @@ use Illuminate\Routing\Route;
 use Illuminate\Support\Facades\Log;
 use Modules\Cms\Http\Middleware\PageSlugMiddleware;
 use Modules\Cms\Models\Page;
-<<<<<<< HEAD
-use Modules\Cms\Tests\Unit\Http\Middleware\Dcp283NoHandleMiddleware;
-use Modules\Cms\Tests\Unit\Http\Middleware\Dcp283ProbeMiddleware;
-use Modules\Cms\Tests\Unit\Http\Middleware\Dcp283ReturnsNothingMiddleware;
-use Modules\Cms\Tests\TestCase;
-=======
 use Modules\Cms\Tests\TestCase;
 use Modules\Cms\Tests\Unit\Http\Middleware\Dcp283NoHandleMiddleware;
 use Modules\Cms\Tests\Unit\Http\Middleware\Dcp283ProbeMiddleware;
 use Modules\Cms\Tests\Unit\Http\Middleware\Dcp283ReturnsNothingMiddleware;
->>>>>>> laraxot/dev
 use Monolog\Handler\TestHandler;
 use Monolog\Level;
 use Monolog\Logger as Monolog;
@@ -119,11 +112,7 @@ test('una lettura dei middleware che fallisce rende la pagina 503, non pubblica'
 
     Assert::assertSame(503, $status);
     Assert::assertFalse($next, 'la pagina non deve essere servita');
-<<<<<<< HEAD
-});
-=======
 })->group('CMS-PAGE-SLUG-INV-1');
->>>>>>> laraxot/dev
 
 test('il 503 registra il contesto della pagina senza dati personali', function (): void {
     $middleware = dcp283Middleware(static fn (string $slug): array => throw new RuntimeException('lettura JSON fallita'));
@@ -139,11 +128,7 @@ test('il 503 registra il contesto della pagina senza dati personali', function (
     foreach (['ip', 'user', 'user_id', 'path', 'url'] as $forbidden) {
         Assert::assertArrayNotHasKey($forbidden, $context);
     }
-<<<<<<< HEAD
-});
-=======
 })->group('CMS-PAGE-SLUG-INV-3');
->>>>>>> laraxot/dev
 
 test('uno slug duplicato nella ricerca della pagina rende la pagina 503, non pubblica', function (): void {
     $middleware = new class extends PageSlugMiddleware
@@ -157,11 +142,7 @@ test('uno slug duplicato nella ricerca della pagina rende la pagina 503, non pub
     $request->setRouteResolver(static fn (): Route => (new Route(['GET'], '/it/dcp283/page', static fn (): string => 'ok'))->name('dcp283.page')->bind($request));
 
     Assert::assertSame(503, dcp283Status(fn (): Response => $middleware->handle($request, dcp283Reached())));
-<<<<<<< HEAD
-});
-=======
 })->group('CMS-PAGE-SLUG-INV-1');
->>>>>>> laraxot/dev
 
 test('un middleware fuori allowlist non viene istanziato ne eseguito', function (): void {
     Dcp283ProbeMiddleware::$calls = 0;
@@ -171,31 +152,19 @@ test('un middleware fuori allowlist non viene istanziato ne eseguito', function 
 
     Assert::assertSame(503, $status);
     Assert::assertSame(0, Dcp283ProbeMiddleware::$calls, 'una classe qualunque dal JSON non deve girare');
-<<<<<<< HEAD
-});
-=======
 })->group('CMS-PAGE-SLUG-INV-2');
->>>>>>> laraxot/dev
 
 test('un refuso nel nome del middleware non rende pubblica la pagina', function (): void {
     $middleware = dcp283Middleware(static fn (string $slug): array => ['auht']);
 
     Assert::assertSame(503, dcp283Status(fn (): Response => $middleware->handle(Request::create('/it/x'), dcp283Reached())));
-<<<<<<< HEAD
-});
-=======
 })->group('CMS-PAGE-SLUG-INV-2');
->>>>>>> laraxot/dev
 
 test('auth in allowlist esegue ancora la catena: un ospite non passa', function (): void {
     $middleware = dcp283Middleware(static fn (string $slug): array => ['auth']);
 
     expect(fn () => $middleware->handle(Request::create('/it/x'), dcp283Reached()))->toThrow(AuthenticationException::class);
-<<<<<<< HEAD
-});
-=======
 })->group('CMS-PAGE-SLUG-INV-7');
->>>>>>> laraxot/dev
 
 test('throttle:10,1 in allowlist risponde come prima, con le intestazioni del limite', function (): void {
     $middleware = dcp283Middleware(static fn (string $slug): array => ['throttle:10,1']);
@@ -206,31 +175,19 @@ test('throttle:10,1 in allowlist risponde come prima, con le intestazioni del li
 
     Assert::assertSame(200, $response->getStatusCode());
     Assert::assertSame('10', $response->headers->get('X-RateLimit-Limit'));
-<<<<<<< HEAD
-});
-=======
 })->group('CMS-PAGE-SLUG-INV-7');
->>>>>>> laraxot/dev
 
 test('web resta un no-op: la pagina arriva a destinazione', function (): void {
     $middleware = dcp283Middleware(static fn (string $slug): array => ['web']);
 
     Assert::assertSame(200, dcp283Status(fn (): Response => $middleware->handle(Request::create('/it/x'), dcp283Reached())));
-<<<<<<< HEAD
-});
-=======
 })->group('CMS-PAGE-SLUG-INV-5');
->>>>>>> laraxot/dev
 
 test('senza middleware dichiarati la pagina e pubblica come prima', function (): void {
     $middleware = dcp283Middleware(static fn (string $slug): array => []);
 
     Assert::assertSame(200, dcp283Status(fn (): Response => $middleware->handle(Request::create('/it/x'), dcp283Reached())));
-<<<<<<< HEAD
-});
-=======
 })->group('CMS-PAGE-SLUG-INV-5');
->>>>>>> laraxot/dev
 
 test('un middleware che non restituisce una Response non lascia proseguire la richiesta', function (): void {
     $middleware = new PageSlugMiddleware;
@@ -240,11 +197,7 @@ test('un middleware che non restituisce una Response non lascia proseguire la ri
 
     expect(fn () => $chain->invoke($middleware, Request::create('/it/x'), [Dcp283ReturnsNothingMiddleware::class], dcp283Reached()))
         ->toThrow(LogicException::class);
-<<<<<<< HEAD
-});
-=======
 })->group('CMS-PAGE-SLUG-INV-8');
->>>>>>> laraxot/dev
 
 test('una classe senza handle non lascia proseguire la richiesta', function (): void {
     $middleware = new PageSlugMiddleware;
@@ -254,8 +207,4 @@ test('una classe senza handle non lascia proseguire la richiesta', function (): 
 
     expect(fn () => $chain->invoke($middleware, Request::create('/it/x'), [Dcp283NoHandleMiddleware::class], dcp283Reached()))
         ->toThrow(LogicException::class);
-<<<<<<< HEAD
-});
-=======
 })->group('CMS-PAGE-SLUG-INV-8');
->>>>>>> laraxot/dev

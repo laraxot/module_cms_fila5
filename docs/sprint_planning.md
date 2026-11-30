@@ -17,20 +17,12 @@ discussions: []
 
 ---
 
-<<<<<<< HEAD
 title: "sprint planning"
-=======
-title: "SPRINT PLANNING"
->>>>>>> laraxot/dev
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
-<<<<<<< HEAD
 qmd: "sprint planning"
-=======
-qmd: "SPRINT PLANNING"
->>>>>>> laraxot/dev
 issues: []
 discussions: []
 ## Sprint Goal

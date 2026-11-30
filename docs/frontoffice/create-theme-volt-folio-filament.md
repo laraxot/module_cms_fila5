@@ -427,11 +427,7 @@ npm run preview
 
 3. **Copiatura degli Asset**
 ```bash
-<<<<<<< HEAD
-# niente npm run copy: public_html/themes/<Tema> è un symlink a ../../laravel/Themes/<Tema>/public
-=======
 # public_html/themes/<Tema> è un symlink a laravel/Themes/<Tema>/public: niente copia (Modules/Xot/docs/wiki/concepts/public-html-symlink-assets.md)
->>>>>>> laraxot/dev
 ```
 
 ## Troubleshooting
@@ -469,12 +465,6 @@ npm run preview
 ## Alternative
 
 Se preferisci utilizzare un framework frontend moderno, puoi consultare le guide per:
-<<<<<<< .merge_file_qQ0zOI
 - [Creazione di un tema con Vue.js](create-theme-vue.md)
 - [Creazione di un tema con React](create-theme-react.md)
 - [Creazione di un tema con Laravel](../create_theme.md)
-=======
-- [Creazione di un tema con Vue.js](create_theme_vue.md)
-- [Creazione di un tema con React](create_theme_react.md)
-- [Creazione di un tema con Laravel](create_theme.md)
->>>>>>> .merge_file_IVTm2U

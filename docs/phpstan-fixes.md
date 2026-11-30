@@ -41,8 +41,6 @@ file_put_contents($filePath, $content);
 - [Report Completo PHPStan Fixes](../../../bashscripts/docs/phpstan_fixes_comprehensive_report.md)
 - [Script Risoluzione Conflitti](../../../bashscripts/docs/conflict_resolution_script_improvements.md)
 
-<<<<<<< HEAD
-=======
 
 
 ## Storico unito da `phpstan-fixes.md`
@@ -80,4 +78,3 @@ These errors indicate conflicting `use` statements or duplicated class/trait imp
 4.  **Verify:** Run `phpstan` on the specific file to ensure the error is resolved.
 5.  **Quality Checks:** Once all PHPStan errors are clear for the file, run `phpmd` and `phpinsights` on it.
 6.  **Commit:** Once all files in the module are fixed and verified, commit the changes.
->>>>>>> laraxot/dev

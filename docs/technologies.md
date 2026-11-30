@@ -121,11 +121,7 @@ Questo documento descrive le tecnologie principali utilizzate nel modulo CMS.
 ## Collegamenti
 
 - [Architettura](architecture.md)
-<<<<<<< HEAD
 - [API](api/readme.md)
-=======
-- [API](api/README.md)
->>>>>>> laraxot/dev
 - [Frontend](frontoffice/README.md)
 - [Sviluppo](developer/README.md)
 - [Utente](user/README.md)

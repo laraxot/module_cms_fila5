@@ -22,11 +22,7 @@ Secondo le regole di organizzazione della documentazione:
 
 ## Collegamenti ai Temi nel Modulo UI
 
-<<<<<<< HEAD
 - [Componenti UI](../../ui/project_docs/readme.md) - Panoramica dei componenti UI disponibili
-=======
-- [Componenti UI](../../ui/project_docs/README.md) - Panoramica dei componenti UI disponibili
->>>>>>> laraxot/dev
 - [Layout e Temi](../../ui/project_docs/layouts-and-themes.md) - Documentazione sui layout e temi
 - [Componenti Blade](../../ui/project_docs/blade-components.md) - Componenti Blade riutilizzabili
 

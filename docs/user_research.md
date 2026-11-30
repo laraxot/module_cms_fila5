@@ -17,20 +17,12 @@ discussions: []
 
 ---
 
-<<<<<<< HEAD
 title: "user research"
-=======
-title: "USER RESEARCH"
->>>>>>> laraxot/dev
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
-<<<<<<< HEAD
 qmd: "user research"
-=======
-qmd: "USER RESEARCH"
->>>>>>> laraxot/dev
 issues: []
 discussions: []
 ## Research Goals

@@ -25,9 +25,5 @@ discussions: []
 - Copri edge case per permessi pagina (draft vs published).
 
 ## Documentazione
-<<<<<<< HEAD
-- Aggiorna `docs/INDEX.md` con nuovi blocchi disponibili.
-=======
 - Aggiorna `docs/index.md` con nuovi blocchi disponibili.
->>>>>>> laraxot/dev
 - Documenta flusso approvazione contenuti.

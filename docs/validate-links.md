@@ -20,11 +20,7 @@ discussions: []
 # validate-links.sh - Sistema controllo link relativi
 
 echo "🔍 CONTROLLO LINK ASSOLUTI VIETATI"
-<<<<<<< HEAD
-echo "----------------------------------"
-=======
 echo "=================================="
->>>>>>> laraxot/dev
 
 # Controllo 1: Path assoluti /var/www/html
 echo "❌ Cercando path assoluti /var/www/html..."
@@ -57,11 +53,7 @@ else
 fi
 
 echo -e "\n📊 RIEPILOGO CONTROLLI"
-<<<<<<< HEAD
-echo "----------------------"
-=======
 echo "======================"
->>>>>>> laraxot/dev
 echo "Path assoluti: $ABSOLUTE_PATHS"
 echo "Link errati: $WRONG_RELATIVE"
 echo "Progetti vecchi: $OLD_PROJECTS"

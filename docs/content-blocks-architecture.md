@@ -150,13 +150,8 @@ Builder::make('content_blocks')
 4. **Real-time Collaboration**: Editing collaborativo delle pagine
 
 ## Collegamenti
-<<<<<<< HEAD
 - [Documentazione Sistema Content Blocks](./content_blocks_system.md)
 - [Implementazione Register Disabled](./register_disabled_implementation.md)
-=======
-- [Documentazione Sistema Content Blocks](../archive/docs-legacy/docs/content_blocks_system.md)
-- [Implementazione Register Disabled](../archive/docs-legacy/docs/register_disabled_implementation.md)
->>>>>>> laraxot/dev
 - [Implementazione BlockData](../app/Datas/BlockData.php)
 - [Configurazione Builder](../app/Filament/Resources/PageResource.php)
 - [Theme Components](../../../Themes/One/resources/views/components/blocks/)

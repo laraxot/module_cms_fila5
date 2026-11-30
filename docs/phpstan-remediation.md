@@ -9,12 +9,6 @@ issues: []
 discussions: []
 module: theme
 topic: phpstan-remediation
-<<<<<<< HEAD
-canonical: ../../../Themes/docs/shared-components/phpstan-remediation-.md
----
-
-See canonical documentation: ../../../Themes/docs/shared-components/phpstan-remediation-.md
-=======
 canonical: ../../../Themes/docs/shared-components/phpstan-remediation.md
 ---
 
@@ -75,4 +69,3 @@ See canonical documentation: ../../../Themes/docs/shared-components/phpstan-reme
 - Introdurre un documento unico “CMS Data Generators” che descriva come generare contenuti fake senza script duplicati.
 - Standardizzare l’uso delle `Data` (es. `FooterData`, `HeadernavData`) come fonte unica per i composer, evitando logica duplicata.
 - Automatizzare, via bashscript quality, un check che impedisca script PHP fuori da `app/` senza namespace/autoload nel modulo CMS.
->>>>>>> laraxot/dev

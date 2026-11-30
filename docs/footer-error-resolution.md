@@ -9,12 +9,6 @@ issues: []
 discussions: []
 module: theme
 topic: footer-error-resolution
-<<<<<<< HEAD
-canonical: ../../../Themes/docs/shared-components/footer-error-resolution-.md
----
-
-See canonical documentation: ../../../Themes/docs/shared-components/footer-error-resolution-.md
-=======
 canonical: ../../../Themes/docs/shared-components/footer-error-resolution.md
 ---
 
@@ -142,4 +136,3 @@ When working with Blade templates, always ensure consistent data structure handl
 2. Validate data at source (JSON schema validation)
 3. Use null coalescing operators for type safety
 4. Choose appropriate HTML semantic elements for content
->>>>>>> laraxot/dev
