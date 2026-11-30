@@ -7,8 +7,6 @@ updated: 2026-12-05
 tags: [cms, pages, builder, folio, content]
 ---
 
-<div align="center">
-
 # CMS
 
 **Content management e pagine componibili per applicazioni Laravel**
@@ -18,8 +16,6 @@ tags: [cms, pages, builder, folio, content]
 [![Filament](https://img.shields.io/badge/Filament-5.x-FFAB00.svg)](https://filamentphp.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](#contribuire)
-
-</div>
 
 Modulo Laravel per il **content management**: pagine pubblicabili, blocchi builder riutilizzabili, contenuti JSON strutturati e rendering verso tema e front office.
 
