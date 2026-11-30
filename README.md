@@ -11,7 +11,7 @@ tags: [cms, pages, builder, folio, content]
 
 **Content management e pagine componibili per applicazioni Laravel**
 
-[![PHP](https://img.shields.io/badge/PHP-%5E8.1-777BB4.svg)](https://php.net)
+[![PHP](https://img.shields.io/badge/PHP-%5E8.4-777BB4.svg)](https://php.net)
 [![Laravel](https://img.shields.io/badge/Laravel-13.x-FF2D20.svg)](https://laravel.com)
 [![Filament](https://img.shields.io/badge/Filament-5.x-FFAB00.svg)](https://filamentphp.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
