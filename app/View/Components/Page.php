@@ -72,7 +72,7 @@ final class Page extends Component
     /**
      * Risolve il fallback per le rotte Folio dinamiche senza riportare query o rami di dominio nelle Blade.
      *
-     * @see Modules/Cms/docs/adr/cms-owns-page-resolution.md
+     * @see Modules/Cms/docs/adr/0001-cms-owns-page-resolution.md
      * @see Modules/Cms/docs/components/page-component-data-contract.md
      */
     private function resolveDynamicContext(): void
@@ -86,6 +86,13 @@ final class Page extends Component
         // Il componente viene anche usato direttamente dai test e da altri componenti CMS:
         // la politica HTTP (404/fallback) appartiene solo al percorso Folio reale.
         if (request()->route() === null) {
+            return;
+        }
+
+        // Se la pagina Folio ha gia' risolto (e autorizzato) il record e lo passa nel data bag, il Page non lo
+        // rilegge ne' decide la visibilita': l'oggetto arriva dal codice della pagina, mai dall'URL.
+        // Senza questa uscita /events/{slug} e /profile/{id} rispondevano 404 anche per un record valido.
+        if (is_object($this->data['item'] ?? null)) {
             return;
         }
 

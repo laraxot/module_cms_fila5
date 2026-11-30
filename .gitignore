@@ -143,7 +143,10 @@ test-results/
 cms.code-workspace
 ruvector.db
 .windsurfrules
-
 # screenshot di comparazione visiva (artefatti locali)
 docs/project/visual-comparison/
 docs/visual-comparison/
+# Regole portate dal remoto laraxot/dev (sync del 24/11)
+tests/coverage-*.*
+docs/screenshots/
+tests/graphify-out/

@@ -7,15 +7,10 @@ updated: 2026-09-26
 qmd: "vite errors"
 issues: []
 discussions: []
+status: draft
 ---
 
 # Gestione Errori Vite nei Temi
-
-> **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
-> arrivano nella document root con un symlink, non con una copia. Per il
-> procedimento valido vedi
-> [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
-> Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
 
 ## Perché
 I temi sono una componente fondamentale del modulo CMS e la loro corretta compilazione attraverso Vite è essenziale per il funzionamento dell'interfaccia utente. Gli errori di compilazione Vite possono bloccare la visualizzazione del tema e devono essere gestiti in modo sistematico.
@@ -61,7 +56,7 @@ cd /var/www/html/_bases/base_predict_fila5_mono/laravel/Themes/[NomeTema]
 npm install
 
 # Compilazione tema
-# niente npm run copy: public_html/themes/<Tema> è un symlink a ../../laravel/Themes/<Tema>/public
+# public_html/themes/<Tema> è un symlink a laravel/Themes/<Tema>/public: niente copia (Modules/Xot/docs/wiki/concepts/public-html-symlink-assets.md)
 ```
 
 ### 3. Verifica Post-Compilazione
@@ -86,22 +81,9 @@ ls -la dist/
 - Verifica dell'integrità dei file compilati
 
 ## Collegamenti Correlati
-<<<<<<< .merge_file_pQqtyz
-<<<<<<< .merge_file_93bRlF
-=======
-<<<<<<< .merge_file_2KaF0d
->>>>>>> .merge_file_WKpeTZ
-- [Documentazione Generale Errori](/project_docs/errors/readme.md)
-- [Gestione Temi CMS](../themes/readme.md)
-=======
-- [Documentazione Generale Errori](/project_docs/errors/README.md)
-- [Gestione Temi CMS](../themes/README.md)
-<<<<<<< .merge_file_pQqtyz
->>>>>>> .merge_file_FkRGVj
-=======
->>>>>>> .merge_file_kPlrgJ
->>>>>>> .merge_file_WKpeTZ
-- [Processo di Deploy](../../project_docs/deployment/themes.md)
+- [Documentazione del modulo Cms](../README.md)
+- [Gestione dei temi](../../../../Themes/README.md)
+- [Workflow del manifest Vite](../theme-vite-manifest-workflow.md)
 
 ## Note Tecniche
 - La compilazione deve essere eseguita per ogni tema individualmente
@@ -138,12 +120,10 @@ npm cache clean --force
 
 # Ricompilazione forzata
 rm -rf dist/ node_modules/
-npm install
-
 npm install && npm run build
 ```
 
 ## Manutenzione
 - Aggiornare regolarmente le dipendenze npm
 - Verificare la compatibilità con le versioni Laravel
-- Mantenere backup dei file di configurazione 
+- Mantenere backup dei file di configurazione

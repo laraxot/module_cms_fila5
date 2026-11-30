@@ -7,19 +7,14 @@ updated: 2026-09-26
 qmd: "themes"
 issues: []
 discussions: []
+status: draft
 ---
 
 # Gestione Temi - Linee Guida e Riflessioni
 
-> **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
-> arrivano nella document root con un symlink, non con una copia. Per il
-> procedimento valido vedi
-> [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
-> Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
-
 ## Introduzione
 
-Questa sezione descrive come gestire, compilare e pubblicare i temi del CMS, con particolare attenzione al tema One.
+Questa sezione descrive come gestire, compilare e pubblicare i temi del CMS, con particolare attenzione al tema Two.
 
 ## Verifica Tema Attivo
 
@@ -27,13 +22,13 @@ Questa sezione descrive come gestire, compilare e pubblicare i temi del CMS, con
 ```php
 // config/localhost/xra.php
 return [
-    'pub_theme' => 'One', // Tema attualmente in uso
+    'pub_theme' => 'Two', // Tema attualmente in uso
 ];
 ```
 
-### Struttura del Tema One
+### Struttura del Tema Two
 ```
-laravel/Themes/One/
+laravel/Themes/Two/
 ├── assets/          # Assets del tema
 ├── resources/       # Risorse (views, components)
 ├── layouts/         # Layouts del tema
@@ -53,7 +48,7 @@ laravel/Themes/One/
 npm run build
 
 # Pubblicazione
-# niente npm run copy: public_html/themes/<Tema> è un symlink a ../../laravel/Themes/<Tema>/public
+# public_html/themes/<Tema> è un symlink a laravel/Themes/<Tema>/public: niente copia (Modules/Xot/docs/wiki/concepts/public-html-symlink-assets.md)
 ```
 
 ## Riflessioni e Linee Guida
@@ -131,10 +126,10 @@ npm run build
 2. **Problemi di Pubblicazione**
    ```bash
    # Verifica permessi
-   ls -la public/themes/One
+   ls -la public/themes/Two
 
    # Forza copia
-   # niente npm run copy: public_html/themes/<Tema> è un symlink a ../../laravel/Themes/<Tema>/public
+   # public_html/themes/<Tema> è un symlink a laravel/Themes/<Tema>/public: niente copia (Modules/Xot/docs/wiki/concepts/public-html-symlink-assets.md)
    ```
 
 3. **Problemi di Cache**
@@ -164,12 +159,12 @@ npm run build
 
 ## Risorse Utili
 
-- [Documentazione Tema One](laravel/Themes/One/docs)
+- [Documentazione Tema Two](../../../../Themes/Two/docs/README.md)
 - [Tailwind CSS](https://tailwindcss.com/)
 - [Vite](https://vitejs.dev/)
 - [Laravel Mix](https://laravel-mix.com/)
 
-## Collegamenti tra versioni di themes.md
-* [themes.md](docs/rules/themes.md)
-* [themes.md](laravel/modules/xot/docs/themes.md)
-* [themes.md](laravel/modules/cms/docs/frontoffice/themes.md)
+## Collegamenti tra documentazioni correlate
+
+* [Workflow degli asset del tema nel modulo Xot](../../../Xot/docs/theme-assets-workflow.md)
+* [Questa guida nel modulo Cms](themes.md)
