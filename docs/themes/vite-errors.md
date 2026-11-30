@@ -3,20 +3,31 @@ title: "vite errors"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
 qmd: "vite errors"
 issues: []
 discussions: []
+=======
+updated: 2026-09-26
+qmd: "vite errors"
+issues: []
+discussions: []
+status: draft
+>>>>>>> laraxot/dev
 ---
 
 # Gestione Errori Vite nei Temi
 
+<<<<<<< HEAD
 > **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
 > arrivano nella document root con un symlink, non con una copia. Per il
 > procedimento valido vedi
 > [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
 > Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
 
+=======
+>>>>>>> laraxot/dev
 ## Perché
 I temi sono una componente fondamentale del modulo CMS e la loro corretta compilazione attraverso Vite è essenziale per il funzionamento dell'interfaccia utente. Gli errori di compilazione Vite possono bloccare la visualizzazione del tema e devono essere gestiti in modo sistematico.
 
@@ -62,7 +73,11 @@ npm install
 
 # Compilazione tema
 <<<<<<< HEAD
+<<<<<<< HEAD
 # niente npm run copy: public_html/themes/<Tema> è un symlink a ../../laravel/Themes/<Tema>/public
+=======
+# public_html/themes/<Tema> è un symlink a laravel/Themes/<Tema>/public: niente copia (Modules/Xot/docs/wiki/concepts/public-html-symlink-assets.md)
+>>>>>>> laraxot/dev
 =======
 # public_html/themes/<Tema> è un symlink a laravel/Themes/<Tema>/public: niente copia (Modules/Xot/docs/wiki/concepts/public-html-symlink-assets.md)
 >>>>>>> laraxot/dev
@@ -90,6 +105,7 @@ ls -la dist/
 - Verifica dell'integrità dei file compilati
 
 ## Collegamenti Correlati
+<<<<<<< HEAD
 <<<<<<< .merge_file_7vScen
 - [Documentazione Generale Errori](/project_docs/errors/readme.md)
 - [Gestione Temi CMS](../../../../Themes/README.md)
@@ -98,6 +114,11 @@ ls -la dist/
 - [Gestione Temi CMS](../themes/README.md)
 >>>>>>> .merge_file_QXiiK6
 - [Processo di Deploy](../../project_docs/deployment/themes.md)
+=======
+- [Documentazione del modulo Cms](../README.md)
+- [Gestione dei temi](../../../../Themes/README.md)
+- [Workflow del manifest Vite](../theme-vite-manifest-workflow.md)
+>>>>>>> laraxot/dev
 
 ## Note Tecniche
 - La compilazione deve essere eseguita per ogni tema individualmente
@@ -134,12 +155,19 @@ npm cache clean --force
 
 # Ricompilazione forzata
 rm -rf dist/ node_modules/
+<<<<<<< HEAD
 npm install
 
+=======
+>>>>>>> laraxot/dev
 npm install && npm run build
 ```
 
 ## Manutenzione
 - Aggiornare regolarmente le dipendenze npm
 - Verificare la compatibilità con le versioni Laravel
+<<<<<<< HEAD
 - Mantenere backup dei file di configurazione 
+=======
+- Mantenere backup dei file di configurazione
+>>>>>>> laraxot/dev

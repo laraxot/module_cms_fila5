@@ -12,6 +12,7 @@ status: draft
 
 # Gestione Temi - Linee Guida e Riflessioni
 
+<<<<<<< HEAD
 > **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
 > arrivano nella document root con un symlink, non con una copia. Per il
 > procedimento valido vedi
@@ -21,6 +22,11 @@ status: draft
 ## Introduzione
 
 Questa sezione descrive come gestire, compilare e pubblicare i temi del CMS, con particolare attenzione al tema One.
+=======
+## Introduzione
+
+Questa sezione descrive come gestire, compilare e pubblicare i temi del CMS, con particolare attenzione al tema Two.
+>>>>>>> laraxot/dev
 
 ## Verifica Tema Attivo
 
@@ -28,6 +34,7 @@ Questa sezione descrive come gestire, compilare e pubblicare i temi del CMS, con
 ```php
 // config/localhost/xra.php
 return [
+<<<<<<< HEAD
     'pub_theme' => 'One', // Tema attualmente in uso
 ];
 ```
@@ -35,6 +42,15 @@ return [
 ### Struttura del Tema One
 ```
 laravel/Themes/One/
+=======
+    'pub_theme' => 'Two', // Tema attualmente in uso
+];
+```
+
+### Struttura del Tema Two
+```
+laravel/Themes/Two/
+>>>>>>> laraxot/dev
 ├── assets/          # Assets del tema
 ├── resources/       # Risorse (views, components)
 ├── layouts/         # Layouts del tema
@@ -55,7 +71,11 @@ npm run build
 
 # Pubblicazione
 <<<<<<< HEAD
+<<<<<<< HEAD
 # niente npm run copy: public_html/themes/<Tema> è un symlink a ../../laravel/Themes/<Tema>/public
+=======
+# public_html/themes/<Tema> è un symlink a laravel/Themes/<Tema>/public: niente copia (Modules/Xot/docs/wiki/concepts/public-html-symlink-assets.md)
+>>>>>>> laraxot/dev
 =======
 # public_html/themes/<Tema> è un symlink a laravel/Themes/<Tema>/public: niente copia (Modules/Xot/docs/wiki/concepts/public-html-symlink-assets.md)
 >>>>>>> laraxot/dev
@@ -136,12 +156,19 @@ npm run build
 2. **Problemi di Pubblicazione**
    ```bash
    # Verifica permessi
+<<<<<<< HEAD
    ls -la public/themes/One
 
    # Forza copia
 <<<<<<< HEAD
    # niente npm run copy: public_html/themes/<Tema> è un symlink a ../../laravel/Themes/<Tema>/public
 =======
+   # public_html/themes/<Tema> è un symlink a laravel/Themes/<Tema>/public: niente copia (Modules/Xot/docs/wiki/concepts/public-html-symlink-assets.md)
+>>>>>>> laraxot/dev
+=======
+   ls -la public/themes/Two
+
+   # Forza copia
    # public_html/themes/<Tema> è un symlink a laravel/Themes/<Tema>/public: niente copia (Modules/Xot/docs/wiki/concepts/public-html-symlink-assets.md)
 >>>>>>> laraxot/dev
    ```
@@ -173,11 +200,16 @@ npm run build
 
 ## Risorse Utili
 
+<<<<<<< HEAD
 - [Documentazione Tema One](laravel/Themes/One/docs)
+=======
+- [Documentazione Tema Two](../../../../Themes/Two/docs/README.md)
+>>>>>>> laraxot/dev
 - [Tailwind CSS](https://tailwindcss.com/)
 - [Vite](https://vitejs.dev/)
 - [Laravel Mix](https://laravel-mix.com/)
 
+<<<<<<< HEAD
 ## Collegamenti tra versioni di themes.md
 * [themes.md](docs/rules/themes.md)
 <<<<<<< .merge_file_Y3mFfB
@@ -186,3 +218,9 @@ npm run build
 * [themes.md](laravel/modules/xot/docs/themes.md)
 >>>>>>> .merge_file_hD5dBj
 * [themes.md](laravel/modules/cms/docs/frontoffice/themes.md)
+=======
+## Collegamenti tra documentazioni correlate
+
+* [Workflow degli asset del tema nel modulo Xot](../../../Xot/docs/theme-assets-workflow.md)
+* [Questa guida nel modulo Cms](themes.md)
+>>>>>>> laraxot/dev

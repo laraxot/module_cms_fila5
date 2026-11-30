@@ -6,6 +6,7 @@ return [
     'fields' => [
         'title' => [
             'tooltip' => '',
+<<<<<<< HEAD
         ],
         'description' => [
             'tooltip' => '',
@@ -15,6 +16,21 @@ return [
         ],
         'button_link' => [
             'tooltip' => '',
+=======
+            'label' => 'title',
+        ],
+        'description' => [
+            'tooltip' => '',
+            'label' => 'description',
+        ],
+        'button_text' => [
+            'tooltip' => '',
+            'label' => 'button_text',
+        ],
+        'button_link' => [
+            'tooltip' => '',
+            'label' => 'button_link',
+>>>>>>> laraxot/dev
         ],
     ],
     'navigation' => [

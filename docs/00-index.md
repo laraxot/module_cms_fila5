@@ -1,7 +1,11 @@
 ---
 type: note
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+updated: 2026-09-26
+>>>>>>> laraxot/dev
 qmd: "00 index"
 title: "Cms — indice della documentazione"
 description: "Documentazione del modulo Cms: gestione contenuti e pagine."
@@ -17,6 +21,11 @@ issues: https://github.com/laraxot/module_cms_fila5/issues
 discussions: https://github.com/laraxot/module_cms_fila5/discussions
 ---
 
+<<<<<<< HEAD
+=======
+> **Indice canonico del modulo: [index.md](./index.md).** Questo file e' un indice storico tenuto per i link esistenti; i nuovi documenti vanno registrati solo in `index.md` (audit qualita', issue #64).
+
+>>>>>>> laraxot/dev
 # Cms Module Documentation
 
 ## Overview

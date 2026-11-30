@@ -8,11 +8,22 @@
   3. @vite JS del tema
 
   @livewireScripts non serve: config('livewire.inject_assets') = true.
+<<<<<<< HEAD
   @see Modules/Cms/docs/bmad/filament-layout-styles-scripts.md
 --}}
 @livewire('notifications')
 
 @filamentScripts
+=======
+  Con :panel-assets="false" i punti 1 e 2 si saltano (siti pubblici senza componenti Filament).
+  @see Modules/Cms/docs/bmad/filament-layout-styles-scripts.md
+--}}
+@if ($panelAssets)
+    @livewire('notifications')
+
+    @filamentScripts
+@endif
+>>>>>>> laraxot/dev
 @vite(['resources/js/app.js'], 'themes/'.$pubTheme)
 
 @stack('scripts')

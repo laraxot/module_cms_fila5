@@ -6,6 +6,7 @@ return [
     'fields' => [
         'image' => [
             'tooltip' => '',
+<<<<<<< HEAD
         ],
         'alt' => [
             'tooltip' => '',
@@ -24,6 +25,33 @@ return [
         ],
         'url' => [
             'tooltip' => '',
+=======
+            'label' => 'image',
+        ],
+        'alt' => [
+            'tooltip' => '',
+            'label' => 'alt',
+        ],
+        'text' => [
+            'tooltip' => '',
+            'label' => 'text',
+        ],
+        'type' => [
+            'tooltip' => '',
+            'label' => 'type',
+        ],
+        'width' => [
+            'tooltip' => '',
+            'label' => 'width',
+        ],
+        'height' => [
+            'tooltip' => '',
+            'label' => 'height',
+        ],
+        'url' => [
+            'tooltip' => '',
+            'label' => 'url',
+>>>>>>> laraxot/dev
         ],
     ],
     'label' => 'Logo',

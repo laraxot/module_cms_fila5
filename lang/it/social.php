@@ -6,6 +6,7 @@ return [
     'fields' => [
         'title' => [
             'tooltip' => '',
+<<<<<<< HEAD
         ],
         'social_links' => [
             'tooltip' => '',
@@ -15,6 +16,21 @@ return [
         ],
         'url' => [
             'tooltip' => '',
+=======
+            'label' => 'title',
+        ],
+        'social_links' => [
+            'tooltip' => '',
+            'label' => 'social_links',
+        ],
+        'platform' => [
+            'tooltip' => '',
+            'label' => 'platform',
+        ],
+        'url' => [
+            'tooltip' => '',
+            'label' => 'url',
+>>>>>>> laraxot/dev
         ],
     ],
     'label' => 'Social',

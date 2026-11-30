@@ -15,6 +15,11 @@ use Symfony\Component\HttpFoundation\Response;
 /**
  * Applica la protezione dichiarata dal contenuto CMS senza conoscere domini applicativi.
  *
+<<<<<<< HEAD
+=======
+ * @contract docs/contracts/page-slug-middleware.md
+ *
+>>>>>>> laraxot/dev
  * @see Modules/Cms/docs/contracts/page-slug-middleware.md
  */
 class PageSlugMiddleware
@@ -27,7 +32,11 @@ class PageSlugMiddleware
 
     protected Kernel $kernel;
 
+<<<<<<< HEAD
     /** @see Modules/Cms/docs/adr/cms-owns-page-resolution.md */
+=======
+    /** @see Modules/Cms/docs/adr/0001-cms-owns-page-resolution.md */
+>>>>>>> laraxot/dev
     public function handle(Request $request, \Closure $next): Response
     {
         $this->rejectLegacyProfileRoutes($request);
@@ -38,7 +47,11 @@ class PageSlugMiddleware
     }
 
     /**
+<<<<<<< HEAD
      * @see Modules/Cms/docs/adr/cms-owns-page-resolution.md
+=======
+     * @see Modules/Cms/docs/adr/0001-cms-owns-page-resolution.md
+>>>>>>> laraxot/dev
      */
     private function rejectLegacyProfileRoutes(Request $request): void
     {

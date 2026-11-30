@@ -210,7 +210,12 @@ class SocialBlock extends Block
 
 ## Collegamenti
 
+<<<<<<< HEAD
 - [Documentazione Filament](../filament-resources.md)
 - [Gestione Contenuti](../content-storage.md)
+=======
+- [Documentazione Filament](../../archive/docs-legacy/docs/filament-resources.md)
+- [Gestione Contenuti](../../archive/docs-legacy/docs/content-storage.md)
+>>>>>>> laraxot/dev
 - [Best Practices UI](../../ui/docs/best-practices.md)
 - [Documentazione Blocchi](../../xot/docs/blocks.md)

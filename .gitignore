@@ -143,6 +143,7 @@ test-results/
 cms.code-workspace
 ruvector.db
 .windsurfrules
+<<<<<<< HEAD
 tests/coverage-*.*
 docs/screenshots/
 
@@ -152,3 +153,15 @@ tests/graphify-out/
 # screenshot di comparazione visiva (artefatti locali)
 docs/project/visual-comparison/
 docs/visual-comparison/
+=======
+# screenshot di comparazione visiva (artefatti locali)
+docs/project/visual-comparison/
+docs/visual-comparison/
+# Regole portate dal remoto laraxot/dev (sync del 24/11)
+tests/coverage-*.*
+docs/screenshots/
+tests/graphify-out/
+# Dipendenze: mai nel repo di un modulo/tema, a qualsiasi profondita' (ADR Xot 0044)
+node_modules/
+vendor/
+>>>>>>> laraxot/dev

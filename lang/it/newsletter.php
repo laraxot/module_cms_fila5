@@ -6,6 +6,7 @@ return [
     'fields' => [
         'title' => [
             'tooltip' => '',
+<<<<<<< HEAD
         ],
         'description' => [
             'tooltip' => '',
@@ -21,6 +22,29 @@ return [
         ],
         'error_message' => [
             'tooltip' => '',
+=======
+            'label' => 'title',
+        ],
+        'description' => [
+            'tooltip' => '',
+            'label' => 'description',
+        ],
+        'button_text' => [
+            'tooltip' => '',
+            'label' => 'button_text',
+        ],
+        'placeholder' => [
+            'tooltip' => '',
+            'label' => 'placeholder',
+        ],
+        'success_message' => [
+            'tooltip' => '',
+            'label' => 'success_message',
+        ],
+        'error_message' => [
+            'tooltip' => '',
+            'label' => 'error_message',
+>>>>>>> laraxot/dev
         ],
     ],
     'label' => 'Newsletter',

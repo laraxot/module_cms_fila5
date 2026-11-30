@@ -60,5 +60,9 @@ Questi alberi rompono DRY, aumentano il debito di routing e duplicano la respons
 
 - [README.md](./README.md)
 - [cms-driven-pages-system.md](./cms-driven-pages-system.md)
+<<<<<<< HEAD
 - [folio_routing_system.md](./folio_routing_system.md)
+=======
+- [folio_routing_system.md](../archive/docs-legacy/docs/folio_routing_system.md)
+>>>>>>> laraxot/dev
 - [../../Themes/Sixteen/docs/page-directory-structure.md](../../../Themes/Sixteen/docs/page-directory-structure.md)

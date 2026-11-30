@@ -205,6 +205,10 @@ return [
         'profile' => [
             'tooltip' => 'profile',
             'icon' => 'profile',
+<<<<<<< HEAD
+=======
+            'label' => 'profile',
+>>>>>>> laraxot/dev
         ],
     ],
     'messages' => [
@@ -238,6 +242,11 @@ return [
             'heading' => 'Footer',
         ],
     ],
+<<<<<<< HEAD
     'label' => 'Page',
     'plural_label' => 'Page (Plurale)',
+=======
+    'label' => 'Pagina',
+    'plural_label' => 'Pagine',
+>>>>>>> laraxot/dev
 ];

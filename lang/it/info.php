@@ -6,6 +6,7 @@ return [
     'fields' => [
         'title' => [
             'tooltip' => '',
+<<<<<<< HEAD
         ],
         'description' => [
             'tooltip' => '',
@@ -15,6 +16,21 @@ return [
         ],
         'copyright' => [
             'tooltip' => '',
+=======
+            'label' => 'title',
+        ],
+        'description' => [
+            'tooltip' => '',
+            'label' => 'description',
+        ],
+        'logo' => [
+            'tooltip' => '',
+            'label' => 'logo',
+        ],
+        'copyright' => [
+            'tooltip' => '',
+            'label' => 'copyright',
+>>>>>>> laraxot/dev
         ],
     ],
     'label' => 'Info',

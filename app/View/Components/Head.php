@@ -50,6 +50,10 @@ final class Head extends Component
 
     /**
      * @see Modules/Cms/docs/bmad/head-component-adoption-plan.md
+<<<<<<< HEAD
+=======
+     * @see Modules/Cms/docs/bmad/filament-layout-styles-scripts.md  prop `stylesheet` e `@stack('head')`
+>>>>>>> laraxot/dev
      */
     public function __construct(
         public readonly ?string $title = null,
@@ -57,8 +61,14 @@ final class Head extends Component
         public readonly ?bool $homepage = null,
         public readonly ?string $themeColor = null,
         public readonly bool $panelAssets = true,
+<<<<<<< HEAD
     ) {
     }
+=======
+        // Entry Vite del CSS del tema: un tema può servire un foglio più leggero dove non servono i componenti Filament.
+        public readonly string $stylesheet = 'resources/css/app.css',
+    ) {}
+>>>>>>> laraxot/dev
 
     /**
      * @see Modules/Cms/docs/bmad/head-component-adoption-plan.md
@@ -103,7 +113,11 @@ final class Head extends Component
         $this->applyIcons($meta);
 
         // Verifica della proprietà del sito (Search Console, Bing, Yandex): basta in home, solo i token configurati.
+<<<<<<< HEAD
         // @see Modules/Seo/docs/adr/search-engine-presence.md
+=======
+        // @see Modules/Seo/docs/adr/0002-search-engine-presence.md
+>>>>>>> laraxot/dev
         if ($isHome) {
             foreach ($meta->getSiteVerifications() as $name => $token) {
                 HeadManager::meta($name, $token);
@@ -125,6 +139,10 @@ final class Head extends Component
         return view('cms::components.head', [
             'pubTheme' => $meta->getPubTheme(),
             'panelAssets' => $this->panelAssets,
+<<<<<<< HEAD
+=======
+            'stylesheet' => $this->stylesheet,
+>>>>>>> laraxot/dev
         ]);
     }
 

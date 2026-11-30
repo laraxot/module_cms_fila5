@@ -31,7 +31,11 @@ describe('Resolve Page Action', function (): void {
 
         Assert::assertSame('cms', $result->renderMode);
         Assert::assertSame($slug, $result->pageSlug);
+<<<<<<< HEAD
     });
+=======
+    })->group('CMS-RESOLVE-PAGE-INV-6');
+>>>>>>> laraxot/dev
 
     test('it falls back to container view if slug not found', function (): void {
         $viewSlug = 'blog.view';
@@ -43,7 +47,11 @@ describe('Resolve Page Action', function (): void {
 
         Assert::assertSame('cms', $result->renderMode);
         Assert::assertSame($viewSlug, $result->pageSlug);
+<<<<<<< HEAD
     });
+=======
+    })->group('CMS-RESOLVE-PAGE-INV-6');
+>>>>>>> laraxot/dev
 
     test('it returns full slug as final fallback', function (): void {
         $action = app(ResolvePageAction::class);
@@ -51,5 +59,9 @@ describe('Resolve Page Action', function (): void {
 
         Assert::assertSame('cms', $result->renderMode);
         Assert::assertSame('unknown.page', $result->pageSlug);
+<<<<<<< HEAD
     });
+=======
+    })->group('CMS-RESOLVE-PAGE-INV-6');
+>>>>>>> laraxot/dev
 });

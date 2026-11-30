@@ -26,9 +26,13 @@ use Modules\Xot\Datas\MetatagData;
  */
 final class Foot extends Component
 {
+<<<<<<< HEAD
     public function __construct(public readonly bool $panelAssets = true)
     {
     }
+=======
+    public function __construct(public readonly bool $panelAssets = true) {}
+>>>>>>> laraxot/dev
 
     public function render(): ViewContract
     {

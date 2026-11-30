@@ -6,6 +6,10 @@ return [
     'fields' => [
         'content' => [
             'tooltip' => '',
+<<<<<<< HEAD
+=======
+            'label' => 'content',
+>>>>>>> laraxot/dev
         ],
     ],
     'label' => 'Paragraph',

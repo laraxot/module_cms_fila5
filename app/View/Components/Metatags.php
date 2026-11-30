@@ -30,8 +30,12 @@ final class Metatags extends Component
     public function __construct(
         private ?string $title = null,
         private ?string $description = null,
+<<<<<<< HEAD
     ) {
     }
+=======
+    ) {}
+>>>>>>> laraxot/dev
 
     /**
      * Get the view / contents that represents the component.

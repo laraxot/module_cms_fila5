@@ -3,7 +3,11 @@ title: "structure"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+updated: 2026-09-26
+>>>>>>> laraxot/dev
 qmd: "structure"
 issues: []
 discussions: []
@@ -100,8 +104,13 @@ Modules/Cms/
 
 ## Collegamenti Bidirezionali
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [README](readme.md) - Documentazione principale del modulo
 =======
+- [README](README.md) - Documentazione principale del modulo
+>>>>>>> laraxot/dev
+=======
+- [README](readme.md) - Documentazione principale del modulo
 - [README](README.md) - Documentazione principale del modulo
 >>>>>>> laraxot/dev
 - [Architettura](architecture.md) - Architettura del sistema CMS

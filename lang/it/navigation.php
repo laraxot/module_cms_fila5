@@ -6,6 +6,7 @@ return [
     'fields' => [
         'items' => [
             'tooltip' => '',
+<<<<<<< HEAD
         ],
         'label' => [
             'tooltip' => '',
@@ -27,6 +28,37 @@ return [
         ],
         'orientation' => [
             'tooltip' => '',
+=======
+            'label' => 'items',
+        ],
+        'label' => [
+            'tooltip' => '',
+            'label' => 'label',
+        ],
+        'url' => [
+            'tooltip' => '',
+            'label' => 'url',
+        ],
+        'type' => [
+            'tooltip' => '',
+            'label' => 'type',
+        ],
+        'style' => [
+            'tooltip' => '',
+            'label' => 'style',
+        ],
+        'children' => [
+            'tooltip' => '',
+            'label' => 'children',
+        ],
+        'alignment' => [
+            'tooltip' => '',
+            'label' => 'alignment',
+        ],
+        'orientation' => [
+            'tooltip' => '',
+            'label' => 'orientation',
+>>>>>>> laraxot/dev
         ],
     ],
     'label' => 'Navigation',

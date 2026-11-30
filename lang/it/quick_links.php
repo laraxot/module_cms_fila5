@@ -6,6 +6,7 @@ return [
     'fields' => [
         'title' => [
             'tooltip' => '',
+<<<<<<< HEAD
         ],
         'links' => [
             'tooltip' => '',
@@ -18,6 +19,25 @@ return [
         ],
         'target' => [
             'tooltip' => '',
+=======
+            'label' => 'title',
+        ],
+        'links' => [
+            'tooltip' => '',
+            'label' => 'links',
+        ],
+        'label' => [
+            'tooltip' => '',
+            'label' => 'label',
+        ],
+        'url' => [
+            'tooltip' => '',
+            'label' => 'url',
+        ],
+        'target' => [
+            'tooltip' => '',
+            'label' => 'target',
+>>>>>>> laraxot/dev
         ],
     ],
     'label' => 'Quick Links',
