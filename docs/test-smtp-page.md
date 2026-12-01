@@ -15,7 +15,7 @@ discussions: []
 
 Il sistema rileverà in automatico la configurazione di default, ma si potrà benissimo cambiarla in modo da provarne altre.
 
-![test smtp form](test-smtp-page-form.jpg)
+
 
 Inserite le varie impostazioni, si potrà verificare il funzionamento di una determinata configurazione email.
 
