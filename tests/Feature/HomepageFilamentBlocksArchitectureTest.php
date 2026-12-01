@@ -7,6 +7,7 @@ namespace Modules\Cms\Tests\Feature;
 use Modules\Cms\Tests\TestCase;
 use Modules\UI\Actions\Block\GetAllBlocksAction;
 use Modules\UI\View\Components\Render\Blocks;
+use Modules\Xot\Datas\ComponentFileData;
 
 use function Pest\Laravel\get;
 
@@ -58,7 +59,7 @@ describe('Homepage Filament Builder Blocks - CMS Module', function () {
         expect($allBlocks->count())->toBeGreaterThan(0);
 
         // Verify CMS blocks are discovered
-        $cmsBlocks = collect($allBlocks)->filter(fn ($block) => $block->module === 'Cms');
+        $cmsBlocks = collect($allBlocks->items())->filter(fn (ComponentFileData $block) => $block->module === 'Cms');
         if ($cmsBlocks->count() > 0) {
             foreach ($cmsBlocks as $block) {
                 expect($block->toArray())->toHaveKeys(['name', 'class', 'module', 'path']);

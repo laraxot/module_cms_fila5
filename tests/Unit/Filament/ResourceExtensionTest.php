@@ -2,6 +2,7 @@
 
 declare(strict_types=1);
 
+use Filament\Schemas\Components\Component;
 use Modules\Cms\Filament\Resources\MenuResource;
 use Modules\Cms\Filament\Resources\PageContentResource;
 use Modules\Cms\Filament\Resources\PageResource;
@@ -112,11 +113,11 @@ test('page resource form schema contains expected fields', function () {
 
     $hasTitleField = collect($schema)
         ->contains(
-            fn ($field) => is_object($field) && method_exists($field, 'getName') && $field->getName() === 'title',
+            fn (Component $field) => method_exists($field, 'getName') && $field->getName() === 'title',
         );
 
     $hasSlugField = collect($schema)
-        ->contains(fn ($field) => is_object($field) && method_exists($field, 'getName') && $field->getName() === 'slug');
+        ->contains(fn (Component $field) => method_exists($field, 'getName') && $field->getName() === 'slug');
 
     Assert::assertTrue($hasTitleField, 'PageResource should have title field');
     Assert::assertTrue($hasSlugField, 'PageResource should have slug field');
@@ -130,12 +131,12 @@ test('menu resource form schema contains expected fields', function () {
 
     $hasTitleField = collect($schema)
         ->contains(
-            fn ($field) => is_object($field) && method_exists($field, 'getName') && $field->getName() === 'title',
+            fn (Component $field) => method_exists($field, 'getName') && $field->getName() === 'title',
         );
 
     $hasItemsField = collect($schema)
         ->contains(
-            fn ($field) => is_object($field) && method_exists($field, 'getName') && $field->getName() === 'items',
+            fn (Component $field) => method_exists($field, 'getName') && $field->getName() === 'items',
         );
 
     Assert::assertTrue($hasTitleField, 'MenuResource should have title field');
