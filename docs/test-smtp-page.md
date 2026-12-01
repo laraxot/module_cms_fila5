@@ -11,6 +11,7 @@ discussions: []
 
 # Test SMTP in il progetto
 
+<<<<<<< .merge_file_g6yepE
 > Gli screenshot di questa pagina sono stati rimossi, e non vanno rifatti.
 > Mostravano il form compilato con la configurazione in uso, password SMTP compresa:
 > una cattura finita in tre repository pubblici ha esposto le credenziali di un account
@@ -22,6 +23,13 @@ discussions: []
 
 Il sistema rileverà in automatico la configurazione di default — **tranne la password**,
 che va digitata ogni volta — ma si potrà benissimo cambiarla in modo da provarne altre.
+=======
+È possibile testare una qualsiasi configurazione SMTP tramite questa pagina di test.
+
+Il sistema rileverà in automatico la configurazione di default, ma si potrà benissimo cambiarla in modo da provarne altre.
+
+
+>>>>>>> .merge_file_LYExlc
 
 Inserite le varie impostazioni, si potrà verificare il funzionamento di una determinata configurazione email.
 
