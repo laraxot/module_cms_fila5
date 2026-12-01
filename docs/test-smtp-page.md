@@ -11,8 +11,6 @@ discussions: []
 
 # Test SMTP in il progetto
 
-![test smtp page](test-smtp-page.jpg)
-
 È possibile testare una qualsiasi configurazione SMTP tramite questa pagina di test.
 
 Il sistema rileverà in automatico la configurazione di default, ma si potrà benissimo cambiarla in modo da provarne altre.
