@@ -12,6 +12,12 @@ status: draft
 
 # Gestione degli Assets dei Temi
 
+> **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
+> arrivano nella document root con un symlink, non con una copia. Per il
+> procedimento valido vedi
+> [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
+> Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
+
 ## Documentazione Dettagliata
 
 - [Tema One - Gestione Assets](../../../themes/one/docs/theme-assets.md)
@@ -39,11 +45,13 @@ status: draft
 
 1. **Sviluppo**
    - Utilizzare `npm run dev` (il symlink `public_html/themes/<Tema>` rende visibile la build, niente copia)
+
    - Verificare il corretto caricamento degli assets
    - Mantenere la documentazione aggiornata
 
 2. **Produzione**
    - Eseguire `npm run build` (niente `npm run copy`: `public_html/themes/<Tema>` è un symlink)
+
    - Verificare la presenza e l'accessibilità degli assets
    - Testare il funzionamento completo del tema
 

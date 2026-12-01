@@ -2,7 +2,7 @@
 title: "Contratto — ValidatePageMiddlewareAction"
 type: contract
 action: "Modules\\Cms\\Actions\\ValidatePageMiddlewareAction"
-tags: [contract, action, middleware, sicurezza, dcp-283]
+tags: [contract, action, cms, middleware, sicurezza, dcp-283]
 module: Cms
 status: accepted
 created: 2026-11-26

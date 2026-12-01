@@ -12,9 +12,15 @@ status: draft
 
 # Gestione Temi - Linee Guida e Riflessioni
 
+> **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
+> arrivano nella document root con un symlink, non con una copia. Per il
+> procedimento valido vedi
+> [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
+> Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
+
 ## Introduzione
 
-Questa sezione descrive come gestire, compilare e pubblicare i temi del CMS, con particolare attenzione al tema Two.
+Questa sezione descrive come gestire, compilare e pubblicare i temi del CMS, con particolare attenzione al tema One.
 
 ## Verifica Tema Attivo
 
@@ -22,13 +28,13 @@ Questa sezione descrive come gestire, compilare e pubblicare i temi del CMS, con
 ```php
 // config/localhost/xra.php
 return [
-    'pub_theme' => 'Two', // Tema attualmente in uso
+    'pub_theme' => 'One', // Tema attualmente in uso
 ];
 ```
 
-### Struttura del Tema Two
+### Struttura del Tema One
 ```
-laravel/Themes/Two/
+laravel/Themes/One/
 ├── assets/          # Assets del tema
 ├── resources/       # Risorse (views, components)
 ├── layouts/         # Layouts del tema
@@ -126,7 +132,7 @@ npm run build
 2. **Problemi di Pubblicazione**
    ```bash
    # Verifica permessi
-   ls -la public/themes/Two
+   ls -la public/themes/One
 
    # Forza copia
    # public_html/themes/<Tema> è un symlink a laravel/Themes/<Tema>/public: niente copia (Modules/Xot/docs/wiki/concepts/public-html-symlink-assets.md)
@@ -159,10 +165,15 @@ npm run build
 
 ## Risorse Utili
 
-- [Documentazione Tema Two](../../../../Themes/Two/docs/README.md)
+- [Documentazione Tema One](laravel/Themes/One/docs)
 - [Tailwind CSS](https://tailwindcss.com/)
 - [Vite](https://vitejs.dev/)
 - [Laravel Mix](https://laravel-mix.com/)
+
+## Collegamenti tra versioni di themes.md
+* [themes.md](docs/rules/themes.md)
+* [themes.md](../../../Xot/docs/themes.md)
+* [themes.md](laravel/modules/cms/docs/frontoffice/themes.md)
 
 ## Collegamenti tra documentazioni correlate
 

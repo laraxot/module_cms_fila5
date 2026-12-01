@@ -1,40 +1,68 @@
 ---
-title: "Contratti comportamentali — Cms"
-type: documentation
-module: Cms
-status: active
+title: "Contratti — Cms"
+type: index
+tags: [contracts, actions, interfaces, cms]
+created: 2026-11-18
+updated: 2026-11-27
 ---
 
-# Contratti comportamentali — Cms
+# Contratti del modulo Cms
 
-Questa cartella descrive gli input, gli output, gli invarianti, gli effetti e
-gli errori osservabili delle Action del modulo CMS. L'indice alfabetico è in
-[INDEX.md](./INDEX.md); i contratti devono restare aderenti al codice e ai
-test del modulo.
+## Metodo Harness
 
-## Convenzioni
+Un contratto descrive una singola operazione pubblica con effetti collaterali, chiamate esterne o invarianti di dominio. Documenta il comportamento osservabile, inclusi errori e non-goals, senza trasformare ogni metodo interno in un contratto.
 
-- ogni Action con effetti osservabili ha un contratto con riferimento @see;
-- gli invarianti importanti sono verificabili con Pest o con un controllo
-  source-level ripetibile;
-- il file _template.md è il modello per i nuovi contratti;
-- le integrazioni applicative restano configurabili dall'host.
+Ogni invariante ha un ID stabile nel formato `CMS-INV-N`; il test Pest corrispondente usa lo stesso ID come group. La classe implementatrice deve contenere `@contract docs/contracts/<file>.md`; contratto, codice e test cambiano nello stesso commit.
+
+Cosa promette la superficie pubblica di questo pacchetto: le Action che scrivono dati, chiamano servizi esterni o hanno
+effetti collaterali, e le interfacce (`app/Contracts`). Regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`.
+
+Cosa promettono le Action di Cms che decidono cosa un URL pubblico puo' mostrare e che riscrivono la config dell'aspetto del
+tenant. Le Action `Head/*`, `Get*` e i resolver di blocchi calcolano valori per le viste e non hanno contratto.
+
+Leggili prima di toccare la risoluzione delle pagine `[container0]/[slug0]`, i middleware dei JSON di pagina o il
+salvataggio di testata e piede dal pannello.
+
+Formato (6 sezioni, invarianti con ID e group Pest): [regola canonica](../../../Xot/docs/rules/action-behavioral-contract.md).
+Lanciare le invarianti coperte: `vendor/bin/pest Modules/Cms/tests/<file> --group=<ID>`.
+
+## Contratto di comportamento di un'Action
+
+Un file per Action, nome in kebab-case della classe (`create-ticket-action.md`), frontmatter `type: contract` e
+`action: <FQCN>`, e queste sei sezioni nell'ordine:
+
+```markdown
+## Input
+## Output
+## Invarianti
+## Effetti collaterali
+## Errori
+## Non fa
+```
+
+Il docblock dell'Action rimanda al file con il marker `@contract docs/contracts/<file>.md`; la riga legacy
+`Contratto di comportamento: docs/contracts/<file>.md` può restare.
+Chi cambia il comportamento aggiorna il contratto nello stesso commit.
+
+## Contratti
+
+- [ResolvePageAction](resolve-page-action.md) — modello solo da elenco e con policy `view`, poi pagina CMS esatta o generica (versione con tabella invarianti e ADR dell'allowlist).
+- [ResolvePageAction, contratto di risoluzione Folio](page-resolution-action.md) — la stessa Action vista dalle rotte `[container0]/[slug0]`: `renderMode`, `item`, `pageSlug`; un contenitore fuori allowlist non carica modelli dall'URL.
+- [ResolvePageMetaAction](page-meta-resolution-action.md) — titolo e descrizione della pagina in rendering: priorità modello poi blocchi, descrizioni da 160 caratteri al massimo, valore già registrato non sovrascritto.
+- [ValidatePageMiddlewareAction](validate-page-middleware-action.md) — allowlist dei middleware dichiarati nel JSON di pagina.
+- [Contratto `PageSlugMiddleware`](page-slug-middleware.md) — esegue i middleware dichiarati dal contenuto CMS e risponde 404 alle route legacy di profilo non risolvibili, 503 fail-closed se lo slug non è determinabile.
+- [SaveHeadernavConfigAction](save-headernav-config-action.md) — salva la testata nella chiave `headernav` di `appearance.php` del tenant.
+- [SaveFooterConfigAction](save-footer-config-action.md) — salva il piede nella chiave `footer` di `appearance.php` del tenant.
+- [ADR ownership della risoluzione](../adr/cms-owns-page-resolution.md) — la risoluzione delle pagine è del Cms, non dei moduli applicativi.
+
+## Indici e template
+
+- [INDEX.md](INDEX.md) — inventario machine-readable dei contratti Cms.
+- [_template.md](_template.md) — template minimo `type: contract` con `action: <FQCN>` e le sei sezioni.
 
 ## Verifica
 
-Da laravel/: vendor/bin/pest Modules/Xot/tests/Unit/Docs/PackagesHaveContractsAndAdrTest.php.
-
-## File
-
-- [page-resolution-action.md](page-resolution-action.md) — `ResolvePageAction`: da URL a pagina CMS o modello autorizzato.
-- [page-meta-resolution-action.md](page-meta-resolution-action.md) — `ResolvePageMetaAction`: titolo e descrizione della pagina.
-- [page-slug-middleware.md](page-slug-middleware.md) — `PageSlugMiddleware`: middleware dichiarati nel JSON di pagina, fail-closed.
-- [validate-page-middleware-action.md](validate-page-middleware-action.md) — `ValidatePageMiddlewareAction`: allowlist dei middleware di pagina.
-- [save-footer-config-action.md](save-footer-config-action.md) — `SaveFooterConfigAction`: salvataggio della configurazione footer.
-- [save-headernav-config-action.md](save-headernav-config-action.md) — `SaveHeadernavConfigAction`: salvataggio della configurazione header/nav.
-
-L'indice di lavoro con le classi e gli ID invariante e' in [index.md](index.md);
-il modello per i nuovi contratti e' [_template.md](_template.md).
+Da `laravel/`: `vendor/bin/pest Modules/Xot/tests/Unit/Docs/PackagesHaveContractsAndAdrTest.php`.
 
 ## Harness minimo: ownership, evidenza e recupero (2026-11-27)
 

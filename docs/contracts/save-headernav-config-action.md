@@ -2,7 +2,7 @@
 title: "Contratto — SaveHeadernavConfigAction"
 type: contract
 action: "Modules\\Cms\\Actions\\SaveHeadernavConfigAction"
-tags: [contract, action, tenant, appearance, headernav]
+tags: [contract, action, cms, appearance, tenant, tenant-config, headernav]
 module: Cms
 status: accepted
 created: 2026-11-23

@@ -18,6 +18,7 @@ use PHPUnit\Framework\Assert;
 
 use function Safe\file_get_contents;
 
+// This is a pure Blade contract test; it does not boot the Laravel application.
 /** @see Modules/Cms/docs/bmad/filament-layout-styles-scripts.md */
 test('cms head blade contains @filamentStyles before theme vite css', function (): void {
     $path = dirname(__DIR__, 3).'/resources/views/components/head.blade.php';

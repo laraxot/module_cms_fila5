@@ -3,7 +3,7 @@ title: "convenzioni namespace filament"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "convenzioni namespace filament"
 issues: []
 discussions: []
@@ -11,6 +11,12 @@ status: draft
 ---
 
 # Convenzioni Namespace per Filament
+
+> **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
+> arrivano nella document root con un symlink, non con una copia. Per il
+> procedimento valido vedi
+> [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
+> Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
 
 > **Regola fondamentale:** Il namespace dei componenti Filament è sempre `Modules\<NomeModulo>\Filament`, anche se i file si trovano fisicamente in `app/Filament`. **Non va mai aggiunto `App` nel namespace.**
 
@@ -92,20 +98,28 @@ Section::make('Anteprima')
 ## Collegamenti Bidirezionali
 
 ### Modulo Xot (Core)
-- [README Xot](../../Xot/docs/README.md) - Indice principale della documentazione
-- [Struttura dei moduli](../../Xot/docs/module-structure.md) - Struttura standard dei moduli
+- [README.md](../../Xot/docs/README.md) - Indice principale della documentazione
+- [Struttura dei Moduli](../../Xot/docs/module-structure.md) - Struttura standard dei moduli
+- [Case Sensitivity delle Directory](../../Xot/docs/directory-case-sensitivity.md) - Regole per la case sensitivity
 - [Regole per le directory](../../Xot/docs/wiki/rules/laravel-folders-lowercase.mdc) - Convenzioni di naming e case sensitivity
-- [Regole per i namespace](best-practices/namespace-conventions.md) - Convenzioni per i namespace
+- [Regole per i Namespace](best-practices/namespace-conventions.md) - Convenzioni per i namespace
 
 ### Filament
 - [Componenti Filament](best-practices/filament-components.md) - Struttura e convenzioni dei componenti
+- [Widget Filament](../../xot/project_docs/filament/widgets/xot-base-widget.md) - Documentazione su XotBaseWidget
+- [Polling nei Widget](../../xot/project_docs/filament/widgets/filament_widgets_polling.md) - Implementazione del polling
+- [Risorse Filament](../../xot/project_docs/filament-resources.md) - Struttura delle risorse Filament
 
 ### Moduli Correlati
-- [Lang - Filament Translations](../../Lang/docs/filament-translations-1.md) - Traduzioni in Filament
+- [Lang - Filament Translations](../../Lang/docs/filament-translations.md) - Traduzioni in Filament
+- [UI - Form Filament Widgets](../../ui/project_docs/form_filament_widgets.md) - Widget per form Filament
+- [User - Filament Best Practices](../../user/project_docs/filament_best_practices.md) - Best practices per Filament
 
 ### Documentazione Interna
 - [README del modulo Cms](./README.md) - Indice principale del modulo Cms
-- [Componenti Filament](best-practices/filament-components.md) - Convenzioni dei componenti Filament
+- [Filament Widget Registrazione](./filament-widget-registrazione.md) - Widget di registrazione
+- [Filament Widgets in Blade](./filament-widgets-in-blade.md) - Uso dei widget in Blade
 
 ---
+
 > **Nota**: Questo documento è linkato anche dal README di Xot per garantire coerenza tra i moduli.

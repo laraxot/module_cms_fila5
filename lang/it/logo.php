@@ -5,7 +5,6 @@ declare(strict_types=1);
 return [
     'fields' => [
         'image' => [
-            'tooltip' => '',
             'label' => 'image',
         ],
         'alt' => [

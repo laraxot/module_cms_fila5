@@ -24,8 +24,6 @@ return [
             'label' => 'Elimina',
         ],
         'edit' => [
-            'tooltip' => 'edit',
-            'icon' => 'edit',
             'label' => 'edit',
         ],
         'create' => [

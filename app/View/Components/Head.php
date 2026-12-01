@@ -60,7 +60,8 @@ final class Head extends Component
         public readonly bool $panelAssets = true,
         // Entry Vite del CSS del tema: un tema può servire un foglio più leggero dove non servono i componenti Filament.
         public readonly string $stylesheet = 'resources/css/app.css',
-    ) {}
+    ) {
+    }
 
     /**
      * @see Modules/Cms/docs/bmad/head-component-adoption-plan.md

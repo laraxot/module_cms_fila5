@@ -62,7 +62,7 @@ final class BuildPageSchemaAction
             && is_string($routeParameters['slug0'])
             && $routeParameters['slug0'] !== ''
         ) {
-            $eventUrl = $this->localizedUrl('/events/'.$routeParameters['slug0']);
+$eventUrl = $this->localizedUrl('/events/'.$routeParameters['slug0']);
 
             // @type e url sono il contratto coperto da PageSchemaBuilderTest; l'@id permette alla pagina evento di
             // pubblicare il nodo completo (nome, date, luogo) con lo stesso identificatore e collegarlo a questo.

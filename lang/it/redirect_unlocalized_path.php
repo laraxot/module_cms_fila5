@@ -27,5 +27,8 @@ return [
         'login' => [
             'label' => 'login',
         ],
+        'request' => [
+            'label' => 'request',
+        ],
     ],
 ];

@@ -1,25 +1,66 @@
 ---
-title: "Decisioni architetturali — Cms"
-type: documentation
-module: Cms
-status: active
+title: "ADR del modulo Cms"
+type: index
+tags: [adr, decisioni, cms]
+created: 2026-11-18
+updated: 2026-11-24
 ---
 
-# Decisioni architetturali — Cms
+# ADR del modulo Cms
 
-Gli ADR registrano decisioni difficili da invertire sul modulo CMS. L'indice
-è [index.md](./index.md); il modello è [0000-template.md](./0000-template.md).
+Il **perche'** del routing delle pagine pubbliche: chi monta Folio, chi risolve lo slug, cosa puo' raggiungere un URL
+`/{container0}/{slug0}`, quali protezioni puo' chiedere il JSON di una pagina. Sono decisioni di sicurezza (DCP-283) che
+sembrano rigidita' inutili. Una decisione per file, con le alternative scartate; il nome del file e' l'argomento, senza date
+ne' numeri (la data sta nella frontmatter).
 
-Ogni decisione documenta contesto, driver, alternative scartate, scelta,
-conseguenze e conferma verificabile. Le configurazioni specifiche
-dell'applicazione ospitante non appartengono a questo modulo.
+Leggili prima di: aggiungere un provider o un percorso Folio, esporre un modello da URL, aggiungere un middleware a una pagina.
+
+## Metodo
+
+Scrivere un ADR solo per una scelta difficile da invertire, sorprendente o fondata su un trade-off reale; non e' un diario ne'
+una spiegazione retroattiva inventata. Le decisioni si verificano contro codice e test correnti. Una modifica sostanziale crea
+un nuovo ADR e segna il precedente `superseded` o `deprecated`. Regole: [action-behavioral-contract](../../../Xot/docs/rules/action-behavioral-contract.md)
+e [ADR di Xot](../../../Xot/docs/adr/README.md).
+
+## Formato
+
+```markdown
+---
+title: "ADR - <decisione in una riga>"
+type: decision
+status: proposed | accepted | superseded | deprecated
+created: AAAA-MM-GG
+updated: AAAA-MM-GG
+---
+
+# ADR: <decisione>
+
+## Contesto
+Fatti e vincoli che hanno reso necessaria la scelta (misure, norme, policy, incidenti).
+
+## Decisione
+Cosa si fa, in concreto, e dove sta nel codice.
+
+## Alternative scartate
+Ogni alternativa seria, con il motivo per cui non e' stata scelta.
+
+## Conseguenze
+Pro, contro, debito che resta, cosa misurare. Chi cambia la decisione scrive un nuovo ADR e segna questo `superseded`.
+
+## Verifica
+Comandi o test che esistono e falliscono se la decisione viene violata; solo cio' che si puo' ripetere.
+```
+
+Un ADR "sostanziale" aggiunge `## Driver della decisione` e `## Conferma`.
 
 ## Decisioni
 
-- [0001-cms-owns-page-resolution.md](0001-cms-owns-page-resolution.md) — CMS e middleware possiedono la risoluzione delle pagine Folio.
-- [0002-container0-model-allowlist.md](0002-container0-model-allowlist.md) — Le rotte `/{container0}/{slug0}` caricano un modello solo da un elenco esplicito e con la policy `view`.
-- [0003-folio-volt-sole-owner.md](0003-folio-volt-sole-owner.md) — `FolioVoltServiceProvider` del modulo Cms è l'unico punto che monta Folio e Volt.
-- [0004-page-middleware-allowlist.md](0004-page-middleware-allowlist.md) — I middleware dichiarati nel JSON di una pagina passano da un'allowlist di configurazione.
+- [CMS e Folio risolvono le pagine tramite slug](0001-cms-owns-page-resolution.md) — il Cms possiede slug, contenuto e middleware di pagina; il tema e' una shell senza logica di dominio.
+- [FolioVoltServiceProvider e' l'unico owner di Folio e Volt](0003-folio-volt-sole-owner.md) — niente `App\Providers\FolioServiceProvider`, niente `Folio::path` nei moduli.
+- [Modelli da URL solo da un elenco esplicito e con la policy view](0002-container0-model-allowlist.md) — `cms.config.container0_models`, nessuna euristica, nessun oracolo di esistenza.
+- [Middleware dei JSON di pagina da un'allowlist](0004-page-middleware-allowlist.md) — solo nomi in `cms.config.page_middleware_allowlist`; protezione incerta = 503.
+
+L'indice machine-readable con stato e titoli e' in [index.md](index.md); il modello e' [0000-template.md](0000-template.md).
 
 ## Harness minimo: ownership, evidenza e recupero (2026-11-27)
 

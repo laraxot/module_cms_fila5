@@ -2,7 +2,7 @@
 title: "Contratto — SaveFooterConfigAction"
 type: contract
 action: "Modules\\Cms\\Actions\\SaveFooterConfigAction"
-tags: [contract, action, tenant, appearance, footer]
+tags: [contract, action, cms, appearance, tenant, tenant-config, footer]
 module: Cms
 status: accepted
 created: 2026-11-23
