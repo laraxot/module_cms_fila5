@@ -21,7 +21,11 @@ lo fanno) resta com'è. La descrizione è tagliata a 160 caratteri.
 
 ## Come funziona
 
+<<<<<<< HEAD
 - `Modules\Cms\View\Components\Page` (`<x-page>`) chiama `ResolvePageMetaAction::remember()` mentre rende il
+=======
+- `Modules\Cms\View\Components\Page` (`<x-page>`) chiama `GetPageMetaAction::remember()` mentre rende il
+>>>>>>> laraxot/dev
   contenuto: calcola titolo e descrizione e li mette negli **attributi della richiesta**
   (`cms.meta.title`, `cms.meta.description`).
 - Blade rende lo slot di un componente **prima** del componente: quando il layout arriva a `<x-metatags>`, il
@@ -41,7 +45,11 @@ momento del rendering: il singleton viene spesso creato prima che il middleware 
   blocco (di solito l'hero).
 - Pagina Folio con layout proprio: `<x-layouts.app :title="__('...')">`.
 - Pagina che mostra un modello senza `<x-page>`: nel `mount()` del componente Volt,
+<<<<<<< HEAD
   `request()->attributes->set(ResolvePageMetaAction::TITLE, $nome)`.
+=======
+  `request()->attributes->set(GetPageMetaAction::TITLE, $nome)`.
+>>>>>>> laraxot/dev
 
 ## Privacy nel JSON-LD
 

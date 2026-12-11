@@ -15,7 +15,11 @@ use Illuminate\Support\Arr;
 use Modules\Cms\Actions\SaveHeadernavConfigAction;
 use Modules\Cms\Datas\HeadernavData;
 use Modules\Cms\Filament\Clusters\Appearance;
+<<<<<<< HEAD
 use Modules\Tenant\Actions\Config\ResolveTenantConfigValueAction;
+=======
+use Modules\Tenant\Actions\Config\GetTenantConfigValueAction;
+>>>>>>> laraxot/dev
 use Modules\Xot\Actions\Filament\Block\GetViewBlocksOptionsByTypeAction;
 use Modules\Xot\Filament\Pages\XotBasePage;
 use Webmozart\Assert\Assert;
@@ -111,7 +115,11 @@ class Headernav extends XotBasePage
      */
     protected function fillForms(): void
     {
+<<<<<<< HEAD
         $appearanceConfig = app(ResolveTenantConfigValueAction::class)->execute('appearance');
+=======
+        $appearanceConfig = app(GetTenantConfigValueAction::class)->execute('appearance');
+>>>>>>> laraxot/dev
         Assert::isArray($appearanceConfig);
 
         $headernavConfig = Arr::get($appearanceConfig, 'headernav', []);

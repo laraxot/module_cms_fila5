@@ -7,7 +7,11 @@ priority: medium
 created: 2026-11-12
 updated: 2026-11-12
 tags: [bmad, ecc, seo, head, i18n, hreflang, robots, blog, eventi, a11y, f-07]
+<<<<<<< HEAD
 qmd: "pagine dettaglio non tradotte blog eventi de es testo italiano lang hreflang robots noindex ResolveWrittenLocalesAction Page"
+=======
+qmd: "pagine dettaglio non tradotte blog eventi de es testo italiano lang hreflang robots noindex GetWrittenLocalesAction Page"
+>>>>>>> laraxot/dev
 related:
   - "head-sixteen-layout-migration.story.md"
   - "head-sixteen-parity-closeout.story.md"
@@ -44,9 +48,15 @@ Misurato su **un** articolo; estendere a tutti gli articoli e a tutti gli eventi
 
 ## Causa (verificata nel codice)
 
+<<<<<<< HEAD
 `ResolveWrittenLocalesAction::execute(Page $page)` accetta solo `Modules\Cms\Models\Page` e legge `title` e `content_blocks` grezzi per capire quali lingue sono
 «scritte» (regola D-5 della #93: hreflang solo per le lingue con titolo e contenuto reali). Lo stesso vale per la politica `noindex` delle pagine non tradotte in
 `ResolveRobotsPolicyAction`. Gli **articoli del blog e gli eventi non sono `Page`**: nessuna delle due regole li vede, quindi si comportano come se fossero scritti in tutte le lingue.
+=======
+`GetWrittenLocalesAction::execute(Page $page)` accetta solo `Modules\Cms\Models\Page` e legge `title` e `content_blocks` grezzi per capire quali lingue sono
+«scritte» (regola D-5 della #93: hreflang solo per le lingue con titolo e contenuto reali). Lo stesso vale per la politica `noindex` delle pagine non tradotte in
+`GetRobotsPolicyAction`. Gli **articoli del blog e gli eventi non sono `Page`**: nessuna delle due regole li vede, quindi si comportano come se fossero scritti in tutte le lingue.
+>>>>>>> laraxot/dev
 
 ## Perché conta
 

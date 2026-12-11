@@ -10,7 +10,11 @@ use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Str;
 use Illuminate\View\Component;
 use Modules\Cms\Actions\BuildPageSchemaAction;
+<<<<<<< HEAD
 use Modules\Cms\Actions\ResolvePageMetaAction;
+=======
+use Modules\Cms\Actions\GetPageMetaAction;
+>>>>>>> laraxot/dev
 use Modules\Tenant\Actions\Translations\TranslateTenantKeyAction;
 use Modules\Xot\Actions\GetViewAction;
 use Modules\Xot\Datas\MetatagData;
@@ -57,8 +61,13 @@ final class Metatags extends Component
         $authUser = Auth::user();
         $user = $authUser instanceof Authenticatable ? $authUser : null;
         $siteTitle = $metatag->getBrandName();
+<<<<<<< HEAD
         $pageTitle = $this->pageValue($this->title, ResolvePageMetaAction::TITLE);
         $pageDescription = $this->pageValue($this->description, ResolvePageMetaAction::DESCRIPTION);
+=======
+        $pageTitle = $this->pageValue($this->title, GetPageMetaAction::TITLE);
+        $pageDescription = $this->pageValue($this->description, GetPageMetaAction::DESCRIPTION);
+>>>>>>> laraxot/dev
 
         // "Pagina - Sito"; se il titolo della pagina contiene già il nome del sito resta com'è.
         $fullTitle = match (true) {

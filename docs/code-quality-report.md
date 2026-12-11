@@ -31,8 +31,13 @@ Report locale (2026-07-17). Metodo: `phpstan analyse` livello max, `phpmd` (rule
 - Modules/Cms/app/Actions/BuildPageSchemaAction.php:15                                              ExcessiveClassComplexity  The class BuildPageSchemaAction has an overall complexity of 60 which is very high. The configured complexity threshold is 50.
 - Modules/Cms/app/Actions/BuildPageSchemaAction.php:68                                              CyclomaticComplexity      The method resolvePageType() has a Cyclomatic Complexity of 27. The configured cyclomatic complexity threshold is 10.
 - Modules/Cms/app/Actions/BuildPageSchemaAction.php:133                                             CyclomaticComplexity      The method resolveProfileMainEntity() has a Cyclomatic Complexity of 21. The configured cyclomatic complexity threshold is 10.
+<<<<<<< HEAD
 - Modules/Cms/app/Actions/ResolveBlockQueryAction.php:22                                            CyclomaticComplexity      The method execute() has a Cyclomatic Complexity of 16. The configured cyclomatic complexity threshold is 10.
 - Modules/Cms/app/Actions/ResolvePageAction.php:104                                                 CyclomaticComplexity      The method queryModel() has a Cyclomatic Complexity of 10. The configured cyclomatic complexity threshold is 10.
+=======
+- Modules/Cms/app/Actions/GetBlockQueryAction.php:22                                            CyclomaticComplexity      The method execute() has a Cyclomatic Complexity of 16. The configured cyclomatic complexity threshold is 10.
+- Modules/Cms/app/Actions/GetPageAction.php:104                                                 CyclomaticComplexity      The method queryModel() has a Cyclomatic Complexity of 10. The configured cyclomatic complexity threshold is 10.
+>>>>>>> laraxot/dev
 - Modules/Cms/app/Http/Middleware/PageSlugMiddleware.php:54                                         CyclomaticComplexity      The method resolveCmsPageSlug() has a Cyclomatic Complexity of 21. The configured cyclomatic complexity threshold is 10.
 - Modules/Cms/app/Http/Middleware/PageSlugMiddleware.php:127                                        CyclomaticComplexity      The method executeMiddlewareChain() has a Cyclomatic Complexity of 10. The configured cyclomatic complexity threshold is 10.
 - Modules/Cms/app/Models/Traits/HasBlocks.php:27                                                    CyclomaticComplexity      The method getBlocks() has a Cyclomatic Complexity of 10. The configured cyclomatic complexity threshold is 10.
@@ -133,8 +138,13 @@ Metodi/classi oltre soglia (10 per metodo, 50 per classe) in questo modulo:
 - Modules/Cms/app/Actions/BuildPageSchemaAction.php:15                                              ExcessiveClassComplexity  The class BuildPageSchemaAction has an overall complexity of 60 which is very high. The configured complexity threshold is 50.
 - Modules/Cms/app/Actions/BuildPageSchemaAction.php:68                                              CyclomaticComplexity      The method resolvePageType() has a Cyclomatic Complexity of 27. The configured cyclomatic complexity threshold is 10.
 - Modules/Cms/app/Actions/BuildPageSchemaAction.php:133                                             CyclomaticComplexity      The method resolveProfileMainEntity() has a Cyclomatic Complexity of 21. The configured cyclomatic complexity threshold is 10.
+<<<<<<< HEAD
 - Modules/Cms/app/Actions/ResolveBlockQueryAction.php:22                                            CyclomaticComplexity      The method execute() has a Cyclomatic Complexity of 16. The configured cyclomatic complexity threshold is 10.
 - Modules/Cms/app/Actions/ResolvePageAction.php:104                                                 CyclomaticComplexity      The method queryModel() has a Cyclomatic Complexity of 10. The configured cyclomatic complexity threshold is 10.
+=======
+- Modules/Cms/app/Actions/GetBlockQueryAction.php:22                                            CyclomaticComplexity      The method execute() has a Cyclomatic Complexity of 16. The configured cyclomatic complexity threshold is 10.
+- Modules/Cms/app/Actions/GetPageAction.php:104                                                 CyclomaticComplexity      The method queryModel() has a Cyclomatic Complexity of 10. The configured cyclomatic complexity threshold is 10.
+>>>>>>> laraxot/dev
 - Modules/Cms/app/Http/Middleware/PageSlugMiddleware.php:54                                         CyclomaticComplexity      The method resolveCmsPageSlug() has a Cyclomatic Complexity of 21. The configured cyclomatic complexity threshold is 10.
 - Modules/Cms/app/Http/Middleware/PageSlugMiddleware.php:127                                        CyclomaticComplexity      The method executeMiddlewareChain() has a Cyclomatic Complexity of 10. The configured cyclomatic complexity threshold is 10.
 - Modules/Cms/app/Models/Traits/HasBlocks.php:27                                                    CyclomaticComplexity      The method getBlocks() has a Cyclomatic Complexity of 10. The configured cyclomatic complexity threshold is 10.

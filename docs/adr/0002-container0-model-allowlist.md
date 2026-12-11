@@ -8,7 +8,11 @@ updated: 2026-11-26
 status: accepted
 decision-makers: [team Laraxot]
 related:
+<<<<<<< HEAD
   - ../../app/Actions/ResolvePageAction.php
+=======
+  - ../../app/Actions/GetPageAction.php
+>>>>>>> laraxot/dev
   - ../../config/config.php
   - ../contracts/page-resolution-action.md
 ---
@@ -17,7 +21,11 @@ related:
 
 ## Contesto
 
+<<<<<<< HEAD
 - La pagina Folio del tema `[container0]/[slug0]` chiede a `ResolvePageAction` cosa mostrare. In origine l'Action ricavava
+=======
+- La pagina Folio del tema `[container0]/[slug0]` chiede a `GetPageAction` cosa mostrare. In origine l'Action ricavava
+>>>>>>> laraxot/dev
   un modello Eloquent dal primo segmento (ramo `profile`, euristica del singolare: `users` -> `User`).
 - Misurato (DCP-283, C-04): `/it/profile/<uuid>` e `/it/user/<uuid>` rispondevano 200 per un utente reale, anche a un ospite,
   e 404 per uno inesistente (oracolo di esistenza); lo snapshot Livewire portava classe e chiave del modello.
@@ -40,7 +48,11 @@ Domanda: quali modelli può raggiungere un URL pubblico, e a quali condizioni?
 
 ## Decisione
 
+<<<<<<< HEAD
 In `app/Actions/ResolvePageAction.php` (`loadDynamicModel()`, righe 81-93):
+=======
+In `app/Actions/GetPageAction.php` (`loadDynamicModel()`, righe 81-93):
+>>>>>>> laraxot/dev
 
 - `blog` ed `events` passano solo dai finder dei contenuti pubblicati del modulo Blog (`findPublishedPostBySlug`,
   `findPublishedEventBySlug`), se il modulo è installato: un post non si legge come evento e viceversa.
@@ -55,7 +67,11 @@ In `app/Actions/ResolvePageAction.php` (`loadDynamicModel()`, righe 81-93):
 
 - Pro: superficie esplicita; gli scope dei modelli valgono; nessun oracolo di esistenza.
 - Contro: un progetto che voleva pagine-modello deve elencarle in config e scrivere la policy `view`.
+<<<<<<< HEAD
 - Chi aggiunge un contenitore non scrive codice in `ResolvePageAction`: aggiunge la voce di config e la policy.
+=======
+- Chi aggiunge un contenitore non scrive codice in `GetPageAction`: aggiunge la voce di config e la policy.
+>>>>>>> laraxot/dev
 - In FixCity la mappa non è vuota: `config/local/fixcity/xra.php:17` elenca `tickets => Ticket` e
   `FixcityServiceProvider.php:78-82` lo impone anche se il tenant non lo dichiara; `/tickets/{id}` passa quindi da questa
   allowlist e dalla `TicketPolicy::view` (`Modules/Fixcity/app/Policies/TicketPolicy.php:22`). Un altro tenant parte da vuoto.
@@ -71,4 +87,8 @@ In `app/Actions/ResolvePageAction.php` (`loadDynamicModel()`, righe 81-93):
   radice del repo, per non scrivere sul DB di sviluppo.
 - Contratto con le invarianti: [page-resolution-action.md](../contracts/page-resolution-action.md).
 - Revisione: un nuovo contenitore nel tenant richiede la voce di config e una policy `view` nello stesso commit; nessuna
+<<<<<<< HEAD
   voce nuova in `ResolvePageAction`.
+=======
+  voce nuova in `GetPageAction`.
+>>>>>>> laraxot/dev

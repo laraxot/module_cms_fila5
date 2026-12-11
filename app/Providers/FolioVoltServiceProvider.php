@@ -19,7 +19,11 @@ use Mcamara\LaravelLocalization\Middleware\LaravelLocalizationRoutes;
 use Mcamara\LaravelLocalization\Middleware\LocaleSessionRedirect;
 use Modules\Cms\Http\Middleware\RedirectUnlocalizedPath;
 use Modules\Cms\Http\Middleware\SetFolioLocale;
+<<<<<<< HEAD
 use Modules\Tenant\Actions\Config\ResolveTenantConfigValueAction;
+=======
+use Modules\Tenant\Actions\Config\GetTenantConfigValueAction;
+>>>>>>> laraxot/dev
 use Modules\Xot\Datas\XotData;
 use Nwidart\Modules\Facades\Module;
 use Webmozart\Assert\Assert;
@@ -112,7 +116,11 @@ class FolioVoltServiceProvider extends ServiceProvider
                 // con la risoluzione di "env" come classe. Usiamo array vuoto come fallback.
                 $base_middleware = [];
             } else {
+<<<<<<< HEAD
                 $middleware = app(ResolveTenantConfigValueAction::class)->execute('middleware');
+=======
+                $middleware = app(GetTenantConfigValueAction::class)->execute('middleware');
+>>>>>>> laraxot/dev
                 if (is_array($middleware)) {
                     $base_middleware = Arr::get($middleware, 'base', []);
                     if (! is_array($base_middleware)) {

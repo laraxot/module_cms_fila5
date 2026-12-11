@@ -1,7 +1,13 @@
 ---
+<<<<<<< HEAD
 title: "Contratto — ResolvePageMetaAction"
 type: contract
 action: "Modules\\Cms\\Actions\\ResolvePageMetaAction"
+=======
+title: "Contratto — GetPageMetaAction"
+type: contract
+action: "Modules\\Cms\\Actions\\GetPageMetaAction"
+>>>>>>> laraxot/dev
 tags: [contract, action, metadata, seo]
 module: Cms
 status: accepted
@@ -9,10 +15,17 @@ created: 2026-11-23
 updated: 2026-11-26
 ---
 
+<<<<<<< HEAD
 # ResolvePageMetaAction
 
 Contratto per titolo e descrizione della pagina in corso di rendering (regola:
 `Modules/Xot/docs/rules/action-behavioral-contract.md`). Sorgente: `app/Actions/ResolvePageMetaAction.php`; spiegazione
+=======
+# GetPageMetaAction
+
+Contratto per titolo e descrizione della pagina in corso di rendering (regola:
+`Modules/Xot/docs/rules/action-behavioral-contract.md`). Sorgente: `app/Actions/GetPageMetaAction.php`; spiegazione
+>>>>>>> laraxot/dev
 estesa in [page-title-and-description.md](../../archive/docs-legacy/docs/page-title-and-description.md). Chiamante: `<x-page>`
 (`app/View/Components/Page.php:66-69`, solo con `side="content"`). Lettori dei valori registrati:
 `app/View/Components/Head.php:169,256` e `Metatags.php:58-59`.
@@ -57,7 +70,11 @@ valori negli attributi della richiesta corrente, `cms.meta.title` e `cms.meta.de
 
 ## Non fa
 
+<<<<<<< HEAD
 - Non determina la visibilità del modello: riceve `item` già autorizzato da [ResolvePageAction](page-resolution-action.md).
+=======
+- Non determina la visibilità del modello: riceve `item` già autorizzato da [GetPageAction](page-resolution-action.md).
+>>>>>>> laraxot/dev
 - Non esegue query di dominio oltre alla pagina CMS indicata dallo slug.
 - Non genera il markup dell'head e non compone il titolo con il brand: lo fa `Head`/`ComposeDocumentTitleAction`.
 - Non decodifica entità HTML né traduce: usa il testo così com'è nel modello o nel blocco.
@@ -65,14 +82,24 @@ valori negli attributi della richiesta corrente, `cms.meta.title` e `cms.meta.de
 ## Garantito a FixCity e default per altri tenant
 
 Nessun comportamento specifico di FixCity: l'Action è identica per ogni tenant che installa Cms. Cosa cambia fra tenant è
+<<<<<<< HEAD
 solo il contenuto (JSON delle pagine, modelli mappati in [ResolvePageAction](page-resolution-action.md)); separatore del
+=======
+solo il contenuto (JSON delle pagine, modelli mappati in [GetPageAction](page-resolution-action.md)); separatore del
+>>>>>>> laraxot/dev
 titolo e noindex sono dei tenant nei file `head.php` e vivono in `Head/*`, non qui.
 
 ## Limiti noti
 
+<<<<<<< HEAD
 - Nessun test copre l'Action: ogni invariante è promessa, non dimostrata (`rg -l "ResolvePageMetaAction|cms\.meta" Modules/*/tests`
   non trova nulla).
 - La descrizione ricavata da un blocco non è troncata a 160 caratteri (`ResolvePageMetaAction.php:60-66`): solo quella del
+=======
+- Nessun test copre l'Action: ogni invariante è promessa, non dimostrata (`rg -l "GetPageMetaAction|cms\.meta" Modules/*/tests`
+  non trova nulla).
+- La descrizione ricavata da un blocco non è troncata a 160 caratteri (`GetPageMetaAction.php:60-66`): solo quella del
+>>>>>>> laraxot/dev
   modello lo è (riga 50).
 - `strip_tags` toglie i tag ma lascia il testo dentro `<script>` e `<style>`, e non decodifica le entità (`&amp;` resta).
 - Il titolo di ripiego usa `where('slug')->first()`: con slug duplicati prende una riga qualsiasi, a differenza di

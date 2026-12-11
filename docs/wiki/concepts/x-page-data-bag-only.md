@@ -49,7 +49,11 @@ $this->data = [
 |-----------|---------|
 | KISS | Un contratto per tutte le route |
 | DRY | Nessuna modifica a `Page` per `containerN` |
+<<<<<<< HEAD
 | Zen | Shell agnostica; significato nei blocchi / `ResolvePageAction` |
+=======
+| Zen | Shell agnostica; significato nei blocchi / `GetPageAction` |
+>>>>>>> laraxot/dev
 
 ## collegamenti
 

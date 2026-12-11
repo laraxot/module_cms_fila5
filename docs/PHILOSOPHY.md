@@ -117,7 +117,11 @@ Blocks can fetch **live data** at render time via a `query` key:
 }
 ```
 
+<<<<<<< HEAD
 The `ResolveBlockQueryAction` executes the query and merges results into `data`. This keeps content static while binding to live database content. **Static structure, dynamic payload.**
+=======
+The `GetBlockQueryAction` executes the query and merges results into `data`. This keeps content static while binding to live database content. **Static structure, dynamic payload.**
+>>>>>>> laraxot/dev
 
 ### Translation and Localization
 
@@ -369,7 +373,11 @@ The zen breaks when:
 $page = Page::first();
 foreach ($page->getBlocks() as $block) {
     if ($block->data['query']) {
+<<<<<<< HEAD
         app(ResolveBlockQueryAction::class)->execute($block->data['query']);
+=======
+        app(GetBlockQueryAction::class)->execute($block->data['query']);
+>>>>>>> laraxot/dev
     }
 }
 ```
@@ -492,7 +500,11 @@ In `Themes/Sixteen/resources/views/pages/tests/[slug].blade.php`:
 
 ```blade
 <?php use function Laravel\Folio\{name, middleware};
+<<<<<<< HEAD
 use Modules\Cms\Actions\ResolvePageAction;
+=======
+use Modules\Cms\Actions\GetPageAction;
+>>>>>>> laraxot/dev
 
 name('page');
 middleware(\Modules\Cms\Http\Middleware\PageSlugMiddleware::class);
@@ -500,7 +512,11 @@ middleware(\Modules\Cms\Http\Middleware\PageSlugMiddleware::class);
 
 <x-layouts.app>
     @php
+<<<<<<< HEAD
         $page = app(ResolvePageAction::class)->execute(request()->route('container'), request()->route('slug'));
+=======
+        $page = app(GetPageAction::class)->execute(request()->route('container'), request()->route('slug'));
+>>>>>>> laraxot/dev
         // $page->pageSlug, $page->renderMode, $page->item
     @endphp
 
@@ -606,7 +622,11 @@ Visit `/it/comuni/richieste` in the browser. The middleware guards are applied, 
 
 ### Recommended Coverage Priorities
 
+<<<<<<< HEAD
 1. Write Pest tests for `ResolvePageAction` with various slug fallback scenarios.
+=======
+1. Write Pest tests for `GetPageAction` with various slug fallback scenarios.
+>>>>>>> laraxot/dev
 2. Add block resolution tests: missing views, malformed queries.
 3. Test translatable field switching (locale detection).
 4. Integration test: Folio render end-to-end.

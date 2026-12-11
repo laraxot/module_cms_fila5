@@ -18,7 +18,11 @@ La classe `Modules\Cms\Datas\BlockData` è il cuore del sistema di rendering agn
 ## Caratteristiche Principali
 
 - **Validazione Automatica**: Controlla se `view()->exists($view)` durante la costruzione
+<<<<<<< HEAD
 - **Query Dinamiche (Block hydration)**: se `data.query` è presente, risolve i dati tramite `ResolveBlockQueryAction` e li merge-a nel `data`
+=======
+- **Query Dinamiche (Block hydration)**: se `data.query` è presente, risolve i dati tramite `GetBlockQueryAction` e li merge-a nel `data`
+>>>>>>> laraxot/dev
 - **Rilevamento Volt/Livewire**: determina se la view è un componente Volt (leggendo l'header del file) e normalizza il nome componente
 - **Tipizzazione**: Utilizza Spatie Laravel Data per la tipizzazione completa
 - **Wireable**: Supporta Livewire per componenti reattivi

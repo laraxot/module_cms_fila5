@@ -44,7 +44,11 @@ ragione e la story madre non puo' chiudersi.
 | Step | Cosa | Owner | Cancello |
 |------|------|-------|----------|
 | C-1 | PO decide D-7 (le due opzioni sono nella story madre) | PO/utente | decisione scritta qui e nella story madre |
+<<<<<<< HEAD
 | C-2 | Implementazione dell'esito in `Modules/Cms` (`Head::render`, al caso `ResolveHreflangAlternatesAction`) + Pest | Cms | test verdi; canonical/robots coerenti |
+=======
+| C-2 | Implementazione dell'esito in `Modules/Cms` (`Head::render`, al caso `GetHreflangAlternatesAction`) + Pest | Cms | test verdi; canonical/robots coerenti |
+>>>>>>> laraxot/dev
 | C-3 | H-5: diff `<head>` DOM (non solo HTML) su URL × 4 lingue + 404, anonimo e loggato; screenshot 1440/375 chiaro/scuro | Sixteen | 0 differenze oltre a quelle deliberate |
 | C-4 | `go-live-gate.py --skip-pest` (poi con Pest a macchina libera): `LG-03`/`LG-04` verdi o divergenza documentata | Sixteen | gate senza FAIL riconducibili alla head |
 | C-5 | Aggiornare `status` delle due story e `document-shell.md`/`seo-head-architecture.md` se serve | Cms + Sixteen | documenti coerenti col codice |

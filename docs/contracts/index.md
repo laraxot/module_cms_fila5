@@ -19,8 +19,13 @@ in [INDEX.md](INDEX.md); il formato e' descritto in [README.md](README.md).
 
 | Contratto | Action | Invarianti (group Pest) | File |
 |---|---|---|---|
+<<<<<<< HEAD
 | ResolvePageAction | `Modules\Cms\Actions\ResolvePageAction` | CMS-RESOLVE-PAGE-INV-1..6 (`CMS-RESOLVE-PAGE-INV-7` non dimostrato) | [page-resolution-action.md](page-resolution-action.md) |
 | ResolvePageMetaAction | `Modules\Cms\Actions\ResolvePageMetaAction` | CMS-PAGE-META-INV-1..6 (tutte non dimostrate) | [page-meta-resolution-action.md](page-meta-resolution-action.md) |
+=======
+| GetPageAction | `Modules\Cms\Actions\GetPageAction` | CMS-RESOLVE-PAGE-INV-1..6 (`CMS-RESOLVE-PAGE-INV-7` non dimostrato) | [page-resolution-action.md](page-resolution-action.md) |
+| GetPageMetaAction | `Modules\Cms\Actions\GetPageMetaAction` | CMS-PAGE-META-INV-1..6 (tutte non dimostrate) | [page-meta-resolution-action.md](page-meta-resolution-action.md) |
+>>>>>>> laraxot/dev
 | PageSlugMiddleware | `Modules\Cms\Http\Middleware\PageSlugMiddleware` | CMS-PAGE-SLUG-INV-1..5, 7..9 dimostrate; INV-6 e INV-10 non dimostrate | [page-slug-middleware.md](page-slug-middleware.md) |
 
 ## Middleware e configurazione
@@ -34,5 +39,9 @@ in [INDEX.md](INDEX.md); il formato e' descritto in [README.md](README.md).
 ## Note
 
 - Le decisioni dietro i contratti stanno in [../adr/](../adr/README.md).
+<<<<<<< HEAD
 - Il vecchio `resolve-page-action.md` e' stato fuso in `page-resolution-action.md`
+=======
+- Il vecchio `get-page-action.md` e' stato fuso in `page-resolution-action.md`
+>>>>>>> laraxot/dev
   (stessi ID invariante, versione piu' ricca): non esiste piu' come file separato.

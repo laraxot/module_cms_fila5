@@ -7,7 +7,11 @@ namespace Modules\Cms\Http\Middleware;
 use Illuminate\Contracts\Http\Kernel;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Log;
+<<<<<<< HEAD
 use Modules\Cms\Actions\ResolvePageAction;
+=======
+use Modules\Cms\Actions\GetPageAction;
+>>>>>>> laraxot/dev
 use Modules\Cms\Actions\ValidatePageMiddlewareAction;
 use Modules\Cms\Models\Page;
 use Symfony\Component\HttpFoundation\Response;
@@ -59,7 +63,11 @@ class PageSlugMiddleware
             return;
         }
 
+<<<<<<< HEAD
         $resolved = app(ResolvePageAction::class)->execute($container0, $slug0);
+=======
+        $resolved = app(GetPageAction::class)->execute($container0, $slug0);
+>>>>>>> laraxot/dev
         if ($resolved->item === null) {
             abort(404);
         }

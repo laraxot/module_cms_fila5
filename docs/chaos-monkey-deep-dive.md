@@ -68,16 +68,28 @@ Analisi approfondita della catena di rendering per debugging sistematico.
 
 Se `page.blade.php` non riceve `container0`/`slug0` (es. da `[slug].blade.php`), le view incluse non le hanno. Per `[slug].blade.php` il Page è chiamato senza `:data` → `$data = []` → `container0` e `slug0` vuoti.
 
+<<<<<<< HEAD
 ## 4. BlockData e ResolveBlockQueryAction
 
 ### BlockData constructor
 
 1. Merge `data.query` → `ResolveBlockQueryAction::execute()` → merge risultato in `$data`
+=======
+## 4. BlockData e GetBlockQueryAction
+
+### BlockData constructor
+
+1. Merge `data.query` → `GetBlockQueryAction::execute()` → merge risultato in `$data`
+>>>>>>> laraxot/dev
 2. `$data['view']` obbligatorio
 3. Se view non esiste → `throw new \Exception('view not found: '.$view)`
 4. **wrap_in**: default `items`; events.json usa `events` → merge `['events' => [...]]`
 
+<<<<<<< HEAD
 ### ResolveBlockQueryAction
+=======
+### GetBlockQueryAction
+>>>>>>> laraxot/dev
 
 - **model** inesistente → ritorna `[]`
 - **scope** inesistente → `BadMethodCallException` catchata, skip
@@ -87,7 +99,11 @@ Se `page.blade.php` non riceve `container0`/`slug0` (es. da `[slug].blade.php`),
 
 ### Path A: BlockData (preferito)
 
+<<<<<<< HEAD
 - `data.query` in JSON → ResolveBlockQueryAction in BlockData
+=======
+- `data.query` in JSON → GetBlockQueryAction in BlockData
+>>>>>>> laraxot/dev
 - Merge `['events' => $transformedItems]` (wrap_in: events)
 - View riceve `$data['events']` popolato
 
@@ -130,7 +146,11 @@ Se `page.blade.php` non riceve `container0`/`slug0` (es. da `[slug].blade.php`),
 4. `CmsServiceProvider` - registerNamespaces pub_theme
 5. `ThemeServiceProvider` - loadViewsFrom, loadTranslationsFrom
 6. `config/local/{tenant}/database/content/pages/*.json`
+<<<<<<< HEAD
 7. `Page`, `HasBlocks`, `BlockData`, `ResolveBlockQueryAction`
+=======
+7. `Page`, `HasBlocks`, `BlockData`, `GetBlockQueryAction`
+>>>>>>> laraxot/dev
 8. `Event::toBlockArray()`
 9. `events/list.blade.php`, `events/detail.blade.php`
 

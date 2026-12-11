@@ -11,6 +11,7 @@ use Illuminate\View\Component;
 use Laravel\Head\Facades\Head as HeadManager;
 use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
 use Modules\Cms\Actions\BuildPageSchemaAction;
+<<<<<<< HEAD
 use Modules\Cms\Actions\Head\BuildHeadSchemaAction;
 use Modules\Cms\Actions\Head\CollapsePathSegmentsAction;
 use Modules\Cms\Actions\Head\ComposeDocumentTitleAction;
@@ -20,6 +21,17 @@ use Modules\Cms\Actions\Head\ResolvePageDescriptionAction;
 use Modules\Cms\Actions\Head\ResolveRobotsPolicyAction;
 use Modules\Cms\Actions\Head\ResolveWrittenLocalesAction;
 use Modules\Cms\Actions\ResolvePageMetaAction;
+=======
+use Modules\Cms\Actions\GetPageMetaAction;
+use Modules\Cms\Actions\Head\BuildHeadSchemaAction;
+use Modules\Cms\Actions\Head\CollapsePathSegmentsAction;
+use Modules\Cms\Actions\Head\ComposeDocumentTitleAction;
+use Modules\Cms\Actions\Head\GetCmsPageAction;
+use Modules\Cms\Actions\Head\GetHreflangAlternatesAction;
+use Modules\Cms\Actions\Head\GetPageDescriptionAction;
+use Modules\Cms\Actions\Head\GetRobotsPolicyAction;
+use Modules\Cms\Actions\Head\GetWrittenLocalesAction;
+>>>>>>> laraxot/dev
 use Modules\Cms\Models\Page;
 use Modules\Tenant\Actions\Config\GetTenantConfigArrayAction;
 use Modules\Xot\Datas\MetatagData;
@@ -79,9 +91,15 @@ final class Head extends Component
         $title = $titles->execute($pageTitle, $brand);
         $description = $this->resolveDescription($meta, $page, $isHome);
         $canonical = $this->canonicalUrl();
+<<<<<<< HEAD
         $writtenLocales = $page instanceof Page ? app(ResolveWrittenLocalesAction::class)->execute($page) : null;
         $translated = $writtenLocales === null || in_array(app()->getLocale(), $writtenLocales, true);
         $policy = app(ResolveRobotsPolicyAction::class);
+=======
+        $writtenLocales = $page instanceof Page ? app(GetWrittenLocalesAction::class)->execute($page) : null;
+        $translated = $writtenLocales === null || in_array(app()->getLocale(), $writtenLocales, true);
+        $policy = app(GetRobotsPolicyAction::class);
+>>>>>>> laraxot/dev
         $indexable = $policy->isIndexable($path, $localeCodes, $translated)
             && (! $page instanceof Page || $policy->isPageIndexable($this->stringAttribute($page, 'slug'), $page->getAttribute('middleware')));
         $image = $this->themeAssetUrl($meta, self::SOCIAL_IMAGE);
@@ -119,7 +137,11 @@ final class Head extends Component
         if ($indexable) {
             HeadManager::canonical($canonical, forceHttps: false);
             if ($this->isCanonicalForm()) {
+<<<<<<< HEAD
                 HeadManager::alternates(app(ResolveHreflangAlternatesAction::class)->execute($writtenLocales));
+=======
+                HeadManager::alternates(app(GetHreflangAlternatesAction::class)->execute($writtenLocales));
+>>>>>>> laraxot/dev
             }
 
             $this->applySchema($meta, $brand, $pageTitle, $description, $canonical, $isHome, $isHome ? $writtenLocales : null);
@@ -167,7 +189,11 @@ final class Head extends Component
             return trim($this->description);
         }
 
+<<<<<<< HEAD
         $runtimeDescription = request()->attributes->get(ResolvePageMetaAction::DESCRIPTION);
+=======
+        $runtimeDescription = request()->attributes->get(GetPageMetaAction::DESCRIPTION);
+>>>>>>> laraxot/dev
         if (is_string($runtimeDescription) && trim($runtimeDescription) !== '') {
             return trim($runtimeDescription);
         }
@@ -176,7 +202,11 @@ final class Head extends Component
         $siteDescription = Lang::has($key) ? trim((string) __($key)) : '';
 
         if (! $isHome && $page instanceof Page) {
+<<<<<<< HEAD
             $derived = app(ResolvePageDescriptionAction::class)->execute($page, app()->getLocale());
+=======
+            $derived = app(GetPageDescriptionAction::class)->execute($page, app()->getLocale());
+>>>>>>> laraxot/dev
             if ($derived !== null) {
                 return $derived;
             }
@@ -254,7 +284,11 @@ final class Head extends Component
             return $pageTitle;
         }
 
+<<<<<<< HEAD
         $runtimeTitle = request()->attributes->get(ResolvePageMetaAction::TITLE);
+=======
+        $runtimeTitle = request()->attributes->get(GetPageMetaAction::TITLE);
+>>>>>>> laraxot/dev
         if (is_string($runtimeTitle) && trim($runtimeTitle) !== '') {
             return trim($runtimeTitle);
         }
@@ -284,7 +318,11 @@ final class Head extends Component
         $route = request()->route();
         $routeName = is_object($route) ? $route->getName() : null;
 
+<<<<<<< HEAD
         return app(ResolveCmsPageAction::class)->execute($path, $localeCodes, is_string($routeName) ? $routeName : null);
+=======
+        return app(GetCmsPageAction::class)->execute($path, $localeCodes, is_string($routeName) ? $routeName : null);
+>>>>>>> laraxot/dev
     }
 
     /** @see Modules/Cms/docs/bmad/head-component-adoption-plan.md */

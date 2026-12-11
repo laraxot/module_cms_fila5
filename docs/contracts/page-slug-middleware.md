@@ -17,7 +17,11 @@ Contratto di comportamento di un middleware (non è un'Action, ma segue lo stess
 conoscere domini applicativi. Sorgente: `app/Http/Middleware/PageSlugMiddleware.php`. Perché esiste: [ADR
 0001](../adr/0001-cms-owns-page-resolution.md) e [ADR 0004](../adr/0004-page-middleware-allowlist.md). Allowlist:
 [ValidatePageMiddlewareAction](validate-page-middleware-action.md). Risoluzione del modello:
+<<<<<<< HEAD
 [ResolvePageAction](page-resolution-action.md). Lo attacca ogni pagina Folio che vuole la protezione dichiarata dal suo JSON,
+=======
+[GetPageAction](page-resolution-action.md). Lo attacca ogni pagina Folio che vuole la protezione dichiarata dal suo JSON,
+>>>>>>> laraxot/dev
 con `middleware(PageSlugMiddleware::class)` (per esempio `Themes/Sixteen/resources/views/pages/[container0]/[slug0]/index.blade.php:13`,
 `Modules/Fixcity/resources/views/pages/tickets/create.blade.php:16`); elenco completo:
 `rg -l "PageSlugMiddleware::class" Themes/*/resources/views/pages Modules/*/resources/views/pages`.
@@ -43,9 +47,15 @@ middleware del modulo owner, non responsabilità del Cms.
 | CMS-PAGE-SLUG-INV-1 | Se la lettura o la validazione dei middleware dichiarati fallisce (errore nella ricerca dello slug, slug duplicato, lettura del campo, nome non ammesso o non risolvibile) la richiesta risponde 503 e la pagina non viene servita (`$next` non chiamato; fail-closed DCP-283 C-03). I test coprono lettura che fallisce e slug duplicato; «non risolvibile» è nel codice (`assertResolvable()`, righe 136-141). Se cade, una pagina pensata per `auth` diventa pubblica. | `CMS-PAGE-SLUG-INV-1` |
 | CMS-PAGE-SLUG-INV-2 | Un middleware fuori allowlist o un refuso di nome (`auht`) non viene istanziato né eseguito: 503 da `handle()`, `InvalidArgumentException` se la catena è invocata direttamente. Se cade, chi edita un JSON esegue codice arbitrario. | `CMS-PAGE-SLUG-INV-2` |
 | CMS-PAGE-SLUG-INV-3 | Il log del 503 porta slug, nomi dei middleware dichiarati, classe dell'eccezione e motivo; mai IP, utente, percorso, URL o query string (il percorso può contenere identificativi). Se cade, il log di errore diventa un archivio di dati personali. | `CMS-PAGE-SLUG-INV-3` |
+<<<<<<< HEAD
 | CMS-PAGE-SLUG-INV-4 | Su `profile`, `user` e `users` con `container0` e `slug0`, se `ResolvePageAction` non restituisce un `item` autorizzato la risposta è 404, uguale per record reale e inesistente. Se cade, riappare il fallback pubblico e l'oracolo di esistenza (DCP-283 C-04). | `CMS-PAGE-SLUG-INV-4` |
 | CMS-PAGE-SLUG-INV-5 | `web` nel JSON è un no-op; senza middleware dichiarati, o se nessuna pagina CMS corrisponde alla richiesta, la richiesta prosegue invariata. Se cade, `web` torna a dare 500 (`Target class [web] does not exist`) o una pagina pubblica viene fermata. | `CMS-PAGE-SLUG-INV-5` |
 | CMS-PAGE-SLUG-INV-6 | I moduli applicativi aggiungono i propri middleware all'allowlist dal proprio service provider; il Cms non importa classi di Ticket o Fixcity (`rg "Modules.(Fixcity\|Ticket)" Modules/Cms/app` non trova nulla; restano due riferimenti per nome in `Page.php` e `ResolveRobotsPolicyAction.php`, vedi [ADR 0001](../adr/0001-cms-owns-page-resolution.md), Stato attuale). Se cade, il Cms diventa un grafo di dipendenze applicative. | — (non dimostrato: struttura, controllo con `rg`) |
+=======
+| CMS-PAGE-SLUG-INV-4 | Su `profile`, `user` e `users` con `container0` e `slug0`, se `GetPageAction` non restituisce un `item` autorizzato la risposta è 404, uguale per record reale e inesistente. Se cade, riappare il fallback pubblico e l'oracolo di esistenza (DCP-283 C-04). | `CMS-PAGE-SLUG-INV-4` |
+| CMS-PAGE-SLUG-INV-5 | `web` nel JSON è un no-op; senza middleware dichiarati, o se nessuna pagina CMS corrisponde alla richiesta, la richiesta prosegue invariata. Se cade, `web` torna a dare 500 (`Target class [web] does not exist`) o una pagina pubblica viene fermata. | `CMS-PAGE-SLUG-INV-5` |
+| CMS-PAGE-SLUG-INV-6 | I moduli applicativi aggiungono i propri middleware all'allowlist dal proprio service provider; il Cms non importa classi di Ticket o Fixcity (`rg "Modules.(Fixcity\|Ticket)" Modules/Cms/app` non trova nulla; restano due riferimenti per nome in `Page.php` e `GetRobotsPolicyAction.php`, vedi [ADR 0001](../adr/0001-cms-owns-page-resolution.md), Stato attuale). Se cade, il Cms diventa un grafo di dipendenze applicative. | — (non dimostrato: struttura, controllo con `rg`) |
+>>>>>>> laraxot/dev
 | CMS-PAGE-SLUG-INV-7 | I middleware in allowlist girano davvero, con i loro parametri: `auth` ferma l'ospite (`AuthenticationException`), `throttle:10,1` risponde con le intestazioni `X-RateLimit-*` del limite 10. Se cade, la protezione dichiarata nel JSON è decorativa. | `CMS-PAGE-SLUG-INV-7` |
 | CMS-PAGE-SLUG-INV-8 | Un middleware dichiarato che non restituisce una `Response`, o che non ha `handle`, non lascia proseguire la richiesta (`LogicException`). Se cade, una protezione difettosa lascerebbe passare la pagina. | `CMS-PAGE-SLUG-INV-8` |
 | CMS-PAGE-SLUG-INV-9 | Se la pagina Folio (il `$next` finale) non restituisce una `Response`, il middleware risponde 500 con corpo `Internal Server Error` invece di propagare un valore sbagliato. | `CMS-PAGE-SLUG-INV-9` |
@@ -55,7 +65,11 @@ middleware del modulo owner, non responsabilità del Cms.
 
 Nell'ordine in cui avvengono (`handle()`, righe 31-38):
 
+<<<<<<< HEAD
 1. Rotte legacy: se `container0` è `profile`/`user`/`users` e `slug0` non è vuoto, esegue `ResolvePageAction` (letture
+=======
+1. Rotte legacy: se `container0` è `profile`/`user`/`users` e `slug0` non è vuoto, esegue `GetPageAction` (letture
+>>>>>>> laraxot/dev
    Eloquent e Gate); con `item` null fa `abort(404)`. Avviene fuori dal blocco che produce il 503.
 2. Ricerca dello slug CMS: una `SELECT ... sole()` su `pages` per candidato, fino al primo esistente
    (`Page::findUniqueBySlug`); legge `laravellocalization.supportedLocales` per togliere il prefisso lingua.
