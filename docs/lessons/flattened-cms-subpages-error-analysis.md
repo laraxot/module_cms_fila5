@@ -36,11 +36,7 @@ codice aveva due regole per la stessa cosa. Marco ha dovuto ricordarmi la conven
 
 - Prima di "aggiustare" un 404 del CMS: trovare quale slug produce il file (`Page::query()->pluck('slug')`) e quale
   slug cerca la rotta; correggere il dato, non il resolver.
-<<<<<<< HEAD
-- Leggere il codice che carica i contenuti (`SushiToJsons`, `ResolvePageAction`, `PageSlugMiddleware`) prima di
-=======
 - Leggere il codice che carica i contenuti (`SushiToJsons`, `GetPageAction`, `PageSlugMiddleware`) prima di
->>>>>>> laraxot/dev
   aggiungere eccezioni.
 - Una convenzione, una sola strada: niente varianti alternative "per sicurezza" nei resolver.
 - Se un esempio nel repository contraddice la convenzione, l'esempio va corretto, non copiato.

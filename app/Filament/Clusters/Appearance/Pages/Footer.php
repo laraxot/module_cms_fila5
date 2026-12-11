@@ -15,11 +15,7 @@ use Illuminate\Support\Arr;
 use Modules\Cms\Actions\SaveFooterConfigAction;
 use Modules\Cms\Datas\FooterData;
 use Modules\Cms\Filament\Clusters\Appearance;
-<<<<<<< HEAD
-use Modules\Tenant\Actions\Config\ResolveTenantConfigValueAction;
-=======
 use Modules\Tenant\Actions\Config\GetTenantConfigValueAction;
->>>>>>> laraxot/dev
 use Modules\Xot\Actions\Filament\Block\GetViewBlocksOptionsByTypeAction;
 use Modules\Xot\Filament\Pages\XotBasePage;
 use Webmozart\Assert\Assert;
@@ -106,11 +102,7 @@ class Footer extends XotBasePage
      */
     protected function fillForms(): void
     {
-<<<<<<< HEAD
-        $appearanceConfig = app(ResolveTenantConfigValueAction::class)->execute('appearance');
-=======
         $appearanceConfig = app(GetTenantConfigValueAction::class)->execute('appearance');
->>>>>>> laraxot/dev
         Assert::isArray($appearanceConfig);
 
         $footerConfig = Arr::get($appearanceConfig, 'footer', []);

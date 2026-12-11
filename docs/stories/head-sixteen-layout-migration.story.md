@@ -52,13 +52,8 @@ personale e test.
 Il tema ha anche una action SEO propria, `ResolvePageHeadAction`
 (DCP-288: titolo con brand, `noindex` su path privati, `og:locale` regionale)
 usata solo da `main.blade.php`. Il modulo Cms ha già i resolver equivalenti e
-<<<<<<< HEAD
-più ricchi (`ComposeDocumentTitleAction`, `ResolveRobotsPolicyAction`,
-`ResolveHreflangAlternatesAction`, `ResolvePageDescriptionAction`,
-=======
 più ricchi (`ComposeDocumentTitleAction`, `GetRobotsPolicyAction`,
 `GetHreflangAlternatesAction`, `GetPageDescriptionAction`,
->>>>>>> laraxot/dev
 `BuildHeadSchemaAction`). La migrazione elimina una seconda verità SEO.
 
 ### Decisione superata da rivedere
@@ -84,13 +79,8 @@ resolver del modulo) — non cancellato: la storia delle decisioni resta.
    preserva `?page=2` nel canonical e nelle alternate (FO-6-25, DCP-288: ogni
    pagina di elenco è una pagina a sé). `Head::canonicalUrl()` usa solo
    `request()->path()` e perde la query. → Estendere il resolver Cms
-<<<<<<< HEAD
-   (`canonicalUrl`/`ResolveHreflangAlternatesAction`) per conservare il solo
-   parametro `page` (intero ≥2), oppure verificare che `ResolveCmsPageAction`
-=======
    (`canonicalUrl`/`GetHreflangAlternatesAction`) per conservare il solo
    parametro `page` (intero ≥2), oppure verificare che `GetCmsPageAction`
->>>>>>> laraxot/dev
    copra già il caso. Cambia codice del modulo Cms: serve story/test nel modulo.
 2. **theme-color** — Sixteen usa `#007a52` (main/mobile) vs default Cms
    `#0f2b46`. → passare `theme-color="#007a52"` (prop esistente).
@@ -240,11 +230,7 @@ di `:8000` (differenza solo di harness, ignorata nei confronti).
 **Non è una divergenza ma un buco comune (sweep anonimo, 2026-11-11).** I dettagli di blog ed eventi in `en/de/es`
 (12 pagine misurate) hanno il corpo in italiano, `<html lang>` della lingua dell'URL, nessun `robots` e canonical su sé stessi:
 sono indicizzabili come duplicati dell'italiano. Con `cms::head` **resterebbe uguale**: `Head.php:67-68` calcola `translated`
-<<<<<<< HEAD
-solo se la pagina è un `Page` del CMS (`ResolveWrittenLocalesAction`); un dettaglio da modello ha `writtenLocales = null` e quindi
-=======
 solo se la pagina è un `Page` del CMS (`GetWrittenLocalesAction`); un dettaglio da modello ha `writtenLocales = null` e quindi
->>>>>>> laraxot/dev
 `translated = true`. Non rientra nel criterio «stessa visualizzazione», quindi non si corregge in questa migrazione; va deciso a
 parte (tradurre i contenuti, oppure far valutare «tradotto» anche ai dettagli da modello). Nel frattempo il corpo italiano dentro
 una pagina `lang="en"` non è marcato `lang="it"` (WCAG 3.1.2, livello AA).
@@ -258,11 +244,7 @@ Cause verificate nel codice:
    `Lang::has('pub_theme::header.brand.name')=false`); il tenant letto in una richiesta servita è lo stesso `local/fixcity`, ma la
    conferma sotto HTTP resta da fare in Fase 3.
 2. `ComposeDocumentTitleAction::SEPARATOR = ' — '`: toglie il brand con qualunque separatore e lo ricompone con `—`.
-<<<<<<< HEAD
-3. `ResolveRobotsPolicyAction::HIDDEN_SEGMENTS` = `area-personale, auth, coming-soon, dashboard, notifications, preview-content, profile`;
-=======
 3. `GetRobotsPolicyAction::HIDDEN_SEGMENTS` = `area-personale, auth, coming-soon, dashboard, notifications, preview-content, profile`;
->>>>>>> laraxot/dev
    `HIDDEN_SLUGS` = `tickets.confirmation, segnalazione-dettaglio, segnalazioni.index`. Non ci sono `tickets/create|track`. Matrice
    (percorso → decisione, Sixteen | Cms): `tickets/create` NOINDEX | index; `tickets/confirmation` NOINDEX | index (a livello di
    percorso; il nome rotta potrebbe coprirlo in HTTP, **da verificare**); `tickets/track` NOINDEX | index (**confermato**);
@@ -350,11 +332,7 @@ approvate; qualunque altra differenza è un difetto.
 | `title($t, prefix:, suffix:, exact:)` | non `exact`: rende `prefix . $t . suffix`; `exact: true` rende il valore tal quale. `asDefaults()` rende esatto il titolo di default e lascia a prefix/suffix il compito di decorare i soli titoli di pagina | **D-2 senza codice nostro:** suffisso `' \| FixCity'` nativo. Oggi il Cms usa `exact: true` e ricompone il titolo con `ComposeDocumentTitleAction` (separatore fisso `—`). Da provare: `Head::defaults()` con suffisso del tema + titolo di pagina non esatto; se regge, l'Action si riduce a decidere il suffisso |
 | `paginate(Paginator)` | `rel=prev` / `rel=next` in una chiave separata (`links.pagination`) | Chiamata di **pagina** sulle liste con paginator Laravel: non confligge col componente. **Non** sostituisce il canonical con `?page` (gap 1): `canonical()` prende la stringa che gli si dà |
 | `canonical($url, forceHttps:, trailingSlash:)` | emette l'URL ricevuto | Il fix della `?page` è in `Head::canonicalUrl()` del Cms, non nella libreria |
-<<<<<<< HEAD
-| `hiddenFromRobots()` / `searchableByRobots()` | direttive robots semantiche | Candidate al posto di `ResolveRobotsPolicyAction::directive()` quando D-3 rende configurabile l'elenco `noindex` |
-=======
 | `hiddenFromRobots()` / `searchableByRobots()` | direttive robots semantiche | Candidate al posto di `GetRobotsPolicyAction::directive()` quando D-3 rende configurabile l'elenco `noindex` |
->>>>>>> laraxot/dev
 | `preload` / `preconnect` / `dnsPrefetch` / `prefetch` | hint di rete | `preload` dei woff2 critici (font self-hosted, DCP-183) può migliorare LCP: **da misurare** (Lighthouse prima/dopo), non adottare a priori |
 | `themeColor`, `manifest`, `pwa()` | PWA | `themeColor` già in uso (`#007a52`); `pwa()` solo per il tema mobile, fuori fase 1 |
 | `defaults()`, attributi di rotta (`fromRouteAttribute`) | valori per gruppo di rotte | Non usati: il Cms scrive a runtime sullo strato più alto. Opzione per D-3 (noindex per gruppo di rotte invece di costanti nel codice): **non verificato** il funzionamento con Folio, valutare in H-3 |
@@ -375,13 +353,8 @@ lock su cartella): nessuna scaffolding anticipata.
 | ID | Cosa | Owner | Perimetro di file | Dipende da | Cancello di uscita |
 |---|---|---|---|---|---|
 | H-1 | Brand: `header.brand.name` = `FixCity` in 4 lingue e `'Test'` fuori da `config/local/fixcity/metatag.php` (D-1) | Sixteen (lang) + dati del tenant | `Themes/Sixteen/lang/{it,en,de,es}/header.php`, `config/local/fixcity/metatag.php` | — | test lang a 4 lingue; `Lang::has` vero; nessun «Test» in `<title>` |
-<<<<<<< HEAD
-| H-2 | Canonical e hreflang conservano `?page=N` (N ≥ 2) | Cms | `Head::canonicalUrl()`, `ResolveHreflangAlternatesAction`, test Pest nel modulo | — | Pest Cms mirato verde; TwentyOne invariato |
-| H-3 | Titolo con `\|` (D-2) e percorsi `noindex` configurabili (D-3), senza nomi di dominio nel codice del Cms | Cms | `ComposeDocumentTitleAction`, `ResolveRobotsPolicyAction`, config | H-1 | Pest Cms; matrice robots della story invariata o approvata |
-=======
 | H-2 | Canonical e hreflang conservano `?page=N` (N ≥ 2) | Cms | `Head::canonicalUrl()`, `GetHreflangAlternatesAction`, test Pest nel modulo | — | Pest Cms mirato verde; TwentyOne invariato |
 | H-3 | Titolo con `\|` (D-2) e percorsi `noindex` configurabili (D-3), senza nomi di dominio nel codice del Cms | Cms | `ComposeDocumentTitleAction`, `GetRobotsPolicyAction`, config | H-1 | Pest Cms; matrice robots della story invariata o approvata |
->>>>>>> laraxot/dev
 | H-4 | `layouts/main` adotta `<x-cms::head>`; ritiro di `ResolvePageHeadAction`, `PageHeadData` e del suo test | Sixteen | `components/layouts/main.blade.php`, `app/Actions/Seo/ResolvePageHeadAction.php`, `tests/Unit/ResolvePageHeadActionTest.php` | H-1…H-3 | `view:cache` exit 0; parità (H-5) |
 | H-5 | Verifica di parità: diff del `<head>` per tag e screenshot prima/dopo | Sixteen `tests/` | strumento di sweep, fuori da `app/` | H-4 | vedi sotto |
 | H-6 | Docs: `document-shell.md` (decisione rivista), `seo-head-architecture.md`, indici | Cms + Sixteen | `docs/` dei due | H-4 | link rotti = 0 sui file toccati |
@@ -418,15 +391,9 @@ di tempo e timeout non affidabili).
 
 - **H-1/D-1:** `header.brand.name` = `FixCity` in `Themes/Sixteen/lang/{it,en}/header.php` (de/es ereditano da en); `metatag.php`:
   `title` e `sitename` → `FixCity` in `config/local/fixcity/` e `config/localhost/` (prima `Test`/`foodfriendfinder`).
-<<<<<<< HEAD
-- **H-2:** `Head::canonicalUrl()` e `ResolveHreflangAlternatesAction` conservano `?page=N` (N ≥ 2, intero); `build()` accetta `$query` opzionale (BC).
-- **H-3/D-2/D-3:** separatore titolo e liste `noindex` leggibili da `config/{tenant}/fixcity/head.php` via
-  `GetTenantConfigArrayAction('head')` in `ComposeDocumentTitleAction` e `ResolveRobotsPolicyAction`
-=======
 - **H-2:** `Head::canonicalUrl()` e `GetHreflangAlternatesAction` conservano `?page=N` (N ≥ 2, intero); `build()` accetta `$query` opzionale (BC).
 - **H-3/D-2/D-3:** separatore titolo e liste `noindex` leggibili da `config/{tenant}/fixcity/head.php` via
   `GetTenantConfigArrayAction('head')` in `ComposeDocumentTitleAction` e `GetRobotsPolicyAction`
->>>>>>> laraxot/dev
   (`title_separator`, `noindex_paths`, `noindex_slugs`; file assente o container non bootstrappato → default del modulo).
   Creati `config/local/fixcity/head.php` e `config/localhost/head.php` con `title_separator = ' | '`,
   `noindex_paths = ['tests','tickets/create','tickets/confirmation','tickets/track']` (parita' con `ResolvePageHeadAction::NOINDEX_PATHS`).
@@ -465,11 +432,7 @@ Il cancello completo (`go-live-gate.py --base http://127.0.0.1:8081 --skip-pest`
 (le tre pagine che il suo elenco misura — `auth/login`, `auth/register`, `tickets/track` — × 4 lingue). Il mio sweep precedente riportava «0 canonical
 mancanti»: era vero con l'`<head>` di prima, non lo è più dopo la migrazione.
 
-<<<<<<< HEAD
-**D-7 (nuova, decide il PO).** Cause: `ResolveRobotsPolicyAction` dà `noindex` e il componente `Head` non emette canonical/hreflang per le pagine `noindex`.
-=======
 **D-7 (nuova, decide il PO).** Cause: `GetRobotsPolicyAction` dà `noindex` e il componente `Head` non emette canonical/hreflang per le pagine `noindex`.
->>>>>>> laraxot/dev
 Proposta (parità, nessun cambio di comportamento rispetto a prima): **canonical autoreferenziale e hreflang anche sulle pagine `noindex`** (il vecchio head
 li emetteva, il cancello DCP-166 li pretende, per Google `noindex` + canonical su sé stessi è coerente). Alternativa: restare con l'output attuale e
 **ridurre** il cancello `LG-03`/`LG-04` alle pagine indicizzabili (decisione di prodotto da scrivere in DCP-166). Va deciso prima di H-5 e di chiudere H-4:

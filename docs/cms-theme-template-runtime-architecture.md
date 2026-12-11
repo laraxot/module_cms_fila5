@@ -30,11 +30,7 @@ Reference date: 2026-03-02.
 6. `Page` model uses `HasBlocks` + `SushiToJsons`:
    - pages are read from `config/local/{tenant}/database/content/pages/*.json`
 7. `HasBlocks::compile()` renders inline Blade placeholders in JSON data (for example `{{ trans(...) }}`) and builds `BlockData` instances.
-<<<<<<< HEAD
-8. `BlockData` validates view path existence and resolves dynamic query data through `ResolveBlockQueryAction` when `data.query` exists.
-=======
 8. `BlockData` validates view path existence and resolves dynamic query data through `GetBlockQueryAction` when `data.query` exists.
->>>>>>> laraxot/dev
 9. `cms::components.page` iterates blocks and includes each block view with `@include($block->view, $block->data)`.
 10. Final rendering is done by theme block views under `pub_theme::components.blocks.*`.
 
@@ -99,11 +95,7 @@ Block schema pattern:
 
 ## Block Query Resolution
 
-<<<<<<< HEAD
-File: `Modules/Cms/app/Actions/ResolveBlockQueryAction.php`
-=======
 File: `Modules/Cms/app/Actions/GetBlockQueryAction.php`
->>>>>>> laraxot/dev
 
 Supported config keys:
 - `model`
@@ -157,10 +149,6 @@ Result is merged into block `data` before include.
 - `Modules/Cms/app/Models/Page.php`
 - `Modules/Cms/app/Models/Traits/HasBlocks.php`
 - `Modules/Cms/app/Datas/BlockData.php`
-<<<<<<< HEAD
-- `Modules/Cms/app/Actions/ResolveBlockQueryAction.php`
-=======
 - `Modules/Cms/app/Actions/GetBlockQueryAction.php`
->>>>>>> laraxot/dev
 - `Themes/Meetup/resources/views/pages/*.blade.php`
 - `config/local/laravelpizza/database/content/pages/*.json`

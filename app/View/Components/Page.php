@@ -6,13 +6,8 @@ namespace Modules\Cms\View\Components;
 
 use Illuminate\Contracts\View\View as ViewContract;
 use Illuminate\View\Component;
-<<<<<<< HEAD
-use Modules\Cms\Actions\ResolvePageAction;
-use Modules\Cms\Actions\ResolvePageMetaAction;
-=======
 use Modules\Cms\Actions\GetPageAction;
 use Modules\Cms\Actions\GetPageMetaAction;
->>>>>>> laraxot/dev
 use Modules\Cms\Datas\BlockData;
 use Modules\Cms\Models\Page as PageModel;
 use Spatie\LaravelData\DataCollection;
@@ -69,11 +64,7 @@ final class Page extends Component
 
         // Titolo e descrizione della pagina per <x-metatags> (il layout è reso dopo il contenuto).
         if ($this->side === 'content') {
-<<<<<<< HEAD
-            app(ResolvePageMetaAction::class)->remember($this->slug, $this->blocks, $this->data);
-=======
             app(GetPageMetaAction::class)->remember($this->slug, $this->blocks, $this->data);
->>>>>>> laraxot/dev
         }
     }
 
@@ -104,11 +95,7 @@ final class Page extends Component
             return;
         }
 
-<<<<<<< HEAD
-        $resolved = app(ResolvePageAction::class)->execute($container0, $slug0);
-=======
         $resolved = app(GetPageAction::class)->execute($container0, $slug0);
->>>>>>> laraxot/dev
         $resolvedPage = PageModel::findUniqueBySlug($resolved->pageSlug);
         $requestedSlug = $container0.'.'.$slug0;
         $isDynamicTicket = $container0 === 'tickets' && ctype_digit($slug0);

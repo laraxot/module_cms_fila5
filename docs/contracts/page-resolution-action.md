@@ -1,13 +1,7 @@
 ---
-<<<<<<< HEAD
-title: "Contratto — ResolvePageAction"
-type: contract
-action: "Modules\\Cms\\Actions\\ResolvePageAction"
-=======
 title: "Contratto — GetPageAction"
 type: contract
 action: "Modules\\Cms\\Actions\\GetPageAction"
->>>>>>> laraxot/dev
 tags: [contract, action, folio, cms, sicurezza, dcp-283]
 module: Cms
 status: accepted
@@ -15,16 +9,6 @@ created: 2026-11-23
 updated: 2026-11-26
 ---
 
-<<<<<<< HEAD
-# ResolvePageAction
-
-Contratto di comportamento della risoluzione CMS per le rotte Folio `[container0]/[slug0]` (regola:
-`Modules/Xot/docs/rules/action-behavioral-contract.md`). Sorgente: `app/Actions/ResolvePageAction.php`. Perché esiste:
-[ADR 0002](../adr/0002-container0-model-allowlist.md) e [ADR 0001](../adr/0001-cms-owns-page-resolution.md). Chiamanti:
-`Modules\Cms\View\Components\Page::resolveDynamicContext()` (`app/View/Components/Page.php:99`) e
-`PageSlugMiddleware::rejectLegacyProfileRoutes()` (`app/Http/Middleware/PageSlugMiddleware.php:60`). Il vecchio file
-`resolve-page-action.md` (tabella invarianti e ADR dell'allowlist) è stato fuso in questo.
-=======
 # GetPageAction
 
 Contratto di comportamento della risoluzione CMS per le rotte Folio `[container0]/[slug0]` (regola:
@@ -33,7 +17,6 @@ Contratto di comportamento della risoluzione CMS per le rotte Folio `[container0
 `Modules\Cms\View\Components\Page::resolveDynamicContext()` (`app/View/Components/Page.php:99`) e
 `PageSlugMiddleware::rejectLegacyProfileRoutes()` (`app/Http/Middleware/PageSlugMiddleware.php:60`). Il vecchio file
 `get-page-action.md` (tabella invarianti e ADR dell'allowlist) è stato fuso in questo.
->>>>>>> laraxot/dev
 
 ## Input
 
@@ -96,11 +79,7 @@ Contratto di comportamento della risoluzione CMS per le rotte Folio `[container0
   (`Modules/Fixcity/app/Policies/TicketPolicy.php:22`, ospite: solo se `isVisibleOnPublicFrontoffice()`). `blog` ed `events`
   usano i finder del modulo Blog, presente in questo checkout. Nessun altro contenitore carica modelli.
 - Default per altri tenant (es. Meetup, non presente qui): mappa vuota, nessun modello da URL; senza il modulo Blog `blog` ed
-<<<<<<< HEAD
-  `events` ricadono nella mappa (`ResolvePageAction.php:86`). Pagine-modello = voce in `cms.config.container0_models` più
-=======
   `events` ricadono nella mappa (`GetPageAction.php:86`). Pagine-modello = voce in `cms.config.container0_models` più
->>>>>>> laraxot/dev
   policy `view` del modello.
 
 ## Limiti noti

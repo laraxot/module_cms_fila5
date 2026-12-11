@@ -17,11 +17,7 @@ discussions: []
 - **Root cause**: Nested stash-on-merge conflicts
 
 ## PHP Files
-<<<<<<< HEAD
-- app/Actions/ResolvePageAction.php
-=======
 - app/Actions/GetPageAction.php
->>>>>>> laraxot/dev
 
 ## Documentation Files
 - docs/nestedset-migration-best-practices.md

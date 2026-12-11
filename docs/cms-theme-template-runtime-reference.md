@@ -227,17 +227,10 @@ $data = $block->data;           // ['title' => 'Welcome', ...]
 $isLivewire = $block->livewire; // false
 ```
 
-<<<<<<< HEAD
-### ResolveBlockQueryAction
-
-```php
-$action = app(ResolveBlockQueryAction::class);
-=======
 ### GetBlockQueryAction
 
 ```php
 $action = app(GetBlockQueryAction::class);
->>>>>>> laraxot/dev
 
 $result = $action->execute([
     'model' => 'Modules\\Meetup\\Models\\Event',
@@ -298,11 +291,7 @@ laravel/Modules/Cms/app/Models/Traits/HasBlocks.php
 ### Actions
 
 ```
-<<<<<<< HEAD
-laravel/Modules/Cms/app/Actions/ResolveBlockQueryAction.php
-=======
 laravel/Modules/Cms/app/Actions/GetBlockQueryAction.php
->>>>>>> laraxot/dev
 ```
 
 ### Datas
@@ -492,11 +481,7 @@ $this->data = array_map(function ($value) {
 
 ```php
 test('BlockData resolves dynamic query', function () {
-<<<<<<< HEAD
-    $action = app(ResolveBlockQueryAction::class);
-=======
     $action = app(GetBlockQueryAction::class);
->>>>>>> laraxot/dev
     
     $result = $action->execute([
         'model' => \Modules\Cms\Models\Page::class,

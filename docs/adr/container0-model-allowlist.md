@@ -7,26 +7,16 @@ created: 2026-11-24
 updated: 2026-11-24
 status: accepted
 related:
-<<<<<<< HEAD
-  - ../../app/Actions/ResolvePageAction.php
-  - ../../config/config.php
-  - ../contracts/resolve-page-action.md
-=======
   - ../../app/Actions/GetPageAction.php
   - ../../config/config.php
   - ../contracts/get-page-action.md
->>>>>>> laraxot/dev
 ---
 
 # ADR: le rotte `/{container0}/{slug0}` caricano un modello solo da un elenco esplicito e con la policy `view`
 
 ## Contesto
 
-<<<<<<< HEAD
-- La pagina Folio del tema `[container0]/[slug0]` chiede a `ResolvePageAction` cosa mostrare. In origine l'Action ricavava
-=======
 - La pagina Folio del tema `[container0]/[slug0]` chiede a `GetPageAction` cosa mostrare. In origine l'Action ricavava
->>>>>>> laraxot/dev
   un modello Eloquent dal primo segmento (ramo `profile`, euristica del singolare: `users` -> `User`).
 - Misurato (DCP-283, C-04): `/it/profile/<uuid>` e `/it/user/<uuid>` rispondevano 200 per un utente reale, anche a un ospite,
   e 404 per uno inesistente (oracolo di esistenza); lo snapshot Livewire portava classe e chiave del modello.
@@ -35,11 +25,7 @@ Domanda: quali modelli puo' raggiungere un URL pubblico, e a quali condizioni?
 
 ## Decisione
 
-<<<<<<< HEAD
-In `app/Actions/ResolvePageAction.php`:
-=======
 In `app/Actions/GetPageAction.php`:
->>>>>>> laraxot/dev
 
 - `blog` ed `events` passano solo dai finder dei contenuti pubblicati del modulo Blog (`findPublishedPostBySlug`,
   `findPublishedEventBySlug`), se il modulo e' installato: un post non si legge come evento e viceversa.
@@ -58,11 +44,7 @@ In `app/Actions/GetPageAction.php`:
 
 - Pro: superficie esplicita; gli scope dei modelli valgono; nessun oracolo di esistenza.
 - Contro: un progetto che voleva pagine-modello deve elencarle in config e scrivere la policy `view`.
-<<<<<<< HEAD
-- Chi aggiunge un contenitore non scrive codice in `ResolvePageAction`: aggiunge la voce di config e la policy.
-=======
 - Chi aggiunge un contenitore non scrive codice in `GetPageAction`: aggiunge la voce di config e la policy.
->>>>>>> laraxot/dev
 
 ## Verifica
 

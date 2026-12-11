@@ -43,11 +43,7 @@ alias semantici.
 
 - `Modules\Cms\Http\Middleware\PageSlugMiddleware` governa la protezione dichiarata dal JSON: contratto in
   [page-slug-middleware.md](../contracts/page-slug-middleware.md). Le route legacy `profile`, `user` e `users` non possono
-<<<<<<< HEAD
-  diventare un fallback pubblico: il middleware applica `ResolvePageAction` e risponde 404 quando non esiste un contenuto
-=======
   diventare un fallback pubblico: il middleware applica `GetPageAction` e risponde 404 quando non esiste un contenuto
->>>>>>> laraxot/dev
   autorizzato (`rejectLegacyProfileRoutes()`, `PageSlugMiddleware.php:43-64`).
 - Il tema passa solo i segmenti ricevuti da Folio e il data bag a `<x-page>`; non risolve `Page`, non calcola metadata, non
   sceglie layout e non introduce rami per login, ticket, blog o eventi.
@@ -84,11 +80,7 @@ Fixcity/Ticket"). Misurato il 2026-11-26:
   `header_active => 'all-services'`; alle righe 127-129 esce prima dei due `abort(404)` (righe 132 e 136). È un ramo di
   dominio Fixcity dentro il Cms. Da decidere (lead): spostarlo in un hook registrato da Fixcity oppure aggiornare questa
   decisione ammettendo l'eccezione.
-<<<<<<< HEAD
-- `Modules/Cms/app/Actions/Head/ResolveRobotsPolicyAction.php:38` elenca slug di pagine Fixcity
-=======
 - `Modules/Cms/app/Actions/Head/GetRobotsPolicyAction.php:38` elenca slug di pagine Fixcity
->>>>>>> laraxot/dev
   (`HIDDEN_SLUGS = ['tickets.confirmation', 'segnalazione-dettaglio', 'segnalazioni.index']`): stessa natura, stesso esito da
   decidere.
 - Il resto della decisione è rispettato: `PageSlugMiddleware.php` non nomina Ticket né Fixcity, e Fixcity estende
@@ -111,8 +103,4 @@ Fixcity/Ticket"). Misurato il 2026-11-26:
   `[container0]/index.blade.php`. Non esiste oggi un test statico che vieti `render()` o query nelle Blade di tutte le pagine
   Folio: da scrivere.
 - Revisione: nessun ramo di dominio nuovo in `Modules/Cms/app` (`rg -n -i "ticket|fixcity" Modules/Cms/app` oggi trova
-<<<<<<< HEAD
-  `Page.php` e `ResolveRobotsPolicyAction.php`, le due eccezioni note sopra, più commenti).
-=======
   `Page.php` e `GetRobotsPolicyAction.php`, le due eccezioni note sopra, più commenti).
->>>>>>> laraxot/dev

@@ -25,11 +25,7 @@ HTTP GET /it/...
   -> Page::getBlocksBySlug(slug, side)
   -> SushiToJsons reads tenant JSON pages
   -> HasBlocks::compile() + BlockData
-<<<<<<< HEAD
-  -> optional ResolveBlockQueryAction (data.query)
-=======
   -> optional GetBlockQueryAction (data.query)
->>>>>>> laraxot/dev
   -> @include($block->view, $block->data)
   -> pub_theme::components.blocks.*
 ```
@@ -44,11 +40,7 @@ HTTP GET /it/...
 | CMS | `Modules/Cms/app/Models/Page.php` | Page model with JSON-backed content |
 | CMS | `Modules/Cms/app/Models/Traits/HasBlocks.php` | Block compile and conversion to BlockData |
 | CMS | `Modules/Cms/app/Datas/BlockData.php` | View validation + dynamic query hydration |
-<<<<<<< HEAD
-| CMS | `Modules/Cms/app/Actions/ResolveBlockQueryAction.php` | Query execution for block data |
-=======
 | CMS | `Modules/Cms/app/Actions/GetBlockQueryAction.php` | Query execution for block data |
->>>>>>> laraxot/dev
 | Namespace | `Modules/Cms/app/Providers/CmsServiceProvider.php` | Registers `pub_theme` namespace |
 | Theme Provider | `Themes/Meetup/app/Providers/ThemeServiceProvider.php` | Additional theme views/translations registration |
 

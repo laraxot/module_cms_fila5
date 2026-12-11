@@ -20,15 +20,9 @@ Questo modulo non usa `web.php` né `Http\Controllers` per servire pagine pubbli
 i pezzi non ovvi della pipeline che trasforma quei due parametri di rotta in contenuto
 renderizzato.
 
-<<<<<<< HEAD
-## `ResolvePageAction`
-
-`app/Actions/ResolvePageAction.php`
-=======
 ## `GetPageAction`
 
 `app/Actions/GetPageAction.php`
->>>>>>> laraxot/dev
 
 Data la coppia `(container0, slug0)` di una rotta Folio, decide **cosa** renderizzare,
 in ordine di priorità:
@@ -63,15 +57,9 @@ Per `ProfilePage` arricchisce lo schema con un `mainEntity` di tipo `Person`,
 cercando prima uno `User` reale (per id/slug o utente autenticato) e degradando
 a un placeholder `Person` con solo `identifier`/`url` se non trovato.
 
-<<<<<<< HEAD
-## `ResolveBlockQueryAction`
-
-`app/Actions/ResolveBlockQueryAction.php`
-=======
 ## `GetBlockQueryAction`
 
 `app/Actions/GetBlockQueryAction.php`
->>>>>>> laraxot/dev
 
 Permette a un blocco CMS (definito in JSON/DB) di dichiarare una query dinamica invece
 di dati statici. Configurazione attesa nel blocco: `model`, `scope`/`scopes`, `orderBy`,
@@ -81,15 +69,9 @@ scope Eloquent passano da `__call` e non sono individuabili staticamente. Se il 
 espone `toBlockArray()`, viene usato al posto di `toArray()` per la trasformazione
 (permette ai modelli di controllare la forma dei dati esposta ai blocchi).
 
-<<<<<<< HEAD
-## `ResolveLocalizedBlockDataAction`
-
-`app/Actions/ResolveLocalizedBlockDataAction.php`
-=======
 ## `GetLocalizedBlockDataAction`
 
 `app/Actions/GetLocalizedBlockDataAction.php`
->>>>>>> laraxot/dev
 
 Attraversa ricorsivamente l'array di dati di un blocco e localizza ogni valore stringa
 le cui chiavi sono in una whitelist fissa (`url`, `link`, `href`, `action_url`,

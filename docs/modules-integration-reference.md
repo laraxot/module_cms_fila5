@@ -198,11 +198,7 @@ class Page extends BaseModelLang
 ```
 Request → Folio Route → [slug].blade.php
     ↓
-<<<<<<< HEAD
-ResolvePageAction
-=======
 GetPageAction
->>>>>>> laraxot/dev
     ├→ Try dynamic model (Event, etc.)
     ├→ Try CMS page (container.slug)
     └→ Fallback to container.view
@@ -326,11 +322,7 @@ $footer = $config['footer'];
 #### With Cms
 ```php
 // Event model can be resolved dynamically
-<<<<<<< HEAD
-class ResolvePageAction
-=======
 class GetPageAction
->>>>>>> laraxot/dev
 {
     private function loadDynamicModel(string $container0, string $slug0): ?object
     {
@@ -493,13 +485,8 @@ $page->getTranslation('title', 'it')
 ### Pattern 4: Dynamic Model Resolution
 
 ```php
-<<<<<<< HEAD
-// Via ResolvePageAction
-$resolvePageAction = app(ResolvePageAction::class);
-=======
 // Via GetPageAction
 $resolvePageAction = app(GetPageAction::class);
->>>>>>> laraxot/dev
 $pageData = $resolvePageAction->execute('events', 'event-slug');
 
 // Via container0_model_map config
@@ -605,11 +592,7 @@ Theme registration
 ### Core Classes
 - `Modules/Xot/app/Datas/XotData.php`
 - `Modules/Tenant/app/Services/TenantService.php`
-<<<<<<< HEAD
-- `Modules/Cms/app/Actions/ResolvePageAction.php`
-=======
 - `Modules/Cms/app/Actions/GetPageAction.php`
->>>>>>> laraxot/dev
 - `Modules/Cms/app/Datas/BlockData.php`
 - `Modules/Lang/app/Models/BaseModelLang.php`
 - `Modules/Cms/app/Models/Traits/HasBlocks.php`
@@ -692,11 +675,7 @@ $queryConfig = [
     'model' => 'Modules\\Meetup\\Models\\Event',
     'scopes' => ['published'],
 ];
-<<<<<<< HEAD
-$action = app(ResolveBlockQueryAction::class);
-=======
 $action = app(GetBlockQueryAction::class);
->>>>>>> laraxot/dev
 $result = $action->execute($queryConfig);
 dump($result);
 ```

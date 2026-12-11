@@ -11,11 +11,7 @@ use Filament\Schemas\Schema;
 use Filament\Support\Exceptions\Halt;
 use Illuminate\Support\Arr;
 use Modules\Cms\Filament\Clusters\Appearance;
-<<<<<<< HEAD
-use Modules\Tenant\Actions\Config\ResolveTenantConfigValueAction;
-=======
 use Modules\Tenant\Actions\Config\GetTenantConfigValueAction;
->>>>>>> laraxot/dev
 use Modules\Tenant\Actions\Config\SaveTenantConfigAction;
 use Modules\Xot\Filament\Pages\XotBasePage;
 use Webmozart\Assert\Assert;
@@ -93,11 +89,7 @@ class Breadcrumb extends XotBasePage
      */
     protected function fillForms(): void
     {
-<<<<<<< HEAD
-        $appearanceConfig = app(ResolveTenantConfigValueAction::class)->execute('appearance');
-=======
         $appearanceConfig = app(GetTenantConfigValueAction::class)->execute('appearance');
->>>>>>> laraxot/dev
         Assert::isArray($appearanceConfig);
 
         /** @var array<string, mixed> */

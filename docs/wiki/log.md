@@ -45,11 +45,7 @@ discussions: []
 
 ## [2026-04-21] conflict-resolution-batch-1 | cms
 - Risolti manualmente marker Git in:
-<<<<<<< HEAD
-  - `app/Actions/ResolvePageAction.php`
-=======
   - `app/Actions/GetPageAction.php`
->>>>>>> laraxot/dev
   - `app/View/Components/Page.php`
   - `tests/Feature/FilamentBuilderBlocksTest.php`
 - Ripristinata la logica di risoluzione pagina (`container0/slug0`, slug esplicito, fallback da data).

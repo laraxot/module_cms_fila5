@@ -336,11 +336,7 @@ public function __construct(string $type, array $data, ?string $slug = null)
     // Resolve dynamic queries
     $query = Arr::get($data, 'query');
     if (is_array($query)) {
-<<<<<<< HEAD
-        $dynamicData = app(ResolveBlockQueryAction::class)->execute($query);
-=======
         $dynamicData = app(GetBlockQueryAction::class)->execute($query);
->>>>>>> laraxot/dev
         $data = array_merge($data, $dynamicData);
     }
     
@@ -361,24 +357,14 @@ public function __construct(string $type, array $data, ?string $slug = null)
 ```
 
 **Key Points:**
-<<<<<<< HEAD
-- Resolves dynamic queries via `ResolveBlockQueryAction`
-=======
 - Resolves dynamic queries via `GetBlockQueryAction`
->>>>>>> laraxot/dev
 - Validates view existence
 - Detects Livewire/Volt components automatically
 - Normalizes component names for Volt
 
-<<<<<<< HEAD
-#### 6.3 ResolveBlockQueryAction
-
-**Location:** `laravel/Modules/Cms/app/Actions/ResolveBlockQueryAction.php`
-=======
 #### 6.3 GetBlockQueryAction
 
 **Location:** `laravel/Modules/Cms/app/Actions/GetBlockQueryAction.php`
->>>>>>> laraxot/dev
 
 ```php
 public function execute(array $queryConfig): array
@@ -530,11 +516,7 @@ public function execute(array $queryConfig): array
    ];
    ```
 
-<<<<<<< HEAD
-2. **ResolveBlockQueryAction:**
-=======
 2. **GetBlockQueryAction:**
->>>>>>> laraxot/dev
    ```php
    $model = new \Modules\Meetup\Models\Event();
    $query = $model->newQuery()
@@ -736,11 +718,7 @@ public $translatable = [
 ### 1. Unit Tests
 
 - Test `BlockData` construction
-<<<<<<< HEAD
-- Test `ResolveBlockQueryAction` execution
-=======
 - Test `GetBlockQueryAction` execution
->>>>>>> laraxot/dev
 - Test `HasBlocks` trait methods
 
 ### 2. Feature Tests
