@@ -19,7 +19,7 @@ discussions: []
 
 ## Coordinamento docs 2026-11-23
 
-Sweep `Modules/Cms/docs`: **58** file ripuliti, grep `.md` a **0**. Vedi [cms-merge-conflict-resolution.story.md](./cms-merge-conflict-resolution.story.md).
+Sweep `Modules/Cms/docs`: **58** file ripuliti, grep `.md` a **0**. Vedi [0012-cms-merge-conflict-resolution.story.md](./0012-cms-merge-conflict-resolution.story.md).
 
 ## Problem
 

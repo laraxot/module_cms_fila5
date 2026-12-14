@@ -9,7 +9,7 @@ related:
   - ../laravel-folio-governance.md
   - ../wiki/concepts/folio-filesystem-routing-no-web-php.md
   - ./README.md
-  - ../../../Activity/docs/bmad/stories/folio-routing-centralization.story.md
+  - ../../../Activity/docs/bmad/stories/0030-folio-routing-centralization.story.md
   - ../../../Activity/docs/prompts/01.md
   - ../../../../../docs/chat/INDEX.md
 ---

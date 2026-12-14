@@ -9,7 +9,7 @@ title: "Epics — Cms Livewire"
 type: epics
 module: Cms
 related:
-  - ../stories/12.1.cms-page-show-not-widget.story.md
+  - ../stories/0008-cms-page-show-not-widget.story.md
 ---
 
 # Epic 12

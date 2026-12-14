@@ -8,9 +8,9 @@ created: 2026-11-11
 updated: 2026-11-11
 tags: [bmad, ecc, seo, head, laravel-head, theme-sixteen, parity, go-live-gate]
 related:
-  - "head-sixteen-layout-migration.story.md"
+  - "0024-head-sixteen-layout-migration.story.md"
   - "../seo-head-architecture.md"
-  - "../../../../Themes/Sixteen/docs/stories/front-office-production-readiness-audit.story.md"
+  - "../../../../Themes/Sixteen/docs/stories/0028-front-office-production-readiness-audit.story.md"
 issues: []
 discussions: ["https://github.com/laraxot/theme_sixteen_fila5/discussions/93"]
 ---
@@ -20,7 +20,7 @@ discussions: ["https://github.com/laraxot/theme_sixteen_fila5/discussions/93"]
 ## Scopo
 
 Chiudere la migrazione del `<head>` di Sixteen su `<x-cms::head>` (story madre
-`head-sixteen-layout-migration.story.md`): risolvere la regressione di parita' trovata dal diff a 128 URL,
+`0024-head-sixteen-layout-migration.story.md`): risolvere la regressione di parita' trovata dal diff a 128 URL,
 eseguire lo sweep di parita' H-5 completo e riportare verdi i cancelli `LG-03`/`LG-04` del go-live gate.
 
 ## Perche' (il senso)

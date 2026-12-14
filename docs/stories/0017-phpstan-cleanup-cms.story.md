@@ -7,7 +7,7 @@ created: 2026-10-06
 updated: 2026-10-06
 tags: [cms, phpstan, tests, enum, lang, bmad]
 related:
-  - ./phpstan-cleanup-cms.dev.md
+  - ./0017-phpstan-cleanup-cms.dev.md
   - ../actions/page-resolution-pipeline.md
 date_originale_nome_file: 2026-10-06
 ---

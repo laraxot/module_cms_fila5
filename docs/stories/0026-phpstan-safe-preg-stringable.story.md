@@ -6,7 +6,7 @@ status: done
 phase: DONE
 owner: Cms
 related:
-  - "../../../Xot/docs/stories/phpstan-safe-preg-stringable.story.md"
+  - "../../../Xot/docs/stories/0026-phpstan-safe-preg-stringable.story.md"
 created: 2026-11-12
 updated: 2026-11-12
 ---

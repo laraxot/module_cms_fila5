@@ -7,7 +7,7 @@ qmd: "filament 5 filamentStyles filamentScripts cms head foot layout notificatio
 related:
   - ./head-component-adoption-plan.md
   - ../wiki/rules/frontend-stack-canonical.md
-  - ../stories/head-sixteen-layout-migration.story.md
+  - ../stories/0024-head-sixteen-layout-migration.story.md
   - ../frontoffice-flow.md
   - ../prompts/02.md
 ---

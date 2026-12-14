@@ -8,10 +8,10 @@ created: 2026-11-11
 updated: 2026-11-26
 tags: [bmad, ecc, seo, head, laravel-head, theme-sixteen, migration, parity]
 related:
-  - "head-sixteen-parity-closeout.story.md"
+  - "0025-head-sixteen-parity-closeout.story.md"
   - "../seo-head-architecture.md"
   - "seo-head-component.story.md"
-  - "../../../../Themes/Sixteen/docs/stories/auth-components-regression-restore.story.md"
+  - "../../../../Themes/Sixteen/docs/stories/0037-auth-components-regression-restore.story.md"
 issues: []
 discussions: ["https://github.com/laraxot/theme_sixteen_fila5/discussions/93", "https://github.com/laraxot/theme_sixteen_fila5/discussions/95"]
 ---

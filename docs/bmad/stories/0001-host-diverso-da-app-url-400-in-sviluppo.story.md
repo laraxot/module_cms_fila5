@@ -132,5 +132,5 @@ Scoperto dopo il riavvio, **non legato all'host** (il filtro lo supera): `/sitem
 e `2026_10_26_add_content_type_to_articles`. Non applicate: il database dei dati e' sacro e lanciare `migrate` e' decisione dell'utente.
 Non ho passato in rassegna le altre rotte FO per vedere quante altre dipendono da tabelle mancanti.
 
-Aperto per il titolare (gia' elencato in `docs/stories/project-improvement-waves.story.md`): in produzione `APP_URL` deve essere il
+Aperto per il titolare (gia' elencato in `docs/stories/0013-project-improvement-waves.story.md`): in produzione `APP_URL` deve essere il
 dominio reale e gli alias (`www`, altri domini) vanno dichiarati con `trustHosts(at: [...])`.

@@ -15,7 +15,7 @@ related:
   - ./livewire-widget-project-context.md
   - ./livewire-widget-decision-log.md
   - ./livewire-widget-epics.md
-  - ../stories/12.1.cms-page-show-not-widget.story.md
+  - ../stories/0008-cms-page-show-not-widget.story.md
   - ../../../User/docs/bmad/livewire-inventory.md
 ---
 
@@ -94,7 +94,7 @@ Il documento originale del 2026-08-25 (ora rinominato in `livewire-widget-conver
 
 ## Verdetto
 
-Nessuna story di implementazione: zero candidati reali nei Cluster A/B. Resta valida come gate anti-scope-creep la story [12.1](../stories/12.1.cms-page-show-not-widget.story.md), aggiornata in questo audit con le citazioni file:riga raccolte qui.
+Nessuna story di implementazione: zero candidati reali nei Cluster A/B. Resta valida come gate anti-scope-creep la story [12.1](../stories/0008-cms-page-show-not-widget.story.md), aggiornata in questo audit con le citazioni file:riga raccolte qui.
 
 ## Riferimenti correlati (non SSoT, coerenti col verdetto)
 

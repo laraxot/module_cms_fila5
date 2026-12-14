@@ -30,7 +30,7 @@ Verifica: `php -l` su tutti i `.php` non-blade; `analyse Modules` a zero.
 
 - **Cms/docs**: 58 file `.md` ripuliti; preferenza lowercase nei link; FO = sempre Filament styles/scripts.
 - **Geo/docs**: 56 file `.md` ripuliti; solo geocoding/mappe, senza nuove architetture.
-- Coordinamento aggiornato: [cms-merge-conflict-resolution.story.md](./stories/cms-merge-conflict-resolution.story.md), [quality-gate-closure.story.md](../../Geo/docs/stories/quality-gate-closure.story.md).
+- Coordinamento aggiornato: [0012-cms-merge-conflict-resolution.story.md](./stories/0012-cms-merge-conflict-resolution.story.md), [quality-gate-closure.story.md](../../Geo/docs/stories/0018-quality-gate-closure.story.md).
 
 ## Verification
 

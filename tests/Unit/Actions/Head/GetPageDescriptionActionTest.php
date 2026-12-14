@@ -15,7 +15,7 @@ use PHPUnit\Framework\Assert;
 // (base_quaeris_fila5#228).
 uses(TestCase::class);
 
-function descriptionBlocks(): string
+function getPageDescriptionBlocks(): string
 {
     return json_encode([
         'it' => [['type' => 'hero', 'data' => ['title' => 'Domande Frequenti', 'subtitle' => 'Tutto quello che devi sapere sulla sicurezza radiologica']]],
@@ -24,23 +24,23 @@ function descriptionBlocks(): string
 }
 
 test('the description is the first subtitle of the page in the requested language', function (): void {
-    $action = new GetPageDescriptionAction;
+    $action = new GetPageDescriptionAction();
 
-    Assert::assertSame('Tutto quello che devi sapere sulla sicurezza radiologica', $action->fromRaw(descriptionBlocks(), 'it'));
-    Assert::assertSame('Everything you need to know about radiation safety', $action->fromRaw(descriptionBlocks(), 'en'));
+    Assert::assertSame('Tutto quello che devi sapere sulla sicurezza radiologica', $action->fromRaw(getPageDescriptionBlocks(), 'it'));
+    Assert::assertSame('Everything you need to know about radiation safety', $action->fromRaw(getPageDescriptionBlocks(), 'en'));
 });
 
 test('a language without blocks gets no description instead of another language', function (): void {
-    $action = new GetPageDescriptionAction;
+    $action = new GetPageDescriptionAction();
 
-    Assert::assertNull($action->fromRaw(descriptionBlocks(), 'de'));
+    Assert::assertNull($action->fromRaw(getPageDescriptionBlocks(), 'de'));
     Assert::assertNull($action->fromRaw(null, 'it'));
     Assert::assertNull($action->fromRaw('not json', 'it'));
     Assert::assertNull($action->fromRaw([['type' => 'hero']], 'it'));
 });
 
 test('labels, raw translation keys and non-text values are skipped in favour of the next usable text', function (): void {
-    $action = new GetPageDescriptionAction;
+    $action = new GetPageDescriptionAction();
     $blocks = ['it' => [
         ['data' => ['subtitle' => 'Breve']],
         ['data' => ['subtitle' => 'pub_theme::hero.subtitle.label e altro testo lungo abbastanza']],
@@ -53,14 +53,14 @@ test('labels, raw translation keys and non-text values are skipped in favour of 
 });
 
 test('markup and entities are removed and whitespace is collapsed', function (): void {
-    $action = new GetPageDescriptionAction;
+    $action = new GetPageDescriptionAction();
     $blocks = ['it' => [['data' => ['subtitle' => "Guida <strong>pratica</strong> &amp;\n consigli   per studi dentistici"]]]];
 
     Assert::assertSame('Guida pratica & consigli per studi dentistici', $action->fromRaw($blocks, 'it'));
 });
 
 test('long text is cut on a word boundary within the search-snippet length', function (): void {
-    $action = new GetPageDescriptionAction;
+    $action = new GetPageDescriptionAction();
     $blocks = ['it' => [['data' => ['subtitle' => str_repeat('parola ', 40)]]]];
 
     $description = $action->fromRaw($blocks, 'it');

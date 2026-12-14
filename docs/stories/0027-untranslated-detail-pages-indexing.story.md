@@ -9,11 +9,11 @@ updated: 2026-11-12
 tags: [bmad, ecc, seo, head, i18n, hreflang, robots, blog, eventi, a11y, f-07]
 qmd: "pagine dettaglio non tradotte blog eventi de es testo italiano lang hreflang robots noindex GetWrittenLocalesAction Page"
 related:
-  - "head-sixteen-layout-migration.story.md"
-  - "head-sixteen-parity-closeout.story.md"
+  - "0024-head-sixteen-layout-migration.story.md"
+  - "0025-head-sixteen-parity-closeout.story.md"
   - "../seo-head-architecture.md"
-  - "../../../Blog/docs/stories/demo-catalog-summary-localization.story.md"
-  - "../../../../Themes/Sixteen/docs/stories/front-office-production-readiness-audit.story.md"
+  - "../../../Blog/docs/stories/0016-demo-catalog-summary-localization.story.md"
+  - "../../../../Themes/Sixteen/docs/stories/0028-front-office-production-readiness-audit.story.md"
   - "../../../../Themes/Sixteen/docs/plans/front-office-hardening-plan.md"
 issues: []
 discussions: ["https://github.com/laraxot/theme_sixteen_fila5/discussions/95"]
@@ -26,8 +26,8 @@ discussions: ["https://github.com/laraxot/theme_sixteen_fila5/discussions/95"]
 ## Fase BMAD
 
 **Analysis** chiusa con misura; **decisione aperta** (PO). Nessun codice scritto. Origine: difetto `F-07` dell'audit anonimo del front office
-([story madre](../../../../Themes/Sixteen/docs/stories/front-office-production-readiness-audit.story.md)). La story di chiusura dell'head
-([head-sixteen-parity-closeout](head-sixteen-parity-closeout.story.md)) lo cita in una riga come «decisione di prodotto separata»: questa è quella decisione. ECC: `seo-specialist` come riferimento, `browser-qa` per la misura.
+([story madre](../../../../Themes/Sixteen/docs/stories/0028-front-office-production-readiness-audit.story.md)). La story di chiusura dell'head
+([head-sixteen-parity-closeout](0025-head-sixteen-parity-closeout.story.md)) lo cita in una riga come «decisione di prodotto separata»: questa è quella decisione. ECC: `seo-specialist` come riferimento, `browser-qa` per la misura.
 
 ## Sintomo (misurato il 2026-11-12 sul dev, un articolo)
 
@@ -64,11 +64,11 @@ Misurato su **un** articolo; estendere a tutti gli articoli e a tutti gli eventi
 | **C. Tradurre i contenuti** (de/es nel catalogo demo e nei contenuti reali) | dati, non codice | Risolve il sintomo alla radice per i contenuti scritti | Non protegge dal caso successivo; i contenuti reali sono dell'ente | dipende |
 | **D. Redirect delle lingue non scritte alla versione italiana** | 301/302 | Niente duplicati | Cambia l'esperienza del cittadino e il selettore lingua; più invasiva | M |
 
-**Proposta:** **A**, con **B** come primo passo se serve chiudere prima. **C** è lavoro sui dati ([F-08](../../../Blog/docs/stories/demo-catalog-summary-localization.story.md)) e non sostituisce la regola.
+**Proposta:** **A**, con **B** come primo passo se serve chiudere prima. **C** è lavoro sui dati ([F-08](../../../Blog/docs/stories/0016-demo-catalog-summary-localization.story.md)) e non sostituisce la regola.
 
 ## Fuori perimetro
 
-- La D-7 (canonical/hreflang sulle pagine `noindex`): decisione separata nella [story di chiusura](head-sixteen-parity-closeout.story.md). **Le due decisioni si influenzano**: con A, le lingue non scritte diventano `noindex`, quindi la risposta alla D-7 decide se portano comunque canonical e hreflang.
+- La D-7 (canonical/hreflang sulle pagine `noindex`): decisione separata nella [story di chiusura](0025-head-sixteen-parity-closeout.story.md). **Le due decisioni si influenzano**: con A, le lingue non scritte diventano `noindex`, quindi la risposta alla D-7 decide se portano comunque canonical e hreflang.
 - Contenuti reali dell'ente: non sono dati nostri.
 
 ## Accettazione (quando si implementa)
