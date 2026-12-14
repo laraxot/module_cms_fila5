@@ -16,6 +16,7 @@ non riscrive la storia.
 | 0002 | Le rotte /{container0}/{slug0} caricano un modello solo da un elenco esplicito e con la policy view | accepted | [0002-container0-model-allowlist.md](0002-container0-model-allowlist.md) |
 | 0003 | FolioVoltServiceProvider del modulo Cms e' l'unico punto che monta Folio e Volt | accepted | [0003-folio-volt-sole-owner.md](0003-folio-volt-sole-owner.md) |
 | 0004 | I middleware dichiarati nel JSON di una pagina passano da un'allowlist di configurazione | accepted | [0004-page-middleware-allowlist.md](0004-page-middleware-allowlist.md) |
+| 0005 | Le icone del sito (favicon, icona iOS, manifest) sono configurazione del tenant | accepted | [0005-tenant-site-icons.md](0005-tenant-site-icons.md) |
 
 Motivi, stato e contratti collegati: [README](../../archive/docs-legacy/docs/adr/README.md).
 

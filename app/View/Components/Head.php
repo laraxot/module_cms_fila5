@@ -4,8 +4,10 @@ declare(strict_types=1);
 
 namespace Modules\Cms\View\Components;
 
+use Carbon\CarbonInterface;
 use Illuminate\Contracts\View\View as ViewContract;
 use Illuminate\Support\Facades\Lang;
+use Illuminate\Support\Facades\Route;
 use Illuminate\Support\Str;
 use Illuminate\View\Component;
 use Laravel\Head\Facades\Head as HeadManager;
@@ -15,6 +17,7 @@ use Modules\Cms\Actions\GetPageMetaAction;
 use Modules\Cms\Actions\Head\BuildHeadSchemaAction;
 use Modules\Cms\Actions\Head\CollapsePathSegmentsAction;
 use Modules\Cms\Actions\Head\ComposeDocumentTitleAction;
+use Modules\Cms\Actions\Head\EnrichPageSchemaAction;
 use Modules\Cms\Actions\Head\GetCmsPageAction;
 use Modules\Cms\Actions\Head\GetHreflangAlternatesAction;
 use Modules\Cms\Actions\Head\GetPageDescriptionAction;
@@ -60,8 +63,7 @@ final class Head extends Component
         public readonly bool $panelAssets = true,
         // Entry Vite del CSS del tema: un tema può servire un foglio più leggero dove non servono i componenti Filament.
         public readonly string $stylesheet = 'resources/css/app.css',
-    ) {
-    }
+    ) {}
 
     /**
      * @see Modules/Cms/docs/bmad/head-component-adoption-plan.md
@@ -113,6 +115,8 @@ final class Head extends Component
             }
         }
 
+        $this->applyAgentSearch($brand);
+
         // Una pagina `noindex` non dichiara un canonical (segnale contraddittorio) né alternative linguistiche né dati strutturati.
         // Le alternative linguistiche si derivano dall'URL richiesto: su una variante non canonica (`/it/./faq`, `/index.php/it/faq`)
         // le dichiara solo la forma pulita a cui punta il canonical.
@@ -122,7 +126,7 @@ final class Head extends Component
                 HeadManager::alternates(app(GetHreflangAlternatesAction::class)->execute($writtenLocales));
             }
 
-            $this->applySchema($meta, $brand, $pageTitle, $description, $canonical, $isHome, $isHome ? $writtenLocales : null);
+            $this->applySchema($meta, $brand, $pageTitle, $description, $canonical, $isHome, $isHome ? $writtenLocales : null, $page, $image);
         }
 
         return view('cms::components.head', [
@@ -130,6 +134,24 @@ final class Head extends Component
             'panelAssets' => $this->panelAssets,
             'stylesheet' => $this->stylesheet,
         ]);
+    }
+
+    /**
+     * Annuncia agli agenti AI la ricerca del sito (`/.well-known/search` del modulo Seo), con i quattro meta della
+     * convenzione «Search for Agents» di Cloudflare. Solo se la rotta esiste: senza Seo il head non promette nulla.
+     *
+     * @see Modules/Seo/docs/adr/0004-search-for-agents-endpoint.md
+     */
+    private function applyAgentSearch(string $brand): void
+    {
+        if (! Route::has('seo.agents.search')) {
+            return;
+        }
+
+        HeadManager::meta('agent:instructions', 'Use this search API to find content across '.$brand.' with keywords or natural-language queries, instead of crawling individual pages. Results are Markdown passages with their source URL and a relevance score. Most content is in Italian.');
+        HeadManager::meta('agent:endpoint', route('seo.agents.search').'?q={query}');
+        HeadManager::meta('agent:method', 'GET');
+        HeadManager::meta('agent:documentation', 'https://developers.cloudflare.com/ai-search/how-to/search-for-agents/');
     }
 
     /** @see Modules/Cms/docs/bmad/head-component-adoption-plan.md */
@@ -287,19 +309,33 @@ final class Head extends Component
         return app(GetCmsPageAction::class)->execute($path, $localeCodes, is_string($routeName) ? $routeName : null);
     }
 
-    /** @see Modules/Cms/docs/bmad/head-component-adoption-plan.md */
+    /**
+     * Icone del sito, in ordine di precedenza: quelle dichiarate dal tenant in `metatag.php` (identità del singolo sito),
+     * poi quelle del tema, poi il `favicon.ico` del public root. Ogni file è linkato solo se esiste e non è vuoto.
+     * ICO con `sizes="32x32"` e SVG con `type`: i browser moderni scelgono l'SVG, i vecchi l'ICO.
+     *
+     * @see Modules/Cms/docs/bmad/head-component-adoption-plan.md
+     * @see Modules/Cms/docs/adr/0005-tenant-site-icons.md
+     */
     private function applyIcons(MetatagData $meta): void
     {
-        // Il favicon applicativo vive nel public root; il manifest invece può essere
-        // generato dal build del tema con il nome standard Vite `manifest.json`.
-        $favicon = $this->themeAssetUrl($meta, 'favicon.ico') ?? $this->publicAssetUrl('favicon.ico');
-        $appleTouchIcon = $this->themeAssetUrl($meta, 'apple-touch-icon.png');
+        $favicon = $this->tenantPublicFileUrl($meta->favicon)
+            ?? $this->themeAssetUrl($meta, 'favicon.ico')
+            ?? $this->publicAssetUrl('favicon.ico');
+        $faviconSvg = $this->tenantPublicFileUrl($meta->favicon_svg);
+        $appleTouchIcon = $this->tenantPublicFileUrl($meta->apple_touch_icon)
+            ?? $this->themeAssetUrl($meta, 'apple-touch-icon.png');
         // Vite's manifest.json is a build index, not a Web App Manifest.
         // Never expose it through rel=manifest: browsers expect name/icons/start_url.
-        $manifest = $this->themeAssetUrl($meta, 'site.webmanifest');
+        $manifest = $this->tenantPublicFileUrl($meta->web_manifest)
+            ?? $this->themeAssetUrl($meta, 'site.webmanifest');
 
         if ($favicon !== null) {
-            HeadManager::favicon($favicon);
+            HeadManager::favicon($favicon, sizes: $faviconSvg !== null ? '32x32' : null);
+        }
+
+        if ($faviconSvg !== null) {
+            HeadManager::favicon($faviconSvg, type: 'image/svg+xml');
         }
 
         if ($appleTouchIcon !== null) {
@@ -309,6 +345,21 @@ final class Head extends Component
         if ($manifest !== null) {
             HeadManager::manifest($manifest);
         }
+    }
+
+    /**
+     * URL di un file pubblico dichiarato dal tenant: solo percorsi che iniziano con `/` (non `modulo::percorso`) e che
+     * esistono davvero sotto il public root.
+     *
+     * @see Modules/Cms/docs/adr/0005-tenant-site-icons.md
+     */
+    private function tenantPublicFileUrl(?string $path): ?string
+    {
+        if ($path === null || ! str_starts_with($path, '/') || str_contains($path, '..')) {
+            return null;
+        }
+
+        return $this->isServableFile(public_path(ltrim($path, '/'))) ? asset(ltrim($path, '/')) : null;
     }
 
     /**
@@ -348,7 +399,7 @@ final class Head extends Component
      *
      * @see Modules/Cms/docs/bmad/head-component-adoption-plan.md
      */
-    private function applySchema(MetatagData $meta, string $brand, string $pageTitle, ?string $description, string $canonical, bool $isHome, ?array $siteLocales): void
+    private function applySchema(MetatagData $meta, string $brand, string $pageTitle, ?string $description, string $canonical, bool $isHome, ?array $siteLocales, ?Page $page = null, ?string $socialImage = null): void
     {
         $logo = $meta->getBrandLogo();
         $homeLabelKey = 'pub_theme::navigation.home';
@@ -363,7 +414,7 @@ final class Head extends Component
                 pageUrl: $canonical,
                 locale: app()->getLocale(),
                 logoUrl: $logo !== '' ? asset($logo) : null,
-                page: $isHome ? [] : $this->resolvePageEntity($meta, $name, $description, $canonical),
+                page: $isHome ? [] : $this->resolvePageEntity($meta, $name, $description, $canonical, $brand, $page, $socialImage),
                 rootUrl: $this->siteRoot(),
                 homeLabel: Lang::has($homeLabelKey) ? trim((string) __($homeLabelKey)) : '',
                 languages: $siteLocales,
@@ -406,7 +457,7 @@ final class Head extends Component
      *
      * @return array<string, mixed>
      */
-    private function resolvePageEntity(MetatagData $meta, string $name, ?string $description, string $canonical): array
+    private function resolvePageEntity(MetatagData $meta, string $name, ?string $description, string $canonical, string $brand = '', ?Page $page = null, ?string $socialImage = null): array
     {
         $route = request()->route();
         $routeParameters = [];
@@ -418,15 +469,52 @@ final class Head extends Component
             }
         }
 
-        return app(BuildPageSchemaAction::class)->execute(
+        $routeName = is_object($route) ? $route->getName() : null;
+        $entity = app(BuildPageSchemaAction::class)->execute(
             meta: $meta,
-            routeName: is_object($route) ? $route->getName() : null,
+            routeName: $routeName,
             path: request()->path(),
             routeParameters: $routeParameters,
             name: $name,
             description: $description ?? '',
             canonical: $canonical,
         );
+
+        $areaServed = $this->businessData()['areaServed'] ?? [];
+
+        return app(EnrichPageSchemaAction::class)->execute(
+            page: $entity,
+            routeName: $routeName,
+            routeParameters: $routeParameters,
+            rootUrl: $this->siteRoot(),
+            brand: $brand,
+            image: ($page instanceof Page ? $this->firstBlockImage($page) : null) ?? $socialImage,
+            published: $page instanceof Page ? $this->dateAttribute($page, 'created_at') : null,
+            modified: $page instanceof Page ? $this->dateAttribute($page, 'updated_at') : null,
+            areaServed: \is_array($areaServed) || \is_string($areaServed) ? $areaServed : [],
+        );
+    }
+
+    private function dateAttribute(Page $page, string $key): ?CarbonInterface
+    {
+        $value = $page->getAttribute($key);
+
+        return $value instanceof CarbonInterface ? $value : null;
+    }
+
+    /** Prima immagine dei blocchi della lingua corrente (la copertina dell'articolo), come URL assoluto. */
+    private function firstBlockImage(Page $page): ?string
+    {
+        $blocks = $page->getAttribute('content_blocks');
+        $blocks = \is_array($blocks) ? (array_is_list($blocks) ? $blocks : ($blocks[app()->getLocale()] ?? [])) : [];
+        foreach (\is_array($blocks) ? $blocks : [] as $block) {
+            $image = \is_array($block) && \is_array($block['data'] ?? null) ? ($block['data']['image'] ?? null) : null;
+            if (\is_string($image) && $image !== '') {
+                return str_starts_with($image, 'http') ? $image : url($image);
+            }
+        }
+
+        return null;
     }
 
     /** @see Modules/Cms/docs/bmad/head-component-adoption-plan.md */

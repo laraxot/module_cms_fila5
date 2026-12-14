@@ -11,7 +11,7 @@ discussions: []
 
 # Story: Cms module merge conflict resolution + phpstan
 
-Status: docs-markers-done (PHP/test conflicts: vedi anche `6.1.resolve-git-conflicts-and-phpstan.story.md`)
+Status: docs-markers-done (PHP/test conflicts: vedi anche `0009-resolve-git-conflicts-and-phpstan.story.md`)
 Module: Modules/Cms (independent .git)
 Context: 6 files modified; merge conflict with laraxot/dev on: DownloadAttachmentPlaceHolder.php, PublicProfileRouteTest.php, HeaderNavJsonTest.php, HomepageContentManagementTest.php. Resolve conflicts keeping both modifications, then full quality gate.
 Dependencies: None (already merged from remote)

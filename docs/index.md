@@ -479,7 +479,7 @@ Sottocartelle senza indice interno (elenco file diretto consigliato per chi le a
 | [refactoring/](./refactoring/) | 1 | [refactoring/page-content-to-section.md](./refactoring/page-content-to-section.md) |
 | [responsive/](./responsive/) | 1 | [responsive/guidelines.md](./responsive/guidelines.md) |
 | [screenshots/](./screenshots/) | 9 | (note su screenshot, nessun heading) |
-| [stories/](./stories/) | 2 | [stories/seo-head-component.story.md](./stories/seo-head-component.story.md), [stories/head-sixteen-layout-migration.story.md](./stories/head-sixteen-layout-migration.story.md), [stories/head-sixteen-parity-closeout.story.md](./stories/head-sixteen-parity-closeout.story.md), [stories/untranslated-detail-pages-indexing.story.md](./stories/untranslated-detail-pages-indexing.story.md), [stories/7.1.phpstan-paramtype-coverage.story.md](./stories/7.1.phpstan-paramtype-coverage.story.md) |
+| [stories/](./stories/) | 2 | [stories/0010-seo-head-component.story.md](./stories/0010-seo-head-component.story.md), [stories/0024-head-sixteen-layout-migration.story.md](./stories/0024-head-sixteen-layout-migration.story.md), [stories/0025-head-sixteen-parity-closeout.story.md](./stories/0025-head-sixteen-parity-closeout.story.md), [stories/0027-untranslated-detail-pages-indexing.story.md](./stories/0027-untranslated-detail-pages-indexing.story.md), [stories/0001-phpstan-paramtype-coverage.story.md](./stories/0001-phpstan-paramtype-coverage.story.md) |
 | [tasks/](./tasks/) _(target mancante, verificato 2026-10-14)_ | 11 | [tasks/001-content-management-system.md](./tasks/001-content-management-system.md) _(target mancante, verificato 2026-10-14)_ |
 | [testing/](./testing/) | 1 | [testing/naming-conventions.md](./testing/naming-conventions.md) |
 | [tests/](./tests/) | 11 | [tests/architecture-aration-rules.md](./tests/architecture-aration-rules.md) |
@@ -664,7 +664,7 @@ Durante l'audit sono stati individuati alcuni file con nome chiaramente corrotto
 
 ## Manutenzione di questo indice
 
-- Story BMAD collegata: [stories/docs-index-audit.story.md](./stories/docs-index-audit.story.md).
+- Story BMAD collegata: [stories/0002-docs-index-audit.story.md](./stories/0002-docs-index-audit.story.md).
 - Questo indice copre tutti i file `.md` sotto `docs/` (radice + sottocartelle) al 2026-09-03: 570 file in radice, ~596 nelle sottocartelle, totale 1166.
 - Non sono stati creati, rinominati o cancellati file `.md` esistenti in questo audit.
 - Prossimo passo suggerito (non eseguito qui): valutare con l'owner del modulo la cancellazione/consolidamento reale dei cluster in "Storico / da consolidare" e delle cartelle-archivio.

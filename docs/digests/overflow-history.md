@@ -1510,7 +1510,7 @@ find Modul
 - Wiki scopo: docs/wiki/scopo.md creato.
 - Stato: documentato, non risolto.
 
-### `bmad/stories/STORY-CMS-FOLIO-LOCALE-AUTH-REDIRECT.dev.md` — Development record
+### `bmad/stories/0002-cms-folio-locale-auth-redirect.dev.md` — Development record
 
 
 # Development record
@@ -1533,7 +1533,7 @@ cannot produce a URL. JSON requests continue through Laravel's 401 path.
 - Feature regression checks IT and EN route prefixes, app locale, facade locale,
   and redirect destination.
 
-### `bmad/stories/STORY-CMS-FOLIO-LOCALE-AUTH-REDIRECT.md` — Story
+### `bmad/stories/0002-cms-folio-locale-auth-redirect.md` — Story
 
 
 # Story
@@ -1556,7 +1556,7 @@ il contesto prima di autenticarmi.
 `bootstrap/app.php` configura `redirectGuestsTo` con
 `LaravelLocalization::getLocalizedURL()` e la locale già risolta da
 
-### `bmad/stories/multiple-records-cms.story.md` — CMS MultipleRecordsFoundException Fix
+### `bmad/stories/0003-multiple-records-cms.story.md` — CMS MultipleRecordsFoundException Fix
 
 
 # CMS MultipleRecordsFoundException Fix
@@ -9156,14 +9156,14 @@ See canonical documentation: ../../../Themes/docs/shared-components/SPRINT_PLANN
   - Accessibilità
   - Responsive design
 
-### `stories/01.Cms-phpstan-fix.story.md` — BMAD Story - Cms PHPStan Fix
+### `stories/0007-cms-phpstan-fix.story.md` — BMAD Story - Cms PHPStan Fix
 
 
 # BMAD Story - Cms PHPStan Fix
 Date: Sun Sep  6 04:36:00 PM CEST 2026
 Status: TODO - da processare con swarm
 
-### `stories/12.1.cms-page-show-not-widget.story.md` — 12.1: Page/Show non è un Filament widget
+### `stories/0008-cms-page-show-not-widget.story.md` — 12.1: Page/Show non è un Filament widget
 
 
 # 12.1: Page/Show non è un Filament widget
@@ -9186,7 +9186,7 @@ Status: TODO - da processare con swarm
 gh -R laraxot/module_cms_fila5 issue create --title "12.1 Page/Show non convertire a widget" --body "Canon: laravel/Modules/Cms/docs/bmad/livewire-inventory.md"
 ```
 
-### `stories/18.2.archive-convention-decision.story.md` — Archive Convention Decision (Story 18-2)
+### `stories/0004-archive-convention-decision.story.md` — Archive Convention Decision (Story 18-2)
 
 
 # Archive Convention Decision (Story 18-2)
@@ -9209,7 +9209,7 @@ Currently, two conventions exist in parallel:
 needs an agreed convention before proceeding.
 
 
-### `stories/6.1.resolve-git-conflicts-and-phpstan.story.md` — Story 6.1: Resolve Git Merge Conflicts + PHPStan Fixes — Cms Module
+### `stories/0009-resolve-git-conflicts-and-phpstan.story.md` — Story 6.1: Resolve Git Merge Conflicts + PHPStan Fixes — Cms Module
 
 
 # Story 6.1: Resolve Git Merge Conflicts + PHPStan Fixes — Cms Module
@@ -9222,7 +9222,7 @@ needs an agreed convention before proceeding.
 
 ## Coordinamento docs 2026-11-23
 
-Sweep `Modules/Cms/docs`: **58** file ripuliti, grep `.md` a **0**. Vedi [cms-merge-conflict-resolution.story.md](./cms-merge-conflict-resolution.story.md).
+Sweep `Modules/Cms/docs`: **58** file ripuliti, grep `.md` a **0**. Vedi [0012-cms-merge-conflict-resolution.story.md](./0012-cms-merge-conflict-resolution.story.md).
 
 ## Problem
 
@@ -9232,7 +9232,7 @@ PHPStan bootstrap blocked by unresolved git merge conflicts in 3 files. All erro
 
 ### 1. app/Filament/Forms/Components/Dow
 
-### `stories/7.1.phpstan-paramtype-coverage.story.md` — CMS-7.1 — Param type mancanti nel modulo Cms
+### `stories/0001-phpstan-paramtype-coverage.story.md` — CMS-7.1 — Param type mancanti nel modulo Cms
 
 
 # CMS-7.1 — Param type mancanti nel modulo Cms
@@ -9255,7 +9255,7 @@ così che **il gate full-tree `phpstan analyse Modules` torni verde senza toccar
 Story coordinatrice: `Modules/Xot/docs/stories/17.17.phpstan-modules-typecoverage-zero.story.md`.
 
 
-### `stories/Cms.Deprecation-Fix.story.md` — Cms.Deprecation-Fix: Spatie LaravelData v5 Migration
+### `stories/0010-cms-deprecation-fix.story.md` — Cms.Deprecation-Fix: Spatie LaravelData v5 Migration
 
 
 # Cms.Deprecation-Fix: Spatie LaravelData v5 Migration
@@ -9278,19 +9278,19 @@ so that **code is ready for Spatie\LaravelData v5**.
 3. PHPStan returns 0 errors on Cms module
 4. Tests still pass
 
-### `stories/bmad-mod-root-cleanup.story.md` — bmad-mod-root-cleanup.story
+### `stories/0011-bmad-mod-root-cleanup.story.md` — bmad-mod-root-cleanup.story
 
 
 === BMAD Story ===
 - Spostati file .md dalla root in docs/ per rispettare regola max 6
 - Moduli interessati: Cms, Gdpr, Notify, UI, Xot
 
-### `stories/cms-merge-conflict-resolution.story.md` — Story: Cms module merge conflict resolution + phpstan
+### `stories/0012-cms-merge-conflict-resolution.story.md` — Story: Cms module merge conflict resolution + phpstan
 
 
 # Story: Cms module merge conflict resolution + phpstan
 
-Status: docs-markers-done (PHP/test conflicts: vedi anche `6.1.resolve-git-conflicts-and-phpstan.story.md`)
+Status: docs-markers-done (PHP/test conflicts: vedi anche `0009-resolve-git-conflicts-and-phpstan.story.md`)
 Module: Modules/Cms (independent .git)
 Context: 6 files modified; merge conflict with laraxot/dev on: DownloadAttachmentPlaceHolder.php, PublicProfileRouteTest.php, HeaderNavJsonTest.php, HomepageContentManagementTest.php. Resolve conflicts keeping both modifications, then full quality gate.
 Dependencies: None (already merged from remote)
@@ -9301,7 +9301,7 @@ Owner: AI Agent (BMAD sprint)
 - Scope: `laravel/Modules/Cms/docs` — zero marker di merge nei `.md`.
 - Puliti **58** file con conflitti annidati (`.merge_file_*`); preferenza link lowercase; FO layout invariato: sempre `@filamentStyles` / `@filament
 
-### `stories/cms-mixed-type-reduction.story.md` — Cms — Riduzione uso di `mixed`
+### `stories/0003-cms-mixed-type-reduction.story.md` — Cms — Riduzione uso di `mixed`
 
 
 # Cms — Riduzione uso di `mixed`
@@ -9322,7 +9322,7 @@ funzione, non dentro un commento `@property`/`@method`); il resto sono docblock
 `Illuminate\Database\Eloquent\Builder` o colonne JSON traducibili — fuori scope per
 narrowing (romperebbero la 
 
-### `stories/cms-module-bmad-setup.story.md` — Cms Module BMAD Setup
+### `stories/0021-cms-module-bmad-setup.story.md` — Cms Module BMAD Setup
 
 
 # Cms Module BMAD Setup
@@ -9340,7 +9340,7 @@ Initial BMAD documentation setup for the Cms module.
 Module has 2 Controllers that may need refactoring to Filament widgets.
 22 `mixed` type errors need resolution.
 
-### `stories/cms-root-md-file-limit-audit.story.md` — Cms root .md file limit audit
+### `stories/0013-cms-root-md-file-limit-audit.story.md` — Cms root .md file limit audit
 
 
 # Cms root .md file limit audit
@@ -9361,7 +9361,7 @@ I 16 file .md in root erano quasi tutti relitti di una precedente sincronizzazio
 di skeleton del package pubblico `laraxot/module_cms_fila5` (`.github/workflows`, `CHANGELOG.md`,
 `LICENSE.md`, ecc.) insieme a report/appunti generati da 
 
-### `stories/continuation.story.md` — Cms Module — Continuation Task
+### `stories/0014-continuation.story.md` — Cms Module — Continuation Task
 
 # Cms Module — Continuation Task
 
@@ -9379,7 +9379,7 @@ Modulo con modifiche non ancora sincronizzate nel proprio .git.
 - Tabella: `Modules\$m\Filament\Resources\*`
 - Modello: `Modules\$m\Models\*`
 
-### `stories/dcp-101-guardie-json-asset-manifest.story.md` — DCP-101: guardie su JSON, asset e manifest
+### `stories/0018-dcp-101-guardie-json-asset-manifest.story.md` — DCP-101: guardie su JSON, asset e manifest
 
 
 # DCP-101: guardie su JSON, asset e manifest
@@ -9395,7 +9395,7 @@ File: `laravel/Modules/Cms/tests/Unit/Content/ContentIntegrityGuardTest.php` (Pe
 |---|---|---|
 | (a) nessuno slug duplicato nella stessa cartella `content/pages` (tutti i `config/*/*` e `Modules/*/config`) | `homepage.json` + `tests.homepage.json` (poi `risultati-ricerca`) con lo stesso 
 
-### `stories/dcp-41-url-to-json-resolver.story.md` — DCP-41: da URL a JSON
+### `stories/0019-dcp-41-url-to-json-resolver.story.md` — DCP-41: da URL a JSON
 
 
 # DCP-41: da URL a JSON
@@ -9408,7 +9408,7 @@ File: `laravel/Modules/Cms/tests/Unit/Content/ContentIntegrityGuardTest.php` (Pe
 - Il "tests" in `pub_theme::components.blocks.tests.ticket-crea` e' una cartella di view dei blocchi, non uno slug.
 - L'errore: un doc/story (dcp-22, `fil-tickets-create-filament-wizard-parity`) ha citato un JSON `tests.tickets-create`; i risultati QMD piu' in alto descrivevano la sandbox `/it/tests/segnalazione-crea` (J
 
-### `stories/disclaimer-verification.story.md` — Verifica Disclaimer
+### `stories/0020-disclaimer-verification.story.md` — Verifica Disclaimer
 
 
 # Verifica Disclaimer
@@ -9431,7 +9431,7 @@ File: `laravel/Modules/Notify/resources/views/mail/promotion.blade.php`
 ### 2. Pagine Web (Modulo Cms)
 
 
-### `stories/docs-index-audit.story.md` — CMS-docs — Audit indice documentazione
+### `stories/0001-docs-index-audit.story.md` — CMS-docs — Audit indice documentazione
 
 
 # CMS-docs — Audit indice documentazione
@@ -9444,7 +9444,7 @@ File: `laravel/Modules/Notify/resources/views/mail/promotion.blade.php`
 
 Creato/aggiornato `docs/index.md` come indice di navigazione per argomento (Design Comuni, Homepage/blocchi, Filament, Folio/Volt, PHPStan/qualita, Testing, Prodotto/roadmap, UX, Governance, Architettura, ecc.),
 
-### `stories/head-sixteen-parity-closeout.story.md` — [STORY] Chiusura parita' head Sixteen: D-7, sweep H-5 e gate go-live
+### `stories/0025-head-sixteen-parity-closeout.story.md` — [STORY] Chiusura parita' head Sixteen: D-7, sweep H-5 e gate go-live
 
 
 # [STORY] Chiusura parita' head Sixteen: D-7, sweep H-5 e gate go-live
@@ -9452,7 +9452,7 @@ Creato/aggiornato `docs/index.md` come indice di navigazione per argomento (Desi
 ## Scopo
 
 Chiudere la migrazione del `<head>` di Sixteen su `<x-cms::head>` (story madre
-`head-sixteen-layout-migration.story.md`): risolvere la regressione di parita' trovata dal diff a 128 URL,
+`0024-head-sixteen-layout-migration.story.md`): risolvere la regressione di parita' trovata dal diff a 128 URL,
 eseguire lo sweep di parita' H-5 completo e riportare verdi i cancelli `LG-03`/`LG-04` del go-live gate.
 
 ## Perche' (il senso)
@@ -9462,7 +9462,7 @@ La testa scritta a mano emetteva canonical e hreflang **su ogni pagina**, inclus
 (`noindex` sconsiglia la canonicalizzazione) ma e' una **divergenza non coperta da nessuna decisione approvata**
 e fa fallire `LG-03`/`LG-04` (DCP-166, 12 su 48). Finche' non si decide, il gate resta r
 
-### `stories/homepage-audit-story.md` — Homepage Audit Story
+### `stories/0022-homepage-audit-story.md` — Homepage Audit Story
 
 # Homepage Audit Story
 
@@ -9480,7 +9480,7 @@ Come visitatore del sito, voglio una homepage chiara, veloce e moderna che mi mo
 - **Palette**: Accento `forest #1E6B50`, neutri tintati `paper #F6F4EE`, `ink #22302A`
 - **Typography**: Testata `Spline Sans 700–800`, corpo `IBM Plex Sans 400/1rem-
 
-### `stories/phpstan-Cms-fix.md` — Problema
+### `stories/0005-phpstan-cms-fix.md` — Problema
 
 
 ## Problema
@@ -9503,7 +9503,7 @@ PHPStan errors in Modules/Cms
   invariato il codice sottostante (le due chiamate a `skipTest(...)`).
 - Verifica: `cd laravel && ./vendor/bin/phps
 
-### `stories/phpstan-cleanup-cms.dev.md` — [DEV] PHPStan cleanup modulo Cms
+### `stories/0017-phpstan-cleanup-cms.dev.md` — [DEV] PHPStan cleanup modulo Cms
 
 
 # [DEV] PHPStan cleanup modulo Cms
@@ -9520,7 +9520,7 @@ PHPStan errors in Modules/Cms
 
 Produzione (`app/`): `Actions/BuildPageSchemaAction.php`, `Support/PageSchemaBuilder.php` (duplicato, stessa correzione),
 
-### `stories/phpstan-cleanup-cms.story.md` — [STORY] PHPStan cleanup modulo Cms
+### `stories/0017-phpstan-cleanup-cms.story.md` — [STORY] PHPStan cleanup modulo Cms
 
 
 # [STORY] PHPStan cleanup modulo Cms
@@ -9541,15 +9541,15 @@ la maggior parte dei "variabile mai letta" nei test erano test **senza asserzion
 |------|------------------|-------------------------------|
 | `BuildPageSchemaAction` / `PageSchemaBuilder` | JSON-LD `Per
 
-### `stories/phpstan-fix-1788762467.story.md` — phpstan-fix-1788762467.story
+### `stories/0015-phpstan-fix-1788762467.story.md` — phpstan-fix-1788762467.story
 
 
 
-### `stories/phpstan-fix-1788768735.story.md` — phpstan-fix-1788768735.story
+### `stories/0016-phpstan-fix-1788768735.story.md` — phpstan-fix-1788768735.story
 
 
 
-### `stories/phpstan-safe-preg-stringable.story.md` — PHPStan: Safe\preg_replace e stringhe
+### `stories/0026-phpstan-safe-preg-stringable.story.md` — PHPStan: Safe\preg_replace e stringhe
 
 
 # PHPStan: Safe\preg_replace e stringhe
@@ -9557,7 +9557,7 @@ la maggior parte dei "variabile mai letta" nei test erano test **senza asserzion
 `Safe\preg_replace` dichiara `string|array` anche per un input stringa. I punti del modulo che subito dopo usavano il risultato come stringa
 ora passano da `Str::of(...)->replaceMatches(...)->toString()`. Motivazione e elenco completo sono nella story omonima di Xot.
 
-### `stories/placeholder-translations-cleanup.story.md` — Via le traduzioni segnaposto dai file di lingua
+### `stories/0010-placeholder-translations-cleanup.story.md` — Via le traduzioni segnaposto dai file di lingua
 
 
 # Via le traduzioni segnaposto dai file di lingua
@@ -9569,7 +9569,7 @@ comparivano in produzione come testo sotto e dentro i campi. Eliminati anche i f
 Strumento: `php artisan lang:clean-placeholders {Modulo} [--dry-run]` (modulo Lang). Tocca solo i file di soli
 dati: quelli che chiamano funzioni restano come sono.
 
-### `stories/untranslated-detail-pages-indexing.story.md` — [STORY] Pagine di dettaglio non tradotte: lingua dichiarata, indicizzazione e hreflang
+### `stories/0027-untranslated-detail-pages-indexing.story.md` — [STORY] Pagine di dettaglio non tradotte: lingua dichiarata, indicizzazione e hreflang
 
 
 # [STORY] Pagine di dettaglio non tradotte: lingua dichiarata, indicizzazione e hreflang
@@ -9579,10 +9579,10 @@ dati: quelli che chiamano funzioni restano come sono.
 ## Fase BMAD
 
 **Analysis** chiusa con misura; **decisione aperta** (PO). Nessun codice scritto. Origine: difetto `F-07` dell'audit anonimo del front office
-([story madre](../../../../Themes/Sixteen/docs/stories/front-office-production-readiness-audit.story.md)). La story di chiusura dell'head
-([head-sixteen-parity-closeout](head-sixteen-parity-closeout.story.md)) lo cita in una riga come «decisione di prodotto separata»: questa è quella decisione. ECC: `seo-specialist` come 
+([story madre](../../../../Themes/Sixteen/docs/stories/0028-front-office-production-readiness-audit.story.md)). La story di chiusura dell'head
+([head-sixteen-parity-closeout](0025-head-sixteen-parity-closeout.story.md)) lo cita in una riga come «decisione di prodotto separata»: questa è quella decisione. ECC: `seo-specialist` come 
 
-### `stories/xotbaseresourcetable-model-audit-cms-batch-marco.story.md` — Cms — XotBaseResourceTable model audit (batch cms-batch-marco)
+### `stories/0006-xotbaseresourcetable-model-audit-cms-batch-marco.story.md` — Cms — XotBaseResourceTable model audit (batch cms-batch-marco)
 
 
 # Cms — XotBaseResourceTable model audit (batch cms-batch-marco)

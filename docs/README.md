@@ -218,8 +218,8 @@ php -d memory_limit=-1 ./vendor/bin/phpstan analyse --level=max Modules/Cms
 
 - [Architettura Seo Head](./seo-head-architecture.md)
 - [Piano Cms Head per Sixteen](./bmad/head-component-adoption-plan.md)
-- [Story di migrazione](./stories/head-sixteen-layout-migration.story.md)
-- [Story di chiusura parita' e D-7](./stories/head-sixteen-parity-closeout.story.md)
+- [Story di migrazione](./stories/0024-head-sixteen-layout-migration.story.md)
+- [Story di chiusura parita' e D-7](./stories/0025-head-sixteen-parity-closeout.story.md)
 - [Discussion di coordinamento #93](https://github.com/laraxot/theme_sixteen_fila5/discussions/93)
 
 ## Dipendenze / Moduli Correlati
