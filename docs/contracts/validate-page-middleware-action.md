@@ -71,8 +71,8 @@ la usa anche il test `tests/Unit/Content/PageJsonMiddlewareAllowlistTest.php` pe
   `FixcityServiceProvider::registerPageMiddleware()` (`Modules/Fixcity/app/Providers/FixcityServiceProvider.php:51-63`) in
   `booted()`. I JSON del tenant dichiarano `auth` (`tickets/create`, `area-personale/*`), `throttle:10,1` e quel FQCN
   (`tickets/track`).
-- Limite noto: i due `auth/login.json` dichiarano `guest`, che questa Action rifiuta (INV-1); vedi
-  [ADR 0004, Stato attuale](../adr/0004-page-middleware-allowlist.md).
+- I due `auth/login.json` non dichiarano piu' `guest` (rifiutato da INV-1): il redirect del loggato e' della pagina Folio;
+  vedi [ADR 0004, Stato attuale](../adr/0004-page-middleware-allowlist.md).
 - Default per altri tenant (es. Meetup, non presente in questo checkout): solo `auth` e `throttle`; il Cms non nomina classi
   di dominio. Un tenant che vuole un altro middleware lo aggiunge a `cms.config.page_middleware_allowlist` nella propria
   configurazione o dal proprio service provider; mai dal JSON.
