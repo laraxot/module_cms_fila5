@@ -327,7 +327,10 @@ final class Head extends Component
             ?? $this->themeAssetUrl($meta, 'apple-touch-icon.png');
         // Vite's manifest.json is a build index, not a Web App Manifest.
         // Never expose it through rel=manifest: browsers expect name/icons/start_url.
+        // Ordine: file del tenant (`web_manifest`), poi il manifest generato dell'istanza (`manifest_url`, es. nome e
+        // lingua dell'ente: Fixcity BuildWebAppManifestAction), poi quello fisso del tema.
         $manifest = $this->tenantPublicFileUrl($meta->web_manifest)
+            ?? (trim($meta->manifest_url) !== '' ? $meta->manifest_url : null)
             ?? $this->themeAssetUrl($meta, 'site.webmanifest');
 
         if ($favicon !== null) {
