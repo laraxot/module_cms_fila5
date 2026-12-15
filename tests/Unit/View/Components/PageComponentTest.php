@@ -6,7 +6,13 @@ use Modules\Cms\Tests\TestCase;
 use Modules\Cms\View\Components\Page;
 use PHPUnit\Framework\Assert;
 
+// Senza questo binding le closure di `test()`/`it()` restano legate a
+// PHPUnit\Framework\TestCase, cioe' a un caso di test SENZA applicazione
+// Laravel: `app()`, `config()` e le facade non si risolvono. Era la causa di
+// 94 fallimenti «Target class [config] does not exist» nel modulo
+// (base_quaeris_fila5#228).
 uses(TestCase::class);
+
 /*
 
  * Pure unit tests for Modules\Cms\View\Components\Page (the Blade VIEW component).
@@ -23,12 +29,8 @@ uses(TestCase::class);
 
 describe('Page component contract — constructor signature', function () {
     test('has exactly four constructor params: side, slug, type, data', function () {
-<<<<<<< HEAD
-       $reflection = new ReflectionMethod(Page::class, '__construct');
-=======
         $reflection = new ReflectionMethod(Page::class, '__construct');
->>>>>>> laraxot/dev
-        $paramNames = array_map(fn ($p) => $p->getName(), $reflection->getParameters());
+        $paramNames = array_map(fn (ReflectionParameter $p): string => $p->getName(), $reflection->getParameters());
 
         Assert::assertSame(['side', 'slug', 'type', 'data'], $paramNames);
         Assert::assertCount(4, $reflection->getParameters());
@@ -36,14 +38,14 @@ describe('Page component contract — constructor signature', function () {
 
     test('does not have container0 as constructor param', function () {
         $reflection = new ReflectionMethod(Page::class, '__construct');
-        $paramNames = array_map(fn ($p) => $p->getName(), $reflection->getParameters());
+        $paramNames = array_map(fn (ReflectionParameter $p): string => $p->getName(), $reflection->getParameters());
 
         Assert::assertNotContains('container0', $paramNames);
     });
 
     test('does not have slug0 as constructor param', function () {
         $reflection = new ReflectionMethod(Page::class, '__construct');
-        $paramNames = array_map(fn ($p) => $p->getName(), $reflection->getParameters());
+        $paramNames = array_map(fn (ReflectionParameter $p): string => $p->getName(), $reflection->getParameters());
 
         Assert::assertNotContains('slug0', $paramNames);
     });
@@ -70,11 +72,7 @@ describe('Page component contract — constructor signature', function () {
 
 describe('Page component contract — public properties', function () {
     test('has public property: side', function () {
-<<<<<<< HEAD
-       $reflection = new ReflectionClass(Page::class);
-=======
         $reflection = new ReflectionClass(Page::class);
->>>>>>> laraxot/dev
 
         Assert::assertTrue($reflection->hasProperty('side'));
         Assert::assertTrue($reflection->getProperty('side')->isPublic());
@@ -112,10 +110,6 @@ describe('Page component contract — public properties', function () {
 
 describe('Page component contract — removed methods', function () {
     test('resolveContext() has been removed', function () {
-<<<<<<< HEAD
-       Assert::assertFalse((new ReflectionClass(Page::class))->hasMethod('resolveContext'));
-=======
         Assert::assertFalse((new ReflectionClass(Page::class))->hasMethod('resolveContext'));
->>>>>>> laraxot/dev
     });
 });

@@ -1,3 +1,14 @@
+---
+title: "glossary"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "glossary"
+issues: []
+discussions: []
+---
+
 # Glossario Tecnico
 
 ## Elementi Strutturali
@@ -102,8 +113,8 @@ Elemento interattivo che:
 - Gestire le performance
 
 ## Collegamenti
-- [Documentazione Componenti](./components/readme.md)
-- [Guida allo Stile](./style/readme.md)
-- [Convenzioni Layout](./layout/readme.md)
+- [Documentazione Componenti](./components/README.md)
+- [Guida allo Stile](./style/README.md)
+- [Convenzioni Layout](./layout/README.md)
 
 [Fonte: sopralerighe.org](https://www.sopralerighe.org/sito-web-glossario-tecnico/)

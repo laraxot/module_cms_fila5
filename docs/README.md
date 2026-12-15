@@ -1,4 +1,7 @@
 ---
+qmd: "README"
+issues: []
+discussions: []
 title: "Cms Module Documentation"
 type: documentation
 tags: [module, documentation, cms, content-management]
@@ -210,6 +213,14 @@ php -d memory_limit=-1 ./vendor/bin/phpstan analyse --level=max Modules/Cms
 - [Frontend Rendering](./frontend-rendering.md) — Display components
 - [Folio Integration](./folio-integration.md) — File-based routing
 - [Troubleshooting](./troubleshooting.md) — Common issues and solutions
+
+### Head SEO condiviso
+
+- [Architettura Seo Head](./seo-head-architecture.md)
+- [Piano Cms Head per Sixteen](./bmad/head-component-adoption-plan.md)
+- [Story di migrazione](./stories/0024-head-sixteen-layout-migration.story.md)
+- [Story di chiusura parita' e D-7](./stories/0025-head-sixteen-parity-closeout.story.md)
+- [Discussion di coordinamento #93](https://github.com/laraxot/theme_sixteen_fila5/discussions/93)
 
 ## Dipendenze / Moduli Correlati
 

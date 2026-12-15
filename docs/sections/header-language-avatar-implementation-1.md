@@ -1,8 +1,19 @@
+---
+title: "header language avatar implementation 1"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-11-23
+qmd: "header language avatar implementation 1"
+issues: []
+discussions: []
+---
+
 # Implementazione del Selettore di Lingua e Avatar Utente nell'Header
 
 ## Collegamenti correlati
 - [README modulo Cms](./readme.md)
-- [Documentazione User](../../user/docs/header_language_avatar_implementation.md)
+- [Documentazione User](../../../User/docs/header_language_avatar_implementation.md)
 - [Documentazione Sezioni](./sections_structure.md)
 - [Collegamenti Documentazione](/docs/collegamenti-documentazione.md)
 

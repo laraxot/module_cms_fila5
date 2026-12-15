@@ -92,11 +92,7 @@ return [
         ],
         'label' => 'Sections',
         'sort' => 1,
-<<<<<<< HEAD
-       'icon' => 'heroicon-o-rectangle-stack',
-=======
         'icon' => 'heroicon-o-rectangle-stack',
->>>>>>> laraxot/dev
     ],
     'actions' => [
         'create' => [
@@ -108,5 +104,16 @@ return [
         'delete' => [
             'label' => 'Elimina Sections',
         ],
+        'layout' => [
+            'label' => 'layout',
+        ],
+        'view' => [
+            'label' => 'view',
+        ],
+    ],
+    'preview' => [
+        'empty' => 'Nessun contenuto disponibile per questa sezione',
+        'no_blocks' => 'Nessun blocco configurato per questa sezione',
+        'no_translation' => 'Nessuna traduzione disponibile per la lingua corrente',
     ],
 ];

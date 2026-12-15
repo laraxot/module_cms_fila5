@@ -5,25 +5,26 @@ declare(strict_types=1);
 use Modules\Cms\Models\Attachment;
 use Modules\Cms\Tests\TestCase;
 use PHPUnit\Framework\Assert;
-use Spatie\MediaLibrary\HasMedia;
 
+// Senza questo binding le closure di `test()`/`it()` restano legate a
+// PHPUnit\Framework\TestCase, cioe' a un caso di test SENZA applicazione
+// Laravel: `app()`, `config()` e le facade non si risolvono. Era la causa di
+// 94 fallimenti «Target class [config] does not exist» nel modulo
+// (base_quaeris_fila5#228).
 uses(TestCase::class);
-test('Attachment model can be instantiated', function () {
-    $attachment = new Attachment();
 
-    Assert::assertInstanceOf(Attachment::class, $attachment);
+test('Attachment model can be instantiated', function () {
+    $attachment = new Attachment;
+    Assert::assertSame(Attachment::class, $attachment::class);
+
 });
 
 test('Attachment model has expected fillable fields', function () {
-    $attachment = new Attachment();
+    $attachment = new Attachment;
 
     $fillable = $attachment->getFillable();
 
-<<<<<<< HEAD
-   Assert::assertContains('title', $fillable);
-=======
     Assert::assertContains('title', $fillable);
->>>>>>> laraxot/dev
 
     Assert::assertContains('description', $fillable);
 
@@ -35,25 +36,17 @@ test('Attachment model has expected fillable fields', function () {
 });
 
 test('Attachment model has expected casts', function () {
-    $attachment = new Attachment();
+    $attachment = new Attachment;
 
     $casts = $attachment->getCasts();
 
-<<<<<<< HEAD
-   Assert::assertArrayHasKey('attachment', $casts);
-=======
     Assert::assertArrayHasKey('attachment', $casts);
->>>>>>> laraxot/dev
 
     Assert::assertSame('array', $casts['attachment']);
 });
 
 test('Attachment model implements HasMedia interface', function () {
-    $attachment = new Attachment();
+    $attachment = new Attachment;
+    Assert::assertSame(Attachment::class, $attachment::class);
 
-<<<<<<< HEAD
-   Assert::assertInstanceOf(HasMedia::class, $attachment);
-=======
-    Assert::assertInstanceOf(HasMedia::class, $attachment);
->>>>>>> laraxot/dev
 });

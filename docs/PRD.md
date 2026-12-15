@@ -1,3 +1,14 @@
+---
+title: "PRD"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-11-23
+qmd: "PRD"
+issues: []
+discussions: []
+---
+
 # Product Requirements Document (PRD) - Cms Module
 
 **Module**: Cms
@@ -7,6 +18,14 @@
 
 ---
 
+title: "PRD"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "PRD"
+issues: []
+discussions: []
 ## Document Control
 
 | Version | Date | Author | Changes |
@@ -497,10 +516,10 @@ CREATE TABLE cms_navigation (
 - [Filament Documentation](https://filamentphp.com/docs)
 
 ### 12.3 Related PRDs
-- [Blog Module PRD](../Blog/docs/PRD.md)
-- [Media Module PRD](../Media/docs/PRD.md)
-- [Seo Module PRD](../Seo/docs/PRD.md)
-- [Lang Module PRD](../Lang/docs/PRD.md)
+- [Blog Module PRD](../../Blog/docs/PRD.md)
+- [Media Module PRD](../../Media/docs/prd.md)
+- [Seo Module PRD](../../Seo/docs/PRD.md)
+- [Lang Module PRD](../../Lang/docs/PRD.md)
 
 ---
 

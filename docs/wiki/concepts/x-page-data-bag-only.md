@@ -1,3 +1,14 @@
+---
+title: "x page data bag only"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "x page data bag only"
+issues: []
+discussions: []
+---
+
 # `<x-page>` — solo `side`, `slug`, `data`
 
 ## religione
@@ -38,7 +49,7 @@ $this->data = [
 |-----------|---------|
 | KISS | Un contratto per tutte le route |
 | DRY | Nessuna modifica a `Page` per `containerN` |
-| Zen | Shell agnostica; significato nei blocchi / `ResolvePageAction` |
+| Zen | Shell agnostica; significato nei blocchi / `GetPageAction` |
 
 ## collegamenti
 

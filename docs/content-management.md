@@ -1,3 +1,14 @@
+---
+title: "content management"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "content management"
+issues: []
+discussions: []
+---
+
 # Sistema di Gestione Contenuti
 
 ## Introduzione
@@ -93,7 +104,7 @@ laravel/
 Questa documentazione è parte del sistema di documentazione di il progetto. Per dettagli specifici sui singoli componenti, consultare la documentazione dei rispettivi moduli.
 
 ## Collegamenti Bidirezionali
-- [README](readme.md) - Documentazione principale del modulo
+- [README](README.md) - Documentazione principale del modulo
 - [Architettura](architecture.md) - Architettura del sistema CMS
 - [Gestione Pagine](page-management.md) - Sistema di gestione pagine
 - [Storage](content-storage.md) - Archiviazione contenuti
@@ -102,10 +113,10 @@ Questa documentazione è parte del sistema di documentazione di il progetto. Per
 - [Performance](performance.md) - Ottimizzazione performance
 
 ## Vedi Anche
-- [Modulo UI](../ui/project_docs/readme.md) - Componenti di interfaccia
-- [Modulo Lang](../lang/project_docs/readme.md) - Gestione traduzioni
-- [Modulo Theme](../theme/project_docs/readme.md) - Gestione temi
-- [Modulo Xot](../xot/project_docs/readme.md) - Classi base e utilities
+- [Modulo UI](../ui/project_docs/README.md) - Componenti di interfaccia
+- [Modulo Lang](../lang/project_docs/README.md) - Gestione traduzioni
+- [Modulo Theme](../theme/project_docs/README.md) - Gestione temi
+- [Modulo Xot](../xot/project_docs/README.md) - Classi base e utilities
 - [Documentazione Filament](https://filamentphp.com/docs) - Documentazione ufficiale
 - [Best Practices Laravel](https://laravel.com/project_docs/11.x/best-practices) - Best practices 
 Questa documentazione è parte del sistema di documentazione di <main module>. Per dettagli specifici sui singoli componenti, consultare la documentazione dei rispettivi moduli. 

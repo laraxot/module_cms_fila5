@@ -9,7 +9,13 @@ use Modules\Cms\Models\Section;
 use Modules\Cms\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
+// Senza questo binding le closure di `test()`/`it()` restano legate a
+// PHPUnit\Framework\TestCase, cioe' a un caso di test SENZA applicazione
+// Laravel: `app()`, `config()` e le facade non si risolvono. Era la causa di
+// 94 fallimenti «Target class [config] does not exist» nel modulo
+// (base_quaeris_fila5#228).
 uses(TestCase::class);
+
 it('can create a cms page via factory', function (): void {
     $page = PageFactory::new()->createOne([
         'title' => 'Home Page',
@@ -17,26 +23,20 @@ it('can create a cms page via factory', function (): void {
         'content' => 'Welcome to our website',
     ]);
 
-<<<<<<< HEAD
-   Assert::assertInstanceOf(Page::class, $page);
-=======
     Assert::assertInstanceOf(Page::class, $page);
->>>>>>> laraxot/dev
     Assert::assertSame('home', $page->slug);
     Assert::assertSame('Welcome to our website', $page->content);
 });
 
 it('can instantiate cms menu model', function (): void {
-    $menu = new Menu();
+    $menu = new Menu;
 
-    Assert::assertInstanceOf(Menu::class, $menu);
     Assert::assertContains('title', $menu->getFillable());
 });
 
 it('can instantiate cms section model', function (): void {
-    $section = new Section();
+    $section = new Section;
 
-    Assert::assertInstanceOf(Section::class, $section);
     Assert::assertContains('name', $section->getFillable());
 });
 

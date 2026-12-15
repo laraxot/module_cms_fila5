@@ -14,7 +14,7 @@ uses(TestCase::class);
 
 describe('Resolve Page Action', function (): void {
     test('it resolves adynamic model from known mappings', function (): void {
-        /* @var \Modules\Cms\Tests\TestCase $this */
+        /* @var TestCase $this */
         if (! class_exists('Modules\\Meetup\\Models\\Event')) {
             $this->skipTest('Meetup module not available.');
         }
@@ -29,13 +29,9 @@ describe('Resolve Page Action', function (): void {
         $action = app(ResolvePageAction::class);
         $result = $action->execute('about', (string) Str::after($slug, 'about.'));
 
-<<<<<<< HEAD
-       Assert::assertSame('cms', $result->renderMode);
-=======
         Assert::assertSame('cms', $result->renderMode);
->>>>>>> laraxot/dev
         Assert::assertSame($slug, $result->pageSlug);
-    });
+    })->group('CMS-RESOLVE-PAGE-INV-6');
 
     test('it falls back to container view if slug not found', function (): void {
         $viewSlug = 'blog.view';
@@ -45,13 +41,9 @@ describe('Resolve Page Action', function (): void {
         $action = app(ResolvePageAction::class);
         $result = $action->execute($container, 'non-existent');
 
-<<<<<<< HEAD
-       Assert::assertSame('cms', $result->renderMode);
-=======
         Assert::assertSame('cms', $result->renderMode);
->>>>>>> laraxot/dev
         Assert::assertSame($viewSlug, $result->pageSlug);
-    });
+    })->group('CMS-RESOLVE-PAGE-INV-6');
 
     test('it returns full slug as final fallback', function (): void {
         $action = app(ResolvePageAction::class);
@@ -59,5 +51,5 @@ describe('Resolve Page Action', function (): void {
 
         Assert::assertSame('cms', $result->renderMode);
         Assert::assertSame('unknown.page', $result->pageSlug);
-    });
+    })->group('CMS-RESOLVE-PAGE-INV-6');
 });

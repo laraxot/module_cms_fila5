@@ -1,3 +1,14 @@
+---
+title: "00 Index"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "00 Index"
+issues: []
+discussions: []
+---
+
 # Cms Module - Roadmap
 
 > Content Management System: blocks, pagine multi-lingua, Folio/Volt.

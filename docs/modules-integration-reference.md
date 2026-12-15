@@ -1,4 +1,22 @@
+---
+title: "modules integration reference"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "modules integration reference"
+issues: []
+discussions: []
+status: draft
+---
+
 # Modules Integration Reference
+
+> **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
+> arrivano nella document root con un symlink, non con una copia. Per il
+> procedimento valido vedi
+> [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
+> Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
 
 ## Overview
 
@@ -180,7 +198,7 @@ class Page extends BaseModelLang
 ```
 Request → Folio Route → [slug].blade.php
     ↓
-ResolvePageAction
+GetPageAction
     ├→ Try dynamic model (Event, etc.)
     ├→ Try CMS page (container.slug)
     └→ Fallback to container.view
@@ -304,7 +322,7 @@ $footer = $config['footer'];
 #### With Cms
 ```php
 // Event model can be resolved dynamically
-class ResolvePageAction
+class GetPageAction
 {
     private function loadDynamicModel(string $container0, string $slug0): ?object
     {
@@ -426,7 +444,7 @@ Vite Build Process:
 2. Compiles resources/css/app.css
 3. Compiles resources/js/app.js
 4. Outputs to public/
-5. npm run copy (copies to public_html/themes/Meetup)
+5. niente `npm run copy` (dismesso: symlink): `public_html/themes/<Tema>` è un symlink a `laravel/Themes/<Tema>/public` (es. `public_html/themes/Meetup` → `Themes/Meetup/public`)
 ```
 
 ## Common Integration Patterns
@@ -467,8 +485,8 @@ $page->getTranslation('title', 'it')
 ### Pattern 4: Dynamic Model Resolution
 
 ```php
-// Via ResolvePageAction
-$resolvePageAction = app(ResolvePageAction::class);
+// Via GetPageAction
+$resolvePageAction = app(GetPageAction::class);
 $pageData = $resolvePageAction->execute('events', 'event-slug');
 
 // Via container0_model_map config
@@ -574,7 +592,7 @@ Theme registration
 ### Core Classes
 - `Modules/Xot/app/Datas/XotData.php`
 - `Modules/Tenant/app/Services/TenantService.php`
-- `Modules/Cms/app/Actions/ResolvePageAction.php`
+- `Modules/Cms/app/Actions/GetPageAction.php`
 - `Modules/Cms/app/Datas/BlockData.php`
 - `Modules/Lang/app/Models/BaseModelLang.php`
 - `Modules/Cms/app/Models/Traits/HasBlocks.php`
@@ -657,7 +675,7 @@ $queryConfig = [
     'model' => 'Modules\\Meetup\\Models\\Event',
     'scopes' => ['published'],
 ];
-$action = app(ResolveBlockQueryAction::class);
+$action = app(GetBlockQueryAction::class);
 $result = $action->execute($queryConfig);
 dump($result);
 ```

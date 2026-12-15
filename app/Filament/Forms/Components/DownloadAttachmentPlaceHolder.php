@@ -15,11 +15,7 @@ class DownloadAttachmentPlaceHolder extends XotBaseTextEntry
     protected function setUp(): void
     {
         parent::setUp();
-<<<<<<< HEAD
-       // `Placeholder::content()` accettava un HtmlString e lo rendeva come HTML;
-=======
         // `Placeholder::content()` accettava un HtmlString e lo rendeva come HTML;
->>>>>>> laraxot/dev
         // `TextEntry::state()` no, serve `html()` esplicito.
         $this->label('')->html()->state($this->generateContent(...))->columnSpanFull();
     }
@@ -38,7 +34,7 @@ class DownloadAttachmentPlaceHolder extends XotBaseTextEntry
             '<a href="%s" class="underline" target="_blank" rel="noopener noreferrer">%s</a>%s',
             htmlspecialchars($asset, ENT_QUOTES, 'UTF-8'),
             htmlspecialchars($title, ENT_QUOTES, 'UTF-8'),
-            '' !== $description
+            $description !== ''
                 ? '<div class="text-sm text-gray-600">'.htmlspecialchars($description, ENT_QUOTES, 'UTF-8').'</div>'
                 : ''
         );

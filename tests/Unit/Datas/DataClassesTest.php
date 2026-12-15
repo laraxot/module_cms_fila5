@@ -11,55 +11,37 @@ use Modules\Cms\Datas\ThemeData;
 use Modules\Cms\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
+// Senza questo binding le closure di `test()`/`it()` restano legate a
+// PHPUnit\Framework\TestCase, cioe' a un caso di test SENZA applicazione
+// Laravel: `app()`, `config()` e le facade non si risolvono. Era la causa di
+// 94 fallimenti «Target class [config] does not exist» nel modulo
+// (base_quaeris_fila5#228).
 uses(TestCase::class);
+
 test('BlockData can be instantiated', function () {
-    // BlockData might not have a simple constructor, so just check if class exists
     Assert::assertTrue(class_exists(BlockData::class));
 });
 
 test('FooterData can be instantiated', function () {
     $footerData = FooterData::from([]);
 
-<<<<<<< HEAD
-   Assert::assertInstanceOf(FooterData::class, $footerData);
-=======
-    Assert::assertInstanceOf(FooterData::class, $footerData);
->>>>>>> laraxot/dev
+    Assert::assertSame('cms::components.footer', $footerData->view);
 });
 
 test('HeadernavData can be instantiated', function () {
     $headernavData = HeadernavData::from([]);
 
-<<<<<<< HEAD
-   Assert::assertInstanceOf(HeadernavData::class, $headernavData);
-=======
-    Assert::assertInstanceOf(HeadernavData::class, $headernavData);
->>>>>>> laraxot/dev
+    Assert::assertSame('cms::components.headernav', $headernavData->view);
 });
 
 test('LinkData can be instantiated', function () {
-    // Check if LinkData class exists
-<<<<<<< HEAD
-   Assert::assertTrue(class_exists(LinkData::class));
-=======
     Assert::assertTrue(class_exists(LinkData::class));
->>>>>>> laraxot/dev
 });
 
 test('NavbarMenuData can be instantiated', function () {
-    // Check if NavbarMenuData class exists
-<<<<<<< HEAD
-   Assert::assertTrue(class_exists(NavbarMenuData::class));
-=======
     Assert::assertTrue(class_exists(NavbarMenuData::class));
->>>>>>> laraxot/dev
 });
 
 test('ThemeData can be instantiated', function () {
-    // Check if ThemeData class exists
-<<<<<<< HEAD
-   Assert::assertTrue(class_exists(ThemeData::class));
-=======
     Assert::assertTrue(class_exists(ThemeData::class));
->>>>>>> laraxot/dev
 });

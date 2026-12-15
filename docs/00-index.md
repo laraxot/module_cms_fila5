@@ -1,4 +1,8 @@
 ---
+type: note
+created: 2026-09-26
+updated: 2026-11-23
+qmd: "00 index"
 title: "Cms — indice della documentazione"
 description: "Documentazione del modulo Cms: gestione contenuti e pagine."
 module: Cms
@@ -12,6 +16,8 @@ related:
 issues: https://github.com/laraxot/module_cms_fila5/issues
 discussions: https://github.com/laraxot/module_cms_fila5/discussions
 ---
+
+> **Indice canonico del modulo: [index.md](./index.md).** Questo file e' un indice storico tenuto per i link esistenti; i nuovi documenti vanno registrati solo in `index.md` (audit qualita', issue #64).
 
 # Cms Module Documentation
 
@@ -38,32 +44,11 @@ discussions: https://github.com/laraxot/module_cms_fila5/discussions
 ## Missing Features & Gaps
 - [Missing Features](../Meetup/docs/missing-features.md) - Identified missing functionality
 - [Gap Analysis](../Meetup/docs/gap-analysis.md) - Gap analysis between current and desired state
-# Cms Module Documentation Index
-
-## Core Concepts
-- [Project Purpose](../Meetup/docs/project-purpose.md) - Purpose of the CMS system
-- [Business Logic](../Meetup/docs/business-logic.md) - Core business requirements
-- [Architecture Overview](../Meetup/docs/architecture-overview.md) - Module architecture patterns
-
-## Development Guides
-- [Implementation Plan](../Meetup/docs/implementation-plan.md) - Development roadmap
-- [Services Guide](../Meetup/docs/services-guide.md) - Service layer documentation
-
-## Code Quality
-- [Common PHPStan Errors](common-phpstan-errors.md) - Documentation about common PHPStan issues and their solutions
-
-## Frontend Assets
-- [Development Workflow CSS/JS Changes](../Meetup/docs/development-workflow-css-js-changes.md) - Asset management
-- [Build and Copy Workflow](../Meetup/docs/build-and-copy-workflow.md) - Build process
-
-## Missing Features & Gaps
-- [Missing Features](../Meetup/docs/missing-features.md) - Identified missing functionality
-- [Gap Analysis](../Meetup/docs/gap-analysis.md) - Gap analysis between current and desired state
 Il modulo Cms gestisce contenuti, composizione pagina e rendering CMS-driven dei blocchi. Nel lavoro corrente sulla parity Design Comuni, il Cms governa la struttura della homepage di test, mentre la resa visuale viene rifinita nel tema Sixteen.
 
 ## 📚 Design Comuni - Index Completo
 
-- **[DESIGN_COMUNI_INDEX.md](./DESIGN_COMUNI_INDEX.md)** - **INDEX COMPLETO** con tutti i link bidirezionali
+- **[design_comuni_index.md](./design_comuni_index.md)** - **INDEX COMPLETO** con tutti i link bidirezionali
 
 ## Active design-comuni references
 
@@ -76,7 +61,7 @@ Il modulo Cms gestisce contenuti, composizione pagina e rendering CMS-driven dei
 - [design-comuni-batch-audit.md](./design-comuni-batch-audit.md) - Audit batch pagine
 - [design-comuni-batch-parity.md](./design-comuni-batch-parity.md) - Verifica parity
 - [architecture/homepage-structure.md](./architecture/homepage-structure.md) - Flusso runtime aggiornato della homepage di test
-- [PAGE_COMPONENT_ARCHITECTURE.md](./PAGE_COMPONENT_ARCHITECTURE.md) - Architettura generale componenti pagina
+- [page_component_architecture.md](./page_component_architecture.md) - Architettura generale componenti pagina
 
 ## Theme cross links
 
@@ -84,7 +69,7 @@ Il modulo Cms gestisce contenuti, composizione pagina e rendering CMS-driven dei
 - [../../../Themes/Sixteen/docs/design-comuni/00-index.md](../../../Themes/Sixteen/docs/design-comuni/00-index.md) - Workspace attivo parity homepage
 - [../../../Themes/Sixteen/docs/design-comuni/ALL_PAGES_ANALYSIS.md](../../../Themes/Sixteen/docs/design-comuni/ALL_PAGES_ANALYSIS.md) - Analisi 54 pagine
 - [../../../Themes/Sixteen/docs/design-comuni/PROGRESS_REPORT.md](../../../Themes/Sixteen/docs/design-comuni/PROGRESS_REPORT.md) - Report progresso
-- [../../../docs/design-comuni/MASTER_INDEX.md](../../../docs/design-comuni/MASTER_INDEX.md) - Master Index globale
+- [../../../docs/design-comuni/MASTER_INDEX.md](../../../../docs/design-comuni/MASTER_INDEX.md) - Master Index globale
 
 ## Runtime architecture
 

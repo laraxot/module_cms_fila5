@@ -1,3 +1,14 @@
+---
+title: "template theme cms runtime architecture"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "template theme cms runtime architecture"
+issues: []
+discussions: []
+---
+
 # Template, Theme, and CMS Runtime Architecture
 
 ## Overview
@@ -325,7 +336,7 @@ public function __construct(string $type, array $data, ?string $slug = null)
     // Resolve dynamic queries
     $query = Arr::get($data, 'query');
     if (is_array($query)) {
-        $dynamicData = app(ResolveBlockQueryAction::class)->execute($query);
+        $dynamicData = app(GetBlockQueryAction::class)->execute($query);
         $data = array_merge($data, $dynamicData);
     }
     
@@ -346,14 +357,14 @@ public function __construct(string $type, array $data, ?string $slug = null)
 ```
 
 **Key Points:**
-- Resolves dynamic queries via `ResolveBlockQueryAction`
+- Resolves dynamic queries via `GetBlockQueryAction`
 - Validates view existence
 - Detects Livewire/Volt components automatically
 - Normalizes component names for Volt
 
-#### 6.3 ResolveBlockQueryAction
+#### 6.3 GetBlockQueryAction
 
-**Location:** `laravel/Modules/Cms/app/Actions/ResolveBlockQueryAction.php`
+**Location:** `laravel/Modules/Cms/app/Actions/GetBlockQueryAction.php`
 
 ```php
 public function execute(array $queryConfig): array
@@ -505,7 +516,7 @@ public function execute(array $queryConfig): array
    ];
    ```
 
-2. **ResolveBlockQueryAction:**
+2. **GetBlockQueryAction:**
    ```php
    $model = new \Modules\Meetup\Models\Event();
    $query = $model->newQuery()
@@ -707,7 +718,7 @@ public $translatable = [
 ### 1. Unit Tests
 
 - Test `BlockData` construction
-- Test `ResolveBlockQueryAction` execution
+- Test `GetBlockQueryAction` execution
 - Test `HasBlocks` trait methods
 
 ### 2. Feature Tests

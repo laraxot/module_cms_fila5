@@ -3,17 +3,16 @@
 declare(strict_types=1);
 
 /*
- * |--------------------------------------------------------------------------
- * | Test Case
- * |--------------------------------------------------------------------------
- * |
- * | Il TestCase di default per tutti i test del modulo Cms.
- * | Ogni file di test dichiara esplicitamente uses(\Modules\Cms\Tests\TestCase::class),
- * | seguendo il pattern DRY comune a tutti i moduli (vedi Modules/Xot/tests/Pest.php).
- * | Nessun ->in() qui: e' un metodo interno al namespace Pest, non analizzabile
- * | da PHPStan al di fuori di esso (method.internalClass).
- * |
+ * Bootstrap Pest — modulo Cms.
+ * Helper globali (cmsHomepageBlocks, cmsGet, …) in PestHelpers.php.
+ * Nessun binding del TestCase qui: Pest esegue solo laravel/tests/Pest.php, quindi ogni file test lega
+ * il proprio TestCase con uses(TestCase::class). Un uses()->in() in questo file non girerebbe mai e fa
+ * segnalare dal plugin PHPStan di Pest come ridondanti i binding per file che invece servono.
+ *
+ * @see Modules/Cms/docs/testing.md#binding-del-testcase
+ * @see docs/stories/phpstan-cms-zero.story.md
  */
+require_once __DIR__.'/PestHelpers.php';
 
 /*
  * |--------------------------------------------------------------------------
@@ -21,12 +20,15 @@ declare(strict_types=1);
  * |--------------------------------------------------------------------------
  * |
  * | Qui puoi definire aspettative globali per il modulo Cms.
- * | Quando definisci qui expectation globali, saranno disponibili
+ * | Quando definisci here expectation globali, saranno disponibili
  * | in tutti i test del modulo.
  * |
  */
 
-require_once __DIR__.'/PestHelpers.php';
+// expect()->extend('toBeValidHtml', function () {
+//     return $this->toContain('<html');
+// });
+
 /*
  * |--------------------------------------------------------------------------
  * | Functions
@@ -37,8 +39,6 @@ require_once __DIR__.'/PestHelpers.php';
  * |
  */
 
-<<<<<<< HEAD
-pest()->extend(\Modules\Cms\Tests\TestCase::class)->in(__DIR__.'/Unit', __DIR__.'/Feature');
-=======
-pest()->extend(Modules\Cms\Tests\TestCase::class)->in(__DIR__.'/Unit', __DIR__.'/Feature');
->>>>>>> laraxot/dev
+// function createTestUser() {
+//     return User::factory()->create();
+// }

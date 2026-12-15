@@ -1,3 +1,14 @@
+---
+title: "Filament Resource Guidelines"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "Filament Resource Guidelines"
+issues: []
+discussions: []
+---
+
 # Cms Module Filament Resource Guidelines
 
 ## Extension Patterns
@@ -134,7 +145,7 @@ All Cms resources must be tested to ensure:
 
 ### Related Documentation
 
-- [XotBaseResource Documentation](../../xot/docs/filament/resources/xot-base-resource.md)
-- [LangBaseResource Documentation](../../lang/docs/filament/lang-base-resource.md)
-- [Multilingual Best Practices](../../lang/docs/translation-best-practices.md)
-- [Filament Resource Guidelines](../../xot/docs/filament-resource-rules.md)
+- [XotBaseResource Documentation](../../Xot/docs/filament/resources/xot-base-resource.md)
+- [LangBaseResource Documentation](../../Lang/docs/filament/lang-base-resource.md)
+- [Multilingual Best Practices](../../Lang/docs/translation-best-practices.md)
+- [Filament Resource Guidelines](../../Xot/docs/filament-resource-rules.md)

@@ -2,6 +2,10 @@
 
 declare(strict_types=1);
 
+/**
+ * @see docs/metatag-population-strategy.md
+ */
+
 use Modules\Cms\Tests\TestCase;
 use Modules\Cms\View\Components\AppLayout;
 use Modules\Cms\View\Components\GuestLayout;
@@ -10,40 +14,39 @@ use Modules\Cms\View\Components\PageContent;
 use Modules\Cms\View\Components\Section;
 use PHPUnit\Framework\Assert;
 
+// Senza questo binding le closure di `test()`/`it()` restano legate a
+// PHPUnit\Framework\TestCase, cioe' a un caso di test SENZA applicazione
+// Laravel: `app()`, `config()` e le facade non si risolvono. Era la causa di
+// 94 fallimenti «Target class [config] does not exist» nel modulo
+// (base_quaeris_fila5#228).
 uses(TestCase::class);
-test('AppLayout can be instantiated', function () {
-    $component = new AppLayout;
 
-    Assert::assertInstanceOf(AppLayout::class, $component);
+test('AppLayout can be instantiated', function () {
+    Assert::assertSame(AppLayout::class, (new AppLayout)::class);
+
 });
 
 test('GuestLayout can be instantiated', function () {
-    $component = new GuestLayout;
+    Assert::assertSame(GuestLayout::class, (new GuestLayout)::class);
 
-    Assert::assertInstanceOf(GuestLayout::class, $component);
 });
 
-test('Metatags can be instantiated', function () {
-    $component = new Metatags;
+test('Metatags usa titolo e descrizione espliciti nel render', function () {
+    $view = (new Metatags('Titolo SEO', 'Descrizione pagina di prova'))->render();
+    $data = $view->getData();
 
-    Assert::assertInstanceOf(Metatags::class, $component);
+    Assert::assertArrayHasKey('title', $data);
+    Assert::assertArrayHasKey('description', $data);
+    Assert::assertIsString($data['title']);
+    Assert::assertIsString($data['description']);
+    Assert::assertStringContainsString('Titolo SEO', $data['title']);
+    Assert::assertStringContainsString('Descrizione pagina di prova', $data['description']);
 });
 
-<<<<<<< HEAD
 test('Page can be instantiated', function () {})->todo('A differenza degli altri componenti, Page vuole uno slug esistente: serve una pagina di fixture, non una istanza nuda.');
-=======
-test('Page can be instantiated', function () {
-})->todo('A differenza degli altri componenti, Page vuole uno slug esistente: serve una pagina di fixture, non una istanza nuda.');
->>>>>>> laraxot/dev
 
 test('PageContent can be instantiated with slug', function () {
     $component = new PageContent('test-slug');
-
-<<<<<<< HEAD
-   Assert::assertInstanceOf(PageContent::class, $component);
-=======
-    Assert::assertInstanceOf(PageContent::class, $component);
->>>>>>> laraxot/dev
 
     Assert::assertSame('test-slug', $component->slug);
 });
@@ -51,9 +54,5 @@ test('PageContent can be instantiated with slug', function () {
 test('Section can be instantiated with slug', function () {
     // This test may fail due to database dependencies during instantiation
     // Let's just check if the class is instantiable in general
-<<<<<<< HEAD
-   Assert::assertTrue(class_exists(Section::class));
-=======
     Assert::assertTrue(class_exists(Section::class));
->>>>>>> laraxot/dev
 });

@@ -1,3 +1,14 @@
+---
+title: "cms theme template runtime architecture"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "cms theme template runtime architecture"
+issues: []
+discussions: []
+---
+
 # CMS Theme Template Runtime Architecture
 
 ## Scope
@@ -19,7 +30,7 @@ Reference date: 2026-03-02.
 6. `Page` model uses `HasBlocks` + `SushiToJsons`:
    - pages are read from `config/local/{tenant}/database/content/pages/*.json`
 7. `HasBlocks::compile()` renders inline Blade placeholders in JSON data (for example `{{ trans(...) }}`) and builds `BlockData` instances.
-8. `BlockData` validates view path existence and resolves dynamic query data through `ResolveBlockQueryAction` when `data.query` exists.
+8. `BlockData` validates view path existence and resolves dynamic query data through `GetBlockQueryAction` when `data.query` exists.
 9. `cms::components.page` iterates blocks and includes each block view with `@include($block->view, $block->data)`.
 10. Final rendering is done by theme block views under `pub_theme::components.blocks.*`.
 
@@ -84,7 +95,7 @@ Block schema pattern:
 
 ## Block Query Resolution
 
-File: `Modules/Cms/app/Actions/ResolveBlockQueryAction.php`
+File: `Modules/Cms/app/Actions/GetBlockQueryAction.php`
 
 Supported config keys:
 - `model`
@@ -138,6 +149,6 @@ Result is merged into block `data` before include.
 - `Modules/Cms/app/Models/Page.php`
 - `Modules/Cms/app/Models/Traits/HasBlocks.php`
 - `Modules/Cms/app/Datas/BlockData.php`
-- `Modules/Cms/app/Actions/ResolveBlockQueryAction.php`
+- `Modules/Cms/app/Actions/GetBlockQueryAction.php`
 - `Themes/Meetup/resources/views/pages/*.blade.php`
 - `config/local/laravelpizza/database/content/pages/*.json`

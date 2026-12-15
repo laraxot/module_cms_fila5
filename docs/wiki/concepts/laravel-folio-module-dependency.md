@@ -27,7 +27,7 @@ related:
 ## Perché Cms
 
 - `FolioVoltServiceProvider` registra `Folio::path()` sui temi
-- `SetFolioLocale`, rotte FO, `ResolvePageAction` vivono in Cms
+- `SetFolioLocale`, rotte FO, `GetPageAction` vivono in Cms
 - Folio è **contratto frontoffice CMS**, non infrastruttura Xot
 
 ## Evidenza codice

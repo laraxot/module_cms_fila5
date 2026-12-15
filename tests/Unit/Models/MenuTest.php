@@ -8,23 +8,24 @@ use Modules\Tenant\Models\Traits\SushiToJsons;
 use PHPUnit\Framework\Assert;
 use Staudenmeir\LaravelAdjacencyList\Eloquent\HasRecursiveRelationships;
 
+// Senza questo binding le closure di `test()`/`it()` restano legate a
+// PHPUnit\Framework\TestCase, cioe' a un caso di test SENZA applicazione
+// Laravel: `app()`, `config()` e le facade non si risolvono. Era la causa di
+// 94 fallimenti «Target class [config] does not exist» nel modulo
+// (base_quaeris_fila5#228).
 uses(TestCase::class);
-test('Menu model can be instantiated', function () {
-    $menu = new Menu();
 
-    Assert::assertInstanceOf(Menu::class, $menu);
+test('Menu model can be instantiated', function () {
+    Assert::assertSame(Menu::class, (new Menu)::class);
+
 });
 
 test('Menu model has expected fillable fields', function () {
-    $menu = new Menu();
+    $menu = new Menu;
 
     $fillable = $menu->getFillable();
 
-<<<<<<< HEAD
-   Assert::assertContains('title', $fillable);
-=======
     Assert::assertContains('title', $fillable);
->>>>>>> laraxot/dev
 
     Assert::assertContains('parent_id', $fillable);
 });
@@ -33,20 +34,12 @@ test('Menu model implements HasRecursiveRelationships', function () {
     $reflection = new ReflectionClass(Menu::class);
     $traits = $reflection->getTraitNames();
 
-<<<<<<< HEAD
-   Assert::assertTrue(in_array(HasRecursiveRelationships::class, $traits));
-=======
     Assert::assertTrue(in_array(HasRecursiveRelationships::class, $traits));
->>>>>>> laraxot/dev
 });
 
 test('Menu model uses SushiToJsons trait', function () {
     $reflection = new ReflectionClass(Menu::class);
     $traits = $reflection->getTraitNames();
 
-<<<<<<< HEAD
-   Assert::assertTrue(in_array(SushiToJsons::class, $traits));
-=======
     Assert::assertTrue(in_array(SushiToJsons::class, $traits));
->>>>>>> laraxot/dev
 });

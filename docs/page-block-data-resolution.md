@@ -1,3 +1,14 @@
+---
+title: "page block data resolution"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "page block data resolution"
+issues: []
+discussions: []
+---
+
 # Page Block Data Resolution
 
 ## Issue Description
@@ -21,4 +32,4 @@ To ensure that resolved data (like `events` list) persists and is correctly pass
 - **`Modules/Cms/app/View/Components/Page.php`**: Updated `$blocks` property type hint.
 
 ## Verification
-This fix ensures that when `events.json` specifies a `query`, the `ResolveBlockQueryAction` is executed, the results are merged into the block's data, and this data is available in the Vue/Blade component as `$block->data['events']`.
+This fix ensures that when `events.json` specifies a `query`, the `GetBlockQueryAction` is executed, the results are merged into the block's data, and this data is available in the Vue/Blade component as `$block->data['events']`.

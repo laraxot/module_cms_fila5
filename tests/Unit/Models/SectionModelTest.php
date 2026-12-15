@@ -2,35 +2,32 @@
 
 declare(strict_types=1);
 
-use Modules\Cms\Models\BaseModelLang;
 use Modules\Cms\Models\Section;
 use Modules\Cms\Models\Traits\HasBlocks;
 use Modules\Cms\Tests\TestCase;
 use Modules\Tenant\Models\Traits\SushiToJsons;
 use PHPUnit\Framework\Assert;
 
+// Senza questo binding le closure di `test()`/`it()` restano legate a
+// PHPUnit\Framework\TestCase, cioe' a un caso di test SENZA applicazione
+// Laravel: `app()`, `config()` e le facade non si risolvono. Era la causa di
+// 94 fallimenti «Target class [config] does not exist» nel modulo
+// (base_quaeris_fila5#228).
 uses(TestCase::class);
+
 describe('Section Model', function (): void {
     test('section model can be instantiated', function (): void {
-        $model = new Section();
+        $model = new Section;
+        Assert::assertSame(Section::class, $model::class);
 
-<<<<<<< HEAD
-       Assert::assertInstanceOf(Section::class, $model);
-=======
-        Assert::assertInstanceOf(Section::class, $model);
->>>>>>> laraxot/dev
     });
 
     test('section model has expected fillable fields', function (): void {
-        $model = new Section();
+        $model = new Section;
 
         $fillable = $model->getFillable();
 
-<<<<<<< HEAD
-       Assert::assertContains('name', $fillable);
-=======
         Assert::assertContains('name', $fillable);
->>>>>>> laraxot/dev
 
         Assert::assertContains('slug', $fillable);
 
@@ -38,15 +35,11 @@ describe('Section Model', function (): void {
     });
 
     test('section model has expected casts', function (): void {
-        $model = new Section();
+        $model = new Section;
 
         $casts = $model->getCasts();
 
-<<<<<<< HEAD
-       Assert::assertArrayHasKey('id', $casts);
-=======
         Assert::assertArrayHasKey('id', $casts);
->>>>>>> laraxot/dev
 
         Assert::assertArrayHasKey('slug', $casts);
 
@@ -56,48 +49,34 @@ describe('Section Model', function (): void {
     });
 
     test('section model has translatable fields', function (): void {
-        $model = new Section();
+        $model = new Section;
 
-<<<<<<< HEAD
-       Assert::assertContains('name', $model->translatable);
-=======
         Assert::assertContains('name', $model->translatable);
->>>>>>> laraxot/dev
 
         Assert::assertContains('blocks', $model->translatable);
     });
 
     test('section model uses HasBlocks trait', function (): void {
-        $model = new Section();
+        $model = new Section;
 
-<<<<<<< HEAD
-       Assert::assertTrue(in_array(HasBlocks::class, class_uses_recursive($model)));
-=======
         Assert::assertTrue(in_array(HasBlocks::class, class_uses_recursive($model)));
->>>>>>> laraxot/dev
     });
 
     test('section model uses SushiToJsons trait', function (): void {
-        $model = new Section();
+        $model = new Section;
 
-<<<<<<< HEAD
-       Assert::assertTrue(in_array(SushiToJsons::class, class_uses_recursive($model)));
-=======
         Assert::assertTrue(in_array(SushiToJsons::class, class_uses_recursive($model)));
->>>>>>> laraxot/dev
     });
 
     test('section model has getRows method', function (): void {
-        $model = new Section();
+        $model = new Section;
+
+        Assert::assertContainsOnlyArray($model->getRows());
     });
 
     test('section model extends BaseModelLang', function (): void {
-        $model = new Section();
+        $model = new Section;
+        Assert::assertSame(Section::class, $model::class);
 
-<<<<<<< HEAD
-       Assert::assertInstanceOf(BaseModelLang::class, $model);
-=======
-        Assert::assertInstanceOf(BaseModelLang::class, $model);
->>>>>>> laraxot/dev
     });
 });

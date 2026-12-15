@@ -2,47 +2,42 @@
 
 declare(strict_types=1);
 
+use Filament\Forms\Components\Builder;
 use Modules\Cms\Filament\Fields\LeftSidebarContent;
 use Modules\Cms\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
+// Senza questo binding le closure di `test()`/`it()` restano legate a
+// PHPUnit\Framework\TestCase, cioe' a un caso di test SENZA applicazione
+// Laravel: `app()`, `config()` e le facade non si risolvono. Era la causa di
+// 94 fallimenti «Target class [config] does not exist» nel modulo
+// (base_quaeris_fila5#228).
 uses(TestCase::class);
+
 test('LeftSidebarContent creates builder with empty blocks', function () {
     $result = LeftSidebarContent::make('test_field', 'form');
 
-    // Note: getBlocks() may fail due to container initialization, so we test differently
-    // We just verify the builder was created
+    // getBlocks() puo' fallire per l'inizializzazione del container: si verifica solo la creazione del builder.
+    Assert::assertSame('test_field', $result->getName());
 });
 
 test('LeftSidebarContent has correct field name', function () {
     $result = LeftSidebarContent::make('sidebar_content', 'form');
 
-<<<<<<< HEAD
-   Assert::assertSame('sidebar_content', $result->getName());
-=======
     Assert::assertSame('sidebar_content', $result->getName());
->>>>>>> laraxot/dev
 });
 
 test('LeftSidebarContent returns collapsible builder', function () {
     $result = LeftSidebarContent::make('test', 'form');
 
-<<<<<<< HEAD
-   Assert::assertTrue($result->isCollapsible());
-=======
     Assert::assertTrue($result->isCollapsible());
->>>>>>> laraxot/dev
 });
 
 test('LeftSidebarContent accepts different contexts', function () {
     $formContext = LeftSidebarContent::make('field1', 'form');
     $tableContext = LeftSidebarContent::make('field2', 'table');
 
-<<<<<<< HEAD
-   Assert::assertSame('field1', $formContext->getName());
-=======
     Assert::assertSame('field1', $formContext->getName());
->>>>>>> laraxot/dev
 
     Assert::assertSame('field2', $tableContext->getName());
 });

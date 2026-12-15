@@ -5,11 +5,8 @@ declare(strict_types=1);
 return [
     'fields' => [
         'content' => [
-            'label' => 'content',
-            'placeholder' => 'content',
-            'helper_text' => 'content',
-            'description' => 'content',
             'tooltip' => '',
+            'label' => 'content',
         ],
     ],
     'label' => 'Paragraph',
@@ -23,11 +20,7 @@ return [
         ],
         'label' => 'Paragraph',
         'sort' => 1,
-<<<<<<< HEAD
-       'icon' => 'heroicon-o-rectangle-stack',
-=======
         'icon' => 'heroicon-o-rectangle-stack',
->>>>>>> laraxot/dev
     ],
     'actions' => [
         'create' => [

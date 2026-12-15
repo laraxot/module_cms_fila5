@@ -4,7 +4,6 @@ declare(strict_types=1);
 
 namespace Modules\Cms\View\Components;
 
-use Illuminate\Contracts\View\Factory as ViewFactory;
 use Illuminate\Contracts\View\View as ViewContract;
 use Illuminate\View\Component;
 use Modules\Cms\Datas\BlockData;
@@ -17,6 +16,7 @@ use Spatie\LaravelData\DataCollection;
  * Renders a reusable section of the site using the Section model.
  *
  * @property string $slug The unique identifier for the section
+ * @see Modules/Cms/docs/adr/0001-cms-owns-page-resolution.md
  */
 class Section extends Component
 {
@@ -34,9 +34,9 @@ class Section extends Component
     public string $tpl = 'v1';
 
     /**
-     * @param string      $slug  Unique identifier for the section
-     * @param string|null $class Additional CSS classes
-     * @param string|null $id    Custom ID for the section
+     * @param  string  $slug  Unique identifier for the section
+     * @param  string|null  $class  Additional CSS classes
+     * @param  string|null  $id  Custom ID for the section
      */
     public function __construct(
         string $slug,
@@ -47,7 +47,7 @@ class Section extends Component
         $this->slug = $slug;
         $this->class = $class;
         $this->id = $id;
-        if (is_string($tpl) && '' !== $tpl) {
+        if (is_string($tpl) && $tpl !== '') {
             $this->tpl = $tpl;
         }
 
@@ -62,13 +62,10 @@ class Section extends Component
             'section' => $this,
         ];
 
-<<<<<<< HEAD
-       /** @var ViewFactory $viewFactory */
-=======
-        /** @var ViewFactory $viewFactory */
->>>>>>> laraxot/dev
-        $viewFactory = app('view');
+        if (! view()->exists($view)) {
+            throw new \RuntimeException('Section view not found: '.$view);
+        }
 
-        return $viewFactory->make($view, $viewParams);
+        return view($view, $viewParams);
     }
 }

@@ -5,75 +5,56 @@ declare(strict_types=1);
 return [
     'fields' => [
         'background_color' => [
-            'label' => 'background_color',
-            'placeholder' => 'background_color',
-            'helper_text' => 'background_color',
-            'description' => 'background_color',
             'tooltip' => '',
+            'label' => 'Colore di sfondo',
         ],
         'background' => [
-            'label' => 'background',
-            'placeholder' => 'background',
-            'helper_text' => 'background',
-            'description' => 'background',
             'tooltip' => '',
+            'label' => 'Immagine di sfondo',
         ],
         'overlay_color' => [
-            'label' => 'overlay_color',
-            'placeholder' => 'overlay_color',
-            'helper_text' => 'overlay_color',
-            'description' => 'overlay_color',
             'tooltip' => '',
+            'label' => 'Colore di sovrapposizione',
         ],
         'overlay_opacity' => [
-            'label' => 'overlay_opacity',
-            'placeholder' => 'overlay_opacity',
-            'helper_text' => 'overlay_opacity',
-            'description' => 'overlay_opacity',
             'tooltip' => '',
+            'label' => 'Opacità della sovrapposizione (%)',
         ],
         'class' => [
-            'label' => 'class',
-            'placeholder' => 'class',
-            'helper_text' => 'class',
-            'description' => 'class',
             'tooltip' => '',
+            'label' => 'Classe CSS',
         ],
         'style' => [
-            'label' => 'style',
-            'placeholder' => 'style',
-            'helper_text' => 'style',
-            'description' => 'style',
             'tooltip' => '',
+            'label' => 'Stile in linea',
         ],
         'view' => [
-            'label' => 'view',
-            'placeholder' => 'view',
-            'helper_text' => 'view',
-            'description' => 'view',
             'tooltip' => '',
+            'label' => 'Modello',
         ],
+    ],
+    'label' => 'Intestazione',
+    'plural_label' => 'Intestazione',
+    'navigation' => [
+        'name' => 'Intestazione',
+        'plural' => 'Intestazione',
+        'group' => [
+            'name' => 'Generale',
+            'description' => 'Impostazioni generali',
+        ],
+        'label' => 'Intestazione',
+        'sort' => 1,
+        'icon' => 'heroicon-o-rectangle-stack',
     ],
     'actions' => [
         'updateAction' => [
-            'label' => 'updateAction',
+            'label' => 'Salva modifiche',
+            'tooltip' => '',
         ],
     ],
-    'label' => 'Headernav',
-    'plural_label' => 'Headernav (Plurale)',
-    'navigation' => [
-        'name' => 'Headernav',
-        'plural' => 'Headernav',
-        'group' => [
-            'name' => 'General',
-            'description' => 'General Settings',
-        ],
-        'label' => 'Headernav',
-        'sort' => 1,
-<<<<<<< HEAD
-       'icon' => 'heroicon-o-rectangle-stack',
-=======
-        'icon' => 'heroicon-o-rectangle-stack',
->>>>>>> laraxot/dev
+    'messages' => [
+        'saved' => 'Impostazioni salvate',
+        'error' => 'Errore durante il salvataggio',
     ],
+    'title' => 'Intestazione del sito',
 ];

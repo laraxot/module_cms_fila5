@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Modules\Cms\View\Composers;
 
 use Illuminate\Contracts\View\View;
-use Illuminate\Database\Eloquent\Collection;
+use Illuminate\Database\Eloquent\Collection as EloquentCollection;
 use Modules\Cms\Models\Menu;
 use Modules\Cms\Models\Page;
 use Modules\UI\View\Components\Render\Blocks;
@@ -37,28 +37,24 @@ class ThemeComposer
         return $normalized;
     }
 
-<<<<<<< HEAD
-   /**
-=======
     /**
->>>>>>> laraxot/dev
-     * @param array<string, mixed> $menu
+     * @param  array<string, mixed>  $menu
      */
     public function getMenuUrl(array $menu): string
     {
-        if ([] === $menu) {
+        if ($menu === []) {
             return '#';
         }
         $lang = app()->getLocale();
-        if ('internal' === $menu['type']) {
+        if ($menu['type'] === 'internal') {
             return route('page_slug.view', ['lang' => $lang, 'slug' => $menu['url']]);
         }
-        if ('external' === $menu['type']) {
+        if ($menu['type'] === 'external') {
             Assert::string($url = $menu['url'], __FILE__.':'.__LINE__.' - '.class_basename(self::class));
 
             return $url;
         }
-        if ('route_name' === $menu['type']) {
+        if ($menu['type'] === 'route_name') {
             Assert::string($url = $menu['url'], __FILE__.':'.__LINE__.' - '.class_basename(self::class));
 
             return route($url, ['lang' => $lang]);
@@ -138,14 +134,10 @@ class ThemeComposer
         return $blocksComponent->render();
     }
     */
-<<<<<<< HEAD
-   /**
-=======
     /**
->>>>>>> laraxot/dev
-     * @return Collection<int, Page>
+     * @return EloquentCollection<int, Page>
      */
-    public function getPages(): Collection
+    public function getPages(): EloquentCollection
     {
         return Page::all();
     }

@@ -6,59 +6,34 @@ return [
     'fields' => [
         'items' => [
             'label' => 'items',
-            'placeholder' => 'items',
-            'helper_text' => 'items',
-            'description' => 'items',
-            'tooltip' => '',
         ],
         'label' => [
-            'label' => 'label',
-            'placeholder' => 'label',
-            'helper_text' => 'label',
-            'description' => 'label',
             'tooltip' => '',
+            'label' => 'label',
         ],
         'url' => [
-            'label' => 'url',
-            'placeholder' => 'url',
-            'helper_text' => 'url',
-            'description' => 'url',
             'tooltip' => '',
+            'label' => 'url',
         ],
         'type' => [
-            'label' => 'type',
-            'placeholder' => 'type',
-            'helper_text' => 'type',
-            'description' => 'type',
             'tooltip' => '',
+            'label' => 'type',
         ],
         'style' => [
-            'label' => 'style',
-            'placeholder' => 'style',
-            'helper_text' => 'style',
-            'description' => 'style',
             'tooltip' => '',
+            'label' => 'style',
         ],
         'children' => [
-            'label' => 'children',
-            'placeholder' => 'children',
-            'helper_text' => 'children',
-            'description' => 'children',
             'tooltip' => '',
+            'label' => 'children',
         ],
         'alignment' => [
-            'label' => 'alignment',
-            'placeholder' => 'alignment',
-            'helper_text' => 'alignment',
-            'description' => 'alignment',
             'tooltip' => '',
+            'label' => 'alignment',
         ],
         'orientation' => [
-            'label' => 'orientation',
-            'placeholder' => 'orientation',
-            'helper_text' => 'orientation',
-            'description' => 'orientation',
             'tooltip' => '',
+            'label' => 'orientation',
         ],
     ],
     'label' => 'Navigation',
@@ -72,11 +47,7 @@ return [
         ],
         'label' => 'Navigation',
         'sort' => 1,
-<<<<<<< HEAD
-       'icon' => 'heroicon-o-rectangle-stack',
-=======
         'icon' => 'heroicon-o-rectangle-stack',
->>>>>>> laraxot/dev
     ],
     'actions' => [
         'create' => [

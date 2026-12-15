@@ -44,88 +44,78 @@ return [
             'description' => '',
         ],
         'toggleColumns' => [
-            'label' => 'toggleColumns',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'reorderRecords' => [
-            'label' => 'reorderRecords',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'resetFilters' => [
-            'label' => 'resetFilters',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'applyFilters' => [
-            'label' => 'applyFilters',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'openFilters' => [
-            'label' => 'openFilters',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'delete' => [
-            'label' => 'delete',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'edit' => [
-            'label' => 'edit',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'view' => [
-            'label' => 'view',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'layout' => [
-            'label' => 'layout',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'create' => [
-            'label' => 'create',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'description' => [
-            'description' => 'description',
-            'label' => 'description',
-            'placeholder' => 'description',
-            'helper_text' => 'description',
             'tooltip' => '',
         ],
         'disk' => [
-            'description' => 'disk',
-            'label' => 'disk',
-            'placeholder' => 'disk',
-            'helper_text' => 'disk',
             'tooltip' => '',
         ],
     ],
     'actions' => [
-        'create' => 'Nuovo allegato',
+        'create' => [
+            'label' => 'Crea',
+        ],
         'edit' => 'Modifica allegato',
         'delete' => 'Elimina allegato',
         'view' => 'Visualizza allegato',
         'download' => 'Scarica file',
         'activeLocale' => [
             'label' => 'activeLocale',
+        ],
+        'profile' => [
+            'label' => 'profile',
+        ],
+        'logout' => [
+            'label' => 'logout',
         ],
     ],
     'messages' => [
@@ -188,11 +178,7 @@ return [
             'description' => 'Carica o seleziona un file',
         ],
         'empty' => [
-<<<<<<< HEAD
-           'heading' => 'empty3',
-=======
             'heading' => 'empty3',
->>>>>>> laraxot/dev
             'label' => 'empty4',
         ],
     ],
@@ -203,6 +189,6 @@ return [
     'model' => [
         'label' => 'attachment.model',
     ],
-    'label' => 'Attachment',
-    'plural_label' => 'Attachment (Plurale)',
+    'label' => 'Allegato',
+    'plural_label' => 'Allegati',
 ];

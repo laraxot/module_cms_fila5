@@ -1,3 +1,14 @@
+---
+title: "log"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "log"
+issues: []
+discussions: []
+---
+
 - 2026-06-10: folio-filesystem-routing-no-web-php + troubleshooting folio-route-not-found
 ## [2026-06-05] docs | Folio routing — mount() tipizzato + @volt statico
 
@@ -29,12 +40,12 @@
 - Struttura wiki/log.md inizializzata.
 - Layer raw: tutti i file in `docs/` (eccetto `wiki/`).
 - Layer wiki: `docs/wiki/` — LLM-maintained, sintesi ad alto riuso.
-- Schema: `docs/.schema/WIKI_SCHEMA.md`
+- Schema: `docs/.schema/wiki_schema.md`
 - Adozione moduli: `docs/project/llm-wiki-module-adoption.md`
 
 ## [2026-04-21] conflict-resolution-batch-1 | cms
 - Risolti manualmente marker Git in:
-  - `app/Actions/ResolvePageAction.php`
+  - `app/Actions/GetPageAction.php`
   - `app/View/Components/Page.php`
   - `tests/Feature/FilamentBuilderBlocksTest.php`
 - Ripristinata la logica di risoluzione pagina (`container0/slug0`, slug esplicito, fallback da data).

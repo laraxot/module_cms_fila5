@@ -4,28 +4,22 @@ declare(strict_types=1);
 
 namespace Modules\Cms\Actions;
 
-use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
+use Mcamara\LaravelLocalization\LaravelLocalization as LaravelLocalizationManager;
+use Spatie\QueueableAction\QueueableAction;
 
 use function Safe\preg_match;
-
-use Spatie\QueueableAction\QueueableAction;
 
 final class ResolveLocalizedBlockDataAction
 {
     use QueueableAction;
 
     /**
-     * @param array<string, mixed> $data
-     *
+     * @param  array<string, mixed>  $data
      * @return array<string, mixed>
      */
     public function execute(array $data): array
     {
-<<<<<<< HEAD
-       /** @var array<string, mixed> $res */
-=======
         /** @var array<string, mixed> $res */
->>>>>>> laraxot/dev
         $res = $this->walkArray($data);
 
         return $res;
@@ -34,8 +28,7 @@ final class ResolveLocalizedBlockDataAction
     /**
      * @template TKey of array-key
      *
-     * @param array<TKey, mixed> $value
-     *
+     * @param  array<TKey, mixed>  $value
      * @return array<TKey, mixed>
      */
     private function walkArray(array $value): array
@@ -51,11 +44,7 @@ final class ResolveLocalizedBlockDataAction
                 continue;
             }
 
-<<<<<<< HEAD
-           if (is_array($item)) {
-=======
             if (is_array($item)) {
->>>>>>> laraxot/dev
                 /* @var array<array-key, mixed> $item */
                 $resolved[$key] = $this->walkArray($item);
 
@@ -70,11 +59,7 @@ final class ResolveLocalizedBlockDataAction
 
     private function isPublicUrlKey(string $key): bool
     {
-<<<<<<< HEAD
-       /** @var list<string> $urlKeys */
-=======
         /** @var list<string> $urlKeys */
->>>>>>> laraxot/dev
         static $urlKeys = [
             'url',
             'link',
@@ -91,22 +76,23 @@ final class ResolveLocalizedBlockDataAction
 
     private function localizeUrl(string $url): string
     {
-        if ('' === $url || ! str_starts_with($url, '/')) {
+        if ($url === '' || ! str_starts_with($url, '/')) {
             return $url;
         }
 
         if (
             str_starts_with($url, '//')
             || str_starts_with($url, '/#')
-            || 1 === preg_match('#^/(it|en|es|fr|de|pt|zh|ja|ar|hi|ru|id)(/|$)#', $url)
+            || preg_match('#^/(it|en|es|fr|de|pt|zh|ja|ar|hi|ru|id)(/|$)#', $url) === 1
         ) {
             return $url;
         }
 
-        $locale = LaravelLocalization::getCurrentLocale();
+        $localization = app(LaravelLocalizationManager::class);
+        $locale = $localization->getCurrentLocale();
 
         /** @var string|null $localizedUrl */
-        $localizedUrl = LaravelLocalization::getLocalizedURL($locale, $url);
+        $localizedUrl = $localization->getLocalizedURL($locale, $url);
 
         return $localizedUrl ?? $url;
     }

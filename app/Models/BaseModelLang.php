@@ -13,18 +13,14 @@ abstract class BaseModelLang extends BaseModel
 {
     use HasTranslations;
 
-<<<<<<< HEAD
-   /** @var list<string> */
-=======
     /** @var list<string> */
->>>>>>> laraxot/dev
     public array $translatable = [
         'name',
         'blocks',
     ];
 
     /** @var array<string, string> */
-    protected $schema = [
+    protected array $schema = [
         'id' => 'integer',
         'name' => 'json',
         'slug' => 'string',
@@ -50,13 +46,8 @@ abstract class BaseModelLang extends BaseModel
     /**
      * The attributes that should be mutated to dates.
      *
-<<<<<<< HEAD
-    * @return array<string, string>
-=======
      * @return array<string, string>
->>>>>>> laraxot/dev
      */
-    #[\Override]
     protected function casts(): array
     {
         return [

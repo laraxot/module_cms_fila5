@@ -1,3 +1,14 @@
+---
+title: "phpstan scripts roadmap"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "phpstan scripts roadmap"
+issues: []
+discussions: []
+---
+
 # PHPStan Legacy Scripts Status
 
 **Modulo**: Cms  
@@ -60,9 +71,6 @@ Se un callback puo' restituire collezioni, array o singoli record, conviene pass
 
 ## Nota operativa
 
-<<<<<<< HEAD
-**
-=======
 Su questi due file non e' stata applicata una patch di codice in questa sessione, perche' il gate PHPStan corrente e' gia' verde e una modifica cosmetica ai legacy script avrebbe aumentato il rischio senza chiudere un errore reale.
 ### ⏳ In Lavoro
 
@@ -73,6 +81,14 @@ Su questi due file non e' stata applicata una patch di codice in questa sessione
 
 ---
 
+title: "phpstan scripts roadmap"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "phpstan scripts roadmap"
+issues: []
+discussions: []
 ## 📈 Statistiche
 
 - **Errori iniziali**: 32
@@ -100,4 +116,3 @@ Su questi due file non e' stata applicata una patch di codice in questa sessione
 ---
 
 **
->>>>>>> laraxot/dev

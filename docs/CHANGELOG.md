@@ -1,6 +1,12 @@
 ---
-title: "Rimando a changelog.md"
-description: "Documento unificato: il contenuto canonico vive in changelog.md."
+type: note
+created: 2026-09-26
+updated: 2026-11-23
+qmd: "CHANGELOG"
+issues: []
+discussions: []
+title: "Rimando a CHANGELOG.md"
+description: "Documento unificato: il contenuto canonico vive in CHANGELOG.md."
 status: merged
 tags: [merge, duplicato, case-only]
 ---

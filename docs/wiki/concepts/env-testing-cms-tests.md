@@ -28,7 +28,7 @@ related:
 
 ## Perché per Cms
 
-Le pagine CMS (Sushi/JSON) e i test Folio (`PageSlugMiddleware`, `ResolvePageAction`) girano sullo stesso stack DB del progetto. Parità MySQL evita falsi verdi su SQLite.
+Le pagine CMS (Sushi/JSON) e i test Folio (`PageSlugMiddleware`, `GetPageAction`) girano sullo stesso stack DB del progetto. Parità MySQL evita falsi verdi su SQLite.
 
 ## Canon
 

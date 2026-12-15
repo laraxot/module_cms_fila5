@@ -1,4 +1,22 @@
+---
+title: "architectural zen"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "architectural zen"
+issues: []
+discussions: []
+status: draft
+---
+
 # Architectural Zen: Content and Workflow
+
+> **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
+> arrivano nella document root con un symlink, non con una copia. Per il
+> procedimento valido vedi
+> [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
+> Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
 
 This document codifies the "crystal clear" architectural rules for the Laravel Pizza project, ensuring a deep understanding of the system's conversion from its original structure to the Laraxot modular architecture.
 
@@ -28,7 +46,7 @@ To see changes in the browser, follow this strict sequence:
 1.  **Navigate** to the theme directory: `Themes/Meetup/`
 2.  **Install** dependencies: `npm install`
 3.  **Build** assets: `npm run build`
-4.  **Deploy** to public root: `npm run copy` (Deploys compiled assets to `public_html/themes/Meetup`)
+4.  **Deploy** to public root: nothing to copy — `public_html/themes/Meetup` is a symlink to `Themes/Meetup/public` (`niente npm run copy`)
 
 ## 5. Tenant Resolution
 
@@ -37,5 +55,13 @@ To see changes in the browser, follow this strict sequence:
 
 ---
 
+title: "architectural zen"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "architectural zen"
+issues: []
+discussions: []
 > [!IMPORTANT]
 > This site is a high-fidelity conversion of `laravelpizza.com`. Every block in the JSON content must align with the visual and functional requirements of the original site.

@@ -1,3 +1,14 @@
+---
+title: "filament resources"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "filament resources"
+issues: []
+discussions: []
+---
+
 # Filament Resources nel CMS
 
 ## Struttura Directory
@@ -95,7 +106,7 @@ return [
 - Usa sempre i file di traduzione invece dei label hardcoded
 
 ## Collegamenti Bidirezionali
-- [README](readme.md) - Documentazione principale del modulo
+- [README](README.md) - Documentazione principale del modulo
 - [Integrazione Filament](filament-integration.md) - Integrazione con Filament
 - [Componenti](filament-components.md) - Componenti Filament
 - [Form](filament-forms.md) - Sistema di form
@@ -104,9 +115,9 @@ return [
 - [Namespace](convenzioni-namespace-filament.md) - Convenzioni namespace
 
 ## Vedi Anche
-- [Modulo UI](../ui/project_docs/readme.md) - Componenti di interfaccia
-- [Modulo Xot](../xot/project_docs/readme.md) - Classi base e utilities
-- [Modulo Theme](../theme/project_docs/readme.md) - Gestione temi
+- [Modulo UI](../ui/project_docs/README.md) - Componenti di interfaccia
+- [Modulo Xot](../xot/project_docs/README.md) - Classi base e utilities
+- [Modulo Theme](../theme/project_docs/README.md) - Gestione temi
 - [Documentazione Filament](https://filamentphp.com/docs) - Documentazione ufficiale
 - [Resources](https://filamentphp.com/project_docs/3.x/resources) - Gestione risorse
 - [Best Practices](https://filamentphp.com/project_docs/3.x/resources/best-practices) - Best practices

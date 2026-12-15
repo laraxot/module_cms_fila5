@@ -15,11 +15,7 @@ use Webmozart\Assert\Assert;
 
 class PageContent extends Component
 {
-<<<<<<< HEAD
-   /** @var array<int, BlockData> */
-=======
     /** @var array<int, BlockData> */
->>>>>>> laraxot/dev
     public array $blocks = [];
 
     public function __construct(public string $slug)
@@ -30,19 +26,23 @@ class PageContent extends Component
             '['.__LINE__.']['.__FILE__.']',
         );
         $blocks = $page->content_blocks;
-        if (! is_array($blocks)) {
-            $primary_lang = XotData::make()->primary_lang;
-            $blocks = $page->getTranslation('content_blocks', $primary_lang);
+        if (is_array($blocks)) {
+            $locale = app()->getLocale();
+            $localeKeys = ['it', 'en', 'fr', 'de', 'es', XotData::make()->primary_lang];
+            if (count(array_intersect(array_keys($blocks), $localeKeys)) > 0) {
+                $blocks = $page->getTranslation('content_blocks', $locale, false);
+                if (! is_array($blocks)) {
+                    $blocks = $page->getTranslation('content_blocks', XotData::make()->primary_lang, false);
+                }
+            }
+        } else {
+            $blocks = $page->getTranslation('content_blocks', XotData::make()->primary_lang, false);
         }
 
         if (! is_array($blocks)) {
             $blocks = [];
         }
-<<<<<<< HEAD
-       $collected = BlockData::collect($blocks);
-=======
         $collected = BlockData::collect($blocks);
->>>>>>> laraxot/dev
         /** @var array<int, BlockData> $indexedBlocks */
         $indexedBlocks = array_values($collected instanceof DataCollection ? $collected->all() : (array) $collected);
         $this->blocks = $indexedBlocks;
@@ -51,11 +51,7 @@ class PageContent extends Component
     /**
      * Get the view / contents that represents the component.
      */
-<<<<<<< HEAD
-   public function render(): Factory|ViewContract
-=======
     public function render(): Factory|ViewContract
->>>>>>> laraxot/dev
     {
         $view = 'cms::components.page-content';
         $view_params = [];

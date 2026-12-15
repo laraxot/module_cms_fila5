@@ -6,31 +6,18 @@ return [
     'fields' => [
         'title' => [
             'label' => 'title',
-            'placeholder' => 'title',
-            'helper_text' => 'title',
-            'description' => 'title',
-            'tooltip' => '',
         ],
         'description' => [
-            'label' => 'description',
-            'placeholder' => 'description',
-            'helper_text' => 'description',
-            'description' => 'description',
             'tooltip' => '',
+            'label' => 'description',
         ],
         'button_text' => [
-            'label' => 'button_text',
-            'placeholder' => 'button_text',
-            'helper_text' => 'button_text',
-            'description' => 'button_text',
             'tooltip' => '',
+            'label' => 'button_text',
         ],
         'button_link' => [
-            'label' => 'button_link',
-            'placeholder' => 'button_link',
-            'helper_text' => 'button_link',
-            'description' => 'button_link',
             'tooltip' => '',
+            'label' => 'button_link',
         ],
     ],
     'navigation' => [
@@ -42,11 +29,7 @@ return [
         ],
         'label' => 'Cta',
         'sort' => 1,
-<<<<<<< HEAD
-       'icon' => 'heroicon-o-rectangle-stack',
-=======
         'icon' => 'heroicon-o-rectangle-stack',
->>>>>>> laraxot/dev
     ],
     'label' => 'Cta',
     'plural_label' => 'Cta (Plurale)',

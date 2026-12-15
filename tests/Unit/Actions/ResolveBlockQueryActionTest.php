@@ -7,51 +7,44 @@ use Modules\Cms\Models\Page;
 use Modules\Cms\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
+// Senza questo binding le closure di `test()`/`it()` restano legate a
+// PHPUnit\Framework\TestCase, cioe' a un caso di test SENZA applicazione
+// Laravel: `app()`, `config()` e le facade non si risolvono. Era la causa di
+// 94 fallimenti «Target class [config] does not exist» nel modulo
+// (base_quaeris_fila5#228).
 uses(TestCase::class);
-test('ResolveBlockQueryAction can be instantiated', function () {
-    $action = new ResolveBlockQueryAction();
 
-    Assert::assertInstanceOf(ResolveBlockQueryAction::class, $action);
+test('ResolveBlockQueryAction can be instantiated', function () {
+    Assert::assertSame(ResolveBlockQueryAction::class, (new ResolveBlockQueryAction)::class);
+
 });
 
 test('ResolveBlockQueryAction returns empty array when model is null', function () {
-    $action = new ResolveBlockQueryAction();
+    $action = new ResolveBlockQueryAction;
 
     $result = $action->execute([]);
 
-<<<<<<< HEAD
-   Assert::assertSame([], $result);
-=======
     Assert::assertSame([], $result);
->>>>>>> laraxot/dev
 });
 
 test('ResolveBlockQueryAction returns empty array when model class does not exist', function () {
-    $action = new ResolveBlockQueryAction();
+    $action = new ResolveBlockQueryAction;
 
     $result = $action->execute(['model' => 'NonExistentModelClass']);
 
-<<<<<<< HEAD
-   Assert::assertSame([], $result);
-=======
     Assert::assertSame([], $result);
->>>>>>> laraxot/dev
 });
 
 test('ResolveBlockQueryAction returns empty array when model class is invalid', function () {
-    $action = new ResolveBlockQueryAction();
+    $action = new ResolveBlockQueryAction;
 
     $result = $action->execute(['model' => '']);
 
-<<<<<<< HEAD
-   Assert::assertSame([], $result);
-=======
     Assert::assertSame([], $result);
->>>>>>> laraxot/dev
 });
 
 test('ResolveBlockQueryAction executes query with model', function () {
-    $action = new ResolveBlockQueryAction();
+    $action = new ResolveBlockQueryAction;
 
     $result = $action->execute([
         'model' => Page::class,
@@ -59,114 +52,85 @@ test('ResolveBlockQueryAction executes query with model', function () {
         'orderBy' => 'created_at',
         'direction' => 'desc',
     ]);
-<<<<<<< HEAD
-   /* @var array<string, mixed> $result */
-=======
     /* @var array<string, mixed> $result */
->>>>>>> laraxot/dev
     Assert::assertArrayHasKey('items', $result);
     Assert::assertIsArray($result['items']);
 });
 
 test('ResolveBlockQueryAction applies scopes', function () {
-    $action = new ResolveBlockQueryAction();
+    $action = new ResolveBlockQueryAction;
 
     // Test with singular scope
     $result = $action->execute([
         'model' => Page::class,
         'scope' => 'published',
     ]);
-<<<<<<< HEAD
-   /* @var array<string, mixed> $result */
-=======
-    /* @var array<string, mixed> $result */
->>>>>>> laraxot/dev
+
+    Assert::assertArrayHasKey('items', $result);
 });
 
 test('ResolveBlockQueryAction applies scopes array', function () {
-    $action = new ResolveBlockQueryAction();
+    $action = new ResolveBlockQueryAction;
 
     $result = $action->execute([
         'model' => Page::class,
         'scopes' => [],
     ]);
-<<<<<<< HEAD
-   /* @var array<string, mixed> $result */
-=======
-    /* @var array<string, mixed> $result */
->>>>>>> laraxot/dev
+
+    Assert::assertArrayHasKey('items', $result);
 });
 
 test('ResolveBlockQueryAction applies orderBy and direction', function () {
-    $action = new ResolveBlockQueryAction();
+    $action = new ResolveBlockQueryAction;
 
     $result = $action->execute([
         'model' => Page::class,
         'orderBy' => 'updated_at',
         'direction' => 'asc',
     ]);
-<<<<<<< HEAD
-   /* @var array<string, mixed> $result */
-=======
-    /* @var array<string, mixed> $result */
->>>>>>> laraxot/dev
+
+    Assert::assertArrayHasKey('items', $result);
 });
 
 test('ResolveBlockQueryAction applies limit', function () {
-    $action = new ResolveBlockQueryAction();
+    $action = new ResolveBlockQueryAction;
 
     $result = $action->execute([
         'model' => Page::class,
         'limit' => 5,
     ]);
-<<<<<<< HEAD
-   /* @var array<string, mixed> $result */
-=======
     /* @var array<string, mixed> $result */
->>>>>>> laraxot/dev
     Assert::assertArrayHasKey('items', $result);
 });
 
 test('ResolveBlockQueryAction uses default wrap_in value', function () {
-    $action = new ResolveBlockQueryAction();
+    $action = new ResolveBlockQueryAction;
 
     $result = $action->execute([
         'model' => Page::class,
     ]);
 
-<<<<<<< HEAD
-   Assert::assertArrayHasKey('items', $result);
-=======
     Assert::assertArrayHasKey('items', $result);
->>>>>>> laraxot/dev
 });
 
 test('ResolveBlockQueryAction uses custom wrap_in value', function () {
-    $action = new ResolveBlockQueryAction();
+    $action = new ResolveBlockQueryAction;
 
     $result = $action->execute([
         'model' => Page::class,
         'wrap_in' => 'pages',
     ]);
 
-<<<<<<< HEAD
-   Assert::assertArrayHasKey('pages', $result);
-=======
     Assert::assertArrayHasKey('pages', $result);
->>>>>>> laraxot/dev
 });
 
 test('ResolveBlockQueryAction handles non-string wrap_in', function () {
-    $action = new ResolveBlockQueryAction();
+    $action = new ResolveBlockQueryAction;
 
     $result = $action->execute([
         'model' => Page::class,
         'wrap_in' => 123,
     ]);
 
-<<<<<<< HEAD
-   Assert::assertArrayHasKey('items', $result);
-=======
     Assert::assertArrayHasKey('items', $result);
->>>>>>> laraxot/dev
 });

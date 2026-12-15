@@ -11,13 +11,9 @@ use Modules\Lang\Filament\Resources\Pages\LangBaseViewRecord;
 
 class ViewSection extends LangBaseViewRecord
 {
-<<<<<<< HEAD
-   public static string $resource = SectionResource::class;
-=======
     public static string $resource = SectionResource::class;
->>>>>>> laraxot/dev
 
-    #[\Override]
+    /** @return array<string, mixed> */
     protected function getInfolistSchema(): array
     {
         // $view='pub_theme::components.sections.'.$this->record->slug;

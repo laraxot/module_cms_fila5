@@ -11,15 +11,15 @@ use Modules\Xot\Actions\Cast\SafeStringCastAction;
 use Modules\Xot\Datas\MetatagData;
 use PHPUnit\Framework\Assert;
 
+// Senza questo binding le closure di `test()`/`it()` restano legate a
+// PHPUnit\Framework\TestCase, cioe' a un caso di test SENZA applicazione
+// Laravel: `app()`, `config()` e le facade non si risolvono. Era la causa di
+// 94 fallimenti «Target class [config] does not exist» nel modulo
+// (base_quaeris_fila5#228).
 uses(TestCase::class);
 
 /**
-<<<<<<< HEAD
  * @param  array<string, mixed>  $schema
-=======
- * @param array<string, mixed> $schema
- *
->>>>>>> laraxot/dev
  * @return array<string, mixed>
  */
 function pageSchemaMainEntity(array $schema): array
@@ -94,7 +94,7 @@ describe('Page Schema Builder', function (): void {
             'name' => 'Mario Rossi',
         ]);
 
-        $schema = app(BuildPageSchemaAction::class)->execute(
+        $schema = $builder->execute(
             meta: MetatagData::make(),
             routeName: 'profile.edit',
             path: 'profile/edit',
@@ -115,7 +115,7 @@ describe('Page Schema Builder', function (): void {
     test('it resolves public profile detail route as profile page with person identifier', function (): void {
         $builder = app(BuildPageSchemaAction::class);
 
-        $schema = app(BuildPageSchemaAction::class)->execute(
+        $schema = $builder->execute(
             meta: MetatagData::make(),
             routeName: 'container0.view',
             path: 'it/profile/019cca1b-1f72-700a-ba0b-0bb414ca0c88',

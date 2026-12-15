@@ -6,38 +6,22 @@ return [
     'fields' => [
         'title' => [
             'label' => 'title',
-            'placeholder' => 'title',
-            'helper_text' => 'title',
-            'description' => 'title',
-            'tooltip' => '',
         ],
         'links' => [
-            'label' => 'links',
-            'placeholder' => 'links',
-            'helper_text' => 'links',
-            'description' => 'links',
             'tooltip' => '',
+            'label' => 'links',
         ],
         'label' => [
-            'label' => 'label',
-            'placeholder' => 'label',
-            'helper_text' => 'label',
-            'description' => 'label',
             'tooltip' => '',
+            'label' => 'label',
         ],
         'url' => [
-            'label' => 'url',
-            'placeholder' => 'url',
-            'helper_text' => 'url',
-            'description' => 'url',
             'tooltip' => '',
+            'label' => 'url',
         ],
         'target' => [
-            'label' => 'target',
-            'placeholder' => 'target',
-            'helper_text' => 'target',
-            'description' => 'target',
             'tooltip' => '',
+            'label' => 'target',
         ],
     ],
     'label' => 'Quick Links',
@@ -51,11 +35,7 @@ return [
         ],
         'label' => 'Quick Links',
         'sort' => 1,
-<<<<<<< HEAD
-       'icon' => 'heroicon-o-rectangle-stack',
-=======
         'icon' => 'heroicon-o-rectangle-stack',
->>>>>>> laraxot/dev
     ],
     'actions' => [
         'create' => [

@@ -1,24 +1,11 @@
 <?php
 
 declare(strict_types=1);
-
 use Modules\Cms\Tests\TestCase;
-use PHPUnit\Framework\Assert;
 
 uses(TestCase::class);
+
 it('GET /it/learn acceptable', function (): void {
-    $res = cmsGet('/it/learn');
-
-    $status = (int) $res->getStatusCode();
-    if ($status >= 500) {
-        cmsSkipTest('Learn route returned server error in this install.');
-
-        return;
-    }
-
-<<<<<<< HEAD
-   Assert::assertTrue(in_array($status, [200, 204, 301, 302, 303, 307, 308, 404], true));
-=======
-    Assert::assertTrue(in_array($status, [200, 204, 301, 302, 303, 307, 308, 404], true));
->>>>>>> laraxot/dev
+    $res = $this->get('/it/learn');
+    expect($res->getStatusCode())->toBeIn([200, 204, 301, 302, 303, 307, 308]);
 });

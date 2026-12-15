@@ -1,3 +1,14 @@
+---
+title: "conflict resolution"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "conflict resolution"
+issues: []
+discussions: []
+---
+
 # Conflict Resolution — Module Cms
 
 ## Summary
@@ -6,7 +17,7 @@
 - **Root cause**: Nested stash-on-merge conflicts
 
 ## PHP Files
-- app/Actions/ResolvePageAction.php
+- app/Actions/GetPageAction.php
 
 ## Documentation Files
 - docs/nestedset-migration-best-practices.md

@@ -1,3 +1,14 @@
+---
+title: "vite errors 2"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-11-23
+qmd: "vite errors 2"
+issues: []
+discussions: []
+---
+
 # Gestione Errori Vite nei Temi
 
 ## Perché
@@ -69,8 +80,8 @@ ls -la dist/
 - Verifica dell'integrità dei file compilati
 
 ## Collegamenti Correlati
-- [Documentazione Generale Errori](/docs/errors/readme.md)
-- [Gestione Temi CMS](../themes/readme.md)
+- [Documentazione Generale Errori](/docs/errors/README.md)
+- [Gestione Temi CMS](../themes/README.md)
 - [Processo di Deploy](../../../docs/deployment/themes.md)
 
 ## Note Tecniche

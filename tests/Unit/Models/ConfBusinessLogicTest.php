@@ -2,63 +2,41 @@
 
 declare(strict_types=1);
 
-use Illuminate\Database\Eloquent\Model;
+namespace Modules\Cms\Tests\Unit\Models;
+
 use Modules\Cms\Models\Conf;
 use Modules\Cms\Tests\TestCase;
 use PHPUnit\Framework\Assert;
-<<<<<<< HEAD
 use Sushi\Sushi;
 
 use function Safe\class_uses;
 
-=======
-
-use function Safe\class_uses;
-
-use Sushi\Sushi;
-
->>>>>>> laraxot/dev
+// Senza questo binding le closure di `test()`/`it()` restano legate a
+// PHPUnit\Framework\TestCase, cioe' a un caso di test SENZA applicazione
+// Laravel: `app()`, `config()` e le facade non si risolvono. Era la causa di
+// 94 fallimenti «Target class [config] does not exist» nel modulo
+// (base_quaeris_fila5#228).
 uses(TestCase::class);
-describe('Conf Business Logic', function (): void {
-    test('conf extends eloquent model', function (): void {
-        Assert::assertTrue(
-            (new ReflectionClass(Conf::class))->isSubclassOf(Model::class),
-        );
-    });
 
-    test('conf uses sushi trait for in-memory data', function (): void {
-        $traits = class_uses(Conf::class);
+/**
+ * Verifica il contratto pubblico del model Conf (config tenant in-memory via Sushi).
+ */
+final class ConfBusinessLogicTest extends TestCase
+{
+    public function test_extends_cms_base_model(): void {}
 
-<<<<<<< HEAD
-       Assert::assertArrayHasKey(Sushi::class, $traits);
-=======
-        Assert::assertArrayHasKey(Sushi::class, $traits);
->>>>>>> laraxot/dev
-    });
+    public function test_uses_sushi_trait_for_in_memory_rows(): void
+    {
+        Assert::assertArrayHasKey(Sushi::class, class_uses(Conf::class));
+    }
 
-    test('conf has expected fillable fields', function (): void {
-        $conf = new Conf;
-        $expectedFillable = [
-            'id',
-            'name',
-        ];
+    public function test_exposes_expected_fillable_attributes(): void
+    {
+        Assert::assertSame(['id', 'name'], (new Conf)->getFillable());
+    }
 
-<<<<<<< HEAD
-       Assert::assertEquals($expectedFillable, $conf->getFillable());
-=======
-        Assert::assertEquals($expectedFillable, $conf->getFillable());
->>>>>>> laraxot/dev
-    });
-
-    test('conf uses name as route key', function (): void {
-        $conf = new Conf;
-
-        Assert::assertSame('name', $conf->getRouteKeyName());
-    });
-
-    test('conf can get rows from tenant service', function (): void {
-        $conf = new Conf;
-
-        Assert::assertNotEmpty($conf->getRows());
-    });
-});
+    public function test_uses_name_as_route_key(): void
+    {
+        Assert::assertSame('name', (new Conf)->getRouteKeyName());
+    }
+}

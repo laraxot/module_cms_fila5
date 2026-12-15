@@ -2,23 +2,20 @@
 
 declare(strict_types=1);
 
-use Livewire\Wireable;
 use Modules\Cms\Datas\BlockData;
 use Modules\Cms\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 use Spatie\LaravelData\Concerns\WireableData;
-use Spatie\LaravelData\Data;
-use Spatie\LaravelData\DataCollection;
 
-<<<<<<< HEAD
-ses(TestCase::class);
-=======
+// Senza questo binding le closure di `test()`/`it()` restano legate a
+// PHPUnit\Framework\TestCase, cioe' a un caso di test SENZA applicazione
+// Laravel: `app()`, `config()` e le facade non si risolvono. Era la causa di
+// 94 fallimenti «Target class [config] does not exist» nel modulo
+// (base_quaeris_fila5#228).
 uses(TestCase::class);
->>>>>>> laraxot/dev
+
 test('BlockData can be instantiated with type and data', function (): void {
     $blockData = new BlockData('hero', ['view' => 'ui::empty', 'title' => 'Test']);
-
-    Assert::assertInstanceOf(BlockData::class, $blockData);
 
     Assert::assertSame('hero', $blockData->type);
 
@@ -28,31 +25,21 @@ test('BlockData can be instantiated with type and data', function (): void {
 test('BlockData uses WireableData trait', function (): void {
     $traits = class_uses_recursive(BlockData::class);
 
-<<<<<<< HEAD
-   Assert::assertContains(WireableData::class, array_values($traits));
-=======
     Assert::assertContains(WireableData::class, array_values($traits));
->>>>>>> laraxot/dev
 });
 
 test('BlockData extends Spatie Data', function (): void {
     $blockData = new BlockData('text', ['view' => 'ui::empty']);
 
-<<<<<<< HEAD
-   Assert::assertInstanceOf(Data::class, $blockData);
-=======
-    Assert::assertInstanceOf(Data::class, $blockData);
->>>>>>> laraxot/dev
+    Assert::assertSame('text', $blockData->type);
 });
 
 test('BlockData implements Wireable interface', function (): void {
-    $blockData = new BlockData('card', ['view' => 'ui::empty']);
+    $blockData = new BlockData('card', ['view' => 'ui::empty', 'title' => 'Card']);
 
-<<<<<<< HEAD
-   Assert::assertInstanceOf(Wireable::class, $blockData);
-=======
-    Assert::assertInstanceOf(Wireable::class, $blockData);
->>>>>>> laraxot/dev
+    $payload = $blockData->toLivewire();
+
+    Assert::assertSame('card', $payload['type'] ?? null);
 });
 
 test('BlockData collection method returns DataCollection', function (): void {
@@ -61,33 +48,21 @@ test('BlockData collection method returns DataCollection', function (): void {
         ['type' => 'text', 'data' => ['view' => 'ui::empty', 'content' => 'Text']],
     ];
 
-<<<<<<< HEAD
-   $collection = BlockData::collection($data);
-=======
     $collection = BlockData::collection($data);
->>>>>>> laraxot/dev
 
-    Assert::assertInstanceOf(DataCollection::class, $collection);
+    Assert::assertCount(2, $collection);
 });
 
 test('BlockData sets default view when not provided', function (): void {
     $blockData = new BlockData('simple', []);
 
-<<<<<<< HEAD
-   Assert::assertSame('ui::empty', $blockData->view);
-=======
     Assert::assertSame('ui::empty', $blockData->view);
->>>>>>> laraxot/dev
 });
 
 test('BlockData stores type correctly', function (): void {
     $blockData = new BlockData('testimonial', ['view' => 'ui::empty']);
 
-<<<<<<< HEAD
-   Assert::assertSame('testimonial', $blockData->type);
-=======
     Assert::assertSame('testimonial', $blockData->type);
->>>>>>> laraxot/dev
 });
 
 test('BlockData stores data array correctly', function (): void {
@@ -100,9 +75,5 @@ test('BlockData stores data array correctly', function (): void {
 
     $blockData = new BlockData('feature', $testData);
 
-<<<<<<< HEAD
-   Assert::assertEquals($testData, $blockData->data);
-=======
     Assert::assertEquals($testData, $blockData->data);
->>>>>>> laraxot/dev
 });

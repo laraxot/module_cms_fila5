@@ -7,45 +7,47 @@ return [
         'name' => 'breadcrumb',
         'plural' => 'breadcrumbs',
         'group' => [
-            'name' => 'Site',
+            'name' => 'Sito',
         ],
     ],
     'fields' => [
         'background_color' => [
-            'label' => 'background_color',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
+            'label' => 'Colore di sfondo',
         ],
         'background' => [
-            'label' => 'background',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
+            'label' => 'Immagine di sfondo',
         ],
         'overlay_color' => [
-            'label' => 'overlay_color',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
+            'label' => 'Colore di sovrapposizione',
         ],
         'overlay_opacity' => [
-            'label' => 'overlay_opacity',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
+            'label' => 'Opacità della sovrapposizione (%)',
         ],
         'class' => [
-            'label' => 'class',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
+            'label' => 'Classe CSS',
+            'placeholder' => 'Classe CSS del percorso di navigazione',
         ],
         'style' => [
-            'label' => 'style',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
+            'label' => 'Stile in linea',
+            'placeholder' => 'Stile CSS del percorso di navigazione',
         ],
         'name' => [
             'label' => 'Nome',
@@ -89,6 +91,9 @@ return [
             'helper_text' => '',
             'description' => '',
         ],
+        'view' => [
+            'label' => 'Modello',
+        ],
     ],
     'rating' => [
         'no_import' => 'Nessuna cifra inserita',
@@ -116,9 +121,15 @@ return [
             ],
         ],
         'updateAction' => [
-            'label' => 'updateAction',
+            'label' => 'Salva modifiche',
+            'tooltip' => '',
         ],
     ],
     'label' => 'Breadcrumb',
     'plural_label' => 'Breadcrumb (Plurale)',
+    'messages' => [
+        'saved' => 'Impostazioni salvate',
+        'error' => 'Errore durante il salvataggio',
+    ],
+    'title' => 'Percorso di navigazione',
 ];

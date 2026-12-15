@@ -4,61 +4,52 @@ declare(strict_types=1);
 
 use Filament\Forms\Components\Field;
 use Modules\Cms\Filament\Resources\MenuResource;
+use Modules\Cms\Filament\Resources\MenuResource\Schemas\MenuForm;
 use Modules\Cms\Models\Menu;
 use Modules\Cms\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
+// Senza questo binding le closure di `test()`/`it()` restano legate a
+// PHPUnit\Framework\TestCase, cioe' a un caso di test SENZA applicazione
+// Laravel: `app()`, `config()` e le facade non si risolvono. Era la causa di
+// 94 fallimenti «Target class [config] does not exist» nel modulo
+// (base_quaeris_fila5#228).
 uses(TestCase::class);
+
 describe('MenuResource', function (): void {
     test('menu resource has correct model', function (): void {
-        $resource = new MenuResource();
+        $resource = new MenuResource;
 
-<<<<<<< HEAD
-       Assert::assertSame(Menu::class, $resource::getModel());
-=======
         Assert::assertSame(Menu::class, $resource::getModel());
->>>>>>> laraxot/dev
     });
 
     test('menu resource has form schema', function (): void {
-        $schema = MenuResource::getFormSchema();
-<<<<<<< HEAD
-       /* @var array<string, mixed> $schema */
-=======
+        $schema = app(MenuForm::class)->getFormSchema();
         /* @var array<string, mixed> $schema */
->>>>>>> laraxot/dev
         Assert::assertGreaterThan(0, count($schema));
     });
 
     test('menu resource has form fields', function (): void {
-        $schema = MenuResource::getFormSchema();
+        $schema = app(MenuForm::class)->getFormSchema();
 
         // Check that form has required components
         $hasTitle = false;
         $hasItems = false;
 
         foreach ($schema as $item) {
-<<<<<<< HEAD
-           if (! $item instanceof Field) {
-=======
             if (! $item instanceof Field) {
->>>>>>> laraxot/dev
                 continue;
             }
             $name = $item->getName();
-            if ('title' === $name) {
+            if ($name === 'title') {
                 $hasTitle = true;
             }
-            if ('items' === $name) {
+            if ($name === 'items') {
                 $hasItems = true;
             }
         }
 
-<<<<<<< HEAD
-       Assert::assertTrue($hasTitle);
-=======
         Assert::assertTrue($hasTitle);
->>>>>>> laraxot/dev
         Assert::assertTrue($hasItems);
     });
 

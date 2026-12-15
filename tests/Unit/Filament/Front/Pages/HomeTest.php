@@ -6,13 +6,16 @@ use Modules\Cms\Filament\Front\Pages\Home;
 use Modules\Cms\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
+// Senza questo binding le closure di `test()`/`it()` restano legate a
+// PHPUnit\Framework\TestCase, cioe' a un caso di test SENZA applicazione
+// Laravel: `app()`, `config()` e le facade non si risolvono. Era la causa di
+// 94 fallimenti «Target class [config] does not exist» nel modulo
+// (base_quaeris_fila5#228).
 uses(TestCase::class);
+
 test('Home page can be instantiated', function () {
-<<<<<<< HEAD
-    $page = new Home;
-=======
-    $page = new Home();
->>>>>>> laraxot/dev
+    Assert::assertSame(Home::class, (new Home)::class);
+
 });
 
 test('Home page has view_type property', function () {
@@ -21,11 +24,7 @@ test('Home page has view_type property', function () {
     $property = $reflection->getProperty('view_type');
     $property->setAccessible(true);
 
-<<<<<<< HEAD
-   Assert::assertSame('view_type', $property->getName());
-=======
     Assert::assertSame('view_type', $property->getName());
->>>>>>> laraxot/dev
 });
 
 test('Home page has containers property', function () {
@@ -34,11 +33,7 @@ test('Home page has containers property', function () {
     $property = $reflection->getProperty('containers');
     $property->setAccessible(true);
 
-<<<<<<< HEAD
-   Assert::assertIsArray($property->getValue($page));
-=======
     Assert::assertIsArray($property->getValue($page));
->>>>>>> laraxot/dev
 });
 
 test('Home page has items property', function () {
@@ -47,8 +42,7 @@ test('Home page has items property', function () {
     $property = $reflection->getProperty('items');
     $property->setAccessible(true);
 
-<<<<<<< HEAD
-   Assert::assertIsArray($property->getValue($page));
+    Assert::assertIsArray($property->getValue($page));
 });
 
 test('Home page has mount method', function () {})->todo('Serve una asserzione di comportamento: method_exists() su una classe nota e\' decidibile staticamente, quindi non prova niente.');
@@ -56,19 +50,6 @@ test('Home page has mount method', function () {})->todo('Serve una asserzione d
 test('Home page has getViewData method', function () {})->todo('Serve una asserzione di comportamento: method_exists() su una classe nota e\' decidibile staticamente, quindi non prova niente.');
 
 test('Home page has initView method', function () {})->todo('Serve una asserzione di comportamento: method_exists() su una classe nota e\' decidibile staticamente, quindi non prova niente.');
-=======
-    Assert::assertIsArray($property->getValue($page));
-});
-
-test('Home page has mount method', function () {
-})->todo('Serve una asserzione di comportamento: method_exists() su una classe nota e\' decidibile staticamente, quindi non prova niente.');
-
-test('Home page has getViewData method', function () {
-})->todo('Serve una asserzione di comportamento: method_exists() su una classe nota e\' decidibile staticamente, quindi non prova niente.');
-
-test('Home page has initView method', function () {
-})->todo('Serve una asserzione di comportamento: method_exists() su una classe nota e\' decidibile staticamente, quindi non prova niente.');
->>>>>>> laraxot/dev
 
 // Rimosso `test('Home page has url method')`: la closure era vuota e il metodo non
 // esiste. `Home` estende `XotBasePage` -> `Filament\Pages\Page`, che espone `getUrl()`

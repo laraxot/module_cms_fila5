@@ -11,7 +11,7 @@ use Filament\Schemas\Schema;
 use Filament\Support\Exceptions\Halt;
 use Illuminate\Support\Arr;
 use Modules\Cms\Filament\Clusters\Appearance;
-use Modules\Tenant\Actions\Config\ResolveTenantConfigValueAction;
+use Modules\Tenant\Actions\Config\GetTenantConfigValueAction;
 use Modules\Tenant\Actions\Config\SaveTenantConfigAction;
 use Modules\Xot\Filament\Pages\XotBasePage;
 use Webmozart\Assert\Assert;
@@ -29,8 +29,6 @@ class Breadcrumb extends XotBasePage
      * @var array<string, mixed>
      */
     public array $data = [];
-
-    protected string $view = 'cms::filament.clusters.appearance.pages.headernav';
 
     protected static ?string $cluster = Appearance::class;
 
@@ -51,8 +49,8 @@ class Breadcrumb extends XotBasePage
     {
         return $schema
             ->components([
-                TextInput::make('class')->label(trans_string('Class'))->placeholder(trans_string('Enter breadcrumb class')),
-                TextInput::make('style')->label(trans_string('Style'))->placeholder(trans_string('Enter breadcrumb style')),
+                TextInput::make('class'),
+                TextInput::make('style'),
             ])
             ->columns(2)
             ->statePath('data');
@@ -66,23 +64,19 @@ class Breadcrumb extends XotBasePage
         try {
             $data = $this->form->getState();
 
-            // Save the data using TenantService
+            // Persist via SaveTenantConfigAction (ex TenantService::saveConfig)
             $up = [
                 'breadcrumb' => $data,
             ];
-<<<<<<< HEAD
-           app(SaveTenantConfigAction::class)->execute('appearance', $up);
-=======
             app(SaveTenantConfigAction::class)->execute('appearance', $up);
->>>>>>> laraxot/dev
 
             Notification::make()
-                ->title(trans_string('Saved successfully'))
+                ->title(static::trans('messages.saved'))
                 ->success()
                 ->send();
         } catch (Halt $exception) {
             Notification::make()
-                ->title(trans_string('Error!'))
+                ->title(static::trans('messages.error'))
                 ->danger()
                 ->body($exception->getMessage())
                 ->persistent()
@@ -95,11 +89,7 @@ class Breadcrumb extends XotBasePage
      */
     protected function fillForms(): void
     {
-<<<<<<< HEAD
-       $appearanceConfig = app(ResolveTenantConfigValueAction::class)->execute('appearance');
-=======
-        $appearanceConfig = app(ResolveTenantConfigValueAction::class)->execute('appearance');
->>>>>>> laraxot/dev
+        $appearanceConfig = app(GetTenantConfigValueAction::class)->execute('appearance');
         Assert::isArray($appearanceConfig);
 
         /** @var array<string, mixed> */
@@ -117,7 +107,7 @@ class Breadcrumb extends XotBasePage
     protected function getUpdateFormActions(): array
     {
         return [
-            Action::make('updateAction')->label(trans_string('Save Changes'))->submit('updateData'),
+            Action::make('updateAction')->submit('updateData'),
         ];
     }
 }

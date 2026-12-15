@@ -1,11 +1,15 @@
 ---
+title: "metodi duplicati analisi"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-11-23
+qmd: "Metodi Duplicati Analisi"
+issues: []
+discussions: []
 module: theme
-topic: metodi_duplicati_analisi
-canonical: ../../../Themes/docs/shared-components/METODI_DUPLICATI_ANALISI.md
+topic: METODI_DUPLICATI_ANALISI
+canonical: ../../../Themes/docs/shared-components/metodi_duplicati_analisi.md
 ---
 
-<<<<<<< HEAD
-See canonical documentation: ../../../Themes/docs/shared-components/METODI_DUPLICATI_ANALISI.md
-=======
-See canonical documentation: ../../../Themes/docs/shared-components/METODI_DUPLICATI_ANALISI.md
->>>>>>> laraxot/dev
+See canonical documentation: ../../../Themes/docs/shared-components/metodi_duplicati_analisi.md

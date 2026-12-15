@@ -7,6 +7,11 @@ use PHPUnit\Framework\Assert;
 
 use function Safe\glob;
 
+// Senza questo binding le closure di `test()`/`it()` restano legate a
+// PHPUnit\Framework\TestCase, cioe' a un caso di test SENZA applicazione
+// Laravel: `app()`, `config()` e le facade non si risolvono. Era la causa di
+// 94 fallimenti «Target class [config] does not exist» nel modulo
+// (base_quaeris_fila5#228).
 uses(TestCase::class);
 
 beforeEach(function (): void {
@@ -17,7 +22,6 @@ beforeEach(function (): void {
 test('there is exactly one canonical home page slug in json content', function (): void {
     $pagesPath = base_path('config/local/predict/database/content/pages');
     $globResult = glob($pagesPath.'/*.json');
-    Assert::assertNotFalse($globResult);
     /** @var list<string> $files */
     $files = $globResult;
 
@@ -41,11 +45,7 @@ test('italian header navigation uses mercati label', function (): void {
     /** @var array<string, string> $translations */
     $translations = require base_path('Themes/TwentyOne/lang/it/headernav.php');
 
-<<<<<<< HEAD
-   Assert::assertSame('Mercati', $translations['markets'] ?? null);
-=======
     Assert::assertSame('Mercati', $translations['markets'] ?? null);
->>>>>>> laraxot/dev
 });
 
 test('canonical homepage starts with a clear hero and contains onboarding blocks', function (): void {

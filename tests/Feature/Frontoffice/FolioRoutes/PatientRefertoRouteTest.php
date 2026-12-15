@@ -1,14 +1,11 @@
 <?php
 
 declare(strict_types=1);
-
 use Modules\Cms\Tests\TestCase;
 
 uses(TestCase::class);
-<<<<<<< HEAD
-t('GET /it/patient/referto acceptable', function (): void {
-=======
+
 it('GET /it/patient/referto acceptable', function (): void {
->>>>>>> laraxot/dev
-    $res = cmsGet('/it/patient/referto');
+    $res = $this->get('/it/patient/referto');
+    expect($res->getStatusCode())->toBeIn([200, 204, 301, 302, 303, 307, 308, 401, 403]);
 });

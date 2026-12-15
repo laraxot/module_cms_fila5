@@ -5,7 +5,13 @@ declare(strict_types=1);
 use Modules\Cms\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
+// Senza questo binding le closure di `test()`/`it()` restano legate a
+// PHPUnit\Framework\TestCase, cioe' a un caso di test SENZA applicazione
+// Laravel: `app()`, `config()` e le facade non si risolvono. Era la causa di
+// 94 fallimenti «Target class [config] does not exist» nel modulo
+// (base_quaeris_fila5#228).
 uses(TestCase::class);
+
 test('headernav auth ctas use theme localization keys and not legacy auth keys', function (): void {
     $paths = [
         base_path('Modules/Cms/resources/views/components/headernav/simple.blade.php'),
@@ -13,11 +19,7 @@ test('headernav auth ctas use theme localization keys and not legacy auth keys',
     ];
 
     foreach ($paths as $path) {
-<<<<<<< HEAD
-       $content = cmsReadFile($path);
-=======
         $content = cmsReadFile($path);
->>>>>>> laraxot/dev
 
         Assert::assertStringContainsString("@include('pub_theme::components.ui.auth-buttons'", $content);
         Assert::assertStringNotContainsString("__('user::auth.login-in')", $content);
@@ -34,11 +36,7 @@ test('headernav auth ctas delegate rendering to theme auth-buttons partial', fun
     ];
 
     foreach ($paths as $path) {
-<<<<<<< HEAD
-       $content = cmsReadFile($path);
-=======
         $content = cmsReadFile($path);
->>>>>>> laraxot/dev
 
         Assert::assertStringContainsString("@include('pub_theme::components.ui.auth-buttons', ['showLabels' => true, 'size' => 'md'])", $content);
     }

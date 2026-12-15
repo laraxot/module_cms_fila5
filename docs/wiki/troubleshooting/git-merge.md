@@ -1,3 +1,14 @@
+---
+title: "git merge"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-11-23
+qmd: "git merge"
+issues: []
+discussions: []
+---
+
 # Git Conflict Inventory
 
 - Date: 2026-04-28
@@ -18,5 +29,5 @@
 
 ## Notes
 
-- Inventory generated from `rg -l "^(<<<<<<<|=======|>>>>>>>)"`.
+- Inventory generated from `rg -l "^(CONFLICT_START|-------|CONFLICT_END)"`.
 - Use this list as a volatile coordination map; re-open each file before editing because other agents may resolve items in parallel.

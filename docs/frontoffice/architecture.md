@@ -1,3 +1,14 @@
+---
+title: "architecture"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-11-23
+qmd: "architecture"
+issues: []
+discussions: []
+---
+
 # Architettura Frontend
 
 ## Panoramica
@@ -107,9 +118,9 @@ I blocchi sono l'unità base di contenuto. Ogni blocco:
 ## Documentazione Correlata
 
 - [Gestione dei Temi](../themes/readme.md)
-- [Componenti UI](../components/readme.md)
-- [Configurazione Blocchi](../blocks/readme.md)
-- [Ottimizzazione Performance](../performance/readme.md)
+- [Componenti UI](../components/README.md)
+- [Configurazione Blocchi](../blocks/README.md)
+- [Ottimizzazione Performance](../performance/README.md)
 
 ## Collegamenti tra versioni di architecture.md
 * [architecture.md](docs/tecnico/filament/architecture.md)

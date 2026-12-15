@@ -1,4 +1,22 @@
+---
+title: "themes"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "themes"
+issues: []
+discussions: []
+status: draft
+---
+
 # Gestione Temi - Linee Guida e Riflessioni
+
+> **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
+> arrivano nella document root con un symlink, non con una copia. Per il
+> procedimento valido vedi
+> [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
+> Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
 
 ## Introduzione
 
@@ -36,7 +54,7 @@ laravel/Themes/One/
 npm run build
 
 # Pubblicazione
-npm run copy
+# public_html/themes/<Tema> è un symlink a laravel/Themes/<Tema>/public: niente copia (Modules/Xot/docs/wiki/concepts/public-html-symlink-assets.md)
 ```
 
 ## Riflessioni e Linee Guida
@@ -117,7 +135,7 @@ npm run copy
    ls -la public/themes/One
 
    # Forza copia
-   npm run copy -- --force
+   # public_html/themes/<Tema> è un symlink a laravel/Themes/<Tema>/public: niente copia (Modules/Xot/docs/wiki/concepts/public-html-symlink-assets.md)
    ```
 
 3. **Problemi di Cache**
@@ -154,5 +172,10 @@ npm run copy
 
 ## Collegamenti tra versioni di themes.md
 * [themes.md](docs/rules/themes.md)
-* [themes.md](laravel/modules/xot/docs/themes.md)
+* [themes.md](../../../Xot/docs/themes.md)
 * [themes.md](laravel/modules/cms/docs/frontoffice/themes.md)
+
+## Collegamenti tra documentazioni correlate
+
+* [Workflow degli asset del tema nel modulo Xot](../../../Xot/docs/theme-assets-workflow.md)
+* [Questa guida nel modulo Cms](themes.md)

@@ -4,24 +4,20 @@ declare(strict_types=1);
 
 namespace Modules\Cms\View\Components;
 
-use Illuminate\Contracts\View\Factory;
 use Illuminate\Contracts\View\View;
 use Illuminate\View\Component;
+use Modules\Cms\Actions\View\GetCmsViewAction;
 
 class AppLayout extends Component
 {
+    /** @see Modules/Cms/docs/adr/0001-cms-owns-page-resolution.md */
     /**
      * Get the view / contents that represents the component.
      */
-<<<<<<< HEAD
-   public function render(): Factory|View
-=======
-    public function render(): Factory|View
->>>>>>> laraxot/dev
+    public function render(): View
     {
-        $view = 'pub_theme::layouts.app';
-        $view_params = [];
+        app(GetCmsViewAction::class)->execute('pub_theme::components.layouts.app');
 
-        return view($view, $view_params);
+        return view('pub_theme::components.layouts.app');
     }
 }

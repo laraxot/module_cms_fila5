@@ -1,3 +1,14 @@
+---
+title: "namespaces"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "namespaces"
+issues: []
+discussions: []
+---
+
 # Convenzioni Namespace
 
 ## Struttura Base
@@ -91,7 +102,7 @@ return [
    - Fornire collegamenti bidirezionali
 
 ## Collegamenti
-- [Documentazione Filament](../filament/readme.md)
+- [Documentazione Filament](../filament/README.md)
 - [Struttura Moduli](../modules/structure.md)
 - [Convenzioni di Codice](../coding/conventions.md)
 - [Regole Traduzioni](../translations.md)

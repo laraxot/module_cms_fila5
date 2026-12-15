@@ -2,6 +2,7 @@
 
 declare(strict_types=1);
 
+use Illuminate\Support\Collection;
 use Modules\Cms\Database\Factories\PageContentFactory;
 use Modules\Cms\Database\Factories\PageFactory;
 use Modules\Cms\Database\Factories\SectionFactory;
@@ -11,10 +12,16 @@ use Modules\Cms\Models\Section;
 use Modules\Cms\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
+// Senza questo binding le closure di `test()`/`it()` restano legate a
+// PHPUnit\Framework\TestCase, cioe' a un caso di test SENZA applicazione
+// Laravel: `app()`, `config()` e le facade non si risolvono. Era la causa di
+// 94 fallimenti «Target class [config] does not exist» nel modulo
+// (base_quaeris_fila5#228).
 uses(TestCase::class);
+
 beforeEach(function (): void {
     /* @var \Modules\Cms\Tests\TestCase $this */
-    cmsSkipTest('Requires full Cms DB schema + container wiring; not available in minimal sqlite test bootstrap.');
+    cmsSkipTest('Requires full Cms DB schema + container wiring; the MySQL test database is not available in this workspace.');
 });
 
 test('cms module models work together in content management', function () {
@@ -27,11 +34,7 @@ test('cms module models work together in content management', function () {
         ],
     ]);
 
-<<<<<<< HEAD
-   $pageContent = PageContentFactory::new()->createOne([
-=======
     $pageContent = PageContentFactory::new()->createOne([
->>>>>>> laraxot/dev
         'slug' => 'home-content',
         'name' => ['en' => 'Home Content', 'it' => 'Contenuto Home'],
         'blocks' => [
@@ -39,11 +42,7 @@ test('cms module models work together in content management', function () {
         ],
     ]);
 
-<<<<<<< HEAD
-   $section = SectionFactory::new()->createOne([
-=======
     $section = SectionFactory::new()->createOne([
->>>>>>> laraxot/dev
         'slug' => 'hero-section',
         'name' => ['en' => 'Hero Section', 'it' => 'Sezione Hero'],
         'blocks' => [
@@ -55,13 +54,12 @@ test('cms module models work together in content management', function () {
     $pageContents = PageContent::where('slug', 'home-content')->get();
     $sections = Section::where('slug', 'hero-section')->get();
 
-<<<<<<< HEAD
-   Assert::assertCount(1, $pages);
-=======
     Assert::assertCount(1, $pages);
->>>>>>> laraxot/dev
     Assert::assertCount(1, $pageContents);
     Assert::assertCount(1, $sections);
+    Assert::assertTrue($pages->first()?->is($page));
+    Assert::assertTrue($pageContents->first()?->is($pageContent));
+    Assert::assertTrue($sections->first()?->is($section));
 });
 
 test('cms module handles multilingual content correctly', function () {
@@ -72,11 +70,7 @@ test('cms module handles multilingual content correctly', function () {
         'fr' => 'Contenu français',
     ];
 
-<<<<<<< HEAD
-   $page = PageFactory::new()->createOne([
-=======
     $page = PageFactory::new()->createOne([
->>>>>>> laraxot/dev
         'title' => $multilingualData,
         'content_blocks' => [
             'en' => [['type' => 'text', 'content' => 'English text']],
@@ -86,11 +80,7 @@ test('cms module handles multilingual content correctly', function () {
         ],
     ]);
 
-<<<<<<< HEAD
-   $pageContent = PageContentFactory::new()->createOne([
-=======
     $pageContent = PageContentFactory::new()->createOne([
->>>>>>> laraxot/dev
         'name' => $multilingualData,
         'blocks' => [
             'en' => [['type' => 'card', 'title' => 'English card']],
@@ -100,11 +90,7 @@ test('cms module handles multilingual content correctly', function () {
         ],
     ]);
 
-<<<<<<< HEAD
-   $section = SectionFactory::new()->createOne([
-=======
     $section = SectionFactory::new()->createOne([
->>>>>>> laraxot/dev
         'name' => $multilingualData,
         'blocks' => [
             'en' => [['type' => 'banner', 'title' => 'English banner']],
@@ -114,11 +100,7 @@ test('cms module handles multilingual content correctly', function () {
         ],
     ]);
 
-<<<<<<< HEAD
-   Assert::assertSame($multilingualData, $page->title);
-=======
     Assert::assertSame($multilingualData, $page->title);
->>>>>>> laraxot/dev
     Assert::assertSame($multilingualData, $pageContent->name);
     Assert::assertSame($multilingualData, $section->name);
 });
@@ -135,7 +117,7 @@ test('cms module handles complex block structures', function () {
                 'mobile' => 1,
             ],
             'items' => array_map(
-                fn ($i) => [
+                fn (mixed $i) => [
                     'id' => $i,
                     'type' => 'content_card',
                     'title' => "Card {$i}",
@@ -153,7 +135,7 @@ test('cms module handles complex block structures', function () {
                         'author' => "Author {$i}",
                         'published_at' => now()->subDays($i)->toISOString(),
                         'categories' => ['Category '.(($i % 3) + 1), 'Category '.((($i + 1) % 3) + 1)],
-                        'tags' => array_map(fn ($t) => "tag{$t}", range(1, 5)),
+                        'tags' => array_map(fn (int $t): string => "tag{$t}", range(1, 5)),
                         'reading_time' => rand(2, 10),
                     ],
                     'actions' => [
@@ -329,11 +311,7 @@ test('cms module handles complex block structures', function () {
         ],
     ];
 
-<<<<<<< HEAD
-   $page = PageFactory::new()->createOne(['content_blocks' => $complexBlocks]);
-=======
     $page = PageFactory::new()->createOne(['content_blocks' => $complexBlocks]);
->>>>>>> laraxot/dev
     $pageContent = PageContentFactory::new()->createOne(['blocks' => $complexBlocks]);
     $section = SectionFactory::new()->createOne(['blocks' => $complexBlocks]);
 
@@ -355,7 +333,7 @@ test('cms module handles bulk operations efficiently', function () {
     $pageContentsData = [];
     $sectionsData = [];
 
-    for ($i = 0; $i < 50; ++$i) {
+    for ($i = 0; $i < 50; $i++) {
         $pagesData[] = [
             'slug' => "page-{$i}",
             'title' => ['en' => "Page {$i}", 'it' => "Pagina {$i}"],
@@ -390,11 +368,7 @@ test('cms module handles bulk operations efficiently', function () {
     $pageContents = PageContent::where('slug', 'like', 'content-%')->get();
     $sections = Section::where('slug', 'like', 'section-%')->get();
 
-<<<<<<< HEAD
-   Assert::assertCount(50, $pages);
-=======
     Assert::assertCount(50, $pages);
->>>>>>> laraxot/dev
     Assert::assertCount(50, $pageContents);
     Assert::assertCount(50, $sections);
 
@@ -413,25 +387,21 @@ test('cms module supports complex query patterns', function () {
             'content_blocks' => [['type' => 'hero', 'title' => 'Hero Section']],
         ]);
 
-<<<<<<< HEAD
-   $pageContents = PageContentFactory::new()
-=======
     $pageContents = PageContentFactory::new()
->>>>>>> laraxot/dev
         ->count(8)
         ->create([
             'blocks' => [['type' => 'features', 'title' => 'Features']],
         ]);
 
-<<<<<<< HEAD
-   $sections = SectionFactory::new()
-=======
     $sections = SectionFactory::new()
->>>>>>> laraxot/dev
         ->count(6)
         ->create([
             'blocks' => [['type' => 'testimonial', 'title' => 'Testimonials']],
         ]);
+
+    Assert::assertCount(10, Collection::wrap($pages));
+    Assert::assertCount(8, Collection::wrap($pageContents));
+    Assert::assertCount(6, Collection::wrap($sections));
 
     $complexQuery = Page::query()->whereJsonContains('content_blocks', [['type' => 'hero']])->orderBy(
         'created_at',
@@ -440,13 +410,9 @@ test('cms module supports complex query patterns', function () {
 
     $results = $complexQuery->get();
 
-<<<<<<< HEAD
-   Assert::assertCount(10, $results);
-=======
     Assert::assertCount(10, $results);
->>>>>>> laraxot/dev
 
-    $heroPages = $results->filter(fn ($page) => collect($page->content_blocks)->contains('type', 'hero'));
+    $heroPages = $results->filter(fn (mixed $page) => collect($page->content_blocks)->contains('type', 'hero'));
 
     Assert::assertCount(10, $heroPages);
 });
@@ -458,31 +424,19 @@ test('cms module handles data consistency across models', function () {
         'content_blocks' => [['type' => 'text', 'content' => 'Initial content']],
     ]);
 
-<<<<<<< HEAD
-   $pageContent = PageContentFactory::new()->createOne([
-=======
     $pageContent = PageContentFactory::new()->createOne([
->>>>>>> laraxot/dev
         'slug' => 'consistent-content',
         'name' => ['en' => 'Consistent Content'],
         'blocks' => [['type' => 'card', 'title' => 'Initial card']],
     ]);
 
-<<<<<<< HEAD
-   $section = SectionFactory::new()->createOne([
-=======
     $section = SectionFactory::new()->createOne([
->>>>>>> laraxot/dev
         'slug' => 'consistent-section',
         'name' => ['en' => 'Consistent Section'],
         'blocks' => [['type' => 'banner', 'title' => 'Initial banner']],
     ]);
 
-<<<<<<< HEAD
-   $pageBlocks = is_array($page->content_blocks) ? $page->content_blocks : [];
-=======
     $pageBlocks = is_array($page->content_blocks) ? $page->content_blocks : [];
->>>>>>> laraxot/dev
     $pageContentBlocks = is_array($pageContent->blocks) ? $pageContent->blocks : [];
     $sectionBlocks = is_array($section->blocks) ? $section->blocks : [];
 
@@ -501,11 +455,7 @@ test('cms module handles data consistency across models', function () {
     $freshPage = $page->fresh();
     $freshPageContent = $pageContent->fresh();
     $freshSection = $section->fresh();
-<<<<<<< HEAD
-   Assert::assertInstanceOf(Page::class, $freshPage);
-=======
     Assert::assertInstanceOf(Page::class, $freshPage);
->>>>>>> laraxot/dev
     Assert::assertInstanceOf(PageContent::class, $freshPageContent);
     Assert::assertInstanceOf(Section::class, $freshSection);
 

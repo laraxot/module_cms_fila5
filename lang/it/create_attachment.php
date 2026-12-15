@@ -3,20 +3,6 @@
 declare(strict_types=1);
 
 return [
-    'actions' => [
-        'activeLocale' => [
-            'label' => 'activeLocale',
-        ],
-        'create' => [
-            'label' => 'create',
-        ],
-        'createAnother' => [
-            'label' => 'createAnother',
-        ],
-        'cancel' => [
-            'label' => 'cancel',
-        ],
-    ],
     'label' => 'Create Attachment',
     'plural_label' => 'Create Attachment (Plurale)',
     'navigation' => [
@@ -28,11 +14,7 @@ return [
         ],
         'label' => 'Create Attachment',
         'sort' => 1,
-<<<<<<< HEAD
-       'icon' => 'heroicon-o-rectangle-stack',
-=======
         'icon' => 'heroicon-o-rectangle-stack',
->>>>>>> laraxot/dev
     ],
     'fields' => [
         'id' => [

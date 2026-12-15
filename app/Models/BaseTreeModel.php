@@ -18,72 +18,68 @@ use Staudenmeir\LaravelAdjacencyList\Eloquent\HasRecursiveRelationships;
 /**
  * Modules\Cms\Models\BaseTreeModel.
  *
-<<<<<<< HEAD
-* @property int                    $id
-=======
- * @property int                    $id
->>>>>>> laraxot/dev
- * @property string                 $name
+ * @template TModel of Model
+ *
+ * @implements HasRecursiveRelationshipsContract<TModel>
+ *
+ * @property int $id
+ * @property string $name
  * @property array<int, mixed>|null $items
- * @property Carbon|null            $created_at
- * @property Carbon|null            $updated_at
- * @property string|null            $updated_by
- * @property string|null            $created_by
- * @property Carbon|null            $deleted_at
- * @property string|null            $deleted_by
+ * @property Carbon|null $created_at
+ * @property Carbon|null $updated_at
+ * @property string|null $updated_by
+ * @property string|null $created_by
+ * @property Carbon|null $deleted_at
+ * @property string|null $deleted_by
  *
- * @method static Builder|Menu newModelQuery()
- * @method static Builder|Menu newQuery()
- * @method static Builder|Menu onlyTrashed()
- * @method static Builder|Menu query()
- * @method static Builder|Menu whereCreatedAt($value)
- * @method static Builder|Menu whereCreatedBy($value)
- * @method static Builder|Menu whereDeletedAt($value)
- * @method static Builder|Menu whereDeletedBy($value)
- * @method static Builder|Menu whereId($value)
- * @method static Builder|Menu whereItems($value)
- * @method static Builder|Menu whereName($value)
- * @method static Builder|Menu whereUpdatedAt($value)
- * @method static Builder|Menu whereUpdatedBy($value)
- * @method static Builder|Menu withTrashed()
- * @method static Builder|Menu withoutTrashed()
+ * @method static Builder<static> newModelQuery()
+ * @method static Builder<static> newQuery()
+ * @method static Builder<static> onlyTrashed()
+ * @method static Builder<static> query()
+ * @method static Builder<static> whereCreatedAt($value)
+ * @method static Builder<static> whereCreatedBy($value)
+ * @method static Builder<static> whereDeletedAt($value)
+ * @method static Builder<static> whereDeletedBy($value)
+ * @method static Builder<static> whereId($value)
+ * @method static Builder<static> whereItems($value)
+ * @method static Builder<static> whereName($value)
+ * @method static Builder<static> whereUpdatedAt($value)
+ * @method static Builder<static> whereUpdatedBy($value)
+ * @method static Builder<static> withTrashed()
+ * @method static Builder<static> withoutTrashed()
  *
-<<<<<<< HEAD
-* @property string                                     $title
-=======
- * @property string                                     $title
->>>>>>> laraxot/dev
- * @property int|null                                   $parent_id
+ * @property string $title
+ * @property int|null $parent_id
  * @property Collection<int, static>|array<int, static> $children
- * @property int|null                                   $children_count
- * @property MediaCollection<int, Media>                $media
- * @property int|null                                   $media_count
- * @property Menu|null                                  $parent
- * @property Collection<int, static>|array<int, static> $ancestors                  The model's recursive parents.
- * @property int|null                                   $ancestors_count
- * @property Collection<int, static>|array<int, static> $ancestorsAndSelf           The model's recursive parents and itself.
- * @property int|null                                   $ancestors_and_self_count
- * @property Collection<int, static>|array<int, static> $bloodline                  The model's ancestors, descendants and itself.
- * @property int|null                                   $bloodline_count
- * @property Collection<int, static>|array<int, static> $childrenAndSelf            The model's direct children and itself.
- * @property int|null                                   $children_and_self_count
- * @property Collection<int, static>|array<int, static> $descendants                The model's recursive children.
- * @property int|null                                   $descendants_count
- * @property Collection<int, static>|array<int, static> $descendantsAndSelf         The model's recursive children and itself.
- * @property int|null                                   $descendants_and_self_count
- * @property Collection<int, static>|array<int, static> $parentAndSelf              The model's direct parent and itself.
- * @property int|null                                   $parent_and_self_count
- * @property Menu|null                                  $rootAncestor               The model's topmost parent.
- * @property Collection<int, static>|array<int, static> $siblings                   The parent's other children.
- * @property int|null                                   $siblings_count
- * @property Collection<int, static>|array<int, static> $siblingsAndSelf            All the parent's children.
- * @property int|null                                   $siblings_and_self_count
+ * @property int|null $children_count
+ * @property MediaCollection<int, Media> $media
+ * @property int|null $media_count
+ * @property Menu|null $parent
+ * @property Collection<int, static>|array<int, static> $ancestors The model's recursive parents.
+ * @property int|null $ancestors_count
+ * @property Collection<int, static>|array<int, static> $ancestorsAndSelf The model's recursive parents and itself.
+ * @property int|null $ancestors_and_self_count
+ * @property Collection<int, static>|array<int, static> $bloodline The model's ancestors, descendants and itself.
+ * @property int|null $bloodline_count
+ * @property Collection<int, static>|array<int, static> $childrenAndSelf The model's direct children and itself.
+ * @property int|null $children_and_self_count
+ * @property Collection<int, static>|array<int, static> $descendants The model's recursive children.
+ * @property int|null $descendants_count
+ * @property Collection<int, static>|array<int, static> $descendantsAndSelf The model's recursive children and itself.
+ * @property int|null $descendants_and_self_count
+ * @property Collection<int, static>|array<int, static> $parentAndSelf The model's direct parent and itself.
+ * @property int|null $parent_and_self_count
+ * @property Menu|null $rootAncestor The model's topmost parent.
+ * @property Collection<int, static>|array<int, static> $siblings The parent's other children.
+ * @property int|null $siblings_count
+ * @property Collection<int, static>|array<int, static> $siblingsAndSelf All the parent's children.
+ * @property int|null $siblings_and_self_count
  *
- * @method static Collection<int, static>                                 all($columns = ['*'])
- * @method static \Staudenmeir\LaravelAdjacencyList\Eloquent\Builder|Menu breadthFirst()
- * @method static \Staudenmeir\LaravelAdjacencyList\Eloquent\Builder|Menu depthFirst()
+ * @method static Collection<int, static> all($columns = ['*'])
+ * @method static \Staudenmeir\LaravelAdjacencyList\Eloquent\Builder<static> breadthFirst()
+ * @method static \Staudenmeir\LaravelAdjacencyList\Eloquent\Builder<static> depthFirst()
  * @method static \Staudenmeir\LaravelAdjacencyList\Eloquent\Builder|Menu doesntHaveChildren()
- * @method static Collection<int, static>                                 get($columns = ['*'])
+ * @method static Collection<int, static> get($columns = ['*'])
  * @method static \Staudenmeir\LaravelAdjacencyList\Eloquent\Builder|Menu getExpressionGrammar()
  * @method static \Staudenmeir\LaravelAdjacencyList\Eloquent\Builder|Menu hasChildren()
  * @method static \Staudenmeir\LaravelAdjacencyList\Eloquent\Builder|Menu hasParent()
@@ -94,63 +90,23 @@ use Staudenmeir\LaravelAdjacencyList\Eloquent\HasRecursiveRelationships;
  * @method static \Staudenmeir\LaravelAdjacencyList\Eloquent\Builder|Menu whereDepth($operator, $value = null)
  * @method static \Staudenmeir\LaravelAdjacencyList\Eloquent\Builder|Menu whereParentId($value)
  * @method static \Staudenmeir\LaravelAdjacencyList\Eloquent\Builder|Menu whereTitle($value)
-<<<<<<< HEAD
-* @method static \Staudenmeir\LaravelAdjacencyList\Eloquent\Builder|Menu withGlobalScopes(array<string, mixed> $scopes)
-=======
  * @method static \Staudenmeir\LaravelAdjacencyList\Eloquent\Builder|Menu withGlobalScopes(array<string, mixed> $scopes)
->>>>>>> laraxot/dev
  * @method static \Staudenmeir\LaravelAdjacencyList\Eloquent\Builder|Menu withRelationshipExpression($direction, callable $constraint, $initialDepth, $from = null, $maxDepth = null)
- * @method static Collection<int, static>                                 all($columns = ['*'])
- * @method static Collection<int, static>                                 get($columns = ['*'])
- * @method static Collection<int, static>                                 all($columns = ['*'])
- * @method static Collection<int, static>                                 get($columns = ['*'])
- * @method static Collection<int, static>                                 all($columns = ['*'])
- * @method static Collection<int, static>                                 get($columns = ['*'])
- * @method static Collection<int, static>                                 all($columns = ['*'])
- * @method static Collection<int, static>                                 get($columns = ['*'])
- * @method static Collection<int, static>                                 all($columns = ['*'])
- * @method static Collection<int, static>                                 get($columns = ['*'])
- * @method static Collection<int, static>                                 all($columns = ['*'])
- * @method static Collection<int, static>                                 get($columns = ['*'])
  *
  * @property ProfileContract|null $creator
  * @property ProfileContract|null $updater
+ * @see Modules/Cms/docs/adr/0001-cms-owns-page-resolution.md
  *
- * @method static Collection<int, static> all($columns = ['*'])
- * @method static Collection<int, static> get($columns = ['*'])
- * @method static Collection<int, static> all($columns = ['*'])
- * @method static Collection<int, static> get($columns = ['*'])
- * @method static Collection<int, static> all($columns = ['*'])
- * @method static Collection<int, static> get($columns = ['*'])
- * @method static Collection<int, static> all($columns = ['*'])
- * @method static Collection<int, static> get($columns = ['*'])
- * @method static Collection<int, static> all($columns = ['*'])
- * @method static Collection<int, static> get($columns = ['*'])
- * @method static Collection<int, static> all($columns = ['*'])
- * @method static Collection<int, static> get($columns = ['*'])
- * @method static Collection<int, static> all($columns = ['*'])
- * @method static Collection<int, static> get($columns = ['*'])
- * @method static Collection<int, static> all($columns = ['*'])
- * @method static Collection<int, static> get($columns = ['*'])
- * @method static Collection<int, static> all($columns = ['*'])
- * @method static Collection<int, static> get($columns = ['*'])
- * @method static Collection<int, static> all($columns = ['*'])
- * @method static Collection<int, static> get($columns = ['*'])
- * @method static Collection<int, static> all($columns = ['*'])
- * @method static Collection<int, static> get($columns = ['*'])
- * @method static Collection<int, static> all($columns = ['*'])
- * @method static Collection<int, static> get($columns = ['*'])
- * @method static Collection<int, static> all($columns = ['*'])
- * @method static Collection<int, static> get($columns = ['*'])
- * @method static Collection<int, static> all($columns = ['*'])
- * @method static Collection<int, static> get($columns = ['*'])
- * @method static MenuFactory             factory($count = null, $state = [])
+ * @method static MenuFactory factory($count = null, $state = [])
  *
  * @mixin \Eloquent
  */
 abstract class BaseTreeModel extends BaseModel implements HasRecursiveRelationshipsContract
 {
     use HasRecursiveRelationships;
+
+    /** @var string */
+    protected $title;
 
     /** @var list<string> */
     protected $fillable = [
@@ -159,12 +115,8 @@ abstract class BaseTreeModel extends BaseModel implements HasRecursiveRelationsh
         'parent_id',
     ];
 
-<<<<<<< HEAD
-   /** @var array<string, string> */
-=======
     /** @var array<string, string> */
->>>>>>> laraxot/dev
-    protected $schema = [
+    protected array $schema = [
         'id' => 'integer',
         'title' => 'string',
         'parent_id' => 'integer',
@@ -174,14 +126,16 @@ abstract class BaseTreeModel extends BaseModel implements HasRecursiveRelationsh
         'updated_by' => 'string',
     ];
 
-    #[\Override]
+    /** @property string $title */
     public function getLabel(): string
     {
-        return $this->title;
+        /** @var string $title */
+        $title = $this->title;
+
+        return $title;
     }
 
     /** @return array<string, string> */
-    #[\Override]
     protected function casts(): array
     {
         return [

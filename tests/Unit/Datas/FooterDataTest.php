@@ -8,80 +8,59 @@ use Modules\Cms\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 use Spatie\LaravelData\Data;
 
+// Senza questo binding le closure di `test()`/`it()` restano legate a
+// PHPUnit\Framework\TestCase, cioe' a un caso di test SENZA applicazione
+// Laravel: `app()`, `config()` e le facade non si risolvono. Era la causa di
+// 94 fallimenti «Target class [config] does not exist» nel modulo
+// (base_quaeris_fila5#228).
 uses(TestCase::class);
-test('FooterData can be instantiated', function (): void {
-    $footerData = new FooterData();
 
-    Assert::assertInstanceOf(FooterData::class, $footerData);
+test('FooterData can be instantiated', function (): void {
+    $footerData = new FooterData;
+
+    Assert::assertSame('cms::components.footer', $footerData->view);
 });
 
 test('FooterData extends Spatie Data', function (): void {
-    $footerData = new FooterData();
+    $parent = (new ReflectionClass(FooterData::class))->getParentClass();
 
-<<<<<<< HEAD
-   Assert::assertInstanceOf(Data::class, $footerData);
-=======
-    Assert::assertInstanceOf(Data::class, $footerData);
->>>>>>> laraxot/dev
+    Assert::assertNotFalse($parent);
+    Assert::assertSame(Data::class, $parent->getName());
 });
 
 test('FooterData implements Wireable interface', function (): void {
-    $footerData = new FooterData();
+    $interfaces = \Safe\class_implements(FooterData::class);
 
-<<<<<<< HEAD
-   Assert::assertInstanceOf(Wireable::class, $footerData);
-=======
-    Assert::assertInstanceOf(Wireable::class, $footerData);
->>>>>>> laraxot/dev
+    Assert::assertContains(Wireable::class, $interfaces);
 });
 
 test('FooterData has default view path', function (): void {
-    $footerData = new FooterData();
+    $footerData = new FooterData;
 
-<<<<<<< HEAD
-   Assert::assertSame('cms::components.footer', $footerData->view);
-=======
     Assert::assertSame('cms::components.footer', $footerData->view);
->>>>>>> laraxot/dev
 });
 
 test('FooterData has nullable background_color property', function (): void {
-    $footerData = new FooterData();
+    $footerData = new FooterData;
 
-<<<<<<< HEAD
-   Assert::assertNull($footerData->background_color);
-=======
     Assert::assertNull($footerData->background_color);
->>>>>>> laraxot/dev
 });
 
 test('FooterData has nullable background property', function (): void {
-    $footerData = new FooterData();
+    $footerData = new FooterData;
 
-<<<<<<< HEAD
-   Assert::assertNull($footerData->background);
-=======
     Assert::assertNull($footerData->background);
->>>>>>> laraxot/dev
 });
 
 test('FooterData has nullable overlay_color property', function (): void {
-    $footerData = new FooterData();
+    $footerData = new FooterData;
 
-<<<<<<< HEAD
-   Assert::assertNull($footerData->overlay_color);
-=======
     Assert::assertNull($footerData->overlay_color);
->>>>>>> laraxot/dev
 });
 
 test('FooterData rules method returns validation rules', function (): void {
     $rules = FooterData::rules();
-<<<<<<< HEAD
-   /* @var array<string, mixed> $rules */
-=======
     /* @var array<string, mixed> $rules */
->>>>>>> laraxot/dev
     Assert::assertArrayHasKey('background_color', $rules);
 
     Assert::assertArrayHasKey('background', $rules);
@@ -100,12 +79,6 @@ test('FooterData can be created from array using from method', function (): void
 
     $footerData = FooterData::from($data);
 
-<<<<<<< HEAD
-   Assert::assertInstanceOf(FooterData::class, $footerData);
-=======
-    Assert::assertInstanceOf(FooterData::class, $footerData);
->>>>>>> laraxot/dev
-
     Assert::assertSame('#ffffff', $footerData->background_color);
 
     Assert::assertSame('image.jpg', $footerData->background);
@@ -119,10 +92,6 @@ test('FooterData can be converted to array', function (): void {
     ]);
 
     $array = $footerData->toArray();
-<<<<<<< HEAD
-   /* @var array<string, mixed> $array */
-=======
     /* @var array<string, mixed> $array */
->>>>>>> laraxot/dev
     Assert::assertArrayHasKey('background_color', $array);
 });

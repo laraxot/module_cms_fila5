@@ -1,3 +1,14 @@
+---
+title: "theme reusability"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "theme reusability"
+issues: []
+discussions: []
+---
+
 # Best Practices per la Riusabilità dei Temi
 
 ## Errori Comuni da Evitare
@@ -178,7 +189,7 @@ Prima di committare modifiche a un tema, verificare che:
 
 ## Collegamenti
 
-- [Documentazione Temi](/laravel/modules/cms/docs/themes/readme.md)
+- [Documentazione Temi](/laravel/modules/cms/docs/themes/README.md)
 - [Configurazione Temi](/laravel/modules/cms/docs/themes/configuration.md)
 - [Testing dei Temi](/laravel/modules/cms/docs/themes/testing.md)
 

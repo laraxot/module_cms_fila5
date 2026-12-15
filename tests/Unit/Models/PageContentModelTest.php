@@ -8,12 +8,17 @@ use Modules\Tenant\Models\Traits\SushiToJsons;
 use PHPUnit\Framework\Assert;
 use Spatie\Translatable\HasTranslations;
 
+// Senza questo binding le closure di `test()`/`it()` restano legate a
+// PHPUnit\Framework\TestCase, cioe' a un caso di test SENZA applicazione
+// Laravel: `app()`, `config()` e le facade non si risolvono. Era la causa di
+// 94 fallimenti «Target class [config] does not exist» nel modulo
+// (base_quaeris_fila5#228).
 uses(TestCase::class);
+
 describe('PageContent Model', function (): void {
     test('page content model can be instantiated', function (): void {
-        $model = new PageContent;
+        Assert::assertSame(PageContent::class, (new PageContent)::class);
 
-        Assert::assertInstanceOf(PageContent::class, $model);
     });
 
     test('page content model has expected fillable fields', function (): void {
@@ -61,16 +66,10 @@ describe('PageContent Model', function (): void {
     });
 
     test('page content model has getRows method', function (): void {
-<<<<<<< HEAD
         $model = new PageContent;
+
+        Assert::assertContainsOnlyArray($model->getRows());
     });
 
     test('page content model has sluggable method', function (): void {})->todo('Serve una asserzione di comportamento: l\'esistenza di un metodo su una classe nota e\' decidibile staticamente, quindi non prova niente.');
-=======
-        $model = new PageContent();
-    });
-
-    test('page content model has sluggable method', function (): void {
-    })->todo('Serve una asserzione di comportamento: l\'esistenza di un metodo su una classe nota e\' decidibile staticamente, quindi non prova niente.');
->>>>>>> laraxot/dev
 });

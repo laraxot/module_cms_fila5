@@ -1,3 +1,14 @@
+---
+title: "footer"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "footer"
+issues: []
+discussions: []
+---
+
 # Footer Component Reference (CMS Module)
 
 Questo documento è un riferimento al componente Footer implementato nel tema One.
@@ -44,8 +55,8 @@ return [
 
 ## Collegamenti Utili
 
-- [Tema One - Overview](/laravel/themes/one/docs/readme.md)
-- [CMS Module - Components](/laravel/modules/cms/docs/components.md)
+- [Tema One - Overview](/laravel/themes/one/docs/README.md)
+- [CMS Module - Components](/laravel/Modules/Cms/docs/components.md)
 - [Integrazione Temi](/laravel/modules/cms/docs/themes.md)
 
 ## Collegamenti tra versioni di footer.md

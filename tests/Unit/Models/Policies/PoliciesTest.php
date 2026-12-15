@@ -8,29 +8,27 @@ use Modules\Cms\Models\Policies\SectionPolicy;
 use Modules\Cms\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
+// Senza questo binding le closure di `test()`/`it()` restano legate a
+// PHPUnit\Framework\TestCase, cioe' a un caso di test SENZA applicazione
+// Laravel: `app()`, `config()` e le facade non si risolvono. Era la causa di
+// 94 fallimenti «Target class [config] does not exist» nel modulo
+// (base_quaeris_fila5#228).
 uses(TestCase::class);
-test('PagePolicy can be instantiated', function () {
-    $policy = new PagePolicy();
 
-    Assert::assertInstanceOf(PagePolicy::class, $policy);
+test('PagePolicy can be instantiated', function () {
+    $policy = new PagePolicy;
+    Assert::assertSame(PagePolicy::class, $policy::class);
+
 });
 
 test('MenuPolicy can be instantiated', function () {
-    $policy = new MenuPolicy();
+    $policy = new MenuPolicy;
+    Assert::assertSame(MenuPolicy::class, $policy::class);
 
-<<<<<<< HEAD
-   Assert::assertInstanceOf(MenuPolicy::class, $policy);
-=======
-    Assert::assertInstanceOf(MenuPolicy::class, $policy);
->>>>>>> laraxot/dev
 });
 
 test('SectionPolicy can be instantiated', function () {
-    $policy = new SectionPolicy();
+    $policy = new SectionPolicy;
+    Assert::assertSame(SectionPolicy::class, $policy::class);
 
-<<<<<<< HEAD
-   Assert::assertInstanceOf(SectionPolicy::class, $policy);
-=======
-    Assert::assertInstanceOf(SectionPolicy::class, $policy);
->>>>>>> laraxot/dev
 });

@@ -8,7 +8,13 @@ use Modules\Cms\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 use Staudenmeir\LaravelAdjacencyList\Eloquent\HasRecursiveRelationships;
 
+// Senza questo binding le closure di `test()`/`it()` restano legate a
+// PHPUnit\Framework\TestCase, cioe' a un caso di test SENZA applicazione
+// Laravel: `app()`, `config()` e le facade non si risolvono. Era la causa di
+// 94 fallimenti «Target class [config] does not exist» nel modulo
+// (base_quaeris_fila5#228).
 uses(TestCase::class);
+
 test('BaseTreeModel is abstract and extends BaseModel', function () {
     $reflection = new ReflectionClass(BaseTreeModel::class);
 
@@ -23,26 +29,19 @@ test('BaseTreeModel implements HasRecursiveRelationships', function () {
     $reflection = new ReflectionClass(BaseTreeModel::class);
     $traits = $reflection->getTraitNames();
 
-<<<<<<< HEAD
-   Assert::assertTrue(in_array(HasRecursiveRelationships::class, $traits));
-=======
     Assert::assertTrue(in_array(HasRecursiveRelationships::class, $traits));
->>>>>>> laraxot/dev
 });
 
 test('BaseTreeModel has expected fillable fields', function () {
     // Create a concrete implementation for testing
-    $model = new class extends BaseTreeModel {
+    $model = new class extends BaseTreeModel
+    {
         protected $table = 'test';
     };
 
     $fillable = $model->getFillable();
 
-<<<<<<< HEAD
-   Assert::assertContains('title', $fillable);
-=======
     Assert::assertContains('title', $fillable);
->>>>>>> laraxot/dev
 
     Assert::assertContains('items', $fillable);
 
@@ -51,17 +50,14 @@ test('BaseTreeModel has expected fillable fields', function () {
 
 test('BaseTreeModel has expected casts', function () {
     // Create a concrete implementation for testing
-    $model = new class extends BaseTreeModel {
+    $model = new class extends BaseTreeModel
+    {
         protected $table = 'test';
     };
 
     $casts = $model->getCasts();
 
-<<<<<<< HEAD
-   Assert::assertArrayHasKey('items', $casts);
-=======
     Assert::assertArrayHasKey('items', $casts);
->>>>>>> laraxot/dev
 
     Assert::assertSame('array', $casts['items']);
 });

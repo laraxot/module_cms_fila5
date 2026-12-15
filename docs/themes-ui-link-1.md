@@ -1,3 +1,14 @@
+---
+title: "themes ui link 1"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "themes ui link 1"
+issues: []
+discussions: []
+---
+
 # Collegamenti ai Temi e UI
 
 Questo documento fornisce collegamenti bidirezionali tra il modulo Cms e il modulo UI per quanto riguarda i temi.
@@ -11,7 +22,7 @@ Secondo le regole di organizzazione della documentazione:
 
 ## Collegamenti ai Temi nel Modulo UI
 
-- [Componenti UI](../../ui/docs/readme.md) - Panoramica dei componenti UI disponibili
+- [Componenti UI](../../UI/docs/README.md) - Panoramica dei componenti UI disponibili
 - [Layout e Temi](../../ui/docs/layouts-and-themes.md) - Documentazione sui layout e temi
 - [Componenti Blade](../../ui/docs/blade-components.md) - Componenti Blade riutilizzabili
 

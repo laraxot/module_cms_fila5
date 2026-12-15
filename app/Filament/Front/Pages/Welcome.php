@@ -11,19 +11,13 @@ class Welcome extends XotBasePage
 {
     public string $view_type = 'home';
 
-<<<<<<< HEAD
-   /** @var array<string, mixed> */
-=======
     /** @var array<string, mixed> */
->>>>>>> laraxot/dev
     public array $containers = [];
 
     /** @var array<string, mixed> */
     public array $items = [];
 
     public ?Model $instanceModel = null;
-
-    protected string $view = 'pub_theme::home';
 
     protected static string $layout = 'pub_theme::components.layouts.app';
 
@@ -39,11 +33,7 @@ class Welcome extends XotBasePage
 
     public function initView(): void
     {
-<<<<<<< HEAD
-       $primaryView = $this->view;
-=======
         $primaryView = $this->view;
->>>>>>> laraxot/dev
         if (! view()->exists($primaryView)) {
             $this->view = 'cms::filament.front.pages.welcome';
         }

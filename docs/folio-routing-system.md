@@ -1,3 +1,14 @@
+---
+title: "folio routing system"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "folio routing system"
+issues: []
+discussions: []
+---
+
 # Sistema di Routing e Localizzazione con Laravel Folio
 
 ## Collegamenti correlati
@@ -5,7 +16,7 @@
 - [Gestione Route Folio](/laravel/modules/cms/project_docs/gestione-route-folio.md)
 - [Frontoffice Flow](/laravel/modules/cms/project_docs/frontoffice-flow.md)
 - [Volt Folio Structure](/laravel/modules/cms/project_docs/volt_folio_structure.md)
-- [Documentazione generale progetto](/project_docs/readme.md)
+- [Documentazione generale progetto](/project_docs/README.md)
 
 ## Panoramica
 

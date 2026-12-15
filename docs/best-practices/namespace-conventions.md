@@ -1,3 +1,14 @@
+---
+title: "namespace conventions"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "namespace conventions"
+issues: []
+discussions: []
+---
+
 # Convenzioni dei Namespace
 
 ## Struttura Base dei Namespace
@@ -145,7 +156,7 @@ it('uses correct namespace for view models', function () {
 
 - [PSR-4 Autoloading Standard](https://www.php-fig.org/psr/psr-4/)
 - [Laravel Module Development](https://laravel.com/docs/10.x/packages)
-- [Best Practices](/laravel/modules/cms/docs/best-practices/readme.md)
+- [Best Practices](/laravel/modules/cms/docs/best-practices/README.md)
 - [Architettura Modulare](/laravel/modules/cms/docs/architecture.md)
 
 ## Collegamenti tra versioni di namespace-conventions.md

@@ -7,11 +7,16 @@ use Modules\Cms\Actions\View\GetCmsViewAction;
 use Modules\Cms\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
+// Senza questo binding le closure di `test()`/`it()` restano legate a
+// PHPUnit\Framework\TestCase, cioe' a un caso di test SENZA applicazione
+// Laravel: `app()`, `config()` e le facade non si risolvono. Era la causa di
+// 94 fallimenti «Target class [config] does not exist» nel modulo
+// (base_quaeris_fila5#228).
 uses(TestCase::class);
-test('GetCmsViewAction can be instantiated', function () {
-    $action = new GetCmsViewAction();
 
-    Assert::assertInstanceOf(GetCmsViewAction::class, $action);
+test('GetCmsViewAction can be instantiated', function () {
+    Assert::assertSame(GetCmsViewAction::class, (new GetCmsViewAction)::class);
+
 });
 
 test('GetCmsViewAction execute method with existing view', function () {
@@ -20,13 +25,9 @@ test('GetCmsViewAction execute method with existing view', function () {
         ->with('ui::empty')
         ->andReturn(true);
 
-    $action = new GetCmsViewAction();
+    $action = new GetCmsViewAction;
     $result = $action->execute('ui::empty');
-<<<<<<< HEAD
-   Assert::assertSame('ui::empty', $result);
-=======
     Assert::assertSame('ui::empty', $result);
->>>>>>> laraxot/dev
 });
 
 test('GetCmsViewAction execute method throws exception for non-existing view', function () {
@@ -35,5 +36,8 @@ test('GetCmsViewAction execute method throws exception for non-existing view', f
         ->with('non.existing.view')
         ->andReturn(false);
 
-    $action = new GetCmsViewAction();
+    $action = new GetCmsViewAction;
+
+    expect(fn () => $action->execute('non.existing.view'))
+        ->toThrow(Exception::class, 'View not found: non.existing.view');
 });

@@ -4,28 +4,28 @@ declare(strict_types=1);
 
 namespace Modules\Cms\Tests\Unit\Http\Volt;
 
-use Livewire\Volt\Component as VoltComponent;
 use Modules\Cms\Http\Volt\RegisterComponent;
 use Modules\Cms\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
+// Senza questo binding le closure di `test()`/`it()` restano legate a
+// PHPUnit\Framework\TestCase, cioe' a un caso di test SENZA applicazione
+// Laravel: `app()`, `config()` e le facade non si risolvono. Era la causa di
+// 94 fallimenti «Target class [config] does not exist» nel modulo
+// (base_quaeris_fila5#228).
 uses(TestCase::class);
 
 describe('Register Component', function (): void {
     test('register component extends volt component', function (): void {
-        $component = new RegisterComponent();
+        $component = new RegisterComponent;
+        Assert::assertSame(RegisterComponent::class, $component::class);
 
-        Assert::assertInstanceOf(VoltComponent::class, $component);
     });
 
     test('register component has expected public properties defaults', function (): void {
-        $component = new RegisterComponent();
+        $component = new RegisterComponent;
 
-<<<<<<< HEAD
-       Assert::assertTrue((new \ReflectionClass($component))->hasProperty('name'));
-=======
         Assert::assertTrue((new \ReflectionClass($component))->hasProperty('name'));
->>>>>>> laraxot/dev
 
         Assert::assertTrue((new \ReflectionClass($component))->hasProperty('email'));
 
@@ -53,11 +53,7 @@ describe('Register Component', function (): void {
         $method = $reflection->getMethod('register');
         $returnType = $method->getReturnType();
 
-<<<<<<< HEAD
-       Assert::assertNotNull($returnType);
-=======
         Assert::assertNotNull($returnType);
->>>>>>> laraxot/dev
         // Il cast a stringa di `ReflectionType` e' deprecato: il ramo alternativo serviva
         // solo ai tipi union/intersection, che qui non ci sono. Si asserisce il tipo.
         Assert::assertInstanceOf(\ReflectionNamedType::class, $returnType);

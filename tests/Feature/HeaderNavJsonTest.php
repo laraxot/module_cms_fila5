@@ -10,6 +10,11 @@ use Modules\Tenant\Actions\Config\GetTenantFilePathAction;
 use Modules\Xot\Actions\Cast\SafeStringCastAction;
 use PHPUnit\Framework\Assert;
 
+// Senza questo binding le closure di `test()`/`it()` restano legate a
+// PHPUnit\Framework\TestCase, cioe' a un caso di test SENZA applicazione
+// Laravel: `app()`, `config()` e le facade non si risolvono. Era la causa di
+// 94 fallimenti «Target class [config] does not exist» nel modulo
+// (base_quaeris_fila5#228).
 uses(TestCase::class);
 
 /**
@@ -34,12 +39,7 @@ function headerNavConfig(): array
 }
 
 /**
-<<<<<<< HEAD
  * @param  array<string, mixed>  $config
-=======
- * @param array<string, mixed> $config
- *
->>>>>>> laraxot/dev
  * @return list<array<string, mixed>>
  */
 function primaryNavItems(array $config): array
@@ -60,18 +60,13 @@ function primaryNavItems(array $config): array
     }
 
     /** @var list<array<string, mixed>> $normalized */
-    $normalized = array_values(array_filter($items, static fn ($item): bool => is_array($item)));
+    $normalized = array_values(array_filter($items, static fn (mixed $item): bool => is_array($item)));
 
     return $normalized;
 }
 
 /**
-<<<<<<< HEAD
  * @param  list<array<string, mixed>>  $items
-=======
- * @param list<array<string, mixed>> $items
- *
->>>>>>> laraxot/dev
  * @return list<string>
  */
 function navItemSlugs(array $items): array

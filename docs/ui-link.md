@@ -1,3 +1,14 @@
+---
+title: "ui link"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-11-23
+qmd: "ui link"
+issues: []
+discussions: []
+---
+
 # Collegamenti al Modulo UI
 
 Questo documento fornisce collegamenti bidirezionali tra il modulo Cms e il modulo UI.
@@ -10,7 +21,7 @@ Secondo le regole di organizzazione della documentazione:
 
 ## Collegamenti Principali
 
-- [Componenti UI](../../ui/project_docs/readme.md) - Panoramica dei componenti UI disponibili
+- [Componenti UI](../../ui/project_docs/README.md) - Panoramica dei componenti UI disponibili
 - [Componenti Filament](../../ui/project_docs/filament-components.md) - Componenti personalizzati per Filament
 - [Componenti Blade](../../ui/project_docs/blade-components.md) - Componenti Blade riutilizzabili
 

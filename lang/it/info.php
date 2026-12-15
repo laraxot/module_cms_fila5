@@ -6,31 +6,18 @@ return [
     'fields' => [
         'title' => [
             'label' => 'title',
-            'placeholder' => 'title',
-            'helper_text' => 'title',
-            'description' => 'title',
-            'tooltip' => '',
         ],
         'description' => [
-            'label' => 'description',
-            'placeholder' => 'description',
-            'helper_text' => 'description',
-            'description' => 'description',
             'tooltip' => '',
+            'label' => 'description',
         ],
         'logo' => [
-            'label' => 'logo',
-            'placeholder' => 'logo',
-            'helper_text' => 'logo',
-            'description' => 'logo',
             'tooltip' => '',
+            'label' => 'logo',
         ],
         'copyright' => [
-            'label' => 'copyright',
-            'placeholder' => 'copyright',
-            'helper_text' => 'copyright',
-            'description' => 'copyright',
             'tooltip' => '',
+            'label' => 'copyright',
         ],
     ],
     'label' => 'Info',
@@ -44,11 +31,7 @@ return [
         ],
         'label' => 'Info',
         'sort' => 1,
-<<<<<<< HEAD
-       'icon' => 'heroicon-o-rectangle-stack',
-=======
         'icon' => 'heroicon-o-rectangle-stack',
->>>>>>> laraxot/dev
     ],
     'actions' => [
         'create' => [

@@ -7,22 +7,42 @@ use Mcamara\LaravelLocalization\Facades\LaravelLocalization;
 use Modules\Cms\Http\Middleware\SetFolioLocale;
 use Modules\Cms\Tests\TestCase;
 use PHPUnit\Framework\Assert;
-use Symfony\Component\HttpFoundation\Response;
 
+// Senza questo binding le closure di `test()`/`it()` restano legate a
+// PHPUnit\Framework\TestCase, cioe' a un caso di test SENZA applicazione
+// Laravel: `app()`, `config()` e le facade non si risolvono. Era la causa di
+// 94 fallimenti «Target class [config] does not exist» nel modulo
+// (base_quaeris_fila5#228).
 uses(TestCase::class);
-test('it uses user language with highest priority', function (): void {
-    LaravelLocalization::shouldReceive('setLocale')->once()->with('fr');
+
+test('it lets a supported url locale override the saved user language', function (): void {
+    LaravelLocalization::shouldReceive('getSupportedLanguagesKeys')
+        ->once()
+        ->andReturn(['it', 'en', 'de', 'fr']);
+    LaravelLocalization::shouldReceive('setLocale')->once()->with('en');
 
     $request = Request::create('/en/some-page', 'GET');
     $request->setUserResolver(fn (): object => (object) ['lang' => 'fr']);
 
     $middleware = new SetFolioLocale();
     $response = $middleware->handle($request, fn (Request $req) => response('ok'));
-<<<<<<< HEAD
-   Assert::assertInstanceOf(Response::class, $response);
-=======
-    Assert::assertInstanceOf(Response::class, $response);
->>>>>>> laraxot/dev
+
+    Assert::assertSame(200, $response->getStatusCode());
+
+    Assert::assertSame('en', app()->getLocale());
+});
+
+test('it uses the saved user language when the url has no locale prefix', function (): void {
+    LaravelLocalization::shouldReceive('getSupportedLanguagesKeys')
+        ->once()
+        ->andReturn(['it', 'en', 'de', 'fr']);
+    LaravelLocalization::shouldReceive('setLocale')->once()->with('fr');
+
+    $request = Request::create('/some-page', 'GET');
+    $request->setUserResolver(fn (): object => (object) ['lang' => 'fr']);
+
+    $middleware = new SetFolioLocale();
+    $response = $middleware->handle($request, fn (Request $req) => response('ok'));
 
     Assert::assertSame(200, $response->getStatusCode());
 
@@ -42,11 +62,6 @@ test('it uses first url segment when locale is supported', function (): void {
 
     $middleware = new SetFolioLocale();
     $response = $middleware->handle($request, fn (Request $req) => response('ok'));
-<<<<<<< HEAD
-   Assert::assertInstanceOf(Response::class, $response);
-=======
-    Assert::assertInstanceOf(Response::class, $response);
->>>>>>> laraxot/dev
 
     Assert::assertSame(200, $response->getStatusCode());
 
@@ -68,11 +83,6 @@ test('it falls back to default app locale when url segment is not supported', fu
 
     $middleware = new SetFolioLocale();
     $response = $middleware->handle($request, fn (Request $req) => response('ok'));
-<<<<<<< HEAD
-   Assert::assertInstanceOf(Response::class, $response);
-=======
-    Assert::assertInstanceOf(Response::class, $response);
->>>>>>> laraxot/dev
 
     Assert::assertSame(200, $response->getStatusCode());
 
