@@ -18,8 +18,6 @@ class GuestLayout extends Component
      */
     public function render(): View|Htmlable|\Closure|string
     {
-        app(GetCmsViewAction::class)->execute('pub_theme::components.layouts.guest');
-
-        return ViewFacade::make('pub_theme::components.layouts.guest');
+        return ViewFacade::make(app(GetCmsViewAction::class)->execute('pub_theme::components.layouts.guest'));
     }
 }

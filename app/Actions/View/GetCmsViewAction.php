@@ -18,9 +18,10 @@ class GetCmsViewAction
      * specifically addressing PHPStan's `view-string` type requirement.
      *
      * @param  string  $viewName  The name of the view to resolve (e.g., 'pub_theme::components.sections.home' or 'cms::components.section')
-     * @return string The resolved and existing view name
+     * @return view-string The resolved and existing view name
      *
      * @throws \Exception If the view does not exist
+     *
      * @see Modules/Cms/docs/contracts/README.md
      */
     public function execute(string $viewName): string

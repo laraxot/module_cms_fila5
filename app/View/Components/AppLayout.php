@@ -16,8 +16,6 @@ class AppLayout extends Component
      */
     public function render(): View
     {
-        app(GetCmsViewAction::class)->execute('pub_theme::components.layouts.app');
-
-        return view('pub_theme::components.layouts.app');
+        return view(app(GetCmsViewAction::class)->execute('pub_theme::components.layouts.app'));
     }
 }
