@@ -79,6 +79,15 @@ Il codice di oggi contraddice la decisione in due punti. Misurato il 2026-11-26,
    metodo esce alla riga 117. Le pagine `Modules/Fixcity/resources/views/pages/api` sono montate lo stesso, da
    `FolioVoltServiceProvider.php:193-199`. Da decidere: togliere `registerFolioApiRoutes()` dal Fixcity.
 
+3. Corretto (laraxot/module_fixcity_fila5#283, verificato con Pest e col server locale): il middleware globale
+   `RedirectUnlocalizedPath` (aggiunto il 2026-11-26) mandava `/api/...` a `/it/api/...` (404) perche' la pagina
+   pigliatutto del tema `[container0]/[slug0]` sotto `/it` combacia con quasi tutto. Rotte rotte: mappa e API pubbliche
+   (`/api/tickets/list`, `/api/tickets/geojson`, `/api/app-manifest`). Ora `RedirectUnlocalizedPathAction` non tocca i
+   percorsi sotto una cartella montata senza lingua (l'`/api` di questo ADR) ne' quelli il cui primo segmento e' di rotte
+   vere; test `Modules/Cms/tests/Unit/Actions/RedirectUnlocalizedPathActionTest.php` (group `CMS-REDIRECT-UNLOCALIZED-INV-1`).
+   Resta: `/livewire/zzz` va ancora a `/it/livewire/zzz` (404 del tema), perche' Livewire 4 usa il prefisso
+   `livewire-<hash>`; il test `ThemedNotFoundPageTest` lo segnala.
+
 Inoltre il test e il riferimento `related` citavano `../bmad/0003-folio-volt-sole-owner.md`, che non esiste: il documento
 vero è [docs/bmad/folio-volt-sole-owner.md](../../archive/docs-legacy/docs/bmad/folio-volt-sole-owner.md) (qui corretto; il docblock del test, riga 9,
 resta da correggere).

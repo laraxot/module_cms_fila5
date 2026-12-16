@@ -85,6 +85,10 @@ del repository:
   verificato in questa passata (il server di sviluppo non era raggiungibile): se `PageSlugMiddleware` trova la pagina per lo
   slug (il JSON dichiara `"slug": "login"`, il middleware cerca prima `auth.login`), `/it/auth/login` risponde 503 a tutti.
   Da decidere (lead): togliere `guest` dai due JSON, oppure ammettere `guest` e gestire i loggati (decisione D17 dice di no).
+  **Risolto (laraxot/module_fixcity_fila5#283):** `guest` tolto dai due `login.json`, coerente con D17. Verificato con Pest su
+  database isolato: `/it/auth/login` rispondeva 503 (log `Middleware CMS 'guest' non ammesso`). Il loggato non resta sulla pagina:
+  la pagina Folio `Themes/Sixteen/resources/views/pages/auth/login.blade.php` lo manda all'URL post-login con
+  `GetPostLoginUrlAction` (non usa `guest`, che punterebbe a `route('dashboard')`, 404 nel front office).
 - Limite del test `PageJsonMiddlewareAllowlistTest`: le voci con un backslash (FQCN) sono tolte prima di chiamare
   `ValidatePageMiddlewareAction` (righe 75-79) e controllate solo con `class_exists` (riga 92). Un FQCN nel JSON passa il test
   anche se nessun provider l'ha aggiunto alla allowlist; a runtime, invece, viene rifiutato (503).
@@ -98,5 +102,5 @@ del repository:
   `CMS-PAGE-SLUG-INV-1`, `-INV-2`, `-INV-3`, `-INV-5`, `-INV-7`, `-INV-8`): 503 se la protezione non è determinabile,
   nessun middleware fuori allowlist viene eseguito, log senza dati personali, `auth` e `throttle` girano davvero.
 - `Modules/Cms/tests/Unit/Content/PageJsonMiddlewareAllowlistTest.php`: ogni JSON di pagina del repository dichiara solo
-  middleware in allowlist (oggi rosso per i due `guest`, vedi Stato attuale).
+  middleware in allowlist.
 - Contratto: [validate-page-middleware-action.md](../contracts/validate-page-middleware-action.md).
