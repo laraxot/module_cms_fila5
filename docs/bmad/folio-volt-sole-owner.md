@@ -1,4 +1,6 @@
 ---
+created: 2026-12-01
+updated: 2026-12-16
 title: "FolioVoltServiceProvider è l'unico owner Folio"
 type: rule
 module: Cms
@@ -9,7 +11,7 @@ related:
   - ../laravel-folio-governance.md
   - ../wiki/concepts/folio-filesystem-routing-no-web-php.md
   - ./README.md
-  - ../../../Activity/docs/bmad/stories/0030-folio-routing-centralization.story.md
+  - ../../../Activity/docs/stories/0030-folio-routing-centralization.story.md
   - ../../../Activity/docs/prompts/01.md
   - ../../../../../docs/chat/INDEX.md
 ---
