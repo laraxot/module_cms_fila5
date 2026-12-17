@@ -1,4 +1,6 @@
 ---
+created: 2026-11-30
+updated: 2026-12-16
 title: "Overflow history (ceiling 100)"
 type: digest
 status: active
@@ -1510,7 +1512,7 @@ find Modul
 - Wiki scopo: docs/wiki/scopo.md creato.
 - Stato: documentato, non risolto.
 
-### `bmad/stories/0002-cms-folio-locale-auth-redirect.dev.md` — Development record
+### `stories/0002-cms-folio-locale-auth-redirect.dev.md` — Development record
 
 
 # Development record
