@@ -1,0 +1,252 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'navigation' => [
+        'name' => 'Pagine',
+        'plural' => 'Pagine',
+        'group' => [
+            'name' => 'Gestione Contenuti',
+            'description' => 'Gestione delle pagine del sito',
+        ],
+        'label' => 'Pagina',
+        'sort' => 5,
+        'icon' => 'heroicon-o-document',
+    ],
+    'fields' => [
+        'seo' => [
+            'label' => 'Come appare su Google',
+            'helper_text' => 'Titolo e descrizione nei risultati di ricerca. Vuoti: il titolo della pagina e il suo primo testo.',
+        ],
+        'schema_type' => [
+            'label' => 'Tipo di pagina (dati strutturati)',
+            'helper_text' => 'Elenco = CollectionPage, Chi siamo = AboutPage, Contatti = ContactPage. Vuoto: lo decide il sito.',
+        ],
+        'id' => [
+            'label' => 'ID',
+            'placeholder' => 'ID della pagina',
+            'tooltip' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'title' => [
+            'label' => 'Titolo',
+            'placeholder' => 'Titolo della pagina',
+            'helper_text' => '',
+            'description' => '',
+            'tooltip' => '',
+        ],
+        'slug' => [
+            'label' => 'Slug',
+            'placeholder' => 'Slug della pagina',
+            'helper_text' => '',
+            'description' => '',
+            'tooltip' => '',
+        ],
+        'content' => [
+            'label' => 'Contenuto',
+            'placeholder' => 'Contenuto della pagina',
+            'tooltip' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'meta_title' => [
+            'label' => 'Titolo per Google',
+            'placeholder' => 'Meta titolo per SEO',
+            'tooltip' => '',
+            'helper_text' => 'Max ~60 caratteri, senza il nome del sito (lo aggiunge da solo). Diverso per ogni pagina.',
+            'description' => '',
+        ],
+        'meta_description' => [
+            'label' => 'Descrizione per Google',
+            'placeholder' => 'Meta descrizione per SEO',
+            'tooltip' => '',
+            'helper_text' => '1-2 frasi, max ~155 caratteri: cosa trova chi apre la pagina. Diversa per ogni pagina.',
+            'description' => '',
+        ],
+        'status' => [
+            'label' => 'Stato',
+            'placeholder' => 'Stato della pagina',
+            'options' => [
+                'published' => 'Pubblicata',
+                'draft' => 'Bozza',
+                'scheduled' => 'Programmata',
+                'archived' => 'Archiviata',
+            ],
+            'tooltip' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'layout' => [
+            'label' => 'Layout',
+            'placeholder' => 'Layout della pagina',
+            'options' => [
+                'default' => 'Predefinito',
+                'full-width' => 'Larghezza piena',
+                'sidebar' => 'Con barra laterale',
+            ],
+            'tooltip' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'parent_id' => [
+            'label' => 'Pagina Genitore',
+            'placeholder' => 'Seleziona la pagina genitore',
+            'tooltip' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'order' => [
+            'label' => 'Ordine',
+            'placeholder' => 'Ordine di visualizzazione',
+            'tooltip' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'lang' => [
+            'label' => 'Lingua',
+            'placeholder' => 'Seleziona la lingua della pagina',
+            'tooltip' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'updated_at' => [
+            'label' => 'Ultima Modifica',
+            'placeholder' => 'Data e ora ultima modifica',
+            'tooltip' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'toggleColumns' => [
+            'label' => 'Attiva/Disattiva Colonne',
+            'tooltip' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'reorderRecords' => [
+            'label' => 'Riordina',
+            'tooltip' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'resetFilters' => [
+            'label' => 'Azzera filtri',
+            'tooltip' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'applyFilters' => [
+            'label' => 'Applica filtri',
+            'tooltip' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'openFilters' => [
+            'label' => 'Filtri',
+            'tooltip' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'delete' => [
+            'label' => 'Elimina',
+            'tooltip' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'edit' => [
+            'label' => 'Modifica',
+            'tooltip' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'view' => [
+            'label' => 'Vista',
+            'tooltip' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'create' => [
+            'label' => 'Nuovo',
+            'tooltip' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'message' => [
+            'label' => 'Messaggio',
+            'tooltip' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'footer_blocks' => [
+            'label' => 'Blocchi del piè di pagina',
+            'tooltip' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+        'caption' => [
+            'label' => 'Caption',
+            'tooltip' => '',
+            'helper_text' => '',
+            'description' => '',
+        ],
+    ],
+    'actions' => [
+        'create' => [
+            'label' => 'Crea Pagina',
+        ],
+        'edit' => 'Modifica Pagina',
+        'delete' => 'Elimina Pagina',
+        'publish' => 'Pubblica',
+        'unpublish' => 'Ritira',
+        'archive' => 'Archivia',
+        'restore' => 'Ripristina',
+        'preview' => 'Anteprima',
+        'activeLocale' => [
+            'label' => 'Lingua',
+        ],
+        'logout' => [
+            'tooltip' => '',
+            'icon' => 'logout',
+            'label' => 'Esci',
+        ],
+        'profile' => [
+            'tooltip' => 'profile',
+            'icon' => 'profile',
+            'label' => 'Profilo',
+        ],
+    ],
+    'messages' => [
+        'created' => 'Pagina creata con successo',
+        'updated' => 'Pagina aggiornata con successo',
+        'deleted' => 'Pagina eliminata con successo',
+        'published' => 'Pagina pubblicata con successo',
+        'unpublished' => 'Pagina ritirata con successo',
+        'archived' => 'Pagina archiviata con successo',
+        'restored' => 'Pagina ripristinata con successo',
+    ],
+    'validation' => [
+        'title_required' => 'Il titolo è obbligatorio',
+        'slug_unique' => 'Lo slug deve essere unico',
+        'content_required' => 'Il contenuto è obbligatorio',
+    ],
+    'model' => [
+        'label' => 'page.model',
+    ],
+    'sections' => [
+        'Content' => [
+            'label' => 'Content',
+            'heading' => 'Content',
+        ],
+        'Sidebar' => [
+            'label' => 'Sidebar',
+            'heading' => 'Sidebar',
+        ],
+        'Footer' => [
+            'label' => 'Footer',
+            'heading' => 'Footer',
+        ],
+    ],
+    'label' => 'Pagina',
+    'plural_label' => 'Pagine',
+];
