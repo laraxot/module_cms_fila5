@@ -99,26 +99,26 @@ Section::make('Anteprima')
 
 ### Modulo Xot (Core)
 - [README.md](../../Xot/docs/README.md) - Indice principale della documentazione
-- [Struttura dei Moduli](../../Xot/docs/module-structure.md) - Struttura standard dei moduli
-- [Case Sensitivity delle Directory](../../Xot/docs/directory-case-sensitivity.md) - Regole per la case sensitivity
+- [Struttura dei Moduli](../../Xot/docs/wiki/reference/raccolta-funzionalita.md#module-structure-4b732588ac) - Struttura standard dei moduli
+- [Case Sensitivity delle Directory](../../Xot/docs/wiki/reference/raccolta-funzionalita.md#directory-case-sensitivity-16e9a82dff) - Regole per la case sensitivity
 - [Regole per le directory](../../Xot/docs/wiki/rules/laravel-folders-lowercase.mdc) - Convenzioni di naming e case sensitivity
-- [Regole per i Namespace](best-practices/namespace-conventions.md) - Convenzioni per i namespace
+- [Regole per i Namespace](wiki/reference/raccolta-conoscenza.md#namespace-conventions-fd9226d9d2) - Convenzioni per i namespace
 
 ### Filament
-- [Componenti Filament](best-practices/filament-components.md) - Struttura e convenzioni dei componenti
+- [Componenti Filament](wiki/reference/raccolta-interfaccia.md#filament-components-9b2116869f) - Struttura e convenzioni dei componenti
 - [Widget Filament](../../xot/project_docs/filament/widgets/xot-base-widget.md) - Documentazione su XotBaseWidget
 - [Polling nei Widget](../../xot/project_docs/filament/widgets/filament_widgets_polling.md) - Implementazione del polling
 - [Risorse Filament](../../xot/project_docs/filament-resources.md) - Struttura delle risorse Filament
 
 ### Moduli Correlati
-- [Lang - Filament Translations](../../Lang/docs/filament-translations.md) - Traduzioni in Filament
+- [Lang - Filament Translations](../../Lang/docs/wiki/reference/raccolta-interfaccia.md#filament-translations-75ae805fd0) - Traduzioni in Filament
 - [UI - Form Filament Widgets](../../ui/project_docs/form_filament_widgets.md) - Widget per form Filament
 - [User - Filament Best Practices](../../user/project_docs/filament_best_practices.md) - Best practices per Filament
 
 ### Documentazione Interna
 - [README del modulo Cms](./README.md) - Indice principale del modulo Cms
-- [Filament Widget Registrazione](./filament-widget-registrazione.md) - Widget di registrazione
-- [Filament Widgets in Blade](./filament-widgets-in-blade.md) - Uso dei widget in Blade
+- [Filament Widget Registrazione](wiki/reference/raccolta-interfaccia-parte-b.md#filament-widget-registrazione-fe651c62fb) - Widget di registrazione
+- [Filament Widgets in Blade](wiki/reference/raccolta-interfaccia-parte-b.md#filament-widgets-in-blade-a5311f3e6e) - Uso dei widget in Blade
 
 ---
 

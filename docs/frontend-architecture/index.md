@@ -13,7 +13,7 @@ discussions: []
 
 > Questo documento è un indice e un’introduzione ai dettagli specifici dell’architettura frontend per il modulo Cms.
 
-- [Struttura della Homepage](../frontend-architecture/struttura-homepage.md)
+- [Struttura della Homepage](../wiki/reference/raccolta-interfaccia-parte-b.md#struttura-homepage-b27b9d97c5)
 - [Componenti Disponibili](../blocks.md)
 - [Come Funziona](../frontend-architecture/come-funziona.md)
 - [Best Practices](../best-practices.md)

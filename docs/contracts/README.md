@@ -48,7 +48,7 @@ Regole: [regola canonica](../../../Xot/docs/rules/action-behavioral-contract.md)
 
 ## Indici e template
 
-- [INDEX.md](INDEX.md) — inventario machine-readable dei contratti Cms.
+- [index.md](index.md) — inventario machine-readable dei contratti Cms.
 - [_template.md](_template.md) — template minimo `type: contract` con `action: <FQCN>` e le sei sezioni.
 
 ## Verifica

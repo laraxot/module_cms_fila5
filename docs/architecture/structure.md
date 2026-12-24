@@ -101,9 +101,9 @@ Modules/Cms/
 ## Collegamenti Bidirezionali
 - [README](README.md) - Documentazione principale del modulo
 - [Architettura](architecture.md) - Architettura del sistema CMS
-- [Struttura Moduli Laravel](../struttura-moduli-laravel.md) - Struttura standard dei moduli Laravel
+- [Struttura Moduli Laravel](../wiki/reference/raccolta-funzionalita-parte-f.md#struttura-moduli-laravel-0fbffcaeac) - Struttura standard dei moduli Laravel
 - [Namespace Moduli](namespace-moduli-laravel-<nome progetto>.md) - Convenzioni di namespace
-- [Struttura Route e Viste](../struttura-route-e-viste.md) - Organizzazione di route e viste
+- [Struttura Route e Viste](../wiki/reference/raccolta-funzionalita-parte-f.md#struttura-route-e-viste-e3daab1f2c) - Organizzazione di route e viste
 
 ## Vedi Anche
 - [Modulo Xot](../../../Xot/docs/README.md) - Struttura base dei moduli

@@ -11,7 +11,7 @@ discussions:
   - "https://github.com/laraxot/base_fixcity_fila5/discussions/273"
 related:
   - ../../../../../../docs/wiki/bmad/architecture-folio-page-shell.md
-  - ../../folio_routing_system.md
+  - ../reference/raccolta-funzionalita-parte-b.md#folio-routing-system-035c977a4c
   - ../../../../../../docs/wiki/memories/volt-route-params-mount-contract.md
   - ../../../../../Themes/Sixteen/docs/wiki/concepts/folio-route-params-mount.md
 ---

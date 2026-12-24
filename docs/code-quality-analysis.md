@@ -156,10 +156,10 @@ discussions: []
 
 ## 📚 Collegamenti Documentazione
 
-- [PHPMD Report](./phpmd-report.md) - Analisi precedente PHPMD
-- [Filament Integration](./filament_integration.md) - Integrazione Filament
+- [PHPMD Report](wiki/reference/raccolta-verifiche.md#phpmd-report-b9a8e18816) - Analisi precedente PHPMD
+- [Filament Integration](wiki/reference/raccolta-interfaccia-parte-b.md#filament-integration-823720d051) - Integrazione Filament
 - [Testing Guidelines](./testing.md) - Linee guida testing
-- [Optimization Analysis](./optimization-analysis.md) - Analisi ottimizzazioni
+- [Optimization Analysis](wiki/reference/raccolta-funzionalita-parte-d.md#optimization-analysis-ef2845b0e8) - Analisi ottimizzazioni
 
 ---
 

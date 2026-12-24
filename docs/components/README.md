@@ -64,23 +64,23 @@ Il sistema di componenti UI di il progetto è costruito su una base solida di be
 ## Categorie di Componenti
 
 ### Elementi Core
-- **[Button](core-elements/button.md)** - Pulsanti interattivi per azioni primarie e secondarie
-- **[Button Group](core-elements/button-group.md)** - Raggruppamenti logici di pulsanti correlati
-- **[Icon Button](core-elements/icon-button.md)** - Pulsanti compatti con icone per azioni specifiche
-- **[Rating Bar](core-elements/rating-bar.md)** - Sistema di valutazione visuale
-- **[Switch](core-elements/switch.md)** - Toggle per stati binari
+- **[Button](../wiki/reference/raccolta-interfaccia.md#button-cab11224d6)** - Pulsanti interattivi per azioni primarie e secondarie
+- **[Button Group](../wiki/reference/raccolta-interfaccia.md#button-group-8aae7db823)** - Raggruppamenti logici di pulsanti correlati
+- **[Icon Button](../wiki/reference/raccolta-interfaccia.md#icon-button-75478b5986)** - Pulsanti compatti con icone per azioni specifiche
+- **[Rating Bar](../wiki/reference/raccolta-interfaccia.md#rating-bar-991c41c31a)** - Sistema di valutazione visuale
+- **[Switch](../wiki/reference/raccolta-interfaccia.md#switch-39bf52a1cb)** - Toggle per stati binari
 
 ### Display Dati
-- **[Accordion](data-display/accordion.md)** - Contenuti collassabili per ottimizzare lo spazio
-- **[Alert](data-display/alert.md)** - Sistema di notifiche e feedback
+- **[Accordion](../wiki/reference/raccolta-interfaccia.md#accordion-5e7e2909e3)** - Contenuti collassabili per ottimizzare lo spazio
+- **[Alert](../wiki/reference/raccolta-interfaccia.md#alert-6e9ebf2252)** - Sistema di notifiche e feedback
 - **[Avatar](data-display/avatar.md)** - Rappresentazione visuale degli utenti
 - **[Badge](data-display/badge.md)** - Indicatori di stato e notifiche
 - **[Card](data-display/card.md)** - Contenitori modulari per informazioni correlate
 - **[Chip](data-display/chip.md)** - Elementi compatti per tag e selezioni
-- **[List](data-display/list.md)** - Visualizzazione strutturata di dati sequenziali
-- **[Progress Bar](data-display/progress-bar.md)** - Indicatori di avanzamento
-- **[Table](data-display/table.md)** - Visualizzazione tabellare dei dati
-- **[Timeline](data-display/timeline.md)** - Rappresentazione cronologica degli eventi
+- **[List](../wiki/reference/raccolta-interfaccia.md#list-4c4b5b6870)** - Visualizzazione strutturata di dati sequenziali
+- **[Progress Bar](../wiki/reference/raccolta-interfaccia.md#progress-bar-67108ab54d)** - Indicatori di avanzamento
+- **[Table](../wiki/reference/raccolta-interfaccia.md#table-fe01be083f)** - Visualizzazione tabellare dei dati
+- **[Timeline](../wiki/reference/raccolta-interfaccia.md#timeline-477b3ca567)** - Rappresentazione cronologica degli eventi
 
 ### Navigazione
 - **[Breadcrumb](navigation/breadcrumb.md)** - Navigazione gerarchica

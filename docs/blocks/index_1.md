@@ -15,8 +15,8 @@ discussions: []
 - [Indice CMS](../index.md)
 - [README CMS](../README.md)
 - [Blocchi](../blocks.md)
-- [Componenti Blocchi Contenuto](../componenti-blocchi-contenuto.md)
-- [Namespace Componenti Blocchi](../namespace-componenti-blocchi.md)
+- [Componenti Blocchi Contenuto](../wiki/reference/raccolta-interfaccia.md#componenti-blocchi-contenuto-11f605e99c)
+- [Namespace Componenti Blocchi](../wiki/reference/raccolta-interfaccia-parte-c.md#namespace-componenti-blocchi-8ec82bf836)
 - [Documentazione Generale](../../../../../docs/README.md)
 - [Collegamenti Documentazione](../../../../../docs/collegamenti-documentazione.md)
 
@@ -27,14 +27,14 @@ I blocchi sono componenti riutilizzabili che compongono le sezioni del sito. Ogn
 
 ### Navigazione e Layout
 - [Header](./HEADER.md) - Blocco header con logo, navigazione e dropdown utente
-- [Footer](./footer.md) - Blocco footer con copyright, link e contatti
-- [Navigation](./navigation.md) - Blocco di navigazione personalizzabile
+- [Footer](../wiki/reference/raccolta-funzionalita.md#footer-1c262f5ef2) - Blocco footer con copyright, link e contatti
+- [Navigation](../wiki/reference/raccolta-funzionalita-parte-a.md#navigation-7de0798b0d) - Blocco di navigazione personalizzabile
 - [Container](./CONTAINER.md) - Blocco container per strutturare il layout
 
 ### Contenuti
-- [Hero](./hero.md) - Blocco hero per sezioni in evidenza
+- [Hero](../wiki/reference/raccolta-funzionalita.md#hero-8989d2e759) - Blocco hero per sezioni in evidenza
 - [Text](./TEXT.md) - Blocco testo per contenuti testuali
-- [CTA](./cta.md) - Blocco call-to-action per conversioni
+- [CTA](../wiki/reference/raccolta-funzionalita.md#cta-e5e44504f0) - Blocco call-to-action per conversioni
 - [Features](./FEATURES.md) - Blocco per elencare caratteristiche/servizi
 - [Testimonials](./TESTIMONIALS.md) - Blocco per testimonianze
 - [Team](./TEAM.md) - Blocco per presentare il team
@@ -50,7 +50,7 @@ I blocchi sono componenti riutilizzabili che compongono le sezioni del sito. Ogn
 ### Interattivi
 - [Form](./FORM.md) - Blocco per form di contatto
 - [Map](./MAP.md) - Blocco per mappe
-- [Social](./social.md) - Blocco per link social
+- [Social](../wiki/reference/raccolta-funzionalita-parte-a.md#social-20c0f6f204) - Blocco per link social
 - [Search](./SEARCH.md) - Blocco per ricerca
 
 ## Struttura dei Blocchi

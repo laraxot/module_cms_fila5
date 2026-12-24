@@ -2422,7 +2422,7 @@ Il lavoro correttivo e' documentato in [phpstan-test-wave-cms.story.md](raccolta
 
 - [phpstan-test-wave-cms.story.md](raccolta-storie-e-requisiti-parte-c.md#phpstan-test-wave-cms-story-078897f10c) — dettaglio cause e file toccati
 - [testing.md](raccolta-verifiche-parte-a.md#testing-c7f6993de0) — contratto PestHelpers / TestCase
-- [00-INDEX.md](../00-INDEX.md) — indice docs modulo
+- [00-INDEX.md](../../00-INDEX.md) — indice docs modulo
 
 
 <a id="phpstan-cms-zero-dev-d1567dd178"></a>
@@ -2473,7 +2473,7 @@ Pest **non eseguito**: `.env.testing` punta a MySQL (regola DB sacri).
 ## Decisioni aperte
 
 - `XotPanelControllerTest.php` mantiene il nome ma testa "nessun Controller HTTP nel Cms"; il nome del file e' fuorviante, rinominarlo richiede un `git mv` fuori dal brief.
-- `ResolvePageModelExposureTest` usa la `Tests\TestCase` della radice: li' `cmsSkipTest()` lancerebbe `LogicException` (serve `Modules\Cms\Tests\TestCase`), quindi lo skip e' dichiarativo (`->skip(...)`). Il file dichiara anche `uses(TestCase::class)` mentre `tests/pest.php` lega `Modules\Cms\Tests\TestCase` a `Feature`/`Unit`: da verificare con Pest in CI.
+- `ResolvePageModelExposureTest` usa la `Tests\TestCase` della radice: li' `cmsSkipTest()` lancerebbe `LogicException` (serve `Modules\Cms\Tests\TestCase`), quindi lo skip e' dichiarativo (`->skip(...)`). Il file dichiara anche `uses(TestCase::class)` mentre `tests/Pest.php` lega `Modules\Cms\Tests\TestCase` a `Feature`/`Unit`: da verificare con Pest in CI.
 - `app/docs/config.php` e' un config Jigsaw dentro `app/` (PSR-4): fuori posto, non spostato (nessuna cancellazione/spostamento).
 - `Page.php` tiene ancora `@method static ... getBlocksBySlug` duplicato; `PageSchemaBuilder` duplicato orfano (nota aperta 2026-10-06, non toccato).
 - `docs/testing.md` e `docs/phpstan-compliance.md` contengono ancora marker `<<<<<<< HEAD` del rebase aperto: non risolti (stato git dell'utente).
@@ -2821,7 +2821,7 @@ Fase BMAD: implementazione e quality gate. Seconda sessione sulla lane cms, avvi
 
 - **Quaeris non ha il JSON della homepage** (`config/local/quaeris/database/` non esiste): i test di architettura dei blocchi si saltano con un messaggio. Se per questo progetto la homepage deve esserci, cambiare in `TestCase::homepageJsonForBlocksArchitecture()` `markTestSkipped` in `fail`. Restano i test che asseriscono testi di un altro progetto (`HomepageContentManagementTest`, `FilamentBlocksIntegrationTest`).
 - **23 docblock `/** @var` e 3 cast `(string) $response->getContent()`** introdotti nella prima passata restano: `PageManagementBusinessLogicTest` 10, `TestHelper` 4, `CmsContentManagementTest` 3, `Auth/registertypetest` 3, `Unit/Models/PageTest` 2, `PestHelpers` 1 (`cmsJsonDecodeFile`, gia' in HEAD). La radice e' `@property array<array-key, mixed>` su `Page`, `PageContent`, `Section`: tipizzare li' la forma tradotta (lingua => lista di blocchi) e togliere i `@var` nei test. Serve decidere la forma, quindi non e' stato fatto in silenzio.
-- **Docs del modulo:** la radice di `docs/` ha ancora centinaia di `.md` fuori posto (DOC-004/006 aperti in `docs/00-INDEX.md`), con guide stantie che descrivono `getFormSchema()` statico sulla Resource (`filament_forms.md`, `FILAMENT-RESOURCE-GUIDELINES.md`, `filament-resource-guidelines.md`). Non spostate ne' rinumerate.
+- **Docs del modulo:** la radice di `docs/` ha ancora centinaia di `.md` fuori posto (DOC-004/006 aperti in `docs/00-index.md`), con guide stantie che descrivono `getFormSchema()` statico sulla Resource (`filament_forms.md`, `FILAMENT-RESOURCE-GUIDELINES.md`, `filament-resource-guidelines.md`). Non spostate ne' rinumerate.
 
 
 <a id="phpstan-wave2-constant-type-coverage-story-21b4d894a0"></a>

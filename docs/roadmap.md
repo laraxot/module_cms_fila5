@@ -13,45 +13,45 @@ discussions: []
 
 ## Current roadmap
 
-- [Overview](roadmap/00-overview.md)
-- [Now](roadmap/01-now.md)
-- [Next](roadmap/02-next.md)
-- [Later](roadmap/03-later.md)
-- [Risks and dependencies](roadmap/04-risks.md)
+- [Overview](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#00-overview-dcc3613ee3)
+- [Now](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#01-now-dee90f209c)
+- [Next](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#02-next-634f0127ec)
+- [Later](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#03-later-7b00a20828)
+- [Risks and dependencies](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#04-risks-c98ea1e40c)
 
 ## Legacy / existing roadmap docs
 
-- [module-implementation-roadmap.md](module-implementation-roadmap.md)
-- [phpstan-errors-roadmap.md](phpstan-errors-roadmap.md)
-- [phpstan-fixes-roadmap.md](phpstan-fixes-roadmap.md)
+- [module-implementation-roadmap.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#module-implementation-roadmap-a8062b7b38)
+- [phpstan-errors-roadmap.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#phpstan-errors-roadmap-8e16333f1e)
+- [phpstan-fixes-roadmap.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#phpstan-fixes-roadmap-ef4e7c3339)
 - [phpstan-roadmap.md](phpstan-roadmap.md)
-- [phpstan-scripts-roadmap.md](phpstan-scripts-roadmap.md)
+- [phpstan-scripts-roadmap.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#phpstan-scripts-roadmap-5ea251a641)
 - [roadmap/00-index.md](roadmap/00-index.md)
-- [roadmap/00-overview.md](roadmap/00-overview.md)
-- [roadmap/01-current-state.md](roadmap/01-current-state.md)
-- [roadmap/01-now.md](roadmap/01-now.md)
-- [roadmap/02-goals.md](roadmap/02-goals.md)
-- [roadmap/02-next.md](roadmap/02-next.md)
-- [roadmap/03-later.md](roadmap/03-later.md)
-- [roadmap/03-workstreams.md](roadmap/03-workstreams.md)
-- [roadmap/04-milestones.md](roadmap/04-milestones.md)
-- [roadmap/04-risks.md](roadmap/04-risks.md)
-- [roadmap/05-risks.md](roadmap/05-risks.md)
-- [roadmap/2025-q4-roadmap.md](roadmap/roadmap-q4.md)
+- [roadmap/00-overview.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#00-overview-dcc3613ee3)
+- [roadmap/01-current-state.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#01-current-state-811aadb00c)
+- [roadmap/01-now.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#01-now-dee90f209c)
+- [roadmap/02-goals.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#02-goals-7e5101f2fd)
+- [roadmap/02-next.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#02-next-634f0127ec)
+- [roadmap/03-later.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#03-later-7b00a20828)
+- [roadmap/03-workstreams.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#03-workstreams-054ff2df00)
+- [roadmap/04-milestones.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#04-milestones-43de9a6aa3)
+- [roadmap/04-risks.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#04-risks-c98ea1e40c)
+- [roadmap/05-risks.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#05-risks-a3c00940d0)
+- [roadmap/2025-q4-roadmap.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#roadmap-q4-1ea1abdf4e)
 - [roadmap/README.md](roadmap/README.md)
-- [roadmap/features/documentation.md](roadmap/features/documentation.md)
-- [roadmap/legacy-roadmap.md](roadmap/legacy-roadmap.md)
-- [roadmap/legacy/legacy-roadmap-2.md](roadmap/legacy/legacy-roadmap-2.md)
-- [roadmap/legacy/legacy-roadmap-3.md](roadmap/legacy/legacy-roadmap-3.md)
-- [roadmap/legacy/legacy-roadmap-and-issues.md](roadmap/legacy/legacy-roadmap-and-issues.md)
-- [roadmap/legacy/legacy-roadmap-complete.md](roadmap/legacy/legacy-roadmap-complete.md)
-- [roadmap/legacy/legacy-roadmap-x.md](roadmap/legacy/legacy-roadmap-x.md)
-- [roadmap/legacy/legacy-roadmap.md](roadmap/legacy/legacy-roadmap.md)
-- [roadmap/phases.md](roadmap/phases.md)
+- [roadmap/features/documentation.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#documentation-940e9d4321)
+- [roadmap/legacy-roadmap.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#legacy-roadmap-9e5b0f5a5c)
+- [roadmap/legacy/legacy-roadmap-2.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#legacy-roadmap-2-a610003b6c)
+- [roadmap/legacy/legacy-roadmap-3.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#legacy-roadmap-3-0a5a9af1fe)
+- [roadmap/legacy/legacy-roadmap-and-issues.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#legacy-roadmap-and-issues-9cb2fc5949)
+- [roadmap/legacy/legacy-roadmap-complete.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#legacy-roadmap-complete-030a9e9eff)
+- [roadmap/legacy/legacy-roadmap-x.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#legacy-roadmap-x-fdae198cd5)
+- [roadmap/legacy/legacy-roadmap.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#legacy-roadmap-6bd1a2fea3)
+- [roadmap/phases.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#phases-81f59e1e87)
 - [roadmap/q4-roadmap.md](roadmap/q4-roadmap.md)
 - [roadmap/roadmap.md](roadmap/roadmap.md)
-- [roadmap/status.md](roadmap/status.md)
-- [roadmap/tasks.md](roadmap/tasks.md)
+- [roadmap/status.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#status-1968d137be)
+- [roadmap/tasks.md](wiki/reference/raccolta-storie-e-requisiti-parte-b.md#tasks-331e7c80d7)
 - [roadmap/tasks/advanced-block-system.md](roadmap/tasks/advanced-block-system.md)
 - [roadmap/tasks/ai-powered-content-generation.md](roadmap/tasks/ai-powered-content-generation.md)
 - [roadmap/tasks/headless-cms-api.md](roadmap/tasks/headless-cms-api.md)
@@ -78,11 +78,11 @@ discussions: []
 
 | # | Task | File | Priorita' | % |
 |---|------|------|-----------|---|
-| 1 | Ridurre suppressioni PHPStan (10) | [task-ridurre-phpstan-suppressioni.md](task-ridurre-phpstan-suppressioni.md) | Alta | 0% |
-| 2 | Completare sistema blocks | [task-completare-sistema-blocks.md](task-completare-sistema-blocks.md) | Alta | 60% |
-| 3 | Migliorare test Folio/Volt routing | [task-test-folio-volt-routing.md](task-test-folio-volt-routing.md) | Media | 40% |
-| 4 | Consolidare documentazione (315 file) | [task-consolidare-documentazione.md](task-consolidare-documentazione.md) | Media | 20% |
-| 5 | Implementare versioning pagine | [task-versioning-pagine.md](task-versioning-pagine.md) | Bassa | 0% |
+| 1 | Ridurre suppressioni PHPStan (10) | [task-ridurre-phpstan-suppressioni.md](wiki/reference/raccolta-verifiche-parte-a.md#task-ridurre-phpstan-suppressioni-b2ae9a8331) | Alta | 0% |
+| 2 | Completare sistema blocks | [task-completare-sistema-blocks.md](wiki/reference/raccolta-funzionalita-parte-f.md#task-completare-sistema-blocks-39b6018bad) | Alta | 60% |
+| 3 | Migliorare test Folio/Volt routing | [task-test-folio-volt-routing.md](wiki/reference/raccolta-verifiche-parte-a.md#task-test-folio-volt-routing-6c77de31bb) | Media | 40% |
+| 4 | Consolidare documentazione (315 file) | [task-consolidare-documentazione.md](wiki/reference/raccolta-funzionalita-parte-f.md#task-consolidare-documentazione-1646e9da81) | Media | 20% |
+| 5 | Implementare versioning pagine | [task-versioning-pagine.md](wiki/reference/raccolta-funzionalita-parte-f.md#task-versioning-pagine-1e7754a302) | Bassa | 0% |
 
 ---
 

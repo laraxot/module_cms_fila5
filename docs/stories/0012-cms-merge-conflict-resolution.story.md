@@ -22,7 +22,7 @@ Owner: AI Agent (BMAD sprint)
 - Scope: `laravel/Modules/Cms/docs` — zero marker di merge nei `.md`.
 - Puliti **58** file con conflitti annidati (`.merge_file_*`); preferenza link lowercase; FO layout invariato: sempre `@filamentStyles` / `@filamentScripts` (NO `panelAssets`) — contratto in [filament-layout-styles-scripts.md](../bmad/filament-layout-styles-scripts.md).
 - Verifica: grep sui tre token di merge (start/mid/end) in `Cms/docs/**/*.md` → **0**.
-- Nota operativa: [merge-conflict-marker-cleanup.md](../merge-conflict-marker-cleanup.md).
+- Nota operativa: [merge-conflict-marker-cleanup.md](../wiki/reference/raccolta-funzionalita-parte-d.md#merge-conflict-marker-cleanup-1ebd594740).
 
 ## Contesto storico
 

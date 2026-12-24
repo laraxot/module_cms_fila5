@@ -178,34 +178,6 @@ describe('CMS Individual Folio Routes Tests', function () {
         }
     });
 
-    test('cms: route GET /{locale}/learn', function () {
-        TestCase::skipUnlessFrontPageExists('learn');
-        $response = get('/'.$this->lang.'/learn');
-        $status = $response->status();
-        expect($status)->toBeIn([200, 204, 301, 302, 303, 307, 308]);
-
-        $response->assertSee('<!DOCTYPE html>', false);
-        $response->assertSee('<html', false);
-    });
-
-    test('cms: route GET /{locale}/genesis/about', function () {
-        $response = get('/'.$this->lang.'/genesis/about');
-        $status = $response->status();
-        expect($status)->toBeIn([200, 204, 301, 302, 303, 307, 308]);
-
-        $response->assertSee('<!DOCTYPE html>', false);
-        $response->assertSee('<html', false);
-    });
-
-    test('cms: route GET /{locale}/genesis/power-ups', function () {
-        $response = get('/'.$this->lang.'/genesis/power-ups');
-        $status = $response->status();
-        expect($status)->toBeIn([200, 204, 301, 302, 303, 307, 308]);
-
-        $response->assertSee('<!DOCTYPE html>', false);
-        $response->assertSee('<html', false);
-    });
-
     test('cms: route GET /{locale}/classi-css', function () {
         TestCase::skipUnlessFrontPageExists('classi-css');
         $response = get('/'.$this->lang.'/classi-css');

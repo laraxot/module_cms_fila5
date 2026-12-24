@@ -9,8 +9,8 @@ updated: 2026-07-20
 confidence: high
 tags: [folio, actions, page-resolution, cms, schema-org]
 related:
-  - ../queueable-actions.md
-  - ../actions/view/get-cms-view-action.md
+  - ../wiki/reference/raccolta-architettura-parte-a.md#queueable-actions-c2ff2aa791
+  - ../wiki/reference/raccolta-interfaccia.md#get-cms-view-action-a0460c3da6
 ---
 
 # Page Resolution Pipeline — Cms Module
@@ -84,6 +84,6 @@ multilingua.
 ## Note architetturali
 
 - Tutte le Action seguono il pattern `Spatie\QueueableAction`: unico entrypoint
-  `execute()`, nessun repository — vedi [queueable-actions.md](../queueable-actions.md).
+  `execute()`, nessun repository — vedi [queueable-actions.md](../wiki/reference/raccolta-architettura-parte-a.md#queueable-actions-c2ff2aa791).
 - Nessuna di queste Action tocca `web.php`: sono chiamate dalle Folio page del tema
   attivo (`Themes/*/resources/views/pages/...`) o da componenti Blade.

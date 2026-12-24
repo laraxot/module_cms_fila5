@@ -10,7 +10,7 @@ issues:
   - https://github.com/laraxot/base_fixcity_fila5/issues/289
 related:
   - folio-filesystem-routing-no-web-php.md
-  - ../troubleshooting/folio-route-not-found.md
+  - ../reference/raccolta-diagnostica.md#folio-route-not-found-3eb3ec7dd8
 ---
 
 # folio:list vs route:list — audit rotte FO

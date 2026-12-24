@@ -1,9 +1,9 @@
 ---
-title: "redundancy analysis"
+title: "Redundancy Analysis"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-11-23
+updated: 2026-12-24
 qmd: "redundancy analysis"
 issues: []
 discussions: []

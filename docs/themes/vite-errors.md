@@ -92,7 +92,7 @@ ls -la dist/
 - [Documentazione del modulo Cms](../README.md)
 - [Gestione dei temi](../../../../Themes/README.md)
 - [Processo di Deploy](../../project_docs/deployment/themes.md)
-- [Workflow del manifest Vite](../theme-vite-manifest-workflow.md)
+- [Workflow del manifest Vite](../wiki/reference/raccolta-interfaccia-parte-c.md#theme-vite-manifest-workflow-215e541da8)
 
 ## Note Tecniche
 - La compilazione deve essere eseguita per ogni tema individualmente

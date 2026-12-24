@@ -1,9 +1,9 @@
 ---
-title: "product roadmap"
+title: "Product Roadmap"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-11-23
+updated: 2026-12-24
 qmd: "product roadmap"
 issues: []
 discussions: []
@@ -16,16 +16,6 @@ discussions: []
 **Owner:** Product Team  
 **Status:** In Development
 
----
-
-title: "product roadmap"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "product roadmap"
-issues: []
-discussions: []
 ## Vision Statement
 
 To provide a **flexible content management system** that empowers non-technical users to create, manage, and publish content across the platform without developer intervention.
@@ -118,4 +108,3 @@ To provide a **flexible content management system** that empowers non-technical 
 | **Content Reuse** | 10% | 25% | 40% | 60% |
 
 ---
-

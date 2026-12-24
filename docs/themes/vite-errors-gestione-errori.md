@@ -89,7 +89,7 @@ ls -la dist/
 ## Collegamenti Correlati
 - [Documentazione Generale Errori](/docs/errors/README.md)
 - [Gestione Temi CMS](../../../../Themes/README.md)
-- [Processo di Deploy](../frontoffice/themes.md)
+- [Processo di Deploy](../wiki/reference/raccolta-interfaccia-parte-b.md#themes-03a1b484c7)
 
 ## Note Tecniche
 - La compilazione deve essere eseguita per ogni tema individualmente

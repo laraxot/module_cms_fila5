@@ -68,7 +68,7 @@ Questo indice è l'ingresso operativo del
 - Copri edge case per permessi pagina (draft vs published).
 
 ## Documentazione
-- Aggiorna `docs/INDEX.md` con nuovi blocchi disponibili.
+- Aggiorna `docs/index.md` con nuovi blocchi disponibili.
 - Documenta flusso approvazione contenuti.
 
 ### `design_comuni_index.md` — Design Comuni - Cms Module Documentation Index
@@ -91,8 +91,8 @@ Documentazione del modulo Cms per il progetto Design Comuni Italia.
 | Documento | File | Descrizione |
 |-----------|------|-------------|
 | **Homepage** | [design-comuni-homepage.md](../design-comuni-homepage.md) | Analisi homepage |
-| **FAQ** | [design-comuni-faq.md](../design-comuni-faq.md) | Pagina domande frequenti |
-| **Argomenti** | [design-comuni-argomenti.md](../design-comuni-argomenti.md) | Pagina argomenti |
+| **FAQ** | [design-comuni-faq.md](../wiki/reference/raccolta-interfaccia-parte-a.md#design-comuni-faq-ebd24d545b) | Pagina domande frequenti |
+| **Argomenti** | [design-comuni-argomenti.md](../wiki/reference/raccolta-interfaccia-parte-a.md#design-comuni-argomenti-28937f14a2) | Pagina argomenti |
 
 ### `filament-resource-guidelines.md` — Cms Module Filament Resource Guidelines
 
@@ -748,7 +748,7 @@ A Laravel module directory (e.g. `Modules/Cms/`) must contain only Laravel frame
 
 - [Struttura Temi](./../themes/structure.md)
 - [Gestione Assets](./../themes/assets.md)
-- [Riutilizzabilità Temi](./../themes/reusability.md)
+- [Riutilizzabilità Temi](../wiki/reference/raccolta-interfaccia-parte-c.md#reusability-cbb395fdf3)
 
 ## Struttura Frontend
 
@@ -1234,8 +1234,8 @@ Il blocco Hero è un componente di primo impatto utilizzato tipicamente nella pa
 - [Indice CMS](../index.md)
 - [README CMS](../README.md)
 - [Blocchi](../blocks.md)
-- [Componenti Blocchi Contenuto](../componenti-blocchi-contenuto.md)
-- [Namespace Componenti Blocchi](../namespace-componenti-blocchi.md)
+- [Componenti Blocchi Contenuto](../wiki/reference/raccolta-interfaccia.md#componenti-blocchi-contenuto-11f605e99c)
+- [Namespace Componenti Blocchi](../wiki/reference/raccolta-interfaccia-parte-c.md#namespace-componenti-blocchi-8ec82bf836)
 - [Documentazione Generale](../../../../../docs/README.md)
 - [Collegamenti Documentazione](../../../../../../docs/collegamenti-documentazione.md)
 
@@ -1251,8 +1251,8 @@ I blocchi sono componenti riutilizzabili che compongono le sezioni del sito. Ogn
 - [Indice CMS](../index.md)
 - [README CMS](../README.md)
 - [Blocchi](../blocks.md)
-- [Componenti Blocchi Contenuto](../componenti-blocchi-contenuto.md)
-- [Namespace Componenti Blocchi](../namespace-componenti-blocchi.md)
+- [Componenti Blocchi Contenuto](../wiki/reference/raccolta-interfaccia.md#componenti-blocchi-contenuto-11f605e99c)
+- [Namespace Componenti Blocchi](../wiki/reference/raccolta-interfaccia-parte-c.md#namespace-componenti-blocchi-8ec82bf836)
 - [Documentazione Generale](../../../../../docs/README.md)
 - [Collegamenti Documentazione](../../../../../docs/collegamenti-documentazione.md)
 
@@ -1956,14 +1956,14 @@ Questo file contiene i collegamenti alla documentazione frontend che si trova ne
 
 - [Sistema di Blocchi](../laravel/modules/cms/docs/blocks-system.md)
 - [Blocchi](../laravel/modules/cms/docs/blocks.md)
-- [Componenti Blocchi Contenuto](../componenti-blocchi-contenuto.md)
+- [Componenti Blocchi Contenuto](../wiki/reference/raccolta-interfaccia.md#componenti-blocchi-contenuto-11f605e99c)
 - [Componenti](components.md)
 - [Gestione Contenuti](content-management.md)
 - [Frontoffice](frontoffice.md)
-- [Gestione Homepage](../gestione-homepage.md)
-- [Contenuti Homepage](../homepage-contenuti.md)
-- [Errori Comuni Homepage](../homepage-errori-comuni.md)
-- [Struttura Homepage](../homepage-struttura-corretta.md)
+- [Gestione Homepage](../wiki/reference/raccolta-funzionalita-parte-c.md#gestione-homepage-b8de97e685)
+- [Contenuti Homepage](../wiki/reference/raccolta-funzionalita-parte-c.md#homepage-contenuti-8f5775291d)
+- [Errori Comuni Homepage](../wiki/reference/raccolta-diagnostica.md#homepage-errori-comuni-9f7c853ece)
+- [Struttura Homepage](../wiki/reference/raccolta-funzionalita-parte-c.md#homepage-struttura-corretta-49c2d8762b)
 - [Homepage](homepage.md)
 
 ### `codex-error-fix.md` — codex-error-fix
@@ -2851,7 +2851,7 @@ Il CMS utilizza un sistema di componenti modulare per gestire il rendering delle
 
 Il componente Page è uno dei componenti fondamentali del CMS. Per una documentazione dettagliata sulle best practices di implementazione e utilizzo, consultare:
 
-- [Best Practices per il Rendering delle Pagine](../best-practices/page-rendering.md)
+- [Best Practices per il Rendering delle Pagine](../wiki/reference/raccolta-conoscenza.md#page-rendering-361188c973)
 
 #### Utilizzo Base
 ```blade
@@ -3039,7 +3039,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/convenzioni-
 
 # Copilot audit stub — non usare come SSoT
 
-Analisi operativa e triage classificato: [`redundancy-report.md`](../redundancy-report.md) (agg. **2026-05-26**, §5 ThemeComposer) + hub cross-modulo [**`audit-profondo-ridondanze-holistic`**](../../Xot/docs/wiki/redundancy/audit-profondo-ridondanze-holistic.md) (modulo **Xot**).
+Analisi operativa e triage classificato: [`redundancy-report.md`](../wiki/reference/raccolta-funzionalita-parte-e.md#redundancy-report-89e175d77a) (agg. **2026-05-26**, §5 ThemeComposer) + hub cross-modulo [**`audit-profondo-ridondanze-holistic`**](../../Xot/docs/wiki/redundancy/audit-profondo-ridondanze-holistic.md) (modulo **Xot**).
 
 Questo nome file resta come promemoria storico “Copilot CLI”; non duplicare contenuti qui.
 
@@ -4098,7 +4098,7 @@ Con il namespace corrispondente:
 
 # Filament nel Modulo CMS
 
-**Versione**: il progetto usa Filament 5.x. Compatibilità e riferimenti: [filament-5x-compatibility.md](../filament-5x-compatibility.md).
+**Versione**: il progetto usa Filament 5.x. Compatibilità e riferimenti: [filament-5x-compatibility.md](../wiki/reference/raccolta-interfaccia-parte-a.md#filament-5x-compatibility-cacb8a85f4).
 
 ## Risorse (Resources)
 
@@ -4612,7 +4612,7 @@ Questa documentazione descrive come implementare correttamente i form di autenti
 1. Non estendere mai direttamente le classi di Filament. Utilizzare sempre le classi base di Xot con prefisso `XotBase`.
 2. Non utilizzare mai `->label()` nei form. Le traduzioni vengono gestite automaticamente dal `LangServiceProvider`.
 
-Per una analisi dettagliata delle ragioni di questa scelta architetturale, consultare il documento [Widget vs Page per l'Autenticazione](../frontoffice/widget-vs-page-auth.md).
+Per una analisi dettagliata delle ragioni di questa scelta architetturale, consultare il documento [Widget vs Page per l'Autenticazione](../wiki/reference/raccolta-interfaccia-parte-b.md#widget-vs-page-auth-ad85e369bb).
 
 ## Struttura
 
@@ -7125,7 +7125,7 @@ Questo documento fornisce una panoramica del sistema di gestione dei contenuti d
 ## Collegamenti
 
 ### Documentazione Completa
-- [Documentazione Modulo Cms](../page-content-management.md)
+- [Documentazione Modulo Cms](../wiki/reference/raccolta-funzionalita-parte-d.md#page-content-management-930ba85d0e)
 
 ### Moduli Correlati
 - [Documentazione UI](../laravel/modules/ui/project_docs/README.md)
@@ -8186,7 +8186,7 @@ Suggested cleanup order:
 ### `redundancy-report.md` — Redundancy Report — Modulo Cms
 
 
-- Inventario [ridondanze cross-modulo](../redundancy-report.md)
+- Inventario [ridondanze cross-modulo](../wiki/reference/raccolta-funzionalita-parte-e.md#redundancy-report-89e175d77a)
 - Concetti [ridondanze cross-cutting](../Xot/docs/wiki/concepts/ridondanze-cross-cutting-codebase.md)
 
 # Redundancy Report — Modulo Cms
@@ -8308,11 +8308,11 @@ See canonical documentation: ../../../Themes/docs/shared-components/risorse-ui-u
 
 ## Dettaglio
 
-- [Current State](../roadmap/01-current-state.md)
-- [Goals](../roadmap/02-goals.md)
-- [Workstreams](../roadmap/03-workstreams.md)
-- [Milestones](../roadmap/04-milestones.md)
-- [Risks](../roadmap/05-risks.md)
+- [Current State](../wiki/reference/raccolta-storie-e-requisiti-parte-b.md#01-current-state-811aadb00c)
+- [Goals](../wiki/reference/raccolta-storie-e-requisiti-parte-b.md#02-goals-7e5101f2fd)
+- [Workstreams](../wiki/reference/raccolta-storie-e-requisiti-parte-b.md#03-workstreams-054ff2df00)
+- [Milestones](../wiki/reference/raccolta-storie-e-requisiti-parte-b.md#04-milestones-43de9a6aa3)
+- [Risks](../wiki/reference/raccolta-storie-e-requisiti-parte-b.md#05-risks-a3c00940d0)
 
 ## Metriche rapide
 
@@ -8754,11 +8754,11 @@ discussions: []
 This module follows the global Laraxot coding standards.
 
 - [Coding Standards](../../../../docs/laraxot-coding-standards.md)
-- [CMS Theme Template Runtime Architecture](../cms-theme-template-runtime-architecture.md) - Canonical runtime rules and anti-regression guardrails for theme/template/CMS.
-- [Template Theme CMS Reference](../template-theme-cms-reference.md) - Canonical runtime map for troubleshooting.
-- [Package Dependency Chaos Map](../package-dependency-chaos-map.md) - Package-level risk map for CMS runtime.
-- [Dependency Intelligence](../dependency-intelligence.md) - Vincoli modulo e versioni installate dal lock corrente.
-- [Chaos Monkey Recovery Playbook](../chaos-monkey-recovery-playbook.md) - Recovery protocol for template/theme/CMS faults.
+- [CMS Theme Template Runtime Architecture](../wiki/reference/raccolta-interfaccia.md#cms-theme-template-runtime-architecture-e84eee3177) - Canonical runtime rules and anti-regression guardrails for theme/template/CMS.
+- [Template Theme CMS Reference](../wiki/reference/raccolta-interfaccia-parte-c.md#template-theme-cms-reference-2ac81afc57) - Canonical runtime map for troubleshooting.
+- [Package Dependency Chaos Map](../wiki/reference/raccolta-funzionalita-parte-d.md#package-dependency-chaos-map-726eb1c339) - Package-level risk map for CMS runtime.
+- [Dependency Intelligence](../wiki/reference/raccolta-funzionalita-parte-b.md#dependency-intelligence-535a24e29f) - Vincoli modulo e versioni installate dal lock corrente.
+- [Chaos Monkey Recovery Playbook](../wiki/reference/raccolta-funzionalita-parte-a.md#chaos-monkey-recovery-playbook-bf225f879b) - Recovery protocol for template/theme/CMS faults.
 - [Composer Packages Study Rules](..
 
 ### `rules-testing-no-migrate-fresh.md` — rules-testing-no-migrate-fresh
@@ -8938,8 +8938,8 @@ See canonical documentation: ../../../../Themes/docs/shared-components/header-la
 ## Collegamenti Correlati
 - [Indice CMS](../index.md)
 - [README CMS](../README.md)
-- [Sezioni](../sections.md)
-- [Gestione Sezioni](../section-management.md)
+- [Sezioni](../wiki/reference/raccolta-funzionalita-parte-f.md#sections-2212cf9680)
+- [Gestione Sezioni](../wiki/reference/raccolta-funzionalita-parte-f.md#section-management-4eb0750391)
 - [Documentazione Generale](../../../../../docs/README.md)
 - [Collegamenti Documentazione](../../../../../../docs/collegamenti-documentazione.md)
 - [Implementazione nell'UI](../../../ui/docs/sections/index.md)
@@ -8956,8 +8956,8 @@ Le sezioni sono componenti strutturali che compongono le pagine del sito. Ogni s
 ## Collegamenti Correlati
 - [Indice CMS](../index.md)
 - [README CMS](../README.md)
-- [Sezioni](../sections.md)
-- [Gestione Sezioni](../section-management.md)
+- [Sezioni](../wiki/reference/raccolta-funzionalita-parte-f.md#sections-2212cf9680)
+- [Gestione Sezioni](../wiki/reference/raccolta-funzionalita-parte-f.md#section-management-4eb0750391)
 - [Documentazione Generale](../../../../../docs/README.md)
 - [Collegamenti Documentazione](../../../../../docs/collegamenti-documentazione.md)
 - [Implementazione nell'UI](../../../UI/docs/sections/index.md)
@@ -10472,7 +10472,7 @@ Quando il CMS dichiara una view, il tema deve avere quel file. Se manca, la pagi
 > [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
 > Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
 
-Questo documento fornisce una panoramica del processo di build e pubblicazione del tema principale di il progetto. Per una documentazione più dettagliata, consultare il [documento completo nel modulo CMS](../theme-build-process.md).
+Questo documento fornisce una panoramica del processo di build e pubblicazione del tema principale di il progetto. Per una documentazione più dettagliata, consultare il [documento completo nel modulo CMS](../wiki/reference/raccolta-interfaccia-parte-c.md#theme-build-process-492d34212d).
 
 ## Comandi Principali
 
@@ -10631,7 +10631,7 @@ Unable to locate file in Vite manifest: resources/css/app.css.
 > [!NOTE]
 > Questo documento è correlato a:
 > - [Documentazione PHPStan generale](../phpstan.md)
-> - [Troubleshooting Assets](../themes/assets-troubleshooting.md)
+> - [Troubleshooting Assets](../wiki/reference/raccolta-interfaccia-parte-c.md#assets-troubleshooting-2d83e39da7)
 
 ## Classi Analizzate
 
@@ -10866,7 +10866,7 @@ Sia il modulo Cms che il modulo User seguono le stesse convenzioni di namespace 
 
 Per dettagli specifici, consulta:
 - [Convenzioni Namespace Filament](../convenzioni-namespace-filament.md) in questo modulo
-- [Convenzioni di Namespace](../best-practices/namespace-conventions.md) nel modulo User
+- [Convenzioni di Namespace](../wiki/reference/raccolta-conoscenza.md#namespace-conventions-fd9226d9d2) nel modulo User
 
 ## Punti di Integrazione
 
@@ -10888,7 +10888,7 @@ Sia il modulo Cms che il modulo User seguono le stesse convenzioni di namespace 
 
 Per dettagli specifici, consulta:
 - [Convenzioni Namespace Filament](../convenzioni-namespace-filament.md) in questo modulo
-- [Convenzioni di Namespace](../best-practices/namespace-conventions.md) nel modulo User
+- [Convenzioni di Namespace](../wiki/reference/raccolta-conoscenza.md#namespace-conventions-fd9226d9d2) nel modulo User
 
 ## Punti di Integrazione
 
@@ -11189,7 +11189,7 @@ Il web design moderno è un'arte che combina tecnologia, estetica e psicologia. 
 
 ## Indice dei Contenuti
 
-### 1. [UX/UI Design](../webdesign/ux-ui-design.md)
+### 1. [UX/UI Design](../wiki/reference/raccolta-interfaccia-parte-c.md#ux-ui-design-c491166341)
 - Leggi fondamentali dell'interazione
 - Pattern di design
 - Aspetti filosofici e spirituali
@@ -11560,7 +11560,7 @@ Vedi [no-app-support-queueable-actions.md](../wiki/concepts/no-app-support-queue
 
 - [Hub audit](../../../../../../docs/audit/ponytail-audit.md)
 - [Remediation](../../../../../../docs/project/ponytail-audit-remediation.md)
-- [Findings Cms](../ponytail-audit-over-engineering.md)
+- [Findings Cms](../wiki/reference/raccolta-verifiche.md#ponytail-audit-over-engineering-3b0962b141)
 
 Aggiornare solo finding e stato specifici di questo modulo.
 

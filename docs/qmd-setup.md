@@ -5,7 +5,7 @@ discussions: []
 title: "Qmd Setup"
 type: documentation
 created: 2026-05-11
-updated: 2026-05-11
+updated: 2026-12-24
 tags: [qmd, search, docs, performance]
 related:
   - ../../../../docs/wiki/concepts/llm-wiki-operational-discipline.md

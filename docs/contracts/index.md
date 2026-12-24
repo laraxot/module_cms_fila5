@@ -4,7 +4,7 @@ type: index
 module: Cms
 status: active
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-24
 ---
 
 # Indice dei contratti — Cms
@@ -13,7 +13,7 @@ Ogni file `type: contract` descrive una Action o una superficie del modulo con l
 sezioni canoniche (`Input`, `Output`, `Invarianti`, `Effetti collaterali`, `Errori`,
 `Non fa`) e il marker `action: <FQCN>` nella frontmatter. La classe rimanda al file con
 `@contract docs/contracts/<file>.md` nel docblock. L'inventario machine-readable e'
-in [INDEX.md](INDEX.md); il formato e' descritto in [README.md](README.md).
+in [index.md](index.md); il formato e' descritto in [README.md](README.md).
 
 ## Risoluzione pagine e meta
 
@@ -36,3 +36,4 @@ in [INDEX.md](INDEX.md); il formato e' descritto in [README.md](README.md).
 - Le decisioni dietro i contratti stanno in [../adr/](../adr/README.md).
 - Il vecchio `get-page-action.md` e' stato fuso in `page-resolution-action.md`
   (stessi ID invariante, versione piu' ricca): non esiste piu' come file separato.
+- I path pubblici menu/ristorante devono allinearsi a Manual E2E (#93). Nessun prezzo client-authoritative.

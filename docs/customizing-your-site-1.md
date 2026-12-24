@@ -82,8 +82,8 @@ class Foo extends bar
 </div>
 
 ## Collegamenti tra versioni di customizing-your-site.md
-* [customizing-your-site.md](customizing-your-site.md)
-* [customizing-your-site.md](customizing-your-site.md)
-* [customizing-your-site.md](customizing-your-site.md)
-* [customizing-your-site.md](customizing-your-site.md)
-* [customizing-your-site.md](customizing-your-site.md)
+* [customizing-your-site.md](wiki/reference/raccolta-funzionalita-parte-b.md#customizing-your-site-4eb0abbdbe)
+* [customizing-your-site.md](wiki/reference/raccolta-funzionalita-parte-b.md#customizing-your-site-4eb0abbdbe)
+* [customizing-your-site.md](wiki/reference/raccolta-funzionalita-parte-b.md#customizing-your-site-4eb0abbdbe)
+* [customizing-your-site.md](wiki/reference/raccolta-funzionalita-parte-b.md#customizing-your-site-4eb0abbdbe)
+* [customizing-your-site.md](wiki/reference/raccolta-funzionalita-parte-b.md#customizing-your-site-4eb0abbdbe)

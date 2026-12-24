@@ -136,6 +136,6 @@ Se `page.blade.php` non riceve `container0`/`slug0` (es. da `[slug].blade.php`),
 
 ## Collegamenti
 
-- [template-theme-cms-reference](template-theme-cms-reference.md)
-- [chaos-monkey-recovery-playbook](chaos-monkey-recovery-playbook.md)
+- [template-theme-cms-reference](wiki/reference/raccolta-interfaccia-parte-c.md#template-theme-cms-reference-2ac81afc57)
+- [chaos-monkey-recovery-playbook](wiki/reference/raccolta-funzionalita-parte-a.md#chaos-monkey-recovery-playbook-bf225f879b)
 - [chaos-monkey-event-rendering-playbook](../../Meetup/docs/chaos-monkey-event-rendering-playbook.md)

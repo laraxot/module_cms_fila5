@@ -6,10 +6,10 @@ status: active
 qmd: "filament 5 filamentStyles filamentScripts cms head foot layout notifications vite"
 related:
   - ./head-component-adoption-plan.md
-  - ../wiki/rules/frontend-stack-canonical.md
+  - ../wiki/reference/raccolta-interfaccia-parte-c.md#frontend-stack-canonical-09be8bfc2b
   - ../stories/0024-head-sixteen-layout-migration.story.md
-  - ../frontoffice-flow.md
-  - ../prompts/02.md
+  - ../wiki/reference/raccolta-funzionalita-parte-c.md#frontoffice-flow-925fd2c3e3
+  - ../wiki/reference/raccolta-strumenti.md#02-d7a6c3b25b
 ---
 
 # Contratto Filament layout (Cms head / foot)

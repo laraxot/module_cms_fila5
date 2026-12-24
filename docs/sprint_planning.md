@@ -1,9 +1,9 @@
 ---
-title: "sprint planning"
+title: "Sprint Planning"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-11-23
+updated: 2026-12-24
 qmd: "sprint planning"
 issues: []
 discussions: []
@@ -15,16 +15,6 @@ discussions: []
 **Sprint:** Sprint 1 (March 12-25, 2026)  
 **Version:** 1.0.0
 
----
-
-title: "sprint planning"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "sprint planning"
-issues: []
-discussions: []
 ## Sprint Goal
 
 Launch core CMS page builder with content creation and publishing capabilities.
@@ -82,4 +72,3 @@ Launch core CMS page builder with content creation and publishing capabilities.
 | Performance | Lazy loading, caching |
 
 ---
-

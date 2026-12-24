@@ -92,7 +92,7 @@ Questo indice è l'ingresso operativo del
 - Copri edge case per permessi pagina (draft vs published).
 
 ## Documentazione
-- Aggiorna `docs/INDEX.md` con nuovi blocchi disponibili.
+- Aggiorna `docs/index.md` con nuovi blocchi disponibili.
 - Documenta flusso approvazione contenuti.
 
 ### `design_comuni_index.md` — Design Comuni - Cms Module Documentation Index
@@ -11584,7 +11584,7 @@ Vedi [no-app-support-queueable-actions.md](no-app-support-queueable-actions.md) 
 
 - [Hub audit](../../../../../../docs/audit/ponytail-audit.md)
 - [Remediation](../../../../../../docs/project/ponytail-audit-remediation.md)
-- [Findings Cms](../../ponytail-audit-over-engineering.md)
+- [Findings Cms](raccolta-verifiche.md#ponytail-audit-over-engineering-3b0962b141)
 
 Aggiornare solo finding e stato specifici di questo modulo.
 

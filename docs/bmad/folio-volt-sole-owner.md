@@ -7,8 +7,8 @@ module: Cms
 status: active
 qmd: "folio volt service provider sole owner no app FolioServiceProvider cms modules pages"
 related:
-  - ../folio-runtime-governance.md
-  - ../laravel-folio-governance.md
+  - ../wiki/reference/raccolta-funzionalita-parte-b.md#folio-runtime-governance-bb8c0f49e7
+  - ../wiki/reference/raccolta-funzionalita-parte-c.md#laravel-folio-governance-9b641a7e69
   - ../wiki/concepts/folio-filesystem-routing-no-web-php.md
   - ./README.md
   - ../../../Activity/docs/stories/0030-folio-routing-centralization.story.md

@@ -1,9 +1,9 @@
 ---
-title: "user research"
+title: "User Research"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-11-23
+updated: 2026-12-24
 qmd: "user research"
 issues: []
 discussions: []
@@ -15,16 +15,6 @@ discussions: []
 **Version:** 1.0.0  
 **Owner:** Product Team
 
----
-
-title: "user research"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "user research"
-issues: []
-discussions: []
 ## Research Goals
 
 1. Understand content creator workflows
@@ -102,4 +92,3 @@ Non-technical users need onboarding.
 - Add content analytics
 
 ---
-

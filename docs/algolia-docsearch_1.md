@@ -88,8 +88,8 @@ For more details, visit the [official Algolia DocSearch documentation.](https://
 ### Versione Incoming
 
 ---
-* [algolia-docsearch.md](algolia-docsearch.md)
-* [algolia-docsearch.md](algolia-docsearch.md)
-* [algolia-docsearch.md](algolia-docsearch.md)
-* [algolia-docsearch.md](algolia-docsearch.md)
-* [algolia-docsearch.md](algolia-docsearch.md)
+* [algolia-docsearch.md](wiki/reference/raccolta-funzionalita.md#algolia-docsearch-d3066b2702)
+* [algolia-docsearch.md](wiki/reference/raccolta-funzionalita.md#algolia-docsearch-d3066b2702)
+* [algolia-docsearch.md](wiki/reference/raccolta-funzionalita.md#algolia-docsearch-d3066b2702)
+* [algolia-docsearch.md](wiki/reference/raccolta-funzionalita.md#algolia-docsearch-d3066b2702)
+* [algolia-docsearch.md](wiki/reference/raccolta-funzionalita.md#algolia-docsearch-d3066b2702)
