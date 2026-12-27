@@ -17,14 +17,16 @@ use PHPUnit\Framework\Assert;
 uses(TestCase::class);
 
 it('can create a cms page via factory', function (): void {
+    // Slug proprio: `home` esiste gia' nei contenuti versionati, e una seconda pagina con lo stesso slug ora resta (prima
+    // il bug di SushiToJsons la sovrascriveva con la pagina creata dopo) e fa fallire findUniqueBySlug('home').
     $page = PageFactory::new()->createOne([
         'title' => 'Home Page',
-        'slug' => 'home',
+        'slug' => 'factory-page-test',
         'content' => 'Welcome to our website',
     ]);
 
     Assert::assertInstanceOf(Page::class, $page);
-    Assert::assertSame('home', $page->slug);
+    Assert::assertSame('factory-page-test', $page->slug);
     Assert::assertSame('Welcome to our website', $page->content);
 });
 

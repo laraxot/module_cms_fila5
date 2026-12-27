@@ -272,3 +272,16 @@ it('can manage page timestamps', function (): void {
     Assert::assertNotNull($page->created_at);
     Assert::assertNotNull($page->updated_at);
 });
+
+it('creating two pages in a row writes two files with distinct ids, without overwriting the first', function (): void {
+    // Le pagine versionate hanno id stringa: prima il nuovo id era sempre 1 e la seconda pagina sovrascriveva la prima
+    // (`pages/1.json`); la chiave del modello era poi il rowid di SQLite, diversa da quella del file.
+    $first = Page::create(['title' => ['it' => 'Prima', 'en' => 'First'], 'slug' => 'prima-pagina-audit']);
+    $second = Page::create(['title' => ['it' => 'Seconda', 'en' => 'Second'], 'slug' => 'seconda-pagina-audit']);
+
+    Assert::assertNotEquals($first->getKey(), $second->getKey());
+    Assert::assertFileExists($first->getJsonFile());
+    Assert::assertFileExists($second->getJsonFile());
+    Assert::assertSame('prima-pagina-audit', Page::query()->whereKey($first->getKey())->value('slug'));
+    Assert::assertSame('seconda-pagina-audit', Page::query()->whereKey($second->getKey())->value('slug'));
+});
