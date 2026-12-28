@@ -37,7 +37,7 @@
     },
     "require": {
         "laravel/head": "^0.2.2",
-        "ezyang/htmlpurifier": "^4.17"
+        "se7enxweb/htmlpurifier": "~4.19.2"
     },
     "repositories": [
         {
