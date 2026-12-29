@@ -162,3 +162,6 @@ docs/graphify/
 
 # Lock del modulo: build riproducibile da pulito (story 6224)
 !package-lock.json
+
+# Script usati dai workflow in .github/workflows (es. guard-commit-issue.sh per commit-issue-check.yml): vanno versionati
+!/.github/scripts/

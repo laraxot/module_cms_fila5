@@ -24,7 +24,7 @@ use Spatie\QueueableAction\QueueableAction;
  * pagina "pigliatutto" del tema (`[container0]/[slug0]`) sotto /it combaciava con /api/tickets/list, che finiva in
  * /it/api/tickets/list e 404 (mappa e API pubbliche rotte; laraxot/module_fixcity_fila5#283).
  *
- * @see Modules/Cms/docs/adr/0003-folio-volt-sole-owner.md
+ * @see Modules/Cms/docs/README.md
  */
 final class RedirectUnlocalizedPathAction
 {

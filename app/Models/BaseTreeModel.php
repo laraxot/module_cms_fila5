@@ -96,7 +96,7 @@ use Staudenmeir\LaravelAdjacencyList\Eloquent\HasRecursiveRelationships;
  * @property ProfileContract|null $creator
  * @property ProfileContract|null $updater
  *
- * @see Modules/Cms/docs/adr/0001-cms-owns-page-resolution.md
+ * @see Modules/Cms/docs/README.md
  *
  * @method static MenuFactory factory($count = null, $state = [])
  *

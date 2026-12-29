@@ -144,7 +144,9 @@ return [
         'type_in' => 'Il tipo deve essere uno tra: main, footer, sidebar',
     ],
     'model' => [
-        'label' => 'menu.model',
+        'label' => 'Menü',
+        'plural' => 'Menüs',
+        'create' => 'Neues Menü',
     ],
     'label' => 'Menü',
     'plural_label' => 'Menüs',

@@ -17,6 +17,8 @@ use PHPUnit\Framework\Assert;
 uses(TestCase::class);
 
 it('can create a cms page via factory', function (): void {
+    // Slug proprio: `home` esiste gia' nei contenuti versionati, e una seconda pagina con lo stesso slug ora resta (prima
+    // il bug di SushiToJsons la sovrascriveva con la pagina creata dopo) e fa fallire findUniqueBySlug('home').
     $page = PageFactory::new()->createOne([
         'title' => 'Home Page',
         // Mai `home`: la pagina finisce nei JSON del tenant e i test sulla homepage la prendevano per quella vera.

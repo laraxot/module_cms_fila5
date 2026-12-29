@@ -22,7 +22,7 @@ use Modules\Xot\Datas\MetatagData;
  * `@livewireScripts` non serve: `config('livewire.inject_assets')` è `true` e Livewire inietta i propri
  * asset automaticamente prima di `</body>`.
  *
- * @see Modules/Cms/docs/bmad/filament-layout-styles-scripts.md
+ * @see Modules/Cms/docs/README.md
  */
 final class Foot extends Component
 {

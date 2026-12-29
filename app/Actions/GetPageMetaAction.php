@@ -20,8 +20,8 @@ use Modules\Cms\Models\Page as PageModel;
  * Priorità: il modello mostrato dalla pagina (es. l'evento di /events/{slug}), poi il titolo del JSON
  * della pagina; la descrizione viene dal modello o dal primo blocco che ha `description` o `subtitle`.
  *
- * @see Modules/Cms/docs/page-title-and-description.md
- * @see Modules/Cms/docs/contracts/page-meta-resolution-action.md
+ * @see Modules/Cms/docs/README.md
+ * @see Modules/Cms/docs/README.md
  *
  * @contract docs/contracts/page-meta-resolution-action.md
  */
@@ -36,7 +36,7 @@ final class GetPageMetaAction
      * @param  array<string, mixed>  $data
      * @return array{title: ?string, description: ?string}
      *
-     * @see Modules/Cms/docs/page-title-and-description.md
+     * @see Modules/Cms/docs/README.md
      */
     public function execute(string $slug, iterable $blocks, array $data = []): array
     {

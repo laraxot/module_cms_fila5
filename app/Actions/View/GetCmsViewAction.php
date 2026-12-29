@@ -22,7 +22,7 @@ class GetCmsViewAction
      *
      * @throws \Exception If the view does not exist
      *
-     * @see Modules/Cms/docs/contracts/README.md
+     * @see Modules/Cms/docs/README.md
      */
     public function execute(string $viewName): string
     {
