@@ -158,8 +158,8 @@ Per domande o problemi con i componenti Filament:
 
 - [Regole per l'uso dei componenti Filament](../../../../../../docs/agenti-e-operazioni/rules/filament-components.mdc)
 - [Documentazione Filament nel CMS](../../../../../../docs/filament/componenti-blade.md)
-- [Convenzioni namespace Filament](../../convenzioni-namespace-filament.md)
-- [Personalizzazioni avanzate Filament](../../filament-personalizzazioni-avanzate.md)
+- [Convenzioni namespace Filament](../convenzioni-namespace-filament.md)
+- [Personalizzazioni avanzate Filament](../filament-personalizzazioni-avanzate.md)
 
 ## Collegamenti tra versioni di componenti-blade.md
 * [componenti-blade.md](../../../../../../docs/filament/componenti-blade.md)

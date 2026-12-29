@@ -90,9 +90,9 @@ Documentazione del modulo Cms per il progetto Design Comuni Italia.
 
 | Documento | File | Descrizione |
 |-----------|------|-------------|
-| **Homepage** | [design-comuni-homepage.md](../reference/raccolta-interfaccia.md#design-comuni-homepage-2a31d35a15) | Analisi homepage |
-| **FAQ** | [design-comuni-faq.md](../reference/raccolta-interfaccia.md#design-comuni-faq-ebd24d545b) | Pagina domande frequenti |
-| **Argomenti** | [design-comuni-argomenti.md](../reference/raccolta-interfaccia.md#design-comuni-argomenti-28937f14a2) | Pagina argomenti |
+| **Homepage** | [design-comuni-homepage.md](reference.md#design-comuni-homepage-2a31d35a15) | Analisi homepage |
+| **FAQ** | [design-comuni-faq.md](reference.md#design-comuni-faq-ebd24d545b) | Pagina domande frequenti |
+| **Argomenti** | [design-comuni-argomenti.md](reference.md#design-comuni-argomenti-28937f14a2) | Pagina argomenti |
 
 ### `filament-resource-guidelines.md` — Cms Module Filament Resource Guidelines
 
@@ -127,7 +127,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/METODI_DUPLI
 
 # Documento unificato
 
-Questo file era un duplicato esatto che differiva solo per maiuscole/minuscole, in violazione della regola no-case-only-variations. Il contenuto canonico si trova in [modular_architecture_update_summary.md](../argomenti/architettura.md#modular-architecture-update-summary-bc87130f10).
+Questo file era un duplicato esatto che differiva solo per maiuscole/minuscole, in violazione della regola no-case-only-variations. Il contenuto canonico si trova in [modular_architecture_update_summary.md](argomenti.md#modular-architecture-update-summary-bc87130f10).
 
 ### `ON-DEMAND-PATTERN.md` — On-Demand Pattern — Module **Cms**
 
@@ -415,7 +415,7 @@ Launch core CMS page builder with content creation and publishing capabilities.
 
 # Documento unificato
 
-Questo file era un duplicato esatto che differiva solo per maiuscole/minuscole, in violazione della regola no-case-only-variations. Il contenuto canonico si trova in [testing_business_behavior_update_summary.md](../argomenti/test.md#testing-business-behavior-update-summary-2c2c09fbf6).
+Questo file era un duplicato esatto che differiva solo per maiuscole/minuscole, in violazione della regola no-case-only-variations. Il contenuto canonico si trova in [testing_business_behavior_update_summary.md](argomenti.md#testing-business-behavior-update-summary-2c2c09fbf6).
 
 ### `USER_RESEARCH.md` — Cms Module - User Research
 
@@ -746,9 +746,9 @@ A Laravel module directory (e.g. `Modules/Cms/`) must contain only Laravel frame
 
 ## Documentazione Dettagliata
 
-- [Struttura Temi](../reference/raccolta-interfaccia-parte-a.md#structure-2200f7bb08)
-- [Gestione Assets](../reference/raccolta-interfaccia-parte-a.md#assets-836e38be65)
-- [Riutilizzabilità Temi](../reference/raccolta-interfaccia-parte-a.md#reusability-cbb395fdf3)
+- [Struttura Temi](reference.md#structure-2200f7bb08)
+- [Gestione Assets](reference.md#assets-836e38be65)
+- [Riutilizzabilità Temi](reference.md#reusability-cbb395fdf3)
 
 ## Struttura Frontend
 
@@ -1231,11 +1231,11 @@ Il blocco Hero è un componente di primo impatto utilizzato tipicamente nella pa
 # Indice della Documentazione - Blocchi CMS
 
 ## Collegamenti Correlati
-- [Indice CMS](../index.md)
-- [README CMS](../../README.md)
+- [Indice CMS](index.md)
+- [README CMS](../README.md)
 - [Blocchi](../blocks.md)
-- [Componenti Blocchi Contenuto](../reference/raccolta-interfaccia.md#componenti-blocchi-contenuto-11f605e99c)
-- [Namespace Componenti Blocchi](../reference/raccolta-interfaccia-parte-a.md#namespace-componenti-blocchi-8ec82bf836)
+- [Componenti Blocchi Contenuto](reference.md#componenti-blocchi-contenuto-11f605e99c)
+- [Namespace Componenti Blocchi](reference.md#namespace-componenti-blocchi-8ec82bf836)
 - [Documentazione Generale](../../../../../../docs/README.md)
 - [Collegamenti Documentazione](../../../../../../docs/collegamenti-documentazione.md)
 
@@ -1248,11 +1248,11 @@ I blocchi sono componenti riutilizzabili che compongono le sezioni del sito. Ogn
 # Indice della Documentazione - Blocchi CMS
 
 ## Collegamenti Correlati
-- [Indice CMS](../index.md)
-- [README CMS](../../README.md)
+- [Indice CMS](index.md)
+- [README CMS](../README.md)
 - [Blocchi](../blocks.md)
-- [Componenti Blocchi Contenuto](../reference/raccolta-interfaccia.md#componenti-blocchi-contenuto-11f605e99c)
-- [Namespace Componenti Blocchi](../reference/raccolta-interfaccia-parte-a.md#namespace-componenti-blocchi-8ec82bf836)
+- [Componenti Blocchi Contenuto](reference.md#componenti-blocchi-contenuto-11f605e99c)
+- [Namespace Componenti Blocchi](reference.md#namespace-componenti-blocchi-8ec82bf836)
 - [Documentazione Generale](../../../../../../docs/README.md)
 - [Collegamenti Documentazione](../../../../../docs/collegamenti-documentazione.md)
 
@@ -1491,7 +1491,7 @@ Preview permissions, cache invalidation and tenant isolation require candidate e
 
 **Solo documentazione. Nessun PHP toccato in questo audit.**
 
-Questo file è la SSoT del modulo Cms per la campagna di conversione Livewire → Filament widget. Formato e metodo sono ripresi da [Modules/User/docs/bmad/livewire-inventory.md](../../../../User/docs/wiki/reference/raccolta-storie-e-requisiti.md#livewire-inventory-2296922195), adattati al fatto che qui, a differenza di User, non esiste alcun candidato reale.
+Questo file è la SSoT del modulo Cms per la campagna di conversione Livewire → Filament widget. Formato e metodo sono ripresi da [Modules/User/docs/bmad/livewire-inventory.md](../../../../User/docs/wiki/reference.md#livewire-inventory-2296922195), adattati al fatto che qui, a differenza di User, non esiste alcun candidato reale.
 
 ## Metodo (codice, non assunzione)
 
@@ -1956,14 +1956,14 @@ Questo file contiene i collegamenti alla documentazione frontend che si trova ne
 
 - [Sistema di Blocchi](../laravel/modules/cms/docs/blocks-system.md)
 - [Blocchi](../laravel/modules/cms/docs/blocks.md)
-- [Componenti Blocchi Contenuto](../reference/raccolta-interfaccia.md#componenti-blocchi-contenuto-11f605e99c)
+- [Componenti Blocchi Contenuto](reference.md#componenti-blocchi-contenuto-11f605e99c)
 - [Componenti](components.md)
 - [Gestione Contenuti](content-management.md)
 - [Frontoffice](frontoffice.md)
-- [Gestione Homepage](../reference/raccolta-funzionalita.md#gestione-homepage-b8de97e685)
-- [Contenuti Homepage](../reference/raccolta-funzionalita-parte-a.md#homepage-contenuti-8f5775291d)
-- [Errori Comuni Homepage](../reference/raccolta-diagnostica.md#homepage-errori-comuni-9f7c853ece)
-- [Struttura Homepage](../reference/raccolta-funzionalita-parte-a.md#homepage-struttura-corretta-49c2d8762b)
+- [Gestione Homepage](reference.md#gestione-homepage-b8de97e685)
+- [Contenuti Homepage](reference.md#homepage-contenuti-8f5775291d)
+- [Errori Comuni Homepage](reference.md#homepage-errori-comuni-9f7c853ece)
+- [Struttura Homepage](reference.md#homepage-struttura-corretta-49c2d8762b)
 - [Homepage](homepage.md)
 
 ### `codex-error-fix.md` — codex-error-fix
@@ -2851,7 +2851,7 @@ Il CMS utilizza un sistema di componenti modulare per gestire il rendering delle
 
 Il componente Page è uno dei componenti fondamentali del CMS. Per una documentazione dettagliata sulle best practices di implementazione e utilizzo, consultare:
 
-- [Best Practices per il Rendering delle Pagine](../reference/raccolta-conoscenza.md#page-rendering-361188c973)
+- [Best Practices per il Rendering delle Pagine](reference.md#page-rendering-361188c973)
 
 #### Utilizzo Base
 ```blade
@@ -3039,7 +3039,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/convenzioni-
 
 # Copilot audit stub — non usare come SSoT
 
-Analisi operativa e triage classificato: [`redundancy-report.md`](../reference/raccolta-funzionalita-parte-a.md#redundancy-report-89e175d77a) (agg. **2026-05-26**, §5 ThemeComposer) + hub cross-modulo [**`audit-profondo-ridondanze-holistic`**](../../Xot/docs/wiki/redundancy/audit-profondo-ridondanze-holistic.md) (modulo **Xot**).
+Analisi operativa e triage classificato: [`redundancy-report.md`](reference.md#redundancy-report-89e175d77a) (agg. **2026-05-26**, §5 ThemeComposer) + hub cross-modulo [**`audit-profondo-ridondanze-holistic`**](../../Xot/docs/wiki/redundancy/audit-profondo-ridondanze-holistic.md) (modulo **Xot**).
 
 Questo nome file resta come promemoria storico “Copilot CLI”; non duplicare contenuti qui.
 
@@ -3561,7 +3561,7 @@ Questo documento identifica i metodi duplicati nel modulo **Cms** che potrebbero
 ## Documentazione Dettagliata
 
 - [Gestione Errori](./../errors.md)
-- [Temi](../reference/raccolta-interfaccia-parte-a.md#structure-2200f7bb08)
+- [Temi](reference.md#structure-2200f7bb08)
 
 ## Implementazione
 
@@ -4098,7 +4098,7 @@ Con il namespace corrispondente:
 
 # Filament nel Modulo CMS
 
-**Versione**: il progetto usa Filament 5.x. Compatibilità e riferimenti: [filament-5x-compatibility.md](../reference/raccolta-interfaccia.md#filament-5x-compatibility-cacb8a85f4).
+**Versione**: il progetto usa Filament 5.x. Compatibilità e riferimenti: [filament-5x-compatibility.md](reference.md#filament-5x-compatibility-cacb8a85f4).
 
 ## Risorse (Resources)
 
@@ -4612,7 +4612,7 @@ Questa documentazione descrive come implementare correttamente i form di autenti
 1. Non estendere mai direttamente le classi di Filament. Utilizzare sempre le classi base di Xot con prefisso `XotBase`.
 2. Non utilizzare mai `->label()` nei form. Le traduzioni vengono gestite automaticamente dal `LangServiceProvider`.
 
-Per una analisi dettagliata delle ragioni di questa scelta architetturale, consultare il documento [Widget vs Page per l'Autenticazione](../reference/raccolta-interfaccia-parte-a.md#widget-vs-page-auth-ad85e369bb).
+Per una analisi dettagliata delle ragioni di questa scelta architetturale, consultare il documento [Widget vs Page per l'Autenticazione](reference.md#widget-vs-page-auth-ad85e369bb).
 
 ## Struttura
 
@@ -7072,7 +7072,7 @@ Additionally, a strict return type of `DataCollection` on `HasBlocks::getBlocks`
 
 # Page component context data
 
-> **SSoT architettura:** [ADR cms-x-page-opaque-data-bag](../../../../../docs/wiki/decisions/cms-x-page-opaque-data-bag.md) · [wiki x-page-data-bag-only](../argomenti/contenuti-e-blocchi.md#x-page-data-bag-only-191ecc36cc)
+> **SSoT architettura:** [ADR cms-x-page-opaque-data-bag](../../../../../docs/wiki/decisions/cms-x-page-opaque-data-bag.md) · [wiki x-page-data-bag-only](argomenti.md#x-page-data-bag-only-191ecc36cc)
 
 The `Page` View Component (`Modules\Cms\View\Components\Page`) renders a CMS-driven page by looking up its blocks from a JSON file and rendering each block with a merged data context.
 
@@ -7125,7 +7125,7 @@ Questo documento fornisce una panoramica del sistema di gestione dei contenuti d
 ## Collegamenti
 
 ### Documentazione Completa
-- [Documentazione Modulo Cms](../reference/raccolta-funzionalita-parte-a.md#page-content-management-930ba85d0e)
+- [Documentazione Modulo Cms](reference.md#page-content-management-930ba85d0e)
 
 ### Moduli Correlati
 - [Documentazione UI](../laravel/modules/ui/project_docs/README.md)
@@ -8002,7 +8002,7 @@ Fonte: [Configuring your layout](https://filamentphp.com/docs/5.x/introduction/i
 2. `resources/views/components/foot.blade.php` → **obbligatorio** `@filamentScripts` (dopo notifications, prima di `@vite` JS)
 3. Notifications: solo `@livewire('notifications')` — **mai** dentro `@auth`
 
-SSoT: [filament-layout-styles-scripts.md](../../bmad/filament-layout-styles-scripts.md)
+SSoT: [filament-layout-styles-scripts.md](../bmad/filament-layout-styles-scripts.md)
 
 ## Gate
 
@@ -8186,7 +8186,7 @@ Suggested cleanup order:
 ### `redundancy-report.md` — Redundancy Report — Modulo Cms
 
 
-- Inventario [ridondanze cross-modulo](../reference/raccolta-funzionalita-parte-a.md#redundancy-report-89e175d77a)
+- Inventario [ridondanze cross-modulo](reference.md#redundancy-report-89e175d77a)
 - Concetti [ridondanze cross-cutting](../Xot/docs/wiki/concepts/ridondanze-cross-cutting-codebase.md)
 
 # Redundancy Report — Modulo Cms
@@ -8308,11 +8308,11 @@ See canonical documentation: ../../../Themes/docs/shared-components/risorse-ui-u
 
 ## Dettaglio
 
-- [Current State](../reference/raccolta-storie-e-requisiti-parte-a.md#01-current-state-811aadb00c)
-- [Goals](../reference/raccolta-storie-e-requisiti-parte-a.md#02-goals-7e5101f2fd)
-- [Workstreams](../reference/raccolta-storie-e-requisiti-parte-a.md#03-workstreams-054ff2df00)
-- [Milestones](../reference/raccolta-storie-e-requisiti-parte-a.md#04-milestones-43de9a6aa3)
-- [Risks](../reference/raccolta-storie-e-requisiti-parte-a.md#05-risks-a3c00940d0)
+- [Current State](reference.md#01-current-state-811aadb00c)
+- [Goals](reference.md#02-goals-7e5101f2fd)
+- [Workstreams](reference.md#03-workstreams-054ff2df00)
+- [Milestones](reference.md#04-milestones-43de9a6aa3)
+- [Risks](reference.md#05-risks-a3c00940d0)
 
 ## Metriche rapide
 
@@ -8754,11 +8754,11 @@ discussions: []
 This module follows the global Laraxot coding standards.
 
 - [Coding Standards](../../../../docs/laraxot-coding-standards.md)
-- [CMS Theme Template Runtime Architecture](../reference/raccolta-interfaccia.md#cms-theme-template-runtime-architecture-e84eee3177) - Canonical runtime rules and anti-regression guardrails for theme/template/CMS.
-- [Template Theme CMS Reference](../reference/raccolta-interfaccia-parte-a.md#template-theme-cms-reference-2ac81afc57) - Canonical runtime map for troubleshooting.
-- [Package Dependency Chaos Map](../reference/raccolta-funzionalita-parte-a.md#package-dependency-chaos-map-726eb1c339) - Package-level risk map for CMS runtime.
-- [Dependency Intelligence](../reference/raccolta-funzionalita.md#dependency-intelligence-535a24e29f) - Vincoli modulo e versioni installate dal lock corrente.
-- [Chaos Monkey Recovery Playbook](../reference/raccolta-funzionalita.md#chaos-monkey-recovery-playbook-bf225f879b) - Recovery protocol for template/theme/CMS faults.
+- [CMS Theme Template Runtime Architecture](reference.md#cms-theme-template-runtime-architecture-e84eee3177) - Canonical runtime rules and anti-regression guardrails for theme/template/CMS.
+- [Template Theme CMS Reference](reference.md#template-theme-cms-reference-2ac81afc57) - Canonical runtime map for troubleshooting.
+- [Package Dependency Chaos Map](reference.md#package-dependency-chaos-map-726eb1c339) - Package-level risk map for CMS runtime.
+- [Dependency Intelligence](reference.md#dependency-intelligence-535a24e29f) - Vincoli modulo e versioni installate dal lock corrente.
+- [Chaos Monkey Recovery Playbook](reference.md#chaos-monkey-recovery-playbook-bf225f879b) - Recovery protocol for template/theme/CMS faults.
 - [Composer Packages Study Rules](..
 
 ### `rules-testing-no-migrate-fresh.md` — rules-testing-no-migrate-fresh
@@ -8936,10 +8936,10 @@ See canonical documentation: ../../../../Themes/docs/shared-components/header-la
 # Indice della Documentazione - Sezioni CMS
 
 ## Collegamenti Correlati
-- [Indice CMS](../../index.md)
-- [README CMS](../../README.md)
-- [Sezioni](../reference/raccolta-funzionalita-parte-b.md#sections-2212cf9680)
-- [Gestione Sezioni](../reference/raccolta-funzionalita-parte-a.md#section-management-4eb0750391)
+- [Indice CMS](../index.md)
+- [README CMS](../README.md)
+- [Sezioni](reference.md#sections-2212cf9680)
+- [Gestione Sezioni](reference.md#section-management-4eb0750391)
 - [Documentazione Generale](../../../../../../docs/README.md)
 - [Collegamenti Documentazione](../../../../../../docs/collegamenti-documentazione.md)
 - [Implementazione nell'UI](../../../../ui/docs/sections/index.md)
@@ -8954,10 +8954,10 @@ Le sezioni sono componenti strutturali che compongono le pagine del sito. Ogni s
 # Indice della Documentazione - Sezioni CMS
 
 ## Collegamenti Correlati
-- [Indice CMS](../../index.md)
-- [README CMS](../../README.md)
-- [Sezioni](../reference/raccolta-funzionalita-parte-b.md#sections-2212cf9680)
-- [Gestione Sezioni](../reference/raccolta-funzionalita-parte-a.md#section-management-4eb0750391)
+- [Indice CMS](../index.md)
+- [README CMS](../README.md)
+- [Sezioni](reference.md#sections-2212cf9680)
+- [Gestione Sezioni](reference.md#section-management-4eb0750391)
 - [Documentazione Generale](../../../../../../docs/README.md)
 - [Collegamenti Documentazione](../../../../../../docs/collegamenti-documentazione.md)
 - [Implementazione nell'UI](../../../../UI/docs/sections/index.md)
@@ -9224,7 +9224,7 @@ needs an agreed convention before proceeding.
 
 ## Coordinamento docs 2026-11-23
 
-Sweep `Modules/Cms/docs`: **58** file ripuliti, grep `.md` a **0**. Vedi [0012-cms-merge-conflict-resolution.story.md](../../stories/0012-cms-merge-conflict-resolution.story.md).
+Sweep `Modules/Cms/docs`: **58** file ripuliti, grep `.md` a **0**. Vedi [0012-cms-merge-conflict-resolution.story.md](../stories/0012-cms-merge-conflict-resolution.story.md).
 
 ## Problem
 
@@ -9582,7 +9582,7 @@ dati: quelli che chiamano funzioni restano come sono.
 
 **Analysis** chiusa con misura; **decisione aperta** (PO). Nessun codice scritto. Origine: difetto `F-07` dell'audit anonimo del front office
 ([story madre](../../../../Themes/Sixteen/docs/stories/0028-front-office-production-readiness-audit.story.md)). La story di chiusura dell'head
-([head-sixteen-parity-closeout](../../stories/0025-head-sixteen-parity-closeout.story.md)) lo cita in una riga come «decisione di prodotto separata»: questa è quella decisione. ECC: `seo-specialist` come 
+([head-sixteen-parity-closeout](../stories/0025-head-sixteen-parity-closeout.story.md)) lo cita in una riga come «decisione di prodotto separata»: questa è quella decisione. ECC: `seo-specialist` come 
 
 ### `stories/0006-xotbaseresourcetable-model-audit-cms-batch-marco.story.md` — Cms — XotBaseResourceTable model audit (batch cms-batch-marco)
 
@@ -10472,7 +10472,7 @@ Quando il CMS dichiara una view, il tema deve avere quel file. Se manca, la pagi
 > [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
 > Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
 
-Questo documento fornisce una panoramica del processo di build e pubblicazione del tema principale di il progetto. Per una documentazione più dettagliata, consultare il [documento completo nel modulo CMS](../reference/raccolta-interfaccia-parte-a.md#theme-build-process-492d34212d).
+Questo documento fornisce una panoramica del processo di build e pubblicazione del tema principale di il progetto. Per una documentazione più dettagliata, consultare il [documento completo nel modulo CMS](reference.md#theme-build-process-492d34212d).
 
 ## Comandi Principali
 
@@ -10630,8 +10630,8 @@ Unable to locate file in Vite manifest: resources/css/app.css.
 
 > [!NOTE]
 > Questo documento è correlato a:
-> - [Documentazione PHPStan generale](../reference/raccolta-verifiche-parte-a.md#phpstan-5f25bad4ca)
-> - [Troubleshooting Assets](../reference/raccolta-interfaccia-parte-a.md#assets-troubleshooting-2d83e39da7)
+> - [Documentazione PHPStan generale](reference.md#phpstan-5f25bad4ca)
+> - [Troubleshooting Assets](reference.md#assets-troubleshooting-2d83e39da7)
 
 ## Classi Analizzate
 
@@ -10865,8 +10865,8 @@ Sia il modulo Cms che il modulo User seguono le stesse convenzioni di namespace 
 - Non va mai aggiunto `App` nel namespace
 
 Per dettagli specifici, consulta:
-- [Convenzioni Namespace Filament](../../convenzioni-namespace-filament.md) in questo modulo
-- [Convenzioni di Namespace](../reference/raccolta-conoscenza.md#namespace-conventions-fd9226d9d2) nel modulo User
+- [Convenzioni Namespace Filament](../convenzioni-namespace-filament.md) in questo modulo
+- [Convenzioni di Namespace](reference.md#namespace-conventions-fd9226d9d2) nel modulo User
 
 ## Punti di Integrazione
 
@@ -10887,8 +10887,8 @@ Sia il modulo Cms che il modulo User seguono le stesse convenzioni di namespace 
 - Non va mai aggiunto `App` nel namespace
 
 Per dettagli specifici, consulta:
-- [Convenzioni Namespace Filament](../../convenzioni-namespace-filament.md) in questo modulo
-- [Convenzioni di Namespace](../reference/raccolta-conoscenza.md#namespace-conventions-fd9226d9d2) nel modulo User
+- [Convenzioni Namespace Filament](../convenzioni-namespace-filament.md) in questo modulo
+- [Convenzioni di Namespace](reference.md#namespace-conventions-fd9226d9d2) nel modulo User
 
 ## Punti di Integrazione
 
@@ -11189,7 +11189,7 @@ Il web design moderno è un'arte che combina tecnologia, estetica e psicologia. 
 
 ## Indice dei Contenuti
 
-### 1. [UX/UI Design](../reference/raccolta-interfaccia-parte-a.md#ux-ui-design-c491166341)
+### 1. [UX/UI Design](reference.md#ux-ui-design-c491166341)
 - Leggi fondamentali dell'interazione
 - Pattern di design
 - Aspetti filosofici e spirituali
@@ -11252,7 +11252,7 @@ Per le pagine pubbliche non basta serializzare le entity del dominio. Serve anch
 
 # Documento unificato
 
-Questo file era un duplicato esatto che differiva solo per maiuscole/minuscole, in violazione della regola no-case-only-variations. Il contenuto canonico si trova in [content-architecture.md](../argomenti/contenuti-e-blocchi.md#content-architecture-a4d848a59d).
+Questo file era un duplicato esatto che differiva solo per maiuscole/minuscole, in violazione della regola no-case-only-variations. Il contenuto canonico si trova in [content-architecture.md](argomenti.md#content-architecture-a4d848a59d).
 
 ### `wiki/_templates/concept.md` — concept
 
@@ -11549,7 +11549,7 @@ Nel modulo Cms **non** esiste più `app/Support/`. La costruzione dello schema J
 
 ## Conversione
 
-Vedi [no-app-support-queueable-actions.md](../argomenti/architettura.md#no-app-support-queueable-actions-ec58e48fe3) per il mapping legacy → Action.
+Vedi [no-app-support-queueable-actions.md](argomenti.md#no-app-support-queueable-actions-ec58e48fe3) per il mapping legacy → Action.
 
 ### `wiki/concepts/ponytail-audit.md` — Ponytail audit — Cms
 
@@ -11560,7 +11560,7 @@ Vedi [no-app-support-queueable-actions.md](../argomenti/architettura.md#no-app-s
 
 - [Hub audit](../../../../../../docs/qualita/audit/ponytail-audit.md)
 - [Remediation](../../../../../../docs/project/ponytail-audit-remediation.md)
-- [Findings Cms](../reference/raccolta-verifiche-parte-a.md#ponytail-audit-over-engineering-3b0962b141)
+- [Findings Cms](reference.md#ponytail-audit-over-engineering-3b0962b141)
 
 Aggiornare solo finding e stato specifici di questo modulo.
 
@@ -12105,7 +12105,7 @@ _Fonte: `sections/archive/header-language-selector-with-flags.md`_
 # Implementazione del Selettore di Lingua con Bandiere SVG
 
 ## Collegamenti correlati
-- [README modulo Cms](../../README.md)
+- [README modulo Cms](../README.md)
 - [Documentazione User](/laravel/modules/user/project_docs/header_language_selector_with_flags.md)
 - [Documentazione Sezioni](./sections_structure.md)
 - [Best Practices Chiavi di Traduzione](/laravel/modules/lang/project_docs/translation_keys_best_practices.md)

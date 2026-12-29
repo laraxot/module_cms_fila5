@@ -25,7 +25,7 @@ Fonte: [Filament 5 — Configuring your layout](https://filamentphp.com/docs/5.x
 
 Senza queste direttive i componenti FO restano senza CSS/JS: non è un dettaglio estetico, è un contratto di boot.
 
-Questo documento **non** sostituisce [head-component-adoption-plan.md](./head-component-adoption-plan.md) (SEO/parity Sixteen): lo completa sul pezzo asset Filament. Link da: `docs/prompts/02.md`, `frontend-stack-canonical`, story head Sixteen.
+Questo documento **non** sostituisce [head-component-adoption-plan.md](head-component-adoption-plan.md) (SEO/parity Sixteen): lo completa sul pezzo asset Filament. Link da: `docs/prompts/02.md`, `frontend-stack-canonical`, story head Sixteen.
 
 ## Owner e file
 
