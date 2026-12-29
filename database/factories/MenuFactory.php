@@ -15,7 +15,7 @@ use Modules\Cms\Models\Menu;
  *
  * @extends Factory<Menu>
  *
- * @see Modules/Cms/docs/factories.md
+ * @see Modules/Cms/docs/wiki/reference/raccolta-architettura.md
  */
 class MenuFactory extends Factory
 {
@@ -32,7 +32,7 @@ class MenuFactory extends Factory
      *
      * @return array<string, mixed>
      *
-     * @see Modules/Cms/docs/factories.md
+     * @see Modules/Cms/docs/wiki/reference/raccolta-architettura.md
      */
     public function definition(): array
     {

@@ -78,9 +78,14 @@ describe('Page', function (): void {
     });
 
     test('page has get rows method for sushi functionality', function (): void {
-        $page = new Page;
+        // Il progetto puo' non avere pagine versionate: la riga da leggere la crea il test.
+        $page = Page::factory()->createOne();
 
-        Assert::assertNotEmpty($page->getRows());
+        try {
+            Assert::assertContains($page->slug, array_column((new Page)->getRows(), 'slug'));
+        } finally {
+            $page->delete();
+        }
     });
 
     test('page has schema definition', function (): void {

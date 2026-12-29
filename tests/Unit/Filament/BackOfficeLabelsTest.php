@@ -26,7 +26,7 @@ it('names the resources in Italian, singular in the cards and plural in the list
     expect(PageResource::getModelLabel())->toBe('pagina')
         ->and(PageResource::getPluralModelLabel())->toBe('Pagine')
         ->and(SectionResource::getModelLabel())->toBe('sezione')
-        ->and(PageContentResource::getModelLabel())->toBe('contenuto di pagina')
+        ->and(PageContentResource::getModelLabel())->toBe('contenuto')
         ->and(MenuResource::getPluralModelLabel())->toBe('Menu')
         ->and(Appearance::getClusterBreadcrumb())->toBe('Aspetto del sito');
 });

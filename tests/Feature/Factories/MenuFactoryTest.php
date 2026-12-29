@@ -8,7 +8,7 @@ use Modules\Cms\Tests\TestCase;
 /*
  * Menu e' un modello Sushi su file JSON: la factory usa solo le colonne di `Menu::$schema`.
  * `create()` scrive il file nella cartella del tenant, `delete()` lo toglie.
- * Doc: Modules/Cms/docs/factories.md
+ * Doc: Modules/Cms/docs/wiki/reference/raccolta-architettura.md
  */
 uses(TestCase::class);
 
@@ -19,7 +19,7 @@ it('crea un menu con la factory, lo rilegge e cancellandolo toglie il file', fun
     try {
         expect(is_file($file))->toBeTrue();
 
-        $stored = Menu::query()->find($menu->getKey());
+        $stored = Menu::query()->whereKey($menu->getKey())->first();
 
         expect($stored)->toBeInstanceOf(Menu::class)
             ->and($stored?->title)->toBe($menu->title);

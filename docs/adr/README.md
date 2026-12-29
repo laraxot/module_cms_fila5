@@ -1,3 +1,10 @@
+---
+title: "Architecture Decision Records — Cms"
+type: index
+module: Cms
+updated: 2026-12-29
+---
+
 # adr/README.md - wiki canonical Cms (BMAD + second brain)
 
 13 sorgenti consolidate lossless 2026-12-29: contenuti integrali sotto heading con path originale; duplicati esatti sha256 citati senza ripetere il corpo. Backup bundle+tar fuori repo sul server Ploi.

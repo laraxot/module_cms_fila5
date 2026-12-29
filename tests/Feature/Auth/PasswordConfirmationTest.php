@@ -20,7 +20,7 @@ function cmsConfirmPasswordFragment(): string
     $page = 'pages.auth.password.confirm';
     $view = View::exists('pub_theme::'.$page) ? 'pub_theme::'.$page : 'user::'.$page;
 
-    return FragmentAlias::encode('auth.password.confirm', View::getFinder()->find($view));
+    return FragmentAlias::encode('user.auth.password.confirm', View::getFinder()->find($view));
 }
 
 test('confirm password screen can be rendered', function () {

@@ -45,8 +45,7 @@ test('AttachmentDiskEnum getColor returns a translated color for every case', fu
 
 test('AttachmentDiskEnum getIcon returns a translated icon for every case', function () {
     foreach (AttachmentDiskEnum::cases() as $enum) {
-        Assert::assertNotSame('', $enum->getIcon());
-        Assert::assertStringStartsNotWith('fix:', $enum->getIcon());
+        Assert::assertStringStartsWith('heroicon-', (string) $enum->getIcon());
     }
 });
 
