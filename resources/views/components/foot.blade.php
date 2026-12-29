@@ -16,7 +16,7 @@
 
     @filamentScripts
 @endif
-@vite(['resources/js/app.js'], 'themes/'.$pubTheme)
+@vite(['resources/css/app.css'])
 
 @stack('scripts')
 @yield('scripts')
