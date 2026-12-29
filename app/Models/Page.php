@@ -38,7 +38,7 @@ use Modules\Xot\Contracts\ProfileContract;
  * @property array<string, array<string, mixed>> $translations
  * @property ProfileContract|null $updater
  *
- * @see Modules/Cms/docs/adr/0002-container0-model-allowlist.md
+ * @see Modules/Cms/docs/README.md
  *
  * @method static Builder<static> newModelQuery()
  * @method static Builder<static> newQuery()

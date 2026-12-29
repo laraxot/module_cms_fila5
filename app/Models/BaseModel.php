@@ -16,7 +16,7 @@ use Modules\Xot\Models\XotBaseModel;
  * @method static static firstOrCreate(array<string, mixed> $attributes, array<string, mixed> $values = [])
  * @method static static firstWhere(string $column, mixed $operator = null, mixed $value = null)
  *
- * @see Modules/Cms/docs/adr/0001-cms-owns-page-resolution.md
+ * @see Modules/Cms/docs/README.md
  */
 abstract class BaseModel extends XotBaseModel
 {

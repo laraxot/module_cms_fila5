@@ -18,7 +18,7 @@ use Modules\Xot\Datas\MetatagData;
 /**
  * Legacy SEO component that resolves page metadata and renders the active theme view.
  *
- * @see Modules/Cms/docs/page-title-and-description.md
+ * @see Modules/Cms/docs/README.md
  */
 final class Metatags extends Component
 {
@@ -26,7 +26,7 @@ final class Metatags extends Component
      * @param  string|null  $title  titolo esplicito della pagina (es. login, errori); vince su quello del CMS
      * @param  string|null  $description  descrizione esplicita della pagina
      *
-     * @see Modules/Cms/docs/page-title-and-description.md
+     * @see Modules/Cms/docs/README.md
      */
     public function __construct(
         private ?string $title = null,
@@ -36,7 +36,7 @@ final class Metatags extends Component
     /**
      * Get the view / contents that represents the component.
      *
-     * @see Modules/Cms/docs/page-title-and-description.md
+     * @see Modules/Cms/docs/README.md
      */
     public function render(): ViewContract
     {
@@ -92,7 +92,7 @@ final class Metatags extends Component
      * Descrizione del sito nella lingua corrente. MetatagData è un singleton creato spesso prima che il
      * middleware imposti la lingua, quindi la sua descrizione può essere nella lingua sbagliata.
      *
-     * @see Modules/Cms/docs/page-title-and-description.md
+     * @see Modules/Cms/docs/README.md
      */
     private function siteDescription(MetatagData $metatag): string
     {
@@ -102,7 +102,7 @@ final class Metatags extends Component
     }
 
     /**
-     * @see Modules/Cms/docs/page-title-and-description.md
+     * @see Modules/Cms/docs/README.md
      */
     private function pageValue(?string $explicit, string $attribute): ?string
     {

@@ -16,7 +16,7 @@ use Modules\Xot\Contracts\UserContract;
  * `UserContract` ma non estende `Modules\User\Models\User`: il controllo va fatto sul contratto, altrimenti il composer
  * usciva sempre e `profile` non arrivava mai alle viste.
  *
- * @see Modules/Cms/docs/folio-routing-system.md
+ * @see Modules/Cms/docs/README.md
  */
 final class XotComposer
 {

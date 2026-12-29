@@ -17,13 +17,13 @@ use Symfony\Component\HttpFoundation\Response;
  *
  * @contract docs/contracts/page-slug-middleware.md
  *
- * @see Modules/Cms/docs/contracts/page-slug-middleware.md
+ * @see Modules/Cms/docs/README.md
  */
 class PageSlugMiddleware
 {
     protected Kernel $kernel;
 
-    /** @see Modules/Cms/docs/adr/0001-cms-owns-page-resolution.md */
+    /** @see Modules/Cms/docs/README.md */
     public function handle(Request $request, \Closure $next): Response
     {
         $this->rejectLegacyProfileRoutes($request);
@@ -34,7 +34,7 @@ class PageSlugMiddleware
     }
 
     /**
-     * @see Modules/Cms/docs/adr/0001-cms-owns-page-resolution.md
+     * @see Modules/Cms/docs/README.md
      */
     private function rejectLegacyProfileRoutes(Request $request): void
     {
@@ -150,7 +150,7 @@ class PageSlugMiddleware
         // il nome della rotta Folio (es. "profile.view" per pages/profile/[id]) indica la pagina generica del contenitore
         // e, se controllato per primo, nascondeva il middleware di una sotto-pagina (pages/profile/edit.json, "auth").
         // Con il fallback di Folio (nome "laravel-folio", nessun parametro slug) è anche l'unico modo di trovare la pagina.
-        // Una sola convenzione: niente varianti con il trattino (events-my). Docs: Modules/Cms/docs/cms-subpages-folders.md
+        // Una sola convenzione: niente varianti con il trattino (events-my). Docs: Modules/Cms/docs/README.md
         /** @var list<string> $candidates */
         $candidates = [];
         $segments = array_values(array_filter($request->segments(), is_string(...)));

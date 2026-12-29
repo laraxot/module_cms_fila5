@@ -23,7 +23,7 @@ use Spatie\QueueableAction\QueueableAction;
  *
  * @contract docs/contracts/page-resolution-action.md
  *
- * @see Modules/Cms/docs/contracts/page-resolution-action.md
+ * @see Modules/Cms/docs/README.md
  */
 final class GetPageAction
 {

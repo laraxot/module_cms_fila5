@@ -17,7 +17,7 @@ use Spatie\LaravelData\DataCollection;
  *
  * @SuppressWarnings("PHPMD.StaticAccess")
  *
- * @see Modules/Cms/docs/components/page-component-data-contract.md
+ * @see Modules/Cms/docs/README.md
  */
 final class Page extends Component
 {
@@ -34,7 +34,7 @@ final class Page extends Component
     /**
      * @param  array<string, mixed>  $data  Opaque context bag (container0, slug0, models, …)
      *
-     * @see Modules/Cms/docs/components/page-component-data-contract.md
+     * @see Modules/Cms/docs/README.md
      */
     public function __construct(
         string $side = 'content',
@@ -71,8 +71,8 @@ final class Page extends Component
     /**
      * Risolve il fallback per le rotte Folio dinamiche senza riportare query o rami di dominio nelle Blade.
      *
-     * @see Modules/Cms/docs/adr/0001-cms-owns-page-resolution.md
-     * @see Modules/Cms/docs/components/page-component-data-contract.md
+     * @see Modules/Cms/docs/README.md
+     * @see Modules/Cms/docs/README.md
      */
     private function resolveDynamicContext(): void
     {
@@ -141,7 +141,7 @@ final class Page extends Component
      * render() ne legge getData(). Con `ViewContract|Factory` PHPStan lo segnala dall'aggiornamento
      * del 10/12 (Xot story 0192).
      *
-     * @see Modules/Cms/docs/components/page-component-data-contract.md
+     * @see Modules/Cms/docs/README.md
      */
     public function render(): ViewContract
     {

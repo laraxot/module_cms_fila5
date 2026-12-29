@@ -1,259 +1,403 @@
----
-qmd: "README"
-issues: []
-discussions: []
-title: "Cms Module Documentation"
-type: documentation
-tags: [module, documentation, cms, content-management]
-created: 2026-07-14
-updated: 2026-07-14
----
+# Cms docs - indice canonical (BMAD + second brain + orchestra agenti)
 
-# Modulo Cms
+Cap guard: max 100 file .md e 10 subfolder. Struttura adr/ + manuals/ + wiki/ volumi canonical. Contenuti integrali nei volumi; duplicati esatti deduplicati per sha256 e citati; backup pre-consolidamento fuori repo sul server Ploi (backup-3viso-20261229).
 
-## Overview
+## Volumi
 
-Il modulo **Cms** gestisce il sistema di content management per la piattaforma Laraxot. Fornisce un sistema flessibile basato su Filament Builder Blocks per creare, modificare e pubblicare contenuti dinamici, incluse pagine, sezioni e blocchi di contenuto.
+- [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) - 79 sorgenti
+- [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) - 118 sorgenti
+- [wiki/04-contenuti-pagine-seo.md](wiki/04-contenuti-pagine-seo.md) - 17 sorgenti
+- [adr/README.md](adr/README.md) - 13 sorgenti
+- [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) - 63 sorgenti
+- [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) - 45 sorgenti
+- [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) - 30 sorgenti
+- [wiki/05-admin-filament.md](wiki/05-admin-filament.md) - 10 sorgenti
+- [manuals/README.md](manuals/README.md) - 5 sorgenti
+- [wiki/06-dati-migrazioni-tenant.md](wiki/06-dati-migrazioni-tenant.md) - 2 sorgenti
 
-## Scopo
+## Mappa sorgenti originali
 
-- Gestione completa di pagine e contenuti dinamici
-- Sistema modulare di blocchi (Builder Blocks) per composizione pagine
-- Storage JSON ottimizzato per persistenza contenuti
-- Interfaccia amministrativa Filament completamente integrata
-- Supporto multi-lingua per tutti i contenuti
+- .gitignore -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:5bfeca5e24bc
+- 00-index.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:c74f0a1d2fad
+- _integration/links.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:1facb6d93aa8
+- actions/page-resolution-pipeline.md -> [wiki/04-contenuti-pagine-seo.md](wiki/04-contenuti-pagine-seo.md) sha256:17cbf9ff62cf
+- admin-panel-pages.md -> [wiki/04-contenuti-pagine-seo.md](wiki/04-contenuti-pagine-seo.md) sha256:bc7a4efafaf5
+- adr/0000-template.md -> [adr/README.md](adr/README.md) sha256:87bd63709f35
+- adr/0001-cms-owns-page-resolution.md -> [adr/README.md](adr/README.md) sha256:f2f099fe3450
+- adr/0002-container0-model-allowlist.md -> [adr/README.md](adr/README.md) sha256:4c4bb5ea8b06
+- adr/0003-folio-volt-sole-owner.md -> [adr/README.md](adr/README.md) sha256:55e64f90d9bc
+- adr/0004-page-middleware-allowlist.md -> [adr/README.md](adr/README.md) sha256:adbd9b205a93
+- adr/0005-tenant-site-icons.md -> [adr/README.md](adr/README.md) sha256:5f782244b3d3
+- adr/0006-module-scope.md -> [adr/README.md](adr/README.md) sha256:632fa09075b2
+- adr/cms-owns-page-resolution.md -> [adr/README.md](adr/README.md) sha256:49f2c1cba87c
+- adr/container0-model-allowlist.md -> [adr/README.md](adr/README.md) sha256:c7db5b61b5d9
+- adr/folio-volt-sole-owner.md -> [adr/README.md](adr/README.md) sha256:703598121a24
+- adr/index.md -> [adr/README.md](adr/README.md) sha256:fd995b1c8019
+- adr/page-middleware-allowlist.md -> [adr/README.md](adr/README.md) sha256:fd1666951b3c
+- adr/README.md -> [adr/README.md](adr/README.md) sha256:86f5b5dbdc9f
+- algolia-docsearch-1.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:835621d87c36
+- algolia-docsearch_1.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:77bb873b4311
+- analisi-componenti-blade-laravel-1.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:5cd10dbb3dae
+- analisi-componenti-blade-laravel_1.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:c1799958f3e1
+- analysis-religion-zen.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:837ac2079e51
+- architecture-xotdata-pattern-1.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:cbe5a3997046
+- architecture-xotdata-pattern_1.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:9247b6da1b47
+- architecture/homepage-structure.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:c9c7cd73dc04
+- architecture/structure.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:97482eb483ef
+- audits/quality-gates.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:625ac2523900
+- best-practices.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:55bebaffd55c
+- BEST_PRACTICES.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:884177ec8f2a
+- blockdata-implementation.mdc -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:db8c8c76977e
+- blocks/index-legacy.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:c063c301d661
+- blocks/index.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:09a7d99e7830
+- blocks/index_1.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:0ba90537bb5b
+- blocks/README.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:35bac5ce1cbc
+- bmad/filament-blueprint.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:aa45e4c017d4
+- bmad/filament-layout-styles-scripts.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:d29d1ea4627a
+- bmad/folio-volt-sole-owner.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:58cb3fd21257
+- bmad/head-component-adoption-plan.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:68b270b680eb
+- bmad/livewire-inventory.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:6f423232ef53
+- bmad/README.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:068273315acd
+- bottlenecks.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:951c9aae33fc
+- CHANGELOG.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:fc2cf3b969c9
+- chaos-monkey-deep-dive.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:1fce6e3ff4dc
+- chat-ai-components-1.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:6804cb0ec759
+- chat-ai-components_1.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:925e5bace088
+- cms-subpages-folders.md -> [wiki/04-contenuti-pagine-seo.md](wiki/04-contenuti-pagine-seo.md) sha256:2c83edcb166a
+- code-quality-analysis.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:57f6aeac509a
+- code-quality.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:9865a25d9461
+- componenti-blocchi-contenuto-1.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:0fddd680b771
+- componenti-blocchi-contenuto_1.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:400d7e71cfed
+- components.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:2656761dce05
+- components/page-component-data-contract.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:2232ef249517
+- components/README.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:8c2d566c720b
+- components/structure.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:84eddd31cf14
+- config.php -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:5a61045b14d2
+- configuration.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:94bdf4fac941
+- content-blocks-architecture-1.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:27fc02e69e08
+- content-blocks-architecture.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:2aef0711d247
+- content-blocks-architecture_1.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:67febebfc770
+- content-blocks-system-1.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:99c06ed96106
+- content-blocks-system_1.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:25c8d4ba2d03
+- content-json-mapping-1.md -> [wiki/04-contenuti-pagine-seo.md](wiki/04-contenuti-pagine-seo.md) sha256:f585884d53dc
+- content-json-mapping_1.md -> [wiki/04-contenuti-pagine-seo.md](wiki/04-contenuti-pagine-seo.md) sha256:23b95422361a
+- content/README.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:f999f362452f
+- content_blocks_architecture.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:c3bd9c25b0b3
+- contracts/_template.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:beb528a5fdf8
+- contracts/get-page-action.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:9b3f3420e08a
+- contracts/index.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:130216678c1d
+- contracts/page-meta-resolution-action.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:865e1cbda3c0
+- contracts/page-resolution-action.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:4fb9e3bf091e
+- contracts/page-slug-middleware.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:6df740a892eb
+- contracts/README.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:ebedeeae8fa0
+- contracts/resolve-page-action.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:11745ca92bcd
+- contracts/save-footer-config-action.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:846b508dd83c
+- contracts/save-headernav-config-action.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:b887c9c79c1e
+- contracts/validate-page-middleware-action.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:0e87ad4dd6d9
+- convenzioni-namespace-filament.md -> [wiki/05-admin-filament.md](wiki/05-admin-filament.md) sha256:dddd7db92217
+- copilot-redundancy-audit.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:4c64035cfcc4
+- coverage.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:f2d778c4ea53
+- custom-404-page-1.md -> [wiki/04-contenuti-pagine-seo.md](wiki/04-contenuti-pagine-seo.md) sha256:85febe92fb15
+- custom-404-page_1.md -> [wiki/04-contenuti-pagine-seo.md](wiki/04-contenuti-pagine-seo.md) sha256:aa95a3f70d0c
+- customizing-your-site-1.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:a7c74c1d64d8
+- customizing-your-site_1.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:792ffeb8b987
+- daisyui-componenti-1.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:595671287c8a
+- daisyui-componenti_1.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:01d75a377842
+- data/blockdata.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:25e2e95832f7
+- decision-log.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:4e0e221e1e62
+- design-comuni-argomento.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:4aa7ec379ceb
+- design-comuni-batch-audit.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:9922e6497f02
+- design-comuni-batch-parity.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:562645a4a5d5
+- design-comuni-homepage.md -> [wiki/04-contenuti-pagine-seo.md](wiki/04-contenuti-pagine-seo.md) sha256:d3bf361f8304
+- development/roadmap.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:dc1e3715d16c
+- development/roadmap/features/filament-integration.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:b68b2d85ff12
+- digests/overflow-history.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:d3d3f45126e6
+- dry-kiss-analysis.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:5b0c1dbd6ac5
+- errors/git-conflicts-themes-resolution.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:a6542e2146f6
+- examples/blocks.json -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:c2d6af720d62
+- factories.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:00b5a8375b84
+- filament-blade-components-1.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:c26e89566ca5
+- filament-blade-components_1.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:04187bd25016
+- filament-components-1.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:7477f63e4e04
+- filament-components_1.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:a4b6fccbece3
+- filament-integration.md -> [wiki/05-admin-filament.md](wiki/05-admin-filament.md) sha256:72ffa1550b43
+- filament-personalizzazioni-avanzate.md -> [wiki/05-admin-filament.md](wiki/05-admin-filament.md) sha256:32152d9a074a
+- filament/componenti-blade.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:92b5fd39ed1b
+- filament_components.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:6e1e85f147d1
+- filament_resource_guidelines.md -> [wiki/05-admin-filament.md](wiki/05-admin-filament.md) sha256:fb3a260ce9a4
+- footer-analysis-current.html -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:94fab0da3323
+- frontend-architecture/index.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:a30a530a4086
+- frontoffice/architecture.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:4e680df9d2d4
+- frontoffice/create-theme-1.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:cf260c539498
+- frontoffice/create-theme_1.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:9932bf38b34f
+- frontoffice/frameworks.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:b0ac659c1635
+- frontoffice/my-custom-rule.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:61d611832d18
+- frontoffice/my-custom-rule.mdc -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:36988e609c14
+- frontoffice/performance.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:4aa29a1734f4
+- frontoffice/README.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:0dc46524643d
+- frontoffice/security.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:5f6c7043fa11
+- frontoffice/testing.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:92266de0d33e
+- git-conflict-resolution.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:e905cf6f16e6
+- glossary.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:190226cf94ca
+- homepage-analysis-current.html -> [wiki/04-contenuti-pagine-seo.md](wiki/04-contenuti-pagine-seo.md) sha256:3d1bac245515
+- homepage-architecture-1.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:781e4268ecc8
+- homepage-architecture_1.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:1847d851a611
+- homepage-management-1.md -> [wiki/04-contenuti-pagine-seo.md](wiki/04-contenuti-pagine-seo.md) sha256:e170f9f2853d
+- homepage-management_1.md -> [wiki/04-contenuti-pagine-seo.md](wiki/04-contenuti-pagine-seo.md) sha256:30957f4c4675
+- homepage-structure_1.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:1032dc99503f
+- index.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:bcfc483e74f8
+- introduction.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:7c392f1ccd7c
+- json-content-slug-uniqueness.md -> [wiki/04-contenuti-pagine-seo.md](wiki/04-contenuti-pagine-seo.md) sha256:2e86912f9eda
+- lang-link.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:9ef562ff8a68
+- layout-runtime-contract.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:1b3f17bb5fb3
+- license-renamed.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:d7c43856fb62
+- license.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:7dda1a73053c
+- links.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:aa8aaaf4ca1e
+- llm-wiki/AGENTS.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:7e71d9570bc7
+- logging-performance.md -> [wiki/05-admin-filament.md](wiki/05-admin-filament.md) sha256:f4427aa47f59
+- manuale-uso-attori.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:3672a6d9ce99
+- manuals/assets/front-office-home.png -> [manuals/README.md](manuals/README.md) sha256:84ab269556b5
+- manuals/manuale-utente.md -> [manuals/README.md](manuals/README.md) sha256:3199df8badad
+- manuals/manuale-utente.pdf -> [manuals/README.md](manuals/README.md) sha256:c69ae64b10e9
+- manuals/ruoli-e-guest.md -> [manuals/README.md](manuals/README.md) sha256:190d44e02be9
+- manuals/user-manual.md -> [manuals/README.md](manuals/README.md) sha256:2d8ebe997d3e
+- mcp-configuration.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:b25a3b02f3c7
+- mcp-server-recommended.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:f0756c865969
+- metatag-population-strategy-1.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:e89493ec6e11
+- metatag-population-strategy_1.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:d31574b94dd3
+- metodi-duplicati-analisi.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:3e2614ab6d36
+- metodi_duplicati_analisi.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:9f69bf807c7a
+- migrations/archive/theme-content-to-page-component.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:28154e866b0f
+- model-factory-seeder-audit.md -> [wiki/06-dati-migrazioni-tenant.md](wiki/06-dati-migrazioni-tenant.md) sha256:14ef6b2b4510
+- modelli-factory-seeder-analisi-1.md -> [wiki/06-dati-migrazioni-tenant.md](wiki/06-dati-migrazioni-tenant.md) sha256:391e015ebf3f
+- modular_architecture_update_summary.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:41ed4b823d4e
+- note-codice/docs/INDEX.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:f632f1082412
+- note-codice/README.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:6414422a7969
+- on-demand-pattern.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:74521a7556fe
+- optimization-recommendations-1.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:0bd9a12db5b3
+- optimization-recommendations.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:e67aa9b79631
+- optimization-recommendations_1.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:8e8048670880
+- outputs/README.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:f9cf38e618b1
+- package.json -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:ea4efcd5b821
+- packages.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:abdf0c1e7ad0
+- packages/performance.md -> [wiki/05-admin-filament.md](wiki/05-admin-filament.md) sha256:1112a0c16009
+- page-title-and-description.md -> [wiki/04-contenuti-pagine-seo.md](wiki/04-contenuti-pagine-seo.md) sha256:3f646bcf2584
+- page_component_architecture.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:8be62bdd178d
+- parcheggio/app/Filament/Blocks/Block.php.up -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:86126cc679f6
+- parcheggio/app/Filament/Blocks/block.php.up.variante-minuscola -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:acfd31131674
+- parcheggio/app/Filament/Resources/PageResource.fabri -> [wiki/04-contenuti-pagine-seo.md](wiki/04-contenuti-pagine-seo.md) sha256:5202108c7b75
+- parcheggio/app/Http/Livewire/Modal/Panel/Destroy.need_wire_modal -> [wiki/05-admin-filament.md](wiki/05-admin-filament.md) sha256:4c49187839e2
+- parcheggio/README.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:1e34684373c3
+- patterns/state.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:545a994ebae6
+- performance-optimization.md -> [wiki/05-admin-filament.md](wiki/05-admin-filament.md) sha256:85149e102026
+- philosophy.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:d177a8f93872
+- phpstan-compliance-december.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:7930de4d9538
+- phpstan-compliance.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:b9f622221e0b
+- phpstan-corrections-january.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:1fd7124534cb
+- phpstan-fix-plan.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:a61856975996
+- phpstan-fixes-january.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:2c6a5c68f9f9
+- phpstan-fixes.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:b214ee5e9763
+- phpstan-roadmap.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:cf03f1ae7944
+- phpstan.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:25147c56dec3
+- phpstanes.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:30d773e446df
+- prd.json -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:fe6a6d2237e4
+- prd.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:6e2bd0dbe7e4
+- product-launch-plan.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:5f4304633f6b
+- product-roadmap.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:e8ed226deae5
+- product-strategy.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:4bd40147ea2e
+- product_launch_plan.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:ae6b860cdff6
+- product_roadmap.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:534b9a763811
+- product_strategy.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:1077b25e40dd
+- project-structure.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:c89dfe27b530
+- prompt-rules-link.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:5b9d0bc03a1e
+- prompts/theme.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:2e3df6e28813
+- qmd-setup.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:fd216342adee
+- quality-status-11.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:17ae600538ac
+- quality-status.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:9f69abbc8d16
+- quality.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:0ae2699995e2
+- raw/articles/.gitkeep -> [wiki/04-contenuti-pagine-seo.md](wiki/04-contenuti-pagine-seo.md) sha256:07f89335c60d
+- raw/comparisons/.gitkeep -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:07f89335c60d
+- raw/concepts/.gitkeep -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:07f89335c60d
+- raw/entities/.gitkeep -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:07f89335c60d
+- raw/index.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:10a5eef3b293
+- raw/overviews/.gitkeep -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:07f89335c60d
+- raw/papers/.gitkeep -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:07f89335c60d
+- raw/README.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:f9cf38e618b1
+- raw/summaries/.gitkeep -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:07f89335c60d
+- readme-en.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:5075709dbe43
+- README.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:485972f286bc
+- redundancy-analysis.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:5951d66b100d
+- redundancy-audit.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:a34bf495a533
+- redundancy_analysis.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:08b8ff8465ac
+- register-disabled-implementation-1.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:70cd13c06b06
+- register-disabled-implementation_1.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:fdea5b9d5c27
+- research.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:a8a8c4c5caa7
+- roadmap-2025.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:9c40c028be4e
+- roadmap.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:e244cf2ce61a
+- roadmap/00-index.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:9f3bdd68af94
+- roadmap/chaos-readiness.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:70be7e5804cf
+- roadmap/index.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:a32d907f8063
+- roadmap/q4-roadmap.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:f1572290bc69
+- roadmap/README.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:16bf6647fe74
+- roadmap/roadmap.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:5e213d50c3f7
+- root-md-files/business-logic-report.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:c7ebdc9cb1ec
+- root-md-files/changelog.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:01078c20b6b5
+- root-md-files/docs-directory-violation-reminder.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:6882f32b8bfa
+- root-md-files/license.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:31c3be447a1d
+- root-md-files/modular-architecture-update-summary.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:3cc23bcb4700
+- root-md-files/modular-architecture-update-sumy.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:cf869a36afb1
+- routing-frontoffice.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:3b8c3e84abd4
+- routing-frontoffice.mdc -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:ac46b2b5889d
+- safe.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:a859bf7652d2
+- script-placement-rules.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:b5ff19a6ec89
+- sections/archive/header-language-avatar-implementation.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:358fd2bd4f16
+- sections/archive/header-language-selector-with-flags.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:0a86af2bedec
+- sections/archive/header-language-user-dropdown.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:6fdc58032976
+- sections/header-language-avatar-implementation-1.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:50aeadb1f00d
+- sections/header-language-avatar-implementation.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:c9b4448d9676
+- sections/header-language-avatar-implementation_1.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:5ef344457d84
+- sections/header-language-avatar-implementation_2.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:90ea86dd34ab
+- sections/header-language-selector-with-flags-1.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:1d2ed3bbee07
+- sections/header-language-selector-with-flags.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:24b701188f83
+- sections/header-language-selector-with-flags_1.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:5ac1d22ff870
+- sections/header-language-selector-with-flags_2.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:2da7b3609e5b
+- sections/header-language-user-dropdown-1.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:1f0b804e3829
+- sections/header-language-user-dropdown_1.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:db55f36cd438
+- sections/header-language-user-dropdown_2.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:26073d08af51
+- sections/index-legacy.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:841174542de2
+- sections/index.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:4470a968f48a
+- sections/index_1.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:8581c147876e
+- source/_layouts/master.blade.php -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:e7193a2cac25
+- source/_nav/menu-item-tree.blade.php -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:57dd53c9a71e
+- source/_nav/menu-tree.blade.php -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:02aba68890ad
+- sprint-planning.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:25f01d17d645
+- sprint_planning.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:8ddb606615f5
+- standards/README.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:d11d3d40ec5e
+- stories/0001-host-diverso-da-app-url-400-in-sviluppo.story.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:26faf776f8f8
+- stories/0002-cms-folio-locale-auth-redirect.dev.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:dd6098d47c12
+- stories/0009-resolve-git-conflicts-and-phpstan.story.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:6d6c495b6a8b
+- stories/0012-cms-merge-conflict-resolution.story.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:75483d233ffd
+- stories/0017-phpstan-cleanup-cms.dev.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:ee3a6049b7bb
+- stories/0017-phpstan-cleanup-cms.story.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:d2d3278cb45c
+- stories/0023-placeholder-translations-cleanup.story.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:08cd396add6d
+- stories/0024-head-sixteen-layout-migration.story.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:cbd7391e9c6d
+- stories/0025-head-sixteen-parity-closeout.story.md -> [wiki/04-contenuti-pagine-seo.md](wiki/04-contenuti-pagine-seo.md) sha256:2f0e0cf13f61
+- stories/0026-phpstan-safe-preg-stringable.story.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:23c36812560c
+- stories/0027-untranslated-detail-pages-indexing.story.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:1783f7bb00d7
+- test-smtp-page.md -> [wiki/04-contenuti-pagine-seo.md](wiki/04-contenuti-pagine-seo.md) sha256:38a30567cbca
+- test.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:f2b4bd9e18b0
+- testing-guidelines.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:8b622a838080
+- testing-rules.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:c33712b12115
+- testing.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:ed838c95c1f0
+- testing/naming-conventions.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:6e61c8d32b1b
+- testing_business_behavior_update_summary.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:6912d7e538a1
+- tests/architecture-aration-rules.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:f7a7062eb611
+- tests/architecture-separation-rules.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:1a0d7f7b3418
+- tests/learnings-summary.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:997ac040b154
+- tests/login-test-architecture-fixed.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:259f92a4d77c
+- tests/login-test-implementation.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:67c2b06d8401
+- tests/login-vs-loginwidget-analysis.md -> [wiki/05-admin-filament.md](wiki/05-admin-filament.md) sha256:77bb0d0297ec
+- tests/pestphp-best-practices.md -> [wiki/07-test-qualita-deploy.md](wiki/07-test-qualita-deploy.md) sha256:d4a2834ec1c4
+- tests/registration-widget-test-strategy.md -> [wiki/05-admin-filament.md](wiki/05-admin-filament.md) sha256:1f408d735c30
+- tests/widget-test-patterns.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:1ed24fe76784
+- theme-compilation-1.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:78dbabdf750a
+- theme-compilation_1.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:512dc49677bc
+- themes-ui-link-1.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:950071c26950
+- themes-ui-link_1.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:02eb678c80ad
+- themes/archive/vite-errors.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:dabf2a4a06fb
+- themes/assets.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:bdd38e739e0d
+- themes/structure.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:29b17069fc2a
+- themes/vite-errors-2.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:71d2a18e716f
+- themes/vite-errors-gestione-errori.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:9d2db6a904f7
+- themes/vite-errors.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:d020d38c8b16
+- themes/vite-errors_2.md -> [wiki/03-sezioni-blocchi-temi.md](wiki/03-sezioni-blocchi-temi.md) sha256:4fc0c782b942
+- ui-link-1.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:797e4e7943ef
+- ui-link_1.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:d69ec25f6328
+- upgrade.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:97b4d7d622ff
+- user-link-1.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:071829875510
+- user-link_1.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:314cf0a18fb9
+- user-research.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:f96353d1b1c0
+- user_research.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:e54fca6485eb
+- validate-links.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:05df77816cb0
+- volt-folio-esempio-1.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:ec7f778055d3
+- volt-folio-esempio_1.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:a10b9592ac31
+- volt-folio-structure_1.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:b760c4a8136f
+- volt-introduction-1.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:09909e3e6f51
+- volt-introduction_1.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:213bb7294100
+- volt-web-application-1.md -> [wiki/08-varie-frammenti.md](wiki/08-varie-frammenti.md) sha256:6a477a867343
+- volt_folio_structure.md -> [wiki/02-architettura-contratti.md](wiki/02-architettura-contratti.md) sha256:40dbd74fa242
+- wiki/_archive/filament-4x-compatibility.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:a05f70319856
+- wiki/_templates/concept.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:e48ec94e1764
+- wiki/_templates/entity.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:cf8e8f10d874
+- wiki/_templates/source.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:6f721bebe519
+- wiki/AGENTS.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:f1e2fb524aa5
+- wiki/cms.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:aaa907003fb4
+- wiki/commands/index.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:f963dc42c35a
+- wiki/comparisons/.gitkeep -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:07f89335c60d
+- wiki/concepts/claude-audit-static.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:6a2cce10e5da
+- wiki/concepts/cms-page-middleware-json-ssot.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:1a32baff86e3
+- wiki/concepts/composer-lessons-learned.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:79bcc62a57bc
+- wiki/concepts/composer-root-minimal-nwidart.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:622e455fffa9
+- wiki/concepts/env-testing-cms-tests.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:193acb1a7de3
+- wiki/concepts/folio-filesystem-routing-no-web-php.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:6d5af64a10cb
+- wiki/concepts/folio-list-vs-route-list.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:132df8a1fc3d
+- wiki/concepts/folio-page-shell-pattern.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:cd5cb6ebdbe9
+- wiki/concepts/folio-volt-static-mount-contract.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:ad5b4db61d76
+- wiki/concepts/header-nav-block-architecture.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:4dee26041ba2
+- wiki/concepts/header-section-component.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:83b11c6a1f9f
+- wiki/concepts/headernavblock-filament-builder.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:a026c8d81d40
+- wiki/concepts/index.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:2683b87898a3
+- wiki/concepts/laravel-folio-module-dependency.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:d4b76942deb2
+- wiki/concepts/no-app-support-queueable-actions.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:fbafbcccdda5
+- wiki/concepts/no-services-no-support-queueable-actions.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:2e8636844687
+- wiki/concepts/second-brain-local-discipline.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:7b5c7113218d
+- wiki/concepts/tenant-json-is-fo-content.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:5e5726d5e174
+- wiki/concepts/testing.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:ab003e2a245e
+- wiki/concepts/visual-testing-playwright-puppeteer.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:b07e3241ef41
+- wiki/concepts/x-page-data-bag-only.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:44eb52957fbc
+- wiki/content-architecture.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:982bae534a05
+- wiki/decisions/.gitkeep -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:07f89335c60d
+- wiki/entities/.gitkeep -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:07f89335c60d
+- wiki/glossary/.gitkeep -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:07f89335c60d
+- wiki/how-to/.gitkeep -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:07f89335c60d
+- wiki/index.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:f1d4a9e2ed1f
+- wiki/index/.gitkeep -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:07f89335c60d
+- wiki/legacy/filament-4x-compatibility.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:4fbcf9ba55dd
+- wiki/lint/.gitkeep -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:07f89335c60d
+- wiki/log.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:62957309bfc8
+- wiki/memories/index.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:4c273d3ac6c8
+- wiki/queries/.gitkeep -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:07f89335c60d
+- wiki/README.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:447f165eec7a
+- wiki/reference/.gitkeep -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:07f89335c60d
+- wiki/reference/raccolta-architettura-parte-a.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:de1dd37f8dd1
+- wiki/reference/raccolta-architettura.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:69cf3a3e329a
+- wiki/reference/raccolta-conoscenza.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:fafc57ba5d16
+- wiki/reference/raccolta-diagnostica.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:ca21f193b443
+- wiki/reference/raccolta-funzionalita-parte-a.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:b4a125c1e1ac
+- wiki/reference/raccolta-funzionalita-parte-b.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:dc0acea1ccda
+- wiki/reference/raccolta-funzionalita-parte-c.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:c4d0e10b3b86
+- wiki/reference/raccolta-funzionalita-parte-d.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:324d7059ca4e
+- wiki/reference/raccolta-funzionalita-parte-e.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:9a40bb23bebe
+- wiki/reference/raccolta-funzionalita-parte-f.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:e69e10259925
+- wiki/reference/raccolta-funzionalita.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:688c81deed82
+- wiki/reference/raccolta-interfaccia-parte-a.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:2b489354093f
+- wiki/reference/raccolta-interfaccia-parte-b.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:525b66aca6b2
+- wiki/reference/raccolta-interfaccia-parte-c.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:53bc8af7e99a
+- wiki/reference/raccolta-interfaccia.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:6b8de845eb2f
+- wiki/reference/raccolta-sicurezza.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:ce7f1571735b
+- wiki/reference/raccolta-storie-e-requisiti-parte-a.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:860117896829
+- wiki/reference/raccolta-storie-e-requisiti-parte-b.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:d168c5167e77
+- wiki/reference/raccolta-storie-e-requisiti-parte-c.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:d650e9affbcc
+- wiki/reference/raccolta-storie-e-requisiti.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:536c8fd7b0ba
+- wiki/reference/raccolta-strumenti.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:bd8952652e35
+- wiki/reference/raccolta-verifiche-parte-a.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:33759d493dca
+- wiki/reference/raccolta-verifiche.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:02d5fcdd2576
+- wiki/rules/index.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:2c3d223a4214
+- wiki/schema.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:49832eb29d83
+- wiki/scopo.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:a31d9694d53d
+- wiki/summaries/.gitkeep -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:07f89335c60d
+- wiki/topics/user-research.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:efcc03315731
+- wiki/troubleshooting/git-merge-conflict-inventory.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:55b7719695f9
+- wiki/troubleshooting/index.md -> [wiki/01-fondazione-bmad-second-brain.md](wiki/01-fondazione-bmad-second-brain.md) sha256:0464664de2de
 
-## Funzionalità Principali
-
-- **Page Management**: Creazione, modifica e pubblicazione pagine
-- **Block System**: Sistema modulare blocchi per composizione dinamica
-- **Content Builder**: Interfaccia Filament per composizione pagine
-- **Folio Integration**: File-based routing per pagine pubbliche
-- **Blade Components**: Componenti riutilizzabili per rendering frontend
-- **JSON Storage**: Persistenza efficiente contenuti strutturati
-- **Multi-language**: Supporto i18n completo per tutti i contenuti
-
-## Struttura del Modulo
-
-```
-Modules/Cms/
-├── app/
-│   ├── Models/
-│   │   ├── Page.php              # Page model
-│   │   ├── Section.php           # Page section
-│   │   └── Block.php             # Content block
-│   ├── Services/
-│   │   ├── PageService.php
-│   │   ├── BlockService.php
-│   │   └── ContentService.php
-│   ├── Actions/
-│   │   ├── PublishPageAction.php
-│   │   └── BuildPageAction.php
-│   ├── Filament/
-│   │   ├── Resources/
-│   │   │   └── PageResource.php
-│   │   └── Fields/
-│   │       └── PageContentBuilder.php
-│   ├── Http/
-│   │   └── Controllers/
-│   └── Traits/
-├── database/
-│   ├── migrations/
-│   ├── factories/
-│   └── seeders/
-├── resources/
-│   ├── views/
-│   │   └── components/
-│   └── lang/
-├── tests/
-├── docs/
-│   ├── README.md
-│   ├── architecture.md
-│   └── block-system.md
-├── module.json
-└── composer.json
-```
-
-## Componenti Principali
-
-| Classe | Scopo | Extends |
-|--------|-------|---------|
-| `Page` | Modello pagina principale | `XotBaseModel` |
-| `Section` | Sezione dentro pagina | `XotBaseModel` |
-| `Block` | Blocco contenuto singolo | `XotBaseModel` |
-| `PageResource` | Amministrazione Filament | `XotBaseResource` |
-| `PageContentBuilder` | Builder Filament per composizione | - |
-| `PageService` | Logica gestione pagine | - |
-| `ContentService` | Logica gestione contenuti | - |
-
-## Utilizzo Comune
-
-### Scenario 1: Creare una Pagina
-
-```php
-use Modules\Cms\Actions\CreatePageAction;
-
-$page = CreatePageAction::execute([
-    'title' => 'Homepage',
-    'slug' => 'home',
-    'status' => 'published',
-    'content' => [
-        'blocks' => [
-            ['type' => 'hero', 'data' => [...] ],
-            ['type' => 'text', 'data' => [...] ],
-        ]
-    ],
-]);
-```
-
-### Scenario 2: Aggiungere Blocchi
-
-```php
-use Modules\Cms\Models\Page;
-
-$page = Page::find(1);
-$page->addBlock([
-    'type' => 'gallery',
-    'data' => ['images' => [...] ],
-]);
-```
-
-### Scenario 3: Renderizzare Pagina Frontend
-
-```blade
-@foreach ($page->blocks as $block)
-    @switch($block->type)
-        @case('hero')
-            <x-cms::blocks.hero :data="$block->data" />
-            @break
-        @case('text')
-            <x-cms::blocks.text :data="$block->data" />
-            @break
-    @endswitch
-@endforeach
-```
-
-## Configuration
-
-### Block Types
-
-Definire tipi di blocchi supportati in `laravel/config/local/cms/blocks.php`:
-
-```php
-return [
-    'types' => [
-        'hero' => [
-            'label' => 'Hero Section',
-            'fields' => ['title', 'subtitle', 'image'],
-        ],
-        'text' => [
-            'label' => 'Text Block',
-            'fields' => ['content'],
-        ],
-        'gallery' => [
-            'label' => 'Gallery',
-            'fields' => ['images'],
-        ],
-    ],
-];
-```
-
-### Content Storage
-
-Contenuti immagazzinati come JSON strutturato:
-
-```json
-{
-  "id": 1,
-  "title": "Homepage",
-  "slug": "home",
-  "status": "published",
-  "blocks": [
-    {
-      "type": "hero",
-      "data": {
-        "title": "Welcome",
-        "subtitle": "Laraxot CMS"
-      }
-    }
-  ]
-}
-```
-
-## Testing
-
-```bash
-# Run Cms module tests
-./vendor/bin/pest Modules/Cms/tests
-
-# Run specific test category
-./vendor/bin/pest Modules/Cms/tests/Feature/PageCreationTest.php
-
-# With coverage
-./vendor/bin/pest Modules/Cms/tests --coverage
-```
-
-## Quality Standards
-
-- **PHPStan**: Level 10 (zero baseline)
-- **Test Coverage**: Minimum 80%
-- **Code Style**: PSR-12 via Pint
-
-Run locally:
-```bash
-php -d memory_limit=-1 ./vendor/bin/phpstan analyse --level=max Modules/Cms
-./vendor/bin/pest Modules/Cms/tests --coverage
-./vendor/bin/pint Modules/Cms
-```
-
-## Documentation Index
-
-- [Architecture Details](./architecture.md) — System design and patterns
-- [Block System](./block-system.md) — Creating and using blocks
-- [Frontend Rendering](./frontend-rendering.md) — Display components
-- [Folio Integration](./folio-integration.md) — File-based routing
-- [Troubleshooting](./troubleshooting.md) — Common issues and solutions
-
-### Head SEO condiviso
-
-- [Architettura Seo Head](wiki/reference/raccolta-architettura-parte-a.md#seo-head-architecture-6f556db3bd)
-- [Piano Cms Head per Sixteen](./bmad/head-component-adoption-plan.md)
-- [Story di migrazione](./stories/0024-head-sixteen-layout-migration.story.md)
-- [Story di chiusura parita' e D-7](./stories/0025-head-sixteen-parity-closeout.story.md)
-- [Discussion di coordinamento #93](https://github.com/laraxot/theme_sixteen_fila5/discussions/93)
-
-## Dipendenze / Moduli Correlati
-
-- [Xot - Framework Base](../../Xot/docs/README.md) — Always dependency
-- [UI - Components](../../UI/docs/README.md) — For UI components library
-- [Lang - Translations](../../Lang/docs/README.md) — For i18n support
-- [Media - File Management](../../Media/docs/README.md) — For image/file handling
-
-## Documenti Correlati
-
-- [PHPStan Configuration](../../../phpstan.neon)
-
-## Regole Critiche
-
-1. **Always extend Xot base classes** — Never extend Laravel/Filament directly
-2. **Use namespace `Modules\Cms`** — Never `app\Cms`
-3. **Strict typing** — `declare(strict_types=1);` in all files
-4. **Relative links only** — All doc links must be relative paths
-5. **No placeholder text** — Remove PROJECT_NAME, [CHANGE_ME], etc
-6. **JSON validation** — Validate block data structure before storage
-7. **No merge conflict markers** — Ensure clean commits
-
-## Standard Rules & Workflow
-
-- [[BMAD Method](../../../../docs/wiki/concepts/bmad-method.md)]
-- [[Context Engineering](../../../../docs/wiki/concepts/context-engineering.md)]
-- [[LLM Wiki Governance](../../../../docs/wiki/concepts/llm-wiki-governance.md)]
-
----
-
-**Status**: ✅ Production  
-**Last Updated**: 2026-07-14  
-**Requirements**: PHP 8.3+, Laravel 12, Filament 5  
-**PHPStan Level**: 10 (Target)
-
-**Note**: Documentation previously had duplications and merge conflicts. This version consolidates to single source of truth.
+Firma: Rat-Man

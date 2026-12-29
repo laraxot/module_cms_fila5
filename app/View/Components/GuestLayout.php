@@ -12,7 +12,7 @@ use Modules\Cms\Actions\View\GetCmsViewAction;
 
 class GuestLayout extends Component
 {
-    /** @see Modules/Cms/docs/adr/0001-cms-owns-page-resolution.md */
+    /** @see Modules/Cms/docs/README.md */
     /**
      * Get the view / contents that represents the component.
      */

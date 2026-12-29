@@ -17,7 +17,7 @@ use Spatie\LaravelData\DataCollection;
  *
  * @property string $slug The unique identifier for the section
  *
- * @see Modules/Cms/docs/adr/0001-cms-owns-page-resolution.md
+ * @see Modules/Cms/docs/README.md
  */
 class Section extends Component
 {

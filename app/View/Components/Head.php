@@ -41,7 +41,7 @@ use function Safe\preg_match;
  * Testi e immagini del sito arrivano dal tema (`pub_theme::seo.*`, `pub_theme::header.*`) e dal testo della pagina CMS;
  * un tag senza dato reale viene omesso, mai riempito con segnaposto o chiavi grezze.
  *
- * @see Modules/Cms/docs/bmad/head-component-adoption-plan.md
+ * @see Modules/Cms/docs/README.md
  */
 final class Head extends Component
 {
@@ -54,8 +54,8 @@ final class Head extends Component
     private const string DEFAULT_THEME_COLOR = '#0f2b46';
 
     /**
-     * @see Modules/Cms/docs/bmad/head-component-adoption-plan.md
-     * @see Modules/Cms/docs/bmad/filament-layout-styles-scripts.md  prop `stylesheet` e `@stack('head')`
+     * @see Modules/Cms/docs/README.md
+     * @see Modules/Cms/docs/README.md  prop `stylesheet` e `@stack('head')`
      */
     public function __construct(
         public readonly ?string $title = null,
@@ -77,7 +77,7 @@ final class Head extends Component
     ) {}
 
     /**
-     * @see Modules/Cms/docs/bmad/head-component-adoption-plan.md
+     * @see Modules/Cms/docs/README.md
      */
     public function render(): ViewContract
     {
@@ -276,7 +276,7 @@ final class Head extends Component
      * URL pulito della richiesta (senza `index.php`, segmenti-punto, barre doppie e query), https in produzione:
      * la stessa stringa per canonical, `og:url` e dati strutturati.
      *
-     * @see Modules/Cms/docs/bmad/head-component-adoption-plan.md
+     * @see Modules/Cms/docs/README.md
      */
     private function canonicalUrl(): string
     {
@@ -297,7 +297,7 @@ final class Head extends Component
      * Radice del sito senza il file di ingresso (come fa `asset()`: `/index.php/it` non deve finire negli URL dichiarati),
      * https in produzione. Canonical, `@id` e URL dello schema partono tutti da qui, così non possono divergere.
      *
-     * @see Modules/Cms/docs/bmad/head-component-adoption-plan.md
+     * @see Modules/Cms/docs/README.md
      */
     private function siteRoot(): string
     {
@@ -309,7 +309,7 @@ final class Head extends Component
     /**
      * `true` se la richiesta è già nella forma del canonical: nessun `index.php` nell'URL e nessun segmento vuoto o punto.
      *
-     * @see Modules/Cms/docs/bmad/head-component-adoption-plan.md
+     * @see Modules/Cms/docs/README.md
      */
     private function isCanonicalForm(): bool
     {
@@ -319,7 +319,7 @@ final class Head extends Component
             && trim($request->path(), '/') === app(CollapsePathSegmentsAction::class)->execute($request->path());
     }
 
-    /** @see Modules/Cms/docs/bmad/head-component-adoption-plan.md */
+    /** @see Modules/Cms/docs/README.md */
     private function resolvePageTitle(?Page $page): string
     {
         $pageTitle = trim((string) $this->title);
@@ -339,7 +339,7 @@ final class Head extends Component
         return trim($this->stringAttribute($page, 'title'));
     }
 
-    /** @see Modules/Cms/docs/bmad/head-component-adoption-plan.md */
+    /** @see Modules/Cms/docs/README.md */
     private function stringAttribute(Page $page, string $attribute): string
     {
         $value = $page->getAttribute($attribute);
@@ -350,7 +350,7 @@ final class Head extends Component
     /**
      * @param  list<string>  $localeCodes
      *
-     * @see Modules/Cms/docs/bmad/head-component-adoption-plan.md
+     * @see Modules/Cms/docs/README.md
      */
     private function resolvePage(string $path, array $localeCodes): ?Page
     {
@@ -365,8 +365,8 @@ final class Head extends Component
      * poi quelle del tema, poi il `favicon.ico` del public root. Ogni file è linkato solo se esiste e non è vuoto.
      * ICO con `sizes="32x32"` e SVG con `type`: i browser moderni scelgono l'SVG, i vecchi l'ICO.
      *
-     * @see Modules/Cms/docs/bmad/head-component-adoption-plan.md
-     * @see Modules/Cms/docs/adr/0005-tenant-site-icons.md
+     * @see Modules/Cms/docs/README.md
+     * @see Modules/Cms/docs/README.md
      */
     private function applyIcons(MetatagData $meta): void
     {
@@ -405,7 +405,7 @@ final class Head extends Component
      * URL di un file pubblico dichiarato dal tenant: solo percorsi che iniziano con `/` (non `modulo::percorso`) e che
      * esistono davvero sotto il public root.
      *
-     * @see Modules/Cms/docs/adr/0005-tenant-site-icons.md
+     * @see Modules/Cms/docs/README.md
      */
     private function tenantPublicFileUrl(?string $path): ?string
     {
@@ -419,7 +419,7 @@ final class Head extends Component
     /**
      * URL dell'asset del tema, solo se il file esiste davvero in `public/` e non e' vuoto.
      *
-     * @see Modules/Cms/docs/bmad/head-component-adoption-plan.md
+     * @see Modules/Cms/docs/README.md
      */
     private function themeAssetUrl(MetatagData $meta, string $file): ?string
     {
@@ -429,7 +429,7 @@ final class Head extends Component
         return is_string($path) && $this->isServableFile(public_path(ltrim($path, '/'))) ? $url : null;
     }
 
-    /** @see Modules/Cms/docs/bmad/head-component-adoption-plan.md */
+    /** @see Modules/Cms/docs/README.md */
     private function publicAssetUrl(string $file): ?string
     {
         $url = asset($file);
@@ -441,7 +441,7 @@ final class Head extends Component
      * Un file di 0 byte (il segnaposto `favicon.ico` dello scheletro Laravel) non e' un'icona: linkarlo lascia la scheda
      * del browser senza icona e fa credere che l'icona ci sia.
      *
-     * @see Modules/Cms/docs/bmad/head-component-adoption-plan.md
+     * @see Modules/Cms/docs/README.md
      */
     private function isServableFile(string $absolutePath): bool
     {
@@ -451,7 +451,7 @@ final class Head extends Component
     /**
      * @param  list<string>|null  $siteLocales  lingue in cui il sito è scritto (dalla home CMS); `null` = solo la lingua corrente
      *
-     * @see Modules/Cms/docs/bmad/head-component-adoption-plan.md
+     * @see Modules/Cms/docs/README.md
      */
     private function applySchema(MetatagData $meta, string $brand, string $pageTitle, ?string $description, string $canonical, bool $isHome, ?array $siteLocales, ?Page $page = null, ?string $socialImage = null): void
     {
@@ -609,7 +609,7 @@ final class Head extends Component
         return null;
     }
 
-    /** @see Modules/Cms/docs/bmad/head-component-adoption-plan.md */
+    /** @see Modules/Cms/docs/README.md */
     private function isHomepage(): bool
     {
         if ($this->homepage !== null) {
