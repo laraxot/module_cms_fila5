@@ -26,13 +26,13 @@ test('HasBlocks trait can be used', function (): void {
 test('compile renders the allowlisted route expression', function (): void {
     $compiled = (new Page)->compile([
         'nested' => [
-            'href' => "{{ route('container0.index',['container0'=>'tickets']) }}",
+            'href' => "{{ route('password.reset',['token'=>'abc']) }}",
         ],
     ]);
 
     Assert::assertIsArray($compiled['nested']);
     Assert::assertIsString($compiled['nested']['href']);
-    Assert::assertStringEndsWith('/tickets', $compiled['nested']['href']);
+    Assert::assertStringEndsWith('/auth/password/abc', $compiled['nested']['href']);
     Assert::assertStringNotContainsString('{{', $compiled['nested']['href']);
 });
 

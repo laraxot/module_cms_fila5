@@ -32,7 +32,9 @@ class FolioVoltServiceProvider extends ServiceProvider
     /**
      * Register services.
      */
-    public function register(): void {}
+    public function register(): void
+    {
+    }
 
     /**
      * Bootstrap services.
@@ -125,10 +127,11 @@ class FolioVoltServiceProvider extends ServiceProvider
             if (! \in_array('web', $base_middleware, true)) {
                 array_unshift($base_middleware, 'web');
             }
-        } catch (\Exception $e) {
-            // Se c'è un errore nel caricamento della configurazione middleware, usa array vuoto
-            // Questo evita errori durante il bootstrap quando la configurazione non è disponibile
-            $base_middleware = [];
+        } catch (\Throwable $e) {
+            // Fail-closed: un errore di configurazione non deve mai far perdere
+            // il gruppo 'web' (sessione, CSRF, header di sicurezza) in silenzio.
+            report($e);
+            $base_middleware = ['web'];
         }
 
         $base_middleware[] = LaravelLocalizationRoutes::class;

@@ -1,0 +1,227 @@
+{
+  "module": "Cms",
+  "note": "Ogni voce e' una schermata reale: 'captured' lo scrive node bin/capture-manuals.cjs Cms, non si compila a mano. {tenant} e' il gestore di prova, {first} il primo record dell'elenco. Dati sintetici; /setting richiede un super-admin. Le pagine Cms di prova sono file JSON creati per la cattura e poi tolti.",
+  "shots": [
+    {
+      "name": "cms-admin-login",
+      "path": "/cms/admin/login",
+      "caption": "Accesso al pannello Cms",
+      "auth": false,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "settleMs": 1200,
+      "captured": {
+        "at": "2026-12-28T10:41:07.170Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 32968,
+        "sha256": "aac2f25857b39ce1df07a5dc9210aceb893850852c13ff2c44610ffb2fc34501"
+      }
+    },
+    {
+      "name": "cms-admin-dashboard",
+      "path": "/cms/admin",
+      "caption": "Dashboard del pannello Cms",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "settleMs": 1200,
+      "captured": {
+        "at": "2026-12-28T10:41:12.223Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 82542,
+        "sha256": "b61f88a1daf83f3580282da992f3b4a94ac32ce5a7823c43a66ac867bd77c009"
+      }
+    },
+    {
+      "name": "cms-admin-pages",
+      "path": "/cms/admin/pages",
+      "caption": "Elenco delle pagine",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "settleMs": 1200,
+      "captured": {
+        "at": "2026-12-28T10:41:15.181Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 83544,
+        "sha256": "59ed88519ebf59706c291aeedbe3935b41e80eecaca70add24751d00ca7033a3"
+      }
+    },
+    {
+      "name": "cms-admin-pages-create",
+      "path": "/cms/admin/pages/create",
+      "caption": "Nuova pagina",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "settleMs": 1200,
+      "captured": {
+        "at": "2026-12-28T10:41:18.387Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 88810,
+        "sha256": "ba3d721443c299fac517495377937f1d5e64a5fdd417ef9410e5cb8142b3f3ea"
+      }
+    },
+    {
+      "name": "cms-admin-pages-edit",
+      "path": "/cms/admin/pages/{first}/edit",
+      "caption": "Modifica di una pagina",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "settleMs": 1200,
+      "captured": {
+        "at": "2026-12-28T10:41:22.723Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 94826,
+        "sha256": "52c76d9209389173201ce552f22ba85b53bda72048b17ea38f30547220cec782"
+      }
+    },
+    {
+      "name": "cms-admin-sections",
+      "path": "/cms/admin/sections",
+      "caption": "Elenco delle sezioni",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "settleMs": 1200,
+      "captured": {
+        "at": "2026-12-28T10:41:25.560Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 66178,
+        "sha256": "0b0f21395c0912819b404a45c237d961cc98bcbc2f8eba5e6bc7e94b3f5880a1"
+      }
+    },
+    {
+      "name": "cms-admin-sections-edit",
+      "path": "/cms/admin/sections/{first}/edit",
+      "caption": "Modifica di una sezione con i suoi blocchi",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "settleMs": 1200,
+      "captured": {
+        "at": "2026-12-28T10:41:29.996Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 100048,
+        "sha256": "b5f6e988c4ddfe8014642897e11e06f8fa6a09699bb2c152ffb1e3fb36dc0685"
+      }
+    },
+    {
+      "name": "cms-admin-page-contents",
+      "path": "/cms/admin/page-contents",
+      "caption": "Elenco dei contenuti di pagina",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "settleMs": 1200,
+      "captured": {
+        "at": "2026-12-28T10:41:32.848Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 67328,
+        "sha256": "cceb291d06d089ee2bd39286095df8b784cb86141d9d275ff6f359e0e3496f7e"
+      }
+    },
+    {
+      "name": "cms-admin-menus-edit",
+      "path": "/cms/admin/menus/{first}/edit",
+      "caption": "Modifica di un menu con le sue voci",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "settleMs": 1200,
+      "captured": {
+        "at": "2026-12-28T10:41:36.821Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 82376,
+        "sha256": "3f7fad16945326a950c2f689f9ca043f65e869e96ee620820cd8507bbdac4bd3"
+      }
+    },
+    {
+      "name": "cms-admin-attachments",
+      "path": "/cms/admin/attachments",
+      "caption": "Elenco degli allegati",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "settleMs": 1200,
+      "captured": {
+        "at": "2026-12-28T10:41:39.844Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 70918,
+        "sha256": "18ea64cb172e8ee0ff7378cc81a4ac0b31e5b4c3793291598cbce501c1a0a86f"
+      }
+    },
+    {
+      "name": "cms-admin-headernav",
+      "path": "/cms/admin/appearance/headernav",
+      "caption": "Aspetto della testata",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "settleMs": 1200,
+      "captured": {
+        "at": "2026-12-28T10:41:43.165Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 98154,
+        "sha256": "9c42fce574f26f057cf51e34261fb49aeb82eedb3bb964173c6c0e0a70c0f805"
+      }
+    },
+    {
+      "name": "cms-admin-setting",
+      "path": "/cms/admin/setting",
+      "caption": "Impostazioni del modulo Cms",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "settleMs": 1200,
+      "captured": {
+        "at": "2026-12-28T10:41:46.061Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 73366,
+        "sha256": "23b714501535eb55d978aec4e29f43dc07c6fc706367a7aee86d01c630ec7ae4"
+      }
+    },
+    {
+      "name": "cms-admin-pages-mobile",
+      "path": "/cms/admin/pages",
+      "caption": "Elenco delle pagine del sito da telefono",
+      "auth": true,
+      "viewport": "390x844",
+      "fullPage": false,
+      "settleMs": 1200,
+      "captured": {
+        "at": "2026-12-28T14:12:18.061Z",
+        "status": 200,
+        "commit": "0173c604c5",
+        "viewport": "390x844@2",
+        "bytes": 31026,
+        "sha256": "5d96afd93f51ef4e7111e846b9d4120a7da350abfe5794072f56332451d92eb3"
+      }
+    }
+  ]
+}

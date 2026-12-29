@@ -13,12 +13,12 @@ class StatsBlock extends XotBaseBlock
     public static function getBlockSchema(): array
     {
         return [
-            TextInput::make('title')->label('Title')->required(),
+            TextInput::make('title')->label(__('cms::hardcoded_ui.title'))->required(),
             Repeater::make('stats')
-                ->label('Statistiche')
+                ->label(__('cms::hardcoded_ui.statistics'))
                 ->schema([
-                    TextInput::make('number')->label('Numero')->required(),
-                    TextInput::make('label')->label('Etichetta')->required(),
+                    TextInput::make('number')->label(__('cms::hardcoded_ui.number'))->required(),
+                    TextInput::make('label')->label(__('cms::hardcoded_ui.label'))->required(),
                 ])
                 ->defaultItems(3)
                 ->reorderable()

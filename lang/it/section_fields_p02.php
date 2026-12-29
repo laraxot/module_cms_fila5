@@ -17,13 +17,13 @@ return [
             'description' => '',
         ],
         'background_color' => [
-            'label' => 'Colore Sfondo',
+            'label' => 'Colore sfondo',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'text_color' => [
-            'label' => 'Colore Testo',
+            'label' => 'Colore testo',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',

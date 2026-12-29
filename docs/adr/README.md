@@ -19,7 +19,7 @@ Leggili prima di: aggiungere un provider o un percorso Folio, esporre un modello
 
 Scrivere un ADR solo per una scelta difficile da invertire, sorprendente o fondata su un trade-off reale; non e' un diario ne'
 una spiegazione retroattiva inventata. Le decisioni si verificano contro codice e test correnti. Una modifica sostanziale crea
-un nuovo ADR e segna il precedente `superseded` o `deprecated`. Regole: [action-behavioral-contract](../../../Xot/docs/rules/action-behavioral-contract.md)
+un nuovo ADR e segna il precedente `superseded` o `deprecated`. Regole: [action-behavioral-contract](../../../Xot/docs/adr/rules/action-behavioral-contract.md)
 e [ADR di Xot](../../../Xot/docs/adr/README.md).
 
 ## Formato

@@ -7,10 +7,10 @@ return [
         'name' => 'Contenuti Pagina',
         'plural' => 'Contenuti Pagina',
         'group' => [
-            'name' => 'Gestione Contenuti',
+            'name' => 'Contenuti',
             'description' => 'Gestione dei contenuti delle pagine del sito',
         ],
-        'label' => 'Contenuti Pagina',
+        'label' => 'Contenuti di pagina',
         'sort' => 87,
         'icon' => 'heroicon-o-document-text',
     ],
@@ -111,10 +111,10 @@ return [
         'edit' => 'Modifica Contenuto',
         'delete' => 'Elimina Contenuto',
         'create' => [
-            'label' => 'create',
+            'label' => 'Crea contenuto',
         ],
         'activeLocale' => [
-            'label' => 'activeLocale',
+            'label' => 'Lingua',
         ],
     ],
     'messages' => [
@@ -130,6 +130,6 @@ return [
     'model' => [
         'label' => 'page content.model',
     ],
-    'label' => 'Page Content',
-    'plural_label' => 'Page Content (Plurale)',
+    'label' => 'contenuto di pagina',
+    'plural_label' => 'Contenuti di pagina',
 ];

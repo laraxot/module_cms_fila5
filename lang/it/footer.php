@@ -3,6 +3,16 @@
 declare(strict_types=1);
 
 return [
+    'sections' => [
+        'background' => [
+            'heading' => 'Sfondo',
+            'description' => 'Colore e immagine dietro il contenuto.',
+        ],
+        'layout' => [
+            'heading' => 'Modello e stile',
+            'description' => 'Vista usata dal sito e classi CSS aggiuntive.',
+        ],
+    ],
     'fields' => [
         'view' => [
             'label' => 'Modello',
@@ -33,12 +43,11 @@ return [
         'updateAction' => [
             'label' => 'Salva modifiche',
             'tooltip' => '',
-            'icon' => 'heroicon-o-pencil',
             'color' => 'primary',
         ],
     ],
-    'label' => 'Footer',
-    'plural_label' => 'Footer (Plurale)',
+    'label' => 'Piè di pagina',
+    'plural_label' => 'Piè di pagina',
     'navigation' => [
         'name' => 'Footer',
         'plural' => 'Footer',
@@ -46,7 +55,7 @@ return [
             'name' => 'Generale',
             'description' => 'Impostazioni generali',
         ],
-        'label' => 'Footer',
+        'label' => 'Piè di pagina',
         'sort' => 1,
         'icon' => 'heroicon-o-rectangle-stack',
     ],

@@ -9,11 +9,11 @@ qmd: "folio volt service provider sole owner no app FolioServiceProvider cms mod
 related:
   - ../wiki/reference/raccolta-funzionalita-parte-b.md#folio-runtime-governance-bb8c0f49e7
   - ../wiki/reference/raccolta-funzionalita-parte-c.md#laravel-folio-governance-9b641a7e69
-  - ../wiki/concepts/folio-filesystem-routing-no-web-php.md
+  - ../wiki/argomenti/livewire-volt-folio.md
   - ./README.md
   - ../../../Activity/docs/stories/0030-folio-routing-centralization.story.md
-  - ../../../Activity/docs/prompts/01.md
-  - ../../../../../docs/chat/INDEX.md
+  - ../../../Activity/docs/wiki/argomenti/documentazione-e-agenti.md
+  - ../../../../../docs/rendicontazione/chat/INDEX.md
 ---
 
 # FolioVolt = unico owner del mount Folio
@@ -56,7 +56,7 @@ In Laraxot il FO/API Folio non vive in `laravel/app/Providers`. L'unico owner è
 | Registrazione | solo `Cms/module.json` + `composer.json` extra → `FolioVoltServiceProvider` |
 | Mount moduli | path `resources/views/pages` se esiste (Activity incluso) |
 | Pest | `Cms/tests/Unit/Providers/FolioVoltSoleOwnerTest.php` |
-| Second brain | questo file + [folio-runtime-governance.md](../wiki/reference/raccolta-funzionalita-parte-b.md#folio-runtime-governance-bb8c0f49e7) |
+| Second brain | questo file + [folio-runtime-governance.md](../wiki/reference/raccolta-funzionalita.md#folio-runtime-governance-bb8c0f49e7) |
 
 ## Verifica
 

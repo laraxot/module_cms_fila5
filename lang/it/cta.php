@@ -10,15 +10,15 @@ return [
         ],
         'description' => [
             'tooltip' => '',
-            'label' => 'description',
+            'label' => 'Descrizione',
         ],
         'button_text' => [
             'tooltip' => '',
-            'label' => 'button_text',
+            'label' => 'Testo del pulsante',
         ],
         'button_link' => [
             'tooltip' => '',
-            'label' => 'button_link',
+            'label' => 'Collegamento del pulsante',
         ],
     ],
     'navigation' => [
@@ -36,13 +36,13 @@ return [
     'plural_label' => 'Cta (Plurale)',
     'actions' => [
         'create' => [
-            'label' => 'Crea Cta',
+            'label' => 'Crea CTA',
         ],
         'edit' => [
-            'label' => 'Modifica Cta',
+            'label' => 'Modifica CTA',
         ],
         'delete' => [
-            'label' => 'Elimina Cta',
+            'label' => 'Elimina CTA',
         ],
     ],
 ];

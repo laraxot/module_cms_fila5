@@ -3,46 +3,29 @@ title: "Cms · Sicurezza"
 type: reference
 qmd: "Cms Sicurezza indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Cms · Sicurezza
 
 Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vanno confrontate con le decisioni e i contratti correnti.
 
-- [security](#security-7699c858ad) · `frontoffice/security.md`
+- [Sicurezza Frontend](#security-7699c858ad) · `frontoffice/security.md` · stato draft
 
 <a id="security-7699c858ad"></a>
 
-## security
+## Sicurezza Frontend
 
-Fonte `frontoffice/security.md`
+Fonte `frontoffice/security.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "security"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-11-23
-qmd: "security"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Sicurezza Frontend
-
-## Introduzione
+#### Introduzione
 
 Questa sezione descrive le best practices e le tecniche per garantire la sicurezza del frontend del CMS.
 
-## Protezione CSRF
+#### Protezione CSRF
 
-### Configurazione Laravel
+##### Configurazione Laravel
 ```php
 // config/csrf.php
 return [
@@ -53,15 +36,15 @@ return [
 ];
 ```
 
-### Token CSRF in JavaScript
+##### Token CSRF in JavaScript
 ```javascript
 // resources/js/app.js
 axios.defaults.headers.common['X-CSRF-TOKEN'] = document.querySelector('meta[name="csrf-token"]').getAttribute('content');
 ```
 
-## Sanitizzazione Input
+#### Sanitizzazione Input
 
-### Sanitizzazione in Vue
+##### Sanitizzazione in Vue
 ```vue
 <template>
     <div v-html="sanitizedContent"></div>
@@ -80,7 +63,7 @@ export default {
 </script>
 ```
 
-### Sanitizzazione in React
+##### Sanitizzazione in React
 ```jsx
 import DOMPurify from 'dompurify';
 
@@ -89,9 +72,9 @@ function SanitizedContent({ content }) {
 }
 ```
 
-## Protezione XSS
+#### Protezione XSS
 
-### Headers di Sicurezza
+##### Headers di Sicurezza
 ```php
 // app/Http/Middleware/SecurityHeaders.php
 public function handle($request, Closure $next)
@@ -107,9 +90,9 @@ public function handle($request, Closure $next)
 }
 ```
 
-## Validazione Input
+#### Validazione Input
 
-### Validazione in JavaScript
+##### Validazione in JavaScript
 ```javascript
 // resources/js/validation.js
 export function validateForm(data) {
@@ -127,7 +110,7 @@ export function validateForm(data) {
 }
 ```
 
-## Best Practices
+#### Best Practices
 
 1. **Validazione**
    - Validare sia lato client che server
@@ -144,15 +127,15 @@ export function validateForm(data) {
    - Monitoraggio delle intrusioni
    - Audit regolari
 
-## Risorse Utili
+#### Risorse Utili
 
 - [OWASP Security Guidelines](https://owasp.org/www-project-top-ten/)
 - [Laravel Security Documentation](https://laravel.com/docs/12.x/security)
 - [Content Security Policy Guide](https://content-security-policy.com/)
 
-## Troubleshooting
+#### Troubleshooting
 
-### Errori Comuni
+##### Errori Comuni
 
 1. **Problemi CSRF**
    - Verificare i token
@@ -169,7 +152,7 @@ export function validateForm(data) {
    - Controllare i messaggi
    - Testare gli input
 
-## Collegamenti tra versioni di security.md
-* [security.md](../../../Gdpr/docs/packages/security.md)
-* [security.md](laravel/modules/cms/docs/frontoffice/security.md)
-* [security.md](laravel/themes/one/docs/security.md)
+#### Collegamenti tra versioni di SECURITY.md
+* [SECURITY.md](../../dominio/frontoffice/laravel/modules/gdpr/docs/packages/SECURITY.md)
+* [SECURITY.md](../../dominio/frontoffice/laravel/modules/cms/docs/frontoffice/SECURITY.md)
+* [SECURITY.md](../../dominio/frontoffice/laravel/themes/one/docs/SECURITY.md)

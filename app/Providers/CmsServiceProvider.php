@@ -6,6 +6,7 @@ namespace Modules\Cms\Providers;
 
 use Illuminate\Support\Facades\Blade;
 use Illuminate\Support\Facades\Config;
+use Illuminate\Support\Str;
 use Modules\Cms\View\Components\Foot;
 use Modules\Cms\View\Components\Head;
 use Modules\Cms\View\Components\Page;
@@ -42,7 +43,18 @@ class CmsServiceProvider extends XotBaseServiceProvider
 
             // $this->registerThemeConfig('pub_theme');
             // $this->registerThemeLivewireComponents();
+
+            return;
         }
+
+        // FolioVoltServiceProvider monta le pagine del tema anche dove il dominio non registra il tema
+        // (config/it/quaeris): la home e /auth/login arrivano da li', nel layout di UI. Senza le traduzioni
+        // del tema quelle pagine mostravano chiavi grezze («pub_theme::auth.actions.login.label») nel
+        // titolo e nei testi (#1315, story 6215). Solo le traduzioni: viste e componenti restano spenti.
+        $this->loadTranslationsFrom(
+            app(FixPathAction::class)->execute(base_path('Themes/'.$this->xot->pub_theme.'/lang')),
+            'pub_theme',
+        );
     }
 
     /**
@@ -61,6 +73,8 @@ class CmsServiceProvider extends XotBaseServiceProvider
         //     $this->mergeConfigFrom(__DIR__.'/../config/laravellocalization.php', 'laravellocalization');
         // }
 
+        Config::set('view.compiled_extension', self::compiledViewExtension($this->xot->register_pub_theme, $this->xot->pub_theme));
+
         if ($this->xot->register_pub_theme) {
             Assert::isArray($paths = config('view.paths'));
             $theme_path = app(FixPathAction::class)
@@ -72,6 +86,16 @@ class CmsServiceProvider extends XotBaseServiceProvider
 
             // $this->registerFolio();
         }
+    }
+
+    /**
+     * Estensione delle viste compilate, diversa per tema: `<x-layouts.main>` si risolve in file diversi secondo il
+     * tema del dominio, ma la cartella e' condivisa. Con lo stesso nome il primo dominio decideva per tutti. Stessa
+     * cartella, quindi `view:clear` continua a pulire ogni tema.
+     */
+    public static function compiledViewExtension(bool $registersTheme, string $theme): string
+    {
+        return $registersTheme ? Str::slug($theme).'.php' : 'php';
     }
 
     public function registerNamespaces(string $theme_type): void

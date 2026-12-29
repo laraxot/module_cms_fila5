@@ -47,7 +47,9 @@ function pageSlugMiddlewareWithPages(array $slugs): PageSlugMiddleware
         /**
          * @param  list<string>  $slugs
          */
-        public function __construct(private readonly array $slugs) {}
+        public function __construct(private readonly array $slugs)
+        {
+        }
 
         protected function findPageBySlug(string $slug): ?Page
         {

@@ -2,6 +2,10 @@
 
 declare(strict_types=1);
 
+use Filament\Forms\Components\TextInput;
+use Filament\Schemas\Components\Utilities\Get;
+use Filament\Schemas\Components\Utilities\Set;
+use Modules\Cms\Filament\Resources\PageContentResource\Schemas\PageContentForm;
 use Modules\Cms\Filament\Resources\PageResource;
 use Modules\Cms\Filament\Resources\PageResource\Schemas\PageForm;
 use Modules\Cms\Models\Page;
@@ -35,6 +39,45 @@ describe('PageResource', function (): void {
         Assert::assertContains('title', array_keys($schema));
         Assert::assertContains('slug', array_keys($schema));
         Assert::assertContains('content', array_keys($schema));
+    });
+
+    test('page and page content generate slugs without breaking empty or custom values', function (): void {
+        foreach ([
+            app(PageForm::class)->getFormSchema()['title'],
+            app(PageContentForm::class)->getFormSchema()['name'],
+        ] as $field) {
+            Assert::assertInstanceOf(TextInput::class, $field);
+            $hooks = (new ReflectionProperty($field, 'afterStateUpdated'))->getValue($field);
+            Assert::assertIsArray($hooks);
+            $hook = $hooks[0] ?? null;
+            Assert::assertInstanceOf(Closure::class, $hook);
+
+            $set = Mockery::mock(Set::class);
+            $get = Mockery::mock(Get::class);
+            TestCase::singleExpectation($get, '__invoke')->with('slug')->once()->andReturnNull();
+            TestCase::singleExpectation($set, '__invoke')->with('slug', 'nuova-pagina')->once()->andReturnNull();
+            $hook($set, $get, 'Nuova pagina');
+
+            $set = Mockery::mock(Set::class);
+            $get = Mockery::mock(Get::class);
+            TestCase::singleExpectation($get, '__invoke')->with('slug')->once()->andReturn('indirizzo-personalizzato');
+            $hook($set, $get, 'Titolo modificato');
+            $hook($set, $get, null);
+        }
+
+        foreach ([
+            app(PageForm::class)->getFormSchema()['slug'],
+            app(PageContentForm::class)->getFormSchema()['slug'],
+        ] as $field) {
+            Assert::assertInstanceOf(TextInput::class, $field);
+            $hooks = (new ReflectionProperty($field, 'afterStateUpdated'))->getValue($field);
+            Assert::assertIsArray($hooks);
+            $hook = $hooks[0] ?? null;
+            Assert::assertInstanceOf(Closure::class, $hook);
+            $set = Mockery::mock(Set::class);
+            TestCase::singleExpectation($set, '__invoke')->with('slug', '')->once()->andReturnNull();
+            $hook($set, null);
+        }
     });
 
     test('page resource extends LangBaseResource', function (): void {

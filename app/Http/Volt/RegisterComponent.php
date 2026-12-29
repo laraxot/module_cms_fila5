@@ -8,6 +8,7 @@ use Illuminate\Auth\Events\Registered;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Hash;
+use Illuminate\Validation\Rules\Password as PasswordRule;
 use Livewire\Attributes\Layout;
 use Livewire\Attributes\Validate;
 use Livewire\Volt\Component;
@@ -25,15 +26,20 @@ class RegisterComponent extends Component
     #[Validate('required|email|unique:users')]
     public string $email = '';
 
-    #[Validate('required|min:8|same:password_confirmation')]
     public string $password = '';
 
-    #[Validate('required|min:8|same:password')]
     public string $password_confirmation = '';
 
     public function register(): RedirectResponse
     {
-        $this->validate();
+        // Policy unica (PasswordData via Password::defaults()): il solo minimo di 8
+        // accettava `12345678` e password compromesse.
+        $this->validate([
+            'name' => ['required', 'string', 'max:191'],
+            'email' => ['required', 'email', 'max:191', 'unique:users'],
+            'password' => ['required', 'string', PasswordRule::defaults(), 'same:password_confirmation'],
+            'password_confirmation' => ['required'],
+        ]);
 
         /** @var User $user */
         $user = User::create([

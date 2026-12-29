@@ -67,13 +67,13 @@ See local docs for integration patterns.
 
 The technical map is in [docs/README.md](./docs/README.md).
 
-- [Story BMAD del modulo](./docs/stories/)
+- [Story BMAD del modulo](../../../docs/progetto/stories/)
 - [Regole del progetto](../../../docs/wiki/)
 - [README del progetto](../../../README.md)
 
 ## Qualità e manutenzione
 
-Consulta [le decisioni](docs/adr/) e [i contratti](docs/contracts/) prima di intervenire sul modulo.
+Consulta [le decisioni](../../../docs/architettura/adr/) e [i contratti](../../../docs/architettura/contracts/) prima di intervenire sul modulo.
 
 Maintain `declare(strict_types=1);` in PHP, adhere to project PHPStan config, and update docs when contracts change.
 

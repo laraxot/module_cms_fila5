@@ -7,7 +7,7 @@ declare(strict_types=1);
 // File: lang/it/section/fields/openFilters.php
 // Cms section.fields.openFilters — LangServiceProvider SSoT.
 return [
-    'label' => 'Apri Filtri',
+    'label' => 'Apri filtri',
     'tooltip' => '',
     'helper_text' => '',
     'description' => '',

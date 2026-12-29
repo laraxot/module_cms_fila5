@@ -17,7 +17,8 @@ final class InfoBlock extends XotBaseBlock
             TextInput::make('title')->required()->label(\trans_string('cms::blocks.info.fields.title')),
             RichEditor::make('description')->required()->label(\trans_string('cms::blocks.info.fields.description')),
             FileUpload::make('logo')
-                ->image()
+                ->acceptedFileTypes(['image/png', 'image/jpeg', 'image/gif', 'image/webp'])
+                ->maxSize(2048)
                 ->required()
                 ->label(\trans_string('cms::blocks.info.fields.logo')),
             TextInput::make('copyright')->required()->label(\trans_string('cms::blocks.info.fields.copyright')),

@@ -22,7 +22,7 @@ use Staudenmeir\LaravelAdjacencyList\Eloquent\HasRecursiveRelationships;
  *
  * @implements HasRecursiveRelationshipsContract<TModel>
  *
- * @property int $id
+ * @property string $id
  * @property string $name
  * @property array<int, mixed>|null $items
  * @property Carbon|null $created_at

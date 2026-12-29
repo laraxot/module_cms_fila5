@@ -74,7 +74,8 @@ final class Head extends Component
         public readonly bool $panelAssets = true,
         // Entry Vite del CSS del tema: un tema può servire un foglio più leggero dove non servono i componenti Filament.
         public readonly string $stylesheet = 'resources/css/app.css',
-    ) {}
+    ) {
+    }
 
     /**
      * @see Modules/Cms/docs/bmad/head-component-adoption-plan.md
@@ -122,7 +123,6 @@ final class Head extends Component
         $this->applyIcons($meta);
 
         // Verifica della proprietà del sito (Search Console, Bing, Yandex): basta in home, solo i token configurati.
-        // @see Modules/Seo/docs/adr/0002-search-engine-presence.md
         if ($isHome) {
             foreach ($meta->getSiteVerifications() as $name => $token) {
                 HeadManager::meta($name, $token);
@@ -162,7 +162,6 @@ final class Head extends Component
         return $available === null ? $this->locales : array_values(array_intersect($this->locales, $available));
     }
 
-    /** @see Modules/Seo/docs/adr/0004-search-for-agents-endpoint.md */
     private function applyAgentSearch(string $brand): void
     {
         if (! Route::has('seo.agents.search')) {

@@ -33,11 +33,10 @@ Un contratto descrive una singola operazione pubblica e il suo comportamento oss
 - Contratto, codice e test cambiano nello stesso commit.
 - Le integrazioni applicative restano configurabili dall'host.
 
-Regole: [regola canonica](../../../Xot/docs/rules/action-behavioral-contract.md).
+Regole: [regola canonica](../../../Xot/docs/adr/rules/action-behavioral-contract.md).
 
 ## Contratti
 
-- [GetPageAction](get-page-action.md) — modello solo da elenco e con policy `view`, poi pagina CMS esatta o generica (versione con tabella invarianti e ADR dell'allowlist).
 - [GetPageAction, contratto di risoluzione Folio](page-resolution-action.md) — la stessa Action vista dalle rotte `[container0]/[slug0]`: `renderMode`, `item`, `pageSlug`; un contenitore fuori allowlist non carica modelli dall'URL.
 - [GetPageMetaAction](page-meta-resolution-action.md) — titolo e descrizione della pagina in rendering: priorità modello poi blocchi, descrizioni da 160 caratteri al massimo, valore già registrato non sovrascritto.
 - [ValidatePageMiddlewareAction](validate-page-middleware-action.md) — allowlist dei middleware dichiarati nel JSON di pagina.

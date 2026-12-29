@@ -9,7 +9,11 @@ use Modules\Cms\Filament\Clusters\Appearance\Pages\Footer;
 use Modules\Cms\Filament\Clusters\Appearance\Pages\Headernav;
 use Modules\Cms\Filament\Pages\Themes;
 use Modules\Cms\Tests\TestCase;
+use Modules\User\Database\Factories\UserFactory;
+use Modules\User\Models\Role;
 use Webmozart\Assert\Assert;
+
+use function Pest\Laravel\actingAs;
 
 uses(TestCase::class);
 
@@ -19,6 +23,8 @@ uses(TestCase::class);
  * gia' `protected string $view` (la sua blade): la voce di menu dava 500 (#114).
  */
 beforeEach(function (): void {
+    // L'aspetto del sito vale per tutti i gestori: lo cambia solo il super-admin (#1315).
+    actingAs(UserFactory::new()->createOne()->assignRole(Role::findOrCreate('super-admin', 'web')));
     Filament::setCurrentPanel(Filament::getPanel('cms::admin'));
 });
 

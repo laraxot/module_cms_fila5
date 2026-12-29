@@ -152,7 +152,9 @@ test('blog ed events restano serviti dal finder dei soli contenuti pubblicati', 
     Assert::assertInstanceOf(Model::class, $article);
     $composer = new class($article)
     {
-        public function __construct(private readonly Model $article) {}
+        public function __construct(private readonly Model $article)
+        {
+        }
 
         public function findPublishedPostBySlug(string $slug): ?Model
         {

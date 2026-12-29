@@ -11,31 +11,31 @@ return [
             'label' => 'url',
         ],
         'data_element' => [
-            'label' => 'data_element',
+            'label' => 'Attributo data-element',
         ],
         'nav_group' => [
-            'label' => 'nav_group',
+            'label' => 'Gruppo di navigazione',
         ],
         'type' => [
-            'label' => 'type',
+            'label' => 'Tipo',
         ],
         'order' => [
-            'label' => 'order',
+            'label' => 'Ordine',
         ],
         'enabled' => [
-            'label' => 'enabled',
+            'label' => 'Attivo',
         ],
         'visible' => [
-            'label' => 'visible',
+            'label' => 'Visibile',
         ],
         'active_patterns' => [
-            'label' => 'active_patterns',
+            'label' => 'Schemi attivi',
         ],
         'pattern' => [
             'label' => 'pattern',
         ],
         'children' => [
-            'label' => 'children',
+            'label' => 'Voci secondarie',
         ],
     ],
 ];

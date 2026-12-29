@@ -7,7 +7,7 @@ declare(strict_types=1);
 // File: lang/it/section/fields/created_at.php
 // Cms section.fields.created_at — LangServiceProvider SSoT.
 return [
-    'label' => 'Data di Creazione',
+    'label' => 'Data di creazione',
     'tooltip' => '',
     'helper_text' => '',
     'description' => '',

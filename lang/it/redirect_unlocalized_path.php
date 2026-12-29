@@ -5,7 +5,7 @@ declare(strict_types=1);
 return [
     'fields' => [
         'email' => [
-            'label' => 'email',
+            'label' => 'Email',
         ],
         'password' => [
             'label' => 'password',

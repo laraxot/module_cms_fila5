@@ -17,7 +17,7 @@ return [
         'confirmation' => 'Sei sicuro di voler annullare? Tutte le modifiche non salvate andranno perse.',
     ],
     'activeLocale' => [
-        'label' => 'Lingua Attiva',
+        'label' => 'Lingua attiva',
         'description' => 'Seleziona la lingua per la traduzione del contenuto',
         'help' => 'Modifica la lingua di editing per contenuti multilingua',
     ],

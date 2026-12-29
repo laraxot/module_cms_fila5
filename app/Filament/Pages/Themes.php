@@ -13,17 +13,23 @@ use Illuminate\Support\Facades\File;
 use Modules\Cms\Datas\ThemeData;
 use Modules\Tenant\Actions\Config\SaveTenantConfigAction;
 use Modules\Xot\Filament\Pages\XotBasePage;
+use Modules\Xot\Filament\Traits\SuperAdminOnlyTrait;
 use Webmozart\Assert\Assert;
 
 use function Safe\json_decode;
 
 class Themes extends XotBasePage
 {
+    use SuperAdminOnlyTrait;
+
     /** @var array<int, array<string, mixed>> */
     public array $themes = [];
 
     public function changePubTheme(string $name): void
     {
+        // Il nome arriva dal browser: un tema che non esiste lascerebbe il sito senza pagine.
+        abort_unless(\in_array($name, array_map(basename(...), $this->themeDirectories()), true), 404);
+
         $data = [];
         $data['pub_theme'] = $name;
         app(SaveTenantConfigAction::class)->execute('xra', $data);
@@ -45,11 +51,8 @@ class Themes extends XotBasePage
      */
     protected function getViewData(): array
     {
-        $directories = File::directories(base_path('Themes'));
-        Assert::allString($directories);
-
         $this->themes = [];
-        foreach ($directories as $key => $item) {
+        foreach ($this->themeDirectories() as $key => $item) {
             $filename = $item.DIRECTORY_SEPARATOR.'theme.json';
             $info = File::exists($filename)
                 ? ThemeData::from(json_decode(File::get($filename), true))
@@ -57,12 +60,21 @@ class Themes extends XotBasePage
 
             $this->themes[] = [
                 'id' => $key + 1,
-                'path' => $item,
+                'folder' => basename($item),
                 'info' => $info->toArray(),
             ];
         }
 
         return ['themes' => $this->themes];
+    }
+
+    /** @return array<array-key, string> */
+    private function themeDirectories(): array
+    {
+        $directories = File::directories(base_path('Themes'));
+        Assert::allString($directories);
+
+        return $directories;
     }
 
     /*

@@ -31,7 +31,7 @@ declare(strict_types=1);
 </div>
 
 @push('scripts')
-<script>
+<script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
 document.addEventListener('alpine:init', () => {
     Alpine.data('calendar', ({ events, config }) => ({
         calendar: null,

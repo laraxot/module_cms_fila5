@@ -117,8 +117,8 @@ Section::make('Anteprima')
 
 ### Documentazione Interna
 - [README del modulo Cms](./README.md) - Indice principale del modulo Cms
-- [Filament Widget Registrazione](wiki/reference/raccolta-interfaccia-parte-b.md#filament-widget-registrazione-fe651c62fb) - Widget di registrazione
-- [Filament Widgets in Blade](wiki/reference/raccolta-interfaccia-parte-b.md#filament-widgets-in-blade-a5311f3e6e) - Uso dei widget in Blade
+- [Filament Widget Registrazione](wiki/reference/raccolta-interfaccia-parte-a.md#filament-widget-registrazione-fe651c62fb) - Widget di registrazione
+- [Filament Widgets in Blade](wiki/reference/raccolta-interfaccia-parte-a.md#filament-widgets-in-blade-a5311f3e6e) - Uso dei widget in Blade
 
 ---
 

@@ -7,7 +7,7 @@ return [
         'name' => 'Page',
         'plural' => 'Pages',
         'group' => [
-            'name' => 'Content Management',
+            'name' => 'Content',
             'description' => 'Manage website pages',
         ],
         'label' => 'Pages',
@@ -209,6 +209,6 @@ return [
     'model' => [
         'label' => 'page.model',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'page',
+    'plural_label' => 'Pages',
 ];

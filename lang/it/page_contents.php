@@ -8,7 +8,7 @@ return [
             'label' => 'Nome',
         ],
         'slug' => [
-            'label' => 'Slug',
+            'label' => 'Indirizzo (slug)',
         ],
     ],
     'actions' => [
@@ -27,5 +27,9 @@ return [
         'delete' => [
             'label' => 'Elimina',
         ],
+    ],
+    'table' => [
+        'empty_heading' => 'Nessun contenuto pagina',
+        'empty_description' => 'Non ci sono contenuti da mostrare: rimuovi i filtri attivi.',
     ],
 ];

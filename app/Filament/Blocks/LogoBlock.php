@@ -14,7 +14,10 @@ class LogoBlock extends XotBaseBlock
     public static function getBlockSchema(): array
     {
         return [
-            FileUpload::make('image')->image()->directory('logos'),
+            FileUpload::make('image')
+                ->acceptedFileTypes(['image/png', 'image/jpeg', 'image/gif', 'image/webp'])
+                ->maxSize(2048)
+                ->directory('logos'),
             TextInput::make('alt')->required(),
             TextInput::make('text'),
             Select::make('type')

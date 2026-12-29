@@ -15,19 +15,31 @@ return [
         'delete' => [
             'tooltip' => '',
             'icon' => 'delete',
-            'label' => 'delete',
+            'label' => 'Elimina',
         ],
         'create' => [
             'label' => 'create',
         ],
         'layout' => [
-            'label' => 'layout',
+            'label' => 'Layout',
         ],
         'view' => [
-            'label' => 'view',
+            'label' => 'Visualizza',
         ],
         'edit' => [
-            'label' => 'edit',
+            'label' => 'Modifica',
         ],
+    ],
+    'table' => [
+        'empty_heading' => 'Nessun menu',
+        'empty_description' => 'Non ci sono voci di menu da mostrare: crea la prima voce o rimuovi i filtri attivi.',
+    ],
+    'filters' => [
+        'parent_id' => [
+            'label' => 'Livello',
+        ],
+    ],
+    'navigation' => [
+        'icon' => 'heroicon-o-bars-3',
     ],
 ];

@@ -14,6 +14,7 @@ use Modules\Cms\Filament\Clusters\Appearance;
 use Modules\Tenant\Actions\Config\GetTenantConfigValueAction;
 use Modules\Tenant\Actions\Config\SaveTenantConfigAction;
 use Modules\Xot\Filament\Pages\XotBasePage;
+use Modules\Xot\Filament\Traits\SuperAdminOnlyTrait;
 use Webmozart\Assert\Assert;
 
 /**
@@ -23,6 +24,8 @@ use Webmozart\Assert\Assert;
  */
 class Breadcrumb extends XotBasePage
 {
+    use SuperAdminOnlyTrait;
+
     /**
      * Data for the form state.
      *

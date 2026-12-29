@@ -5,7 +5,7 @@ declare(strict_types=1);
 return [
     'navigation' => [
         'label' => 'Sections',
-        'group' => 'Content Management',
+        'group' => 'Content',
         'icon' => 'heroicon-o-rectangle-stack',
         'sort' => '85',
     ],
@@ -456,6 +456,6 @@ return [
         'deleted' => 'Section deleted successfully',
         'bulk_deleted' => 'Sections deleted successfully',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'section',
+    'plural_label' => 'Sections',
 ];

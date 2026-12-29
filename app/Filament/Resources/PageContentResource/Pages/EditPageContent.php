@@ -4,24 +4,19 @@ declare(strict_types=1);
 
 namespace Modules\Cms\Filament\Resources\PageContentResource\Pages;
 
-use Filament\Actions\DeleteAction;
 use Filament\Actions\ViewAction;
-// use LaraZeus\SpatieTranslatable\Actions\LocaleSwitcher;
 use Modules\Cms\Filament\Resources\PageContentResource;
-use Modules\Xot\Filament\Resources\Pages\XotBaseEditRecord;
+use Modules\Lang\Filament\Resources\Pages\LangBaseEditRecord;
 
-class EditPageContent extends XotBaseEditRecord
+/**
+ * Pagina traducibile come le altre del modulo: senza, il form riceveva l'array delle lingue («[object Object]»).
+ */
+class EditPageContent extends LangBaseEditRecord
 {
-    // use Translatable; // Temporaneamente commentato per compatibilità Filament 4.x
-
     protected static string $resource = PageContentResource::class;
 
     protected function getHeaderActions(): array
     {
-        return [
-            'view' => ViewAction::make(),
-            'delete' => DeleteAction::make(),
-            // 'locale-switcher' => LocaleSwitcher::make(), // Temporarily disabled until lara-zeus package is working
-        ];
+        return ['view' => ViewAction::make(), ...parent::getHeaderActions()];
     }
 }

@@ -14,13 +14,13 @@ use Webmozart\Assert\Assert;
 class ThemeComposer
 {
     /**
-     * Get menu items by name.
+     * Get menu items by name. Sola lettura: mostrare un menu che non c'e' non lo crea.
      *
      * @return array<int|string, mixed>|null
      */
     public function getMenu(string $menu_name): ?array
     {
-        $menu = Menu::firstOrCreate(['title' => $menu_name]);
+        $menu = Menu::firstOrNew(['title' => $menu_name]);
 
         $items = $menu->items ?? [];
 
@@ -63,10 +63,13 @@ class ThemeComposer
         return '#';
     }
 
+    /**
+     * Sola lettura: una visita a una pagina senza contenuti non scrive un JSON vuoto nei contenuti versionati del tenant.
+     */
     public function showPageContent(string $slug): View
     {
         Assert::isInstanceOf(
-            $page = Page::firstOrCreate(['slug' => $slug], ['title' => $slug, 'content_blocks' => []]),
+            $page = Page::firstOrNew(['slug' => $slug], ['title' => $slug, 'content_blocks' => []]),
             Page::class,
             '['.__LINE__.']['.__FILE__.']',
         );

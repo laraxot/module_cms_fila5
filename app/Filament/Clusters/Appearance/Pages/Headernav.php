@@ -10,6 +10,7 @@ use Filament\Forms\Components\FileUpload;
 use Filament\Forms\Components\Select;
 use Filament\Forms\Components\TextInput;
 use Filament\Notifications\Notification;
+use Filament\Schemas\Components\Section;
 use Filament\Schemas\Schema;
 use Illuminate\Support\Arr;
 use Modules\Cms\Actions\SaveHeadernavConfigAction;
@@ -18,6 +19,7 @@ use Modules\Cms\Filament\Clusters\Appearance;
 use Modules\Tenant\Actions\Config\GetTenantConfigValueAction;
 use Modules\Xot\Actions\Filament\Block\GetViewBlocksOptionsByTypeAction;
 use Modules\Xot\Filament\Pages\XotBasePage;
+use Modules\Xot\Filament\Traits\SuperAdminOnlyTrait;
 use Webmozart\Assert\Assert;
 
 /**
@@ -32,6 +34,8 @@ use Webmozart\Assert\Assert;
  */
 class Headernav extends XotBasePage
 {
+    use SuperAdminOnlyTrait;
+
     /**
      * @var HeadernavData the form data
      */
@@ -67,18 +71,25 @@ class Headernav extends XotBasePage
 
         return $schema
             ->components([
-                ColorPicker::make('background_color'),
-                FileUpload::make('background'),
-                ColorPicker::make('overlay_color'),
-                TextInput::make('overlay_opacity')
-                    ->numeric()
-                    ->minValue(0)
-                    ->maxValue(100),
-                TextInput::make('class'),
-                TextInput::make('style'),
-                Select::make('view')->options($options),
+                Section::make('background')->description(__('cms::headernav.sections.background.description'))->schema([
+                    ColorPicker::make('background_color'),
+                    ColorPicker::make('overlay_color'),
+                    TextInput::make('overlay_opacity')
+                        ->numeric()
+                        ->minValue(0)
+                        ->maxValue(100),
+                    // Solo immagini raster: il file finisce su un disco servito dal web, dove HTML e SVG eseguono script.
+                    FileUpload::make('background')
+                        ->acceptedFileTypes(['image/png', 'image/jpeg', 'image/gif', 'image/webp'])
+                        ->maxSize(5120)
+                        ->columnSpanFull(),
+                ])->columns(3),
+                Section::make('layout')->description(__('cms::headernav.sections.layout.description'))->schema([
+                    Select::make('view')->options($options)->columnSpanFull(),
+                    TextInput::make('class'),
+                    TextInput::make('style'),
+                ])->columns(2),
             ])
-            ->columns(2)
             ->statePath('data');
     }
 

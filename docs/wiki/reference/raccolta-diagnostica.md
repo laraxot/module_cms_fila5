@@ -3,7 +3,8 @@ title: "Cms · Diagnostica"
 type: reference
 qmd: "Cms Diagnostica indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Cms · Diagnostica
@@ -30,7 +31,7 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [serializable closure error resolution](#serializable-closure-error-resolution-b88f232caf) · `serializable-closure-error-resolution-.md`
 - [serializable closure error resolution](#serializable-closure-error-resolution-c10c3c9740) · `serializable-closure-error-resolution.md`
 - [RouteNotFoundException — Folio FO](#folio-route-not-found-3eb3ec7dd8) · `wiki/troubleshooting/folio-route-not-found.md`
-- [troubleshooting index — Cms](#index-ed72a8283a) · `wiki/troubleshooting/index.md`
+- [Troubleshooting — Cms](#index-ed72a8283a) · `wiki/troubleshooting/index.md` · stato draft
 
 <a id="user-dropdown-errors-2e63287077"></a>
 
@@ -38,31 +39,15 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 
 Fonte `blocks/user-dropdown-errors.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "user dropdown errors"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "user dropdown errors"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Errori nel Componente User Dropdown
 
 ## Indice
-1. [Errori Identificati](#errori-identificati)
-2. [Analisi Dettagliata](#analisi-dettagliata)
-3. [Soluzioni](#soluzioni)
-4. [Best Practices](#best-practices)
+1. [Errori Identificati](#user-dropdown-errors-2e63287077-errori-identificati)
+2. [Analisi Dettagliata](#user-dropdown-errors-2e63287077-analisi-dettagliata)
+3. [Soluzioni](#user-dropdown-errors-2e63287077-soluzioni)
+4. [Best Practices](#user-dropdown-errors-2e63287077-best-practices)
 
-## Errori Identificati
+## <a id="user-dropdown-errors-2e63287077-errori-identificati"></a>Errori Identificati
 
 ### 1. Gestione dei Dati
 - ❌ I dati passati dal file di configurazione non vengono utilizzati
@@ -84,7 +69,7 @@ status: draft
 - ❌ Input non sanitizzati
 - ❌ Gestione non ottimale del CSRF token
 
-## Analisi Dettagliata
+## <a id="user-dropdown-errors-2e63287077-analisi-dettagliata"></a>Analisi Dettagliata
 
 ### 1. Gestione dei Dati
 ```blade
@@ -123,7 +108,7 @@ status: draft
 </a>
 ```
 
-## Soluzioni
+## <a id="user-dropdown-errors-2e63287077-soluzioni"></a>Soluzioni
 
 ### 1. Gestione dei Dati
 ```blade
@@ -261,7 +246,7 @@ return [
 ];
 ```
 
-## Best Practices
+## <a id="user-dropdown-errors-2e63287077-best-practices"></a>Best Practices
 
 ### 1. Gestione dei Dati
 - ✅ Validare e sanitizzare tutti gli input
@@ -284,7 +269,7 @@ return [
 - ✅ Minimizzare le chiamate al database
 
 ## Collegamenti
-- [Documentazione User Dropdown](raccolta-funzionalita-parte-a.md#user-dropdown-74d13d5634)
+- [Documentazione User Dropdown](raccolta-funzionalita.md#user-dropdown-74d13d5634)
 - [Best Practices UI/UX](raccolta-conoscenza.md#guida-implementazione-ux-562194b241)
 - [Documentazione Accessibilità](./accessibility.md)
 
@@ -293,26 +278,7 @@ return [
 
 ## codex error fix
 
-Fonte `codex-error-fix.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "codex error fix"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "codex error fix"
-issues: []
-discussions: []
-module: theme
-topic: codex-error-fix
-canonical: ../../../Themes/docs/shared-components/codex-error-fix.md
-status: stub
-~~~
-
-</details>
+Fonte `codex-error-fix.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/codex-error-fix.md
 
@@ -322,22 +288,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/codex-error-
 ## conflict resolution
 
 Fonte `conflict-resolution.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "conflict resolution"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "conflict resolution"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Conflict Resolution — Module Cms
 
@@ -363,28 +313,12 @@ status: draft
 
 Fonte `errors/404.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "404"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "404"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Pagina 404 Personalizzata
 
 ## Documentazione Dettagliata
 
 - [Gestione Errori](./../errors.md)
-- [Temi](raccolta-interfaccia-parte-c.md#structure-2200f7bb08)
+- [Temi](raccolta-interfaccia-parte-a.md#structure-2200f7bb08)
 
 ## Implementazione
 
@@ -443,21 +377,6 @@ status: draft
 ## Correzioni Errore /it (2026-07-13)
 
 Fonte `fix-session.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Correzioni Errore /it (2026-07-13)"
-type: note
-status: draft
-created: 2026-10-20
-updated: 2026-10-20
-module: Cms
-tags: [docs, cms]
-qmd: "correzioni errore /it (2026-07-13) cms"
-~~~
-
-</details>
 
 # Correzioni Errore /it (2026-07-13)
 
@@ -534,166 +453,14 @@ qmd: "correzioni errore /it (2026-07-13) cms"
 
 Fonte `footer-error-resolution-.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "footer error resolution "
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "footer error resolution "
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Footer Error Resolution - [DATE]
-
-## Error Fixed
-`htmlspecialchars(): Argument #1 ($string) must be of type string, array given`
-
-## Context
-The error occurred when accessing the homepage and other pages that render the footer component.
-
-## Root Cause Analysis
-
-### Data Structure (footer.json)
-```json
-"normative": {
-    "title": "Normative & Certificazioni",
-    "items": [
-        {"label": "D.Lgs 101/2020", "description": "Attuazione della direttiva 2013/59/Euratom..."},
-        {"label": "Esperti Qualificati", "description": "Professionisti iscritti negli elenchi..."},
-        {"label": "IEC 62353", "description": "Verifiche periodiche di sicurezza elettrica..."}
-    ]
-}
-```
-
-### Blade Template Issue (footer/v1.blade.php ~line 300)
-The template attempted to handle both arrays and strings with `is_array()` check:
-
-```blade
-@if(is_array($item))
-    <div>
-        <span class="font-semibold">{{ $item['label'] ?? '' }}</span>
-        <p class="text-xs text-gray-400">{{ $item['description'] }}</p>
-    </div>
-@else
-    <span>{{ $item }}</span>
-@endif
-```
-
-**Problem**: When `{{ $item['label'] }}` is used, Blade passes the array value to `htmlspecialchars()` which expects a string.
-
-## Solution Implemented
-
-### Changed from list to div structure:
-```blade
-<!-- Before (using <ul> with mixed handling) -->
-<ul class="space-y-2">
-    @foreach($normative['items'] ?? [] as $item)
-        @if(is_array($item))
-            <li>...</li>
-        @else
-            <li>{{ $item }}</li>
-        @endif
-    @endforeach
-</ul>
-
-<!-- After (using <div> with consistent array handling) -->
-<div class="space-y-4">
-    @foreach($normative['items'] ?? [] as $item)
-        <div>
-            <h4 class="font-bold text-sm text-white">{{ $item['label'] ?? '' }}</h4>
-            <p class="text-gray-400 text-xs">{{ $item['description'] ?? '' }}</p>
-        </div>
-    @endforeach
-</div>
-```
-
-### Key Changes:
-1. **Removed `is_array()` check** - always treat items as arrays
-2. **Changed `<ul>` to `<div>`** - better semantic structure for this content
-3. **Fixed closing tag** - was `</ul>` changed to `</div>`
-4. **Simplified styling** - removed complex inline hover effects
-5. **Type safety** - always access array keys with null coalescing operator
-
-## Verification Steps
-
-1. **Clear all caches**:
-```bash
-cd ./laravel
-rm -rf bootstrap/cache/*
-php artisan cache:clear
-php artisan config:clear
-php artisan route:clear
-php artisan view:clear
-```
-
-2. **Test footer rendering**:
-```bash
-curl -s http://127.0.0.1:8000/it | grep -A 5 "Normative"
-```
-
-3. **Verify output**:
-```
-Normative & Certificazioni
-<div class="space-y-4">
-    <div class="group">
-        <h4 class="font-semibold text-sm text-white group-hover:text-orange-400">D.Lgs 101/2020</h4>
-        <p class="text-xs text-gray-400 mt-1">Attuazione della direttiva 2013/59/Euratom...</p>
-    </div>
-</div>
-```
-
-## Files Modified
-- `./laravel/Themes/Two/resources/views/components/sections/footer/v1.blade.php`
-
-## Related Documentation
-- `./laravel/Themes/Two/docs/footer-target-complete-analysis.md`
-- `./laravel/Modules/Cms/docs/footer-target-implementation.md`
-
-## Status
-✅ Error resolved
-✅ Footer renders correctly
-✅ All normative items display properly
-✅ No PHP errors
-✅ Cache cleared and tested
-
-## Lesson Learned
-When working with Blade templates, always ensure consistent data structure handling. The `is_array()` check pattern is error-prone when the data source is consistent. Better to:
-1. Use one consistent structure
-2. Validate data at source (JSON schema validation)
-3. Use null coalescing operators for type safety
-4. Choose appropriate HTML semantic elements for content
+Testo uguale o quasi a [footer error resolution](#footer-error-resolution-a39b76fa67). Originale: `git cat-file -p 71bea9386cb93080b6ec378d969c7839ac80b684`.
 
 
 <a id="footer-error-resolution-a39b76fa67"></a>
 
 ## footer error resolution
 
-Fonte `footer-error-resolution.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "footer error resolution"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "footer error resolution"
-issues: []
-discussions: []
-module: theme
-topic: footer-error-resolution
-status: stale
-~~~
-
-</details>
+Fonte `footer-error-resolution.md` · stato stale
 
 See canonical documentation: ../../../Themes/docs/shared-components/footer-error-resolution.md
 
@@ -826,22 +593,6 @@ When working with Blade templates, always ensure consistent data structure handl
 ## troubleshooting
 
 Fonte `frontoffice/troubleshooting.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "troubleshooting"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "troubleshooting"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Troubleshooting
 
@@ -993,22 +744,6 @@ export default defineConfig({
 ## git conflicts resolution impact
 
 Fonte `git_conflicts_resolution_impact.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "git conflicts resolution impact"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git conflicts resolution impact"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Impatto Risoluzione Conflitti Git - Modulo Cms
 
@@ -1163,8 +898,8 @@ php artisan lang:check
 - [Xot Git Conflicts](../../xot/project_docs/git-conflicts-resolution-2025-01-06.md)
 
 ### Documentazione Cms
-- [Content Management](raccolta-funzionalita-parte-b.md#content-management-3600db2496)
-- [Filament Integration](raccolta-interfaccia-parte-b.md#filament-integration-565a2b0d77)
+- [Content Management](raccolta-funzionalita.md#content-management-3600db2496)
+- [Filament Integration](raccolta-interfaccia-parte-a.md#filament-integration-565a2b0d77)
 - [Architecture](raccolta-architettura.md#architecture-177dd4024e)
 
 ## Note per Sviluppatori Cms
@@ -1205,8 +940,8 @@ php artisan lang:check
 - [Xot Git Conflicts](../../xot/project_docs/git-conflicts-resolution-2025-01-06.md)
 
 ### Documentazione Cms
-- [Content Management](raccolta-funzionalita-parte-b.md#content-management-3600db2496)
-- [Filament Integration](raccolta-interfaccia-parte-b.md#filament-integration-565a2b0d77)
+- [Content Management](raccolta-funzionalita.md#content-management-3600db2496)
+- [Filament Integration](raccolta-interfaccia-parte-a.md#filament-integration-565a2b0d77)
 - [Architecture](raccolta-architettura.md#architecture-177dd4024e)
 
 ---
@@ -1220,26 +955,7 @@ php artisan lang:check
 
 ## gits resolution impact
 
-Fonte `gits-resolution-impact.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "gits resolution impact"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "gits resolution impact"
-issues: []
-discussions: []
-module: theme
-topic: gits-resolution-impact
-canonical: ../../../Themes/docs/shared-components/git-conflicts-resolution-impact.md
-status: stub
-~~~
-
-</details>
+Fonte `gits-resolution-impact.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/git-conflicts-resolution-impact.md
 
@@ -1249,22 +965,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/git-conflict
 ## homepage errori comuni
 
 Fonte `homepage-errori-comuni.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "homepage errori comuni"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "homepage errori comuni"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Errori Comuni nell'Interpretazione dei Contenuti dell'Homepage
 
@@ -1462,22 +1162,6 @@ tenant reale, non con una comoda.
 
 Fonte `locale-prefix-e2e-rule.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "locale prefix e2e rule"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "locale prefix e2e rule"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Locale Prefix E2E Rule
 
 ## Regola
@@ -1518,24 +1202,6 @@ Perche' verifica lo stato corrente del test runner, non il comportamento del pre
 
 Fonte `note-codice/docs/codex-error-fix.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "codex error fix"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "codex error fix"
-issues: []
-discussions: []
-module: theme
-topic: codex-error-fix
-canonical: ../../../../Themes/docs/shared-components/codex-error-fix.md
-~~~
-
-</details>
-
 See canonical documentation: ../../../../Themes/docs/shared-components/codex-error-fix.md
 
 
@@ -1544,22 +1210,6 @@ See canonical documentation: ../../../../Themes/docs/shared-components/codex-err
 ## profile public route resolution
 
 Fonte `profile-public-route-resolution.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "profile public route resolution"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "profile public route resolution"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Profile Public Route Resolution
 
@@ -1605,22 +1255,6 @@ Il builder schema deve inoltre mantenere compatibilita' semantica anche quando i
 ## fix plan
 
 Fonte `screenshots/homepage/fix-plan.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "fix plan"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "fix plan"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # 🚀 Fix Homepage Bootstrap Italia - Piano Esecutivo
 
@@ -1766,8 +1400,8 @@ Allineare la homepage FixCity (`/it/tests/homepage`) al design Bootstrap Italia 
 
 ### Documentazione
 - [Bootstrap Italia Docs](https://italia.github.io/design-web-toolkit/)
-- [Analisi Visiva](raccolta-funzionalita-parte-f.md#analisi-visiva-29031959b0)
-- [Screenshot Analysis](raccolta-funzionalita-parte-f.md#screenshot-analysis-b598bec538)
+- [Analisi Visiva](raccolta-funzionalita-parte-a.md#analisi-visiva-29031959b0)
+- [Screenshot Analysis](raccolta-funzionalita-parte-a.md#screenshot-analysis-b598bec538)
 
 ### File Correlati
 - `Themes/Sixteen/resources/css/bootstrap-italia.css`
@@ -1798,22 +1432,6 @@ Settimana 4: Testing & QA       [░░░░░░░░░░] 0%
 ## serializable closure error resolution
 
 Fonte `serializable-closure-error-resolution-.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "serializable closure error resolution "
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "serializable closure error resolution "
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Serializable Closure Error Resolution - Complete Guide
 
@@ -1997,26 +1615,7 @@ curl -I http://localhost:8000/en/contacts
 
 ## serializable closure error resolution
 
-Fonte `serializable-closure-error-resolution.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "serializable closure error resolution"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "serializable closure error resolution"
-issues: []
-discussions: []
-module: theme
-topic: serializable-closure-error-resolution
-canonical: ../../../Themes/docs/shared-components/serializable-closure-error-resolution-.md
-status: stub
-~~~
-
-</details>
+Fonte `serializable-closure-error-resolution.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/serializable-closure-error-resolution-.md
 
@@ -2026,26 +1625,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/serializable
 ## RouteNotFoundException — Folio FO
 
 Fonte `wiki/troubleshooting/folio-route-not-found.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-discussions: []
-title: "RouteNotFoundException — Folio FO"
-type: troubleshooting
-tags: [cms, folio, routing, troubleshooting, view-cache]
-created: 2026-06-10
-updated: 2026-06-10
-qmd: "RouteNotFoundException folio area-personale notifiche view cache optimize clear"
-issues:
-  - https://github.com/laraxot/base_fixcity_fila5/issues/289
-related:
-  - ../concepts/folio-filesystem-routing-no-web-php.md
-  - ../../../../../Themes/Sixteen/docs/wiki/troubleshooting/route-not-found-view-cache.md
-status: draft
-~~~
-
-</details>
 
 # RouteNotFoundException — Folio FO
 
@@ -2084,7 +1663,7 @@ Hard refresh browser (Ctrl+Shift+R).
 
 ## `folio:list` vs `route:list`
 
-Non usare `route:list --name=notifications` per validare il FO. Usare [folio-list-vs-route-list.md](../concepts/folio-list-vs-route-list.md).
+Non usare `route:list --name=notifications` per validare il FO. Usare [folio-list-vs-route-list.md](../argomenti/livewire-volt-folio.md#folio-list-vs-route-list-4fb4d9f85c).
 
 ## Indizio cache stale
 
@@ -2103,32 +1682,14 @@ grep -r "area-personale.notifiche" storage/framework/views/ || echo "OK: nessuna
 
 ## Collegamenti
 
-- [filesystem routing](../concepts/folio-filesystem-routing-no-web-php.md)
+- [filesystem routing](../argomenti/livewire-volt-folio.md#folio-filesystem-routing-no-web-php-76423ebae8)
 - [Sixteen view cache](../../../../../Themes/Sixteen/docs/wiki/troubleshooting/route-not-found-view-cache.md)
 
 
 <a id="index-ed72a8283a"></a>
 
-## troubleshooting index — Cms
+## Troubleshooting — Cms
 
-Fonte `wiki/troubleshooting/index.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "index"
-issues: []
-discussions: []
-title: "troubleshooting index — Cms"
-type: index
-tags: [cms, troubleshooting]
-created: 2026-06-10
-updated: 2026-06-10
-status: draft
-~~~
-
-</details>
-
-# Troubleshooting — Cms
+Fonte `wiki/troubleshooting/index.md` · stato draft
 
 - [folio-route-not-found](raccolta-diagnostica.md#folio-route-not-found-3eb3ec7dd8) — `RouteNotFoundException` FO, area-personale, cache

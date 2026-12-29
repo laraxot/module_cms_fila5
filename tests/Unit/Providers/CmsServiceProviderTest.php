@@ -25,7 +25,8 @@ test('CmsServiceProvider has correct name', function () {
     Assert::assertSame('Cms', $property->getValue($provider));
 });
 
-test('CmsServiceProvider extends XotBaseServiceProvider', function () {})->todo();
+test('CmsServiceProvider extends XotBaseServiceProvider', function () {
+})->todo();
 
 test('EventServiceProvider has empty event listeners', function () {
     $provider = new EventServiceProvider(app());
@@ -76,10 +77,14 @@ test('RouteServiceProvider registerRoutePattern registers the lang route pattern
     Assert::assertStringEndsWith('|/i', $pattern);
 });
 
-test('RouteServiceProvider registerMyMiddleware registers the Cms middleware', function () {})->todo('registerMyMiddleware() e\' volutamente vuoto (i middleware di locale sono commentati): non c\'e\' comportamento da asserire finche\' non viene riabilitato.');
+test('RouteServiceProvider registerMyMiddleware registers the Cms middleware', function () {
+})->todo('registerMyMiddleware() e\' volutamente vuoto (i middleware di locale sono commentati): non c\'e\' comportamento da asserire finche\' non viene riabilitato.');
 
-test('FolioVoltServiceProvider extends ServiceProvider', function () {})->todo();
+test('FolioVoltServiceProvider extends ServiceProvider', function () {
+})->todo();
 
-test('FolioVoltServiceProvider register does not bind anything', function () {})->todo('register() e\' vuoto: il lavoro e\' in boot().');
+test('FolioVoltServiceProvider register does not bind anything', function () {
+})->todo('register() e\' vuoto: il lavoro e\' in boot().');
 
-test('FolioVoltServiceProvider boot registers the Folio paths once the app is booted', function () {})->todo('boot() registra i path Folio/Volt sul container gia\' avviato (effetti globali sul router): serve un\'app isolata per asserirlo.');
+test('FolioVoltServiceProvider boot registers the Folio paths once the app is booted', function () {
+})->todo('boot() registra i path Folio/Volt sul container gia\' avviato (effetti globali sul router): serve un\'app isolata per asserirlo.');

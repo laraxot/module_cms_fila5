@@ -10,15 +10,15 @@ return [
         ],
         'description' => [
             'tooltip' => '',
-            'label' => 'description',
+            'label' => 'Descrizione',
         ],
         'logo' => [
             'tooltip' => '',
-            'label' => 'logo',
+            'label' => 'Logo',
         ],
         'copyright' => [
             'tooltip' => '',
-            'label' => 'copyright',
+            'label' => 'Copyright',
         ],
     ],
     'label' => 'Info',
@@ -36,13 +36,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Info',
+            'label' => 'Crea info',
         ],
         'edit' => [
-            'label' => 'Modifica Info',
+            'label' => 'Modifica info',
         ],
         'delete' => [
-            'label' => 'Elimina Info',
+            'label' => 'Elimina info',
         ],
     ],
 ];

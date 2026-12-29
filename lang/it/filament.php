@@ -20,7 +20,7 @@ return [
                 'label' => 'Info Footer',
                 'fields' => [
                     'logo' => 'Logo Footer',
-                    'company_name' => 'Nome Azienda',
+                    'company_name' => 'Nome azienda',
                     'description' => 'Descrizione',
                     'email' => 'Email',
                     'phone' => 'Telefono',
@@ -30,7 +30,7 @@ return [
             'links' => [
                 'label' => 'Link Footer',
                 'fields' => [
-                    'title' => 'Titolo Sezione',
+                    'title' => 'Titolo sezione',
                     'links' => [
                         'label' => 'Link',
                         'fields' => [
@@ -44,7 +44,7 @@ return [
             'social' => [
                 'label' => 'Social Footer',
                 'fields' => [
-                    'title' => 'Titolo Sezione',
+                    'title' => 'Titolo sezione',
                     'social_links' => 'Link Social',
                     'platform' => 'Piattaforma Social',
                     'url' => 'URL Profilo',
@@ -53,7 +53,7 @@ return [
             'contact' => [
                 'label' => 'Contatti Footer',
                 'fields' => [
-                    'title' => 'Titolo Sezione',
+                    'title' => 'Titolo sezione',
                     'address' => 'Indirizzo',
                     'phone' => 'Telefono',
                     'email' => 'Email',
@@ -62,9 +62,9 @@ return [
             'newsletter' => [
                 'label' => 'Newsletter Footer',
                 'fields' => [
-                    'title' => 'Titolo Sezione',
+                    'title' => 'Titolo sezione',
                     'description' => 'Descrizione',
-                    'button_text' => 'Testo Pulsante',
+                    'button_text' => 'Testo pulsante',
                 ],
             ],
             'quick_links' => [
@@ -104,13 +104,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',

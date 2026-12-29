@@ -29,11 +29,12 @@ class MenuForm extends XotBaseResourceForm
                             ->required()
                             ->columnSpan(1),
                     ]),
-                ]),
+                ])
+                ->addActionLabel(__('cms::menu_form.add_item')),
             Radio::make('target')
                 ->options([
-                    '_self' => 'Stessa pagina',
-                    '_blank' => 'New window',
+                    '_self' => static::trans('fields.target.options._self'),
+                    '_blank' => static::trans('fields.target.options._blank'),
                 ])
                 ->default('_self'),
             // Menu non ha media (e' un file JSON del tenant): il caricamento file dava 500 su Modifica. Icona = nome.

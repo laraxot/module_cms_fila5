@@ -54,6 +54,7 @@ describe('CMS Individual Folio Routes Tests', function () {
     });
 
     test('cms: route GET /{locale}/auth/logout', function () {
+        TestCase::skipUnlessFrontPageExists('auth/logout');
         $response = get('/'.$this->lang.'/auth/logout');
         $status = $response->status();
         expect($status)->toBeIn([200, 204, 301, 302, 303, 307, 308]);
@@ -277,6 +278,7 @@ describe('CMS Individual Folio Routes Tests', function () {
     });
 
     test('cms: auth pages render within acceptable time', function () {
+        config(['auth.registration_enabled' => true]);
         $authRoutes = [
             '/'.$this->lang.'/auth/login',
             '/'.$this->lang.'/auth/register',

@@ -1,4 +1,5 @@
 ---
+created: 2026-11-23
 title: "ADR — CMS e middleware possiedono la risoluzione delle pagine Folio"
 type: stub
 status: superseded
@@ -79,7 +80,7 @@ Il contratto operativo è [page-slug-middleware.md](../contracts/page-slug-middl
 
 - `cd laravel && vendor/bin/pest Modules/Cms/tests/Unit/Middleware/PageSlugMiddlewareTest.php` (`Modules/Cms/tests/Unit/Middleware/PageSlugMiddlewareTest.php`):
   il middleware lascia passare la richiesta se nessuna pagina CMS corrisponde e applica la protezione dichiarata dal JSON.
-- `Modules/Cms/tests/Unit/Actions/ResolvePageActionTest.php`: risoluzione dello slug da parte dell'Action.
+- `Modules/Cms/tests/Unit/Actions/GetPageActionTest.php`: risoluzione dello slug da parte dell'Action.
 - `Modules/Cms/tests/Unit/Views/PageComponentDataMergeTest.php`: `<x-page>` unisce il contesto di rotta nel data bag dei blocchi
   senza trasformare gli identificativi in slug.
 - `Modules/Cms/tests/Feature/ResolvePageModelExposureTest.php`: `profile`, `user` e `users` non diventano un fallback pubblico

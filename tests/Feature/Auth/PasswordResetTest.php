@@ -6,10 +6,13 @@ namespace Modules\Cms\Tests\Feature\Auth;
 
 use Illuminate\Auth\Notifications\ResetPassword;
 use Illuminate\Auth\Passwords\PasswordBroker;
+use Illuminate\Support\Facades\Hash;
 use Illuminate\Support\Facades\Notification;
 use Illuminate\Support\Facades\Password;
 use Livewire\Livewire;
 use Modules\Cms\Tests\TestCase;
+use Modules\User\Filament\Widgets\Auth\ForgotPasswordWidget;
+use Modules\User\Filament\Widgets\Auth\ResetPasswordWidget;
 use Modules\User\Models\BaseUser;
 use PHPUnit\Framework\Assert;
 
@@ -27,7 +30,7 @@ function requestCmsPasswordReset(): BaseUser
     Assert::assertInstanceOf(BaseUser::class, $user);
     Assert::assertSame($account->getAuthIdentifier(), $user->getAuthIdentifier());
 
-    Livewire::test(TestCase::themePasswordFragment('reset'))->set('email', $user->email)->call('sendResetPasswordLink')->assertHasNoErrors();
+    Livewire::test(ForgotPasswordWidget::class)->set('data.email', $user->email)->call('sendResetLink')->assertHasNoErrors();
 
     return $user;
 }
@@ -60,14 +63,14 @@ test('users can reset their password', function (): void {
     $user = requestCmsPasswordReset();
 
     Notification::assertSentTo($user, ResetPassword::class, function (ResetPassword $notification) use ($user): bool {
-        $response = Livewire::test(TestCase::themePasswordFragment('token'), ['token' => $notification->token])
-            ->set('email', $user->email)
-            ->set('password', 'password')
-            ->set('passwordConfirmation', 'password')
+        $password = 'Nuova-password-2026!';
+        $response = Livewire::test(ResetPasswordWidget::class, ['token' => $notification->token, 'email' => $user->email])
+            ->set('data.password', $password)
+            ->set('data.password_confirmation', $password)
             ->call('resetPassword');
-
         $response->assertHasNoErrors();
-        $response->assertRedirect(url(app()->getLocale()));
+        $response->assertRedirect(route('login'));
+        Assert::assertTrue(Hash::check($password, (string) $user->fresh()?->getAuthPassword()));
 
         return true;
     });

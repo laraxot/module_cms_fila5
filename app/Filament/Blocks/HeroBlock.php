@@ -16,7 +16,11 @@ class HeroBlock extends XotBaseBlock
         return [
             TextInput::make('title')->required(),
             TextInput::make('subtitle'),
-            FileUpload::make('image')->image()->directory('hero-images'),
+            // Solo raster con tetto: ->image() accetta anche SVG, che su disco web esegue script.
+            FileUpload::make('image')
+                ->acceptedFileTypes(['image/png', 'image/jpeg', 'image/gif', 'image/webp'])
+                ->maxSize(5120)
+                ->directory('hero-images'),
             TextInput::make('cta_text'),
             TextInput::make('cta_link'),
             ColorPicker::make('background_color')->default('#ffffff'),

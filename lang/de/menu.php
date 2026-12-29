@@ -7,10 +7,10 @@ return [
         'name' => 'Menu',
         'plural' => 'Menu',
         'group' => [
-            'name' => 'Gestione Menu',
+            'name' => 'Inhalte',
             'description' => 'Gestione dei menu del sito',
         ],
-        'label' => 'Menu',
+        'label' => 'Menüs',
         'sort' => '57',
         'icon' => 'heroicon-o-bars-3',
     ],
@@ -66,6 +66,22 @@ return [
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
+        ],
+        'target' => [
+            'label' => 'Öffnen in',
+            'options' => [
+                '_self' => 'Aktueller Tab',
+                '_blank' => 'Neuer Tab oder neues Fenster',
+            ],
+        ],
+        'items' => [
+            'label' => 'Menüeinträge',
+        ],
+        'url' => [
+            'label' => 'Link',
+        ],
+        'icon' => [
+            'label' => 'Symbol',
         ],
         'toggleColumns' => [
             'tooltip' => '',
@@ -130,6 +146,6 @@ return [
     'model' => [
         'label' => 'menu.model',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'Menü',
+    'plural_label' => 'Menüs',
 ];

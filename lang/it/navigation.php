@@ -18,23 +18,23 @@ return [
         ],
         'type' => [
             'tooltip' => '',
-            'label' => 'type',
+            'label' => 'Tipo',
         ],
         'style' => [
             'tooltip' => '',
-            'label' => 'style',
+            'label' => 'Stile',
         ],
         'children' => [
             'tooltip' => '',
-            'label' => 'children',
+            'label' => 'Voci secondarie',
         ],
         'alignment' => [
             'tooltip' => '',
-            'label' => 'alignment',
+            'label' => 'Allineamento',
         ],
         'orientation' => [
             'tooltip' => '',
-            'label' => 'orientation',
+            'label' => 'Orientamento',
         ],
     ],
     'label' => 'Navigation',
@@ -52,13 +52,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Navigation',
+            'label' => 'Crea navigation',
         ],
         'edit' => [
-            'label' => 'Modifica Navigation',
+            'label' => 'Modifica navigation',
         ],
         'delete' => [
-            'label' => 'Elimina Navigation',
+            'label' => 'Elimina navigation',
         ],
     ],
 ];

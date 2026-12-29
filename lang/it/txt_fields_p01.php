@@ -74,7 +74,7 @@ return [
             'description' => '',
         ],
         'alt' => [
-            'label' => 'Testo Alternativo',
+            'label' => 'Testo alternativo',
             'placeholder' => 'Descrizione immagine per accessibilità',
             'helper_text' => 'Testo letto dagli screen reader per utenti non vedenti',
             'tooltip' => '',
@@ -146,7 +146,7 @@ return [
             'description' => '',
         ],
         'text_color' => [
-            'label' => 'Colore Testo',
+            'label' => 'Colore testo',
             'placeholder' => '#000000, nero, inherit',
             'helper_text' => 'Colore del testo dell\'elemento',
             'tooltip' => '',

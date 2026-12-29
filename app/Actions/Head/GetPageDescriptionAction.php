@@ -23,8 +23,9 @@ final class GetPageDescriptionAction
     /** Sotto questa lunghezza il testo è un'etichetta, non una descrizione. */
     private const int MINIMUM = 20;
 
+    /** In ordine: sottotitolo (dell'hero o del blocco), descrizione, primo testo in prosa. */
     /** @var list<string> */
-    private const array KEYS = ['subtitle', 'description'];
+    private const array KEYS = ['subtitle', 'hero_subtitle', 'description', 'text'];
 
     public function execute(Page $page, string $locale): ?string
     {
@@ -46,7 +47,7 @@ final class GetPageDescriptionAction
             }
 
             foreach (self::KEYS as $key) {
-                $text = $this->clean($data[$key] ?? null);
+                $text = $this->clean($this->inLocale($data[$key] ?? null, $locale));
                 if ($text !== null) {
                     return $this->truncate($text);
                 }
@@ -56,13 +57,20 @@ final class GetPageDescriptionAction
         return null;
     }
 
+    /** Alcuni blocchi tengono le traduzioni nel campo stesso (`{"it": "...", "en": "..."}`): si prende solo la lingua chiesta. */
+    private function inLocale(mixed $value, string $locale): mixed
+    {
+        return is_array($value) ? ($value[$locale] ?? null) : $value;
+    }
+
     private function clean(mixed $value): ?string
     {
         if (! is_string($value)) {
             return null;
         }
 
-        $text = Str::of(html_entity_decode(strip_tags($value), ENT_QUOTES | ENT_HTML5, 'UTF-8'))->replaceMatches('/\s+/u', ' ')->trim()->toString();
+        // i paragrafi diventano frasi separate da uno spazio, non parole incollate
+        $text = Str::of(html_entity_decode(strip_tags(str_replace(['</p>', '<br>', '<br/>', '<br />'], ' ', $value)), ENT_QUOTES | ENT_HTML5, 'UTF-8'))->replaceMatches('/\s+/u', ' ')->trim()->toString();
 
         // Una chiave di traduzione grezza («ns::file.chiave») non è testo da pubblicare.
         return mb_strlen($text) >= self::MINIMUM && ! str_contains($text, '::') ? $text : null;

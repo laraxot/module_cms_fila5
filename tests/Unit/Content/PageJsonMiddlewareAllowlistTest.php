@@ -8,6 +8,7 @@ use PHPUnit\Framework\Assert;
 use Symfony\Component\Finder\Finder;
 
 use function Safe\file_get_contents;
+use function Safe\glob;
 use function Safe\json_decode;
 
 uses(TestCase::class);
@@ -25,7 +26,11 @@ function dcp283PageJsonFiles(): array
 {
     $finder = Finder::create()
         ->files()
-        ->in([base_path('config'), base_path('Modules/*/config'), base_path('Themes/*/config')])
+        // `Themes/*/config` si aggiunge solo se esiste: Finder lancia su un glob senza cartelle.
+        ->in(array_values(array_filter(
+            [base_path('config'), base_path('Modules/*/config'), base_path('Themes/*/config')],
+            static fn (string $dir): bool => glob($dir, GLOB_ONLYDIR) !== [],
+        )))
         ->path('database/content/pages')
         ->name('*.json');
 
@@ -39,8 +44,12 @@ function dcp283PageJsonFiles(): array
 }
 
 test('ogni middleware dichiarato in un JSON di pagina è un alias CMS o un middleware owner', function (): void {
+    $files = dcp283PageJsonFiles();
+    if ($files === []) {
+        $this->markTestSkipped('Il progetto non versiona pagine CMS: nessun middleware da controllare.');
+    }
     $declaredByFile = [];
-    foreach (dcp283PageJsonFiles() as $file) {
+    foreach ($files as $file) {
         $decoded = json_decode(file_get_contents($file), true);
         Assert::assertIsArray($decoded, $file);
         if (null === ($decoded['middleware'] ?? null)) {

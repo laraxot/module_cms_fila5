@@ -59,7 +59,7 @@ return [
             'description' => '',
         ],
         'alt' => [
-            'label' => 'Testo Alternativo',
+            'label' => 'Testo alternativo',
             'placeholder' => 'Descrizione immagine per accessibilità',
             'helper_text' => 'Testo letto dagli screen reader per utenti non vedenti',
             'tooltip' => '',
@@ -131,7 +131,7 @@ return [
             'description' => '',
         ],
         'text_color' => [
-            'label' => 'Colore Testo',
+            'label' => 'Colore testo',
             'placeholder' => '#000000, nero, inherit',
             'helper_text' => 'Colore del testo dell\'elemento',
             'tooltip' => '',
@@ -357,14 +357,14 @@ return [
             'description' => '',
         ],
         'success_message' => [
-            'label' => 'Messaggio Successo',
+            'label' => 'Messaggio successo',
             'placeholder' => 'Operazione completata con successo',
             'helper_text' => 'Messaggio mostrato quando un\'operazione ha successo',
             'tooltip' => '',
             'description' => '',
         ],
         'error_message' => [
-            'label' => 'Messaggio Errore',
+            'label' => 'Messaggio errore',
             'placeholder' => 'Si è verificato un errore',
             'helper_text' => 'Messaggio mostrato in caso di errore',
             'tooltip' => '',
@@ -460,7 +460,7 @@ return [
             'confirmation' => 'Sei sicuro di voler annullare? Tutte le modifiche non salvate andranno perse.',
         ],
         'activeLocale' => [
-            'label' => 'Lingua Attiva',
+            'label' => 'Lingua attiva',
             'description' => 'Seleziona la lingua per la traduzione del contenuto',
             'help' => 'Modifica la lingua di editing per contenuti multilingua',
         ],

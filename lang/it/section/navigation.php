@@ -7,7 +7,7 @@ declare(strict_types=1);
 // File: lang/it/section/navigation.php
 return [
     'label' => 'Sezioni',
-    'group' => 'Gestione Contenuti',
+    'group' => 'Gestione contenuti',
     'icon' => 'heroicon-o-rectangle-stack',
     'sort' => 85,
 ];

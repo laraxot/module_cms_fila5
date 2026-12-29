@@ -25,13 +25,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Left Sidebar Content',
+            'label' => 'Crea left sidebar content',
         ],
         'edit' => [
-            'label' => 'Modifica Left Sidebar Content',
+            'label' => 'Modifica left sidebar content',
         ],
         'delete' => [
-            'label' => 'Elimina Left Sidebar Content',
+            'label' => 'Elimina left sidebar content',
         ],
     ],
 ];

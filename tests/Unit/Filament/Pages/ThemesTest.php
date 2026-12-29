@@ -4,7 +4,9 @@ declare(strict_types=1);
 
 use Modules\Cms\Filament\Pages\Themes;
 use Modules\Cms\Tests\TestCase;
+use Modules\Tenant\Actions\Config\SaveTenantConfigAction;
 use PHPUnit\Framework\Assert;
+use Symfony\Component\HttpKernel\Exception\NotFoundHttpException;
 
 // Senza questo binding le closure di `test()`/`it()` restano legate a
 // PHPUnit\Framework\TestCase, cioe' a un caso di test SENZA applicazione
@@ -27,6 +29,20 @@ test('Themes page has themes property', function () {
     Assert::assertIsArray($property->getValue($page));
 });
 
-test('Themes page has changePubTheme method', function () {})->todo('Serve una asserzione di comportamento: method_exists() su una classe nota e\' decidibile staticamente, quindi non prova niente.');
+test('un tema che non esiste non si attiva e la configurazione non viene toccata', function (): void {
+    $save = Mockery::mock(SaveTenantConfigAction::class);
+    $save->shouldNotReceive('execute');
+    app()->instance(SaveTenantConfigAction::class, $save);
 
-test('Themes page has getViewData method', function () {})->todo('Serve una asserzione di comportamento: method_exists() su una classe nota e\' decidibile staticamente, quindi non prova niente.');
+    foreach (['inesistente', '../config', ''] as $name) {
+        expect(static fn () => (new Themes)->changePubTheme($name))->toThrow(NotFoundHttpException::class);
+    }
+});
+
+test('un tema installato si attiva col nome della sua cartella', function (): void {
+    $save = Mockery::mock(SaveTenantConfigAction::class);
+    $save->shouldReceive('execute')->once()->with('xra', ['pub_theme' => 'Zero']);
+    app()->instance(SaveTenantConfigAction::class, $save);
+
+    (new Themes)->changePubTheme('Zero');
+});

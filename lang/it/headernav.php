@@ -3,6 +3,16 @@
 declare(strict_types=1);
 
 return [
+    'sections' => [
+        'background' => [
+            'heading' => 'Sfondo',
+            'description' => 'Colore e immagine dietro il contenuto.',
+        ],
+        'layout' => [
+            'heading' => 'Modello e stile',
+            'description' => 'Vista usata dal sito e classi CSS aggiuntive.',
+        ],
+    ],
     'fields' => [
         'background_color' => [
             'tooltip' => '',

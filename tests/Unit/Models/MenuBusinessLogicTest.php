@@ -50,7 +50,7 @@ final class MenuBusinessLogicTest extends TestCase
 
     public function test_exposes_expected_fillable_attributes(): void
     {
-        Assert::assertSame(['title', 'items', 'parent_id'], (new Menu)->getFillable());
+        Assert::assertSame(['title', 'items', 'parent_id', 'target', 'icon'], (new Menu)->getFillable());
     }
 
     public function test_resolves_human_readable_label_from_title(): void

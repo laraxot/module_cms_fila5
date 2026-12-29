@@ -90,13 +90,18 @@ class Menu extends BaseModel implements HasRecursiveRelationshipsContract
         'title',
         'items',
         'parent_id',
+        'target',
+        'icon',
     ];
 
     /** @var array<string, string> */
     protected array $schema = [
         'id' => 'integer',
         'title' => 'string',
+        'items' => 'json',
         'parent_id' => 'integer',
+        'target' => 'string',
+        'icon' => 'string',
         'created_at' => 'datetime',
         'updated_at' => 'datetime',
         'created_by' => 'string',

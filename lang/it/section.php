@@ -5,7 +5,7 @@ declare(strict_types=1);
 return [
     'navigation' => [
         'label' => 'Sezioni',
-        'group' => 'Gestione Contenuti',
+        'group' => 'Contenuti',
         'icon' => 'heroicon-o-rectangle-stack',
         'sort' => 85,
     ],
@@ -35,7 +35,7 @@ return [
             'description' => '',
         ],
         'openFilters' => [
-            'label' => 'Apri Filtri',
+            'label' => 'Apri filtri',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -58,13 +58,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data di Creazione',
+            'label' => 'Data di creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Data di Aggiornamento',
+            'label' => 'Data di aggiornamento',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -190,7 +190,7 @@ return [
             'description' => '',
         ],
         'button_text' => [
-            'label' => 'Testo Bottone',
+            'label' => 'Testo bottone',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -232,13 +232,13 @@ return [
             'description' => '',
         ],
         'background_color' => [
-            'label' => 'Colore Sfondo',
+            'label' => 'Colore sfondo',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'text_color' => [
-            'label' => 'Colore Testo',
+            'label' => 'Colore testo',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -414,35 +414,35 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Sezione',
+            'label' => 'Crea sezione',
             'modal' => [
-                'heading' => 'Crea Nuova Sezione',
+                'heading' => 'Crea nuova sezione',
                 'submit' => 'Crea',
                 'cancel' => 'Annulla',
             ],
         ],
         'edit' => [
-            'label' => 'Modifica Sezione',
+            'label' => 'Modifica sezione',
             'modal' => [
-                'heading' => 'Modifica Sezione',
+                'heading' => 'Modifica sezione',
                 'submit' => 'Salva',
                 'cancel' => 'Annulla',
             ],
         ],
         'delete' => [
-            'label' => 'Elimina Sezione',
+            'label' => 'Elimina sezione',
             'modal' => [
-                'heading' => 'Elimina Sezione',
+                'heading' => 'Elimina sezione',
                 'description' => 'Sei sicuro di voler eliminare questa sezione?',
                 'submit' => 'Elimina',
                 'cancel' => 'Annulla',
             ],
         ],
         'view' => [
-            'label' => 'Visualizza Sezione',
+            'label' => 'Visualizza sezione',
         ],
         'activeLocale' => [
-            'label' => 'Lingua Attiva',
+            'label' => 'Lingua attiva',
         ],
     ],
     'messages' => [
@@ -451,6 +451,6 @@ return [
         'deleted' => 'Sezione eliminata con successo',
         'bulk_deleted' => 'Sezioni eliminate con successo',
     ],
-    'label' => 'Section',
-    'plural_label' => 'Section (Plurale)',
+    'label' => 'sezione',
+    'plural_label' => 'Sezioni',
 ];

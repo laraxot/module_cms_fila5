@@ -40,7 +40,9 @@ function dcp283Middleware(Closure $declared, ?string $slug = 'dcp283.page'): Pag
     return new class($declared, $slug) extends PageSlugMiddleware
     {
         /** @param Closure(string): list<string> $declared */
-        public function __construct(private readonly Closure $declared, private readonly ?string $slug) {}
+        public function __construct(private readonly Closure $declared, private readonly ?string $slug)
+        {
+        }
 
         protected function resolveCmsPageSlug(Request $request): ?string
         {

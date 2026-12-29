@@ -10,15 +10,15 @@ return [
         ],
         'sections' => [
             'tooltip' => '',
-            'label' => 'sections',
+            'label' => 'Sezioni',
         ],
         'description' => [
             'tooltip' => '',
-            'label' => 'description',
+            'label' => 'Descrizione',
         ],
         'icon' => [
             'tooltip' => '',
-            'label' => 'icon',
+            'label' => 'Icona',
         ],
     ],
     'navigation' => [
@@ -36,13 +36,13 @@ return [
     'plural_label' => 'Feature Sections (Plurale)',
     'actions' => [
         'create' => [
-            'label' => 'Crea Feature Sections',
+            'label' => 'Crea feature sections',
         ],
         'edit' => [
-            'label' => 'Modifica Feature Sections',
+            'label' => 'Modifica feature sections',
         ],
         'delete' => [
-            'label' => 'Elimina Feature Sections',
+            'label' => 'Elimina feature sections',
         ],
     ],
 ];

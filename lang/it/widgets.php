@@ -5,10 +5,10 @@ declare(strict_types=1);
 return [
     'stats' => [
         'title' => 'Statistiche',
-        'total_pages' => 'Totale Pagine',
+        'total_pages' => 'Totale pagine',
         'published_pages' => 'Pagine Pubblicate',
         'draft_pages' => 'Pagine in Bozza',
-        'total_menus' => 'Totale Menu',
+        'total_menus' => 'Totale menu',
         'active_menus' => 'Menu Attivi',
     ],
     'recent_pages' => [
@@ -18,9 +18,9 @@ return [
     ],
     'quick_actions' => [
         'title' => 'Azioni Rapide',
-        'create_page' => 'Crea Pagina',
-        'manage_menus' => 'Gestisci Menu',
-        'manage_media' => 'Gestisci Media',
+        'create_page' => 'Crea pagina',
+        'manage_menus' => 'Gestisci menu',
+        'manage_media' => 'Gestisci media',
     ],
     'activity_log' => [
         'title' => 'Log Attività',
@@ -54,13 +54,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -68,13 +68,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Widgets',
+            'label' => 'Crea widgets',
         ],
         'edit' => [
-            'label' => 'Modifica Widgets',
+            'label' => 'Modifica widgets',
         ],
         'delete' => [
-            'label' => 'Elimina Widgets',
+            'label' => 'Elimina widgets',
         ],
     ],
 ];

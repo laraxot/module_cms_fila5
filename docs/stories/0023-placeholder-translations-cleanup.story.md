@@ -6,7 +6,7 @@ status: done
 created: 2026-11-10
 updated: 2026-11-10
 related:
-  - "../../../Lang/docs/stories/0063-placeholder-translations.story.md"
+  - "../../../Lang/docs/wiki/argomenti/storie-concluse.md"
 ---
 
 # Via le traduzioni segnaposto dai file di lingua

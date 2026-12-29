@@ -228,6 +228,15 @@ it('finds the TechPlanner tenant and module page folders', function (): void {
 });
 
 // (a) incidente: homepage.json + tests.homepage.json con slug identico -> 500 "CMS content collision".
+if (contentGuardPageDirs() === []) {
+    // Un dataset vuoto non e' ammesso da Pest: senza contenuti le guardie sotto non hanno oggetto.
+    it('needs versioned CMS pages to guard', function (): void {
+        Assert::markTestSkipped('Il progetto non versiona pagine CMS.');
+    });
+
+    return;
+}
+
 it('has no two page JSON files with the same slug in the same folder', function (string $dir): void {
     $bySlug = [];
     foreach (contentGuardPagesIn($dir) as $file => $page) {

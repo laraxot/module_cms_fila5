@@ -10,23 +10,23 @@ return [
         ],
         'description' => [
             'tooltip' => '',
-            'label' => 'description',
+            'label' => 'Descrizione',
         ],
         'button_text' => [
             'tooltip' => '',
-            'label' => 'button_text',
+            'label' => 'Testo del pulsante',
         ],
         'placeholder' => [
             'tooltip' => '',
-            'label' => 'placeholder',
+            'label' => 'Placeholder',
         ],
         'success_message' => [
             'tooltip' => '',
-            'label' => 'success_message',
+            'label' => 'Messaggio di conferma',
         ],
         'error_message' => [
             'tooltip' => '',
-            'label' => 'error_message',
+            'label' => 'Messaggio di errore',
         ],
     ],
     'label' => 'Newsletter',
@@ -44,13 +44,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Newsletter',
+            'label' => 'Crea newsletter',
         ],
         'edit' => [
-            'label' => 'Modifica Newsletter',
+            'label' => 'Modifica newsletter',
         ],
         'delete' => [
-            'label' => 'Elimina Newsletter',
+            'label' => 'Elimina newsletter',
         ],
     ],
 ];

@@ -5,7 +5,7 @@ declare(strict_types=1);
 return [
     'fields' => [
         'name' => [
-            'label' => 'Nome Sezione',
+            'label' => 'Nome sezione',
             'placeholder' => 'Nome identificativo della sezione',
             'help' => 'Nome interno per identificare questa sezione',
             'tooltip' => '',
@@ -183,7 +183,7 @@ return [
             'description' => '',
         ],
         'text_color' => [
-            'label' => 'Colore Testo',
+            'label' => 'Colore testo',
             'help' => 'Colore del testo principale',
             'placeholder' => '#333333 o nome colore',
             'helper_text' => 'Colore del testo nella sezione',
@@ -226,14 +226,14 @@ return [
             'description' => '',
         ],
         'error_message' => [
-            'label' => 'Messaggio Errore',
+            'label' => 'Messaggio errore',
             'placeholder' => 'Testo per errori',
             'helper_text' => 'Messaggio mostrato in caso di errore',
             'tooltip' => '',
             'description' => '',
         ],
         'success_message' => [
-            'label' => 'Messaggio Successo',
+            'label' => 'Messaggio successo',
             'placeholder' => 'Testo per successo',
             'helper_text' => 'Messaggio mostrato quando l\'operazione è riuscita',
             'tooltip' => '',
@@ -252,7 +252,7 @@ return [
             'confirmation' => 'Sei sicuro di voler annullare? Le modifiche andranno perse.',
         ],
         'activeLocale' => [
-            'label' => 'Lingua Attiva',
+            'label' => 'Lingua attiva',
             'description' => 'Seleziona la lingua per le traduzioni della sezione',
         ],
         'add_block' => 'Aggiungi blocco',
@@ -260,7 +260,7 @@ return [
     ],
     'sections' => [
         'basic_info' => [
-            'label' => 'Informazioni Base',
+            'label' => 'Informazioni base',
             'description' => 'Dati fondamentali della sezione',
         ],
         'content' => [

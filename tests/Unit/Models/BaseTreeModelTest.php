@@ -61,3 +61,16 @@ test('BaseTreeModel has expected casts', function () {
 
     Assert::assertSame('array', $casts['items']);
 });
+
+test('BaseTreeModel documents its string id cast', function () {
+    $model = new class extends BaseTreeModel
+    {
+        protected $table = 'test';
+    };
+
+    $model->setRawAttributes(['id' => 42]);
+
+    Assert::assertSame('string', $model->getCasts()['id'] ?? null);
+    Assert::assertSame('42', $model->getAttribute('id'));
+    Assert::assertStringContainsString('@property string $id', (string) (new ReflectionClass(BaseTreeModel::class))->getDocComment());
+});

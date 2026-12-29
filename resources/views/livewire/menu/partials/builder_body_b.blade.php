@@ -217,7 +217,7 @@
     </div>
 </div>
 
-<script>
+<script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
     var arraydata = [];
 
     function getmenus() {

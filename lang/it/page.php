@@ -7,10 +7,10 @@ return [
         'name' => 'Pagine',
         'plural' => 'Pagine',
         'group' => [
-            'name' => 'Gestione Contenuti',
+            'name' => 'Contenuti',
             'description' => 'Gestione delle pagine del sito',
         ],
-        'label' => 'Pagina',
+        'label' => 'Pagine',
         'sort' => 5,
         'icon' => 'heroicon-o-document',
     ],
@@ -193,7 +193,7 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Pagina',
+            'label' => 'Crea pagina',
         ],
         'edit' => 'Modifica Pagina',
         'delete' => 'Elimina Pagina',
@@ -204,16 +204,6 @@ return [
         'preview' => 'Anteprima',
         'activeLocale' => [
             'label' => 'Lingua',
-        ],
-        'logout' => [
-            'tooltip' => '',
-            'icon' => 'logout',
-            'label' => 'Esci',
-        ],
-        'profile' => [
-            'tooltip' => 'profile',
-            'icon' => 'profile',
-            'label' => 'Profilo',
         ],
     ],
     'messages' => [
@@ -235,18 +225,18 @@ return [
     ],
     'sections' => [
         'Content' => [
-            'label' => 'Content',
+            'label' => 'Contenuto',
             'heading' => 'Content',
         ],
         'Sidebar' => [
-            'label' => 'Sidebar',
+            'label' => 'Barra laterale',
             'heading' => 'Sidebar',
         ],
         'Footer' => [
-            'label' => 'Footer',
+            'label' => 'Piè di pagina',
             'heading' => 'Footer',
         ],
     ],
-    'label' => 'Pagina',
+    'label' => 'pagina',
     'plural_label' => 'Pagine',
 ];

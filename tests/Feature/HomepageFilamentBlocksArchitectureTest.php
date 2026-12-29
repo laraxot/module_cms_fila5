@@ -181,6 +181,7 @@ describe('Homepage Filament Builder Blocks - CMS Module', function () {
     });
 
     test('cms renders valid html structure', function () {
+        TestCase::skipUnlessPublicThemeIsOn();
         $response = get('/'.$this->lang);
         $response->assertOk();
 

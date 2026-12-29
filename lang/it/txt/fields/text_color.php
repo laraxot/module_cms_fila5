@@ -7,7 +7,7 @@ declare(strict_types=1);
 // File: lang/it/txt/fields/text_color.php
 // Cms txt.fields.text_color — LangServiceProvider SSoT.
 return [
-    'label' => 'Colore Testo',
+    'label' => 'Colore testo',
     'placeholder' => '#000000, nero, inherit',
     'helper_text' => 'Colore del testo dell\'elemento',
     'tooltip' => '',

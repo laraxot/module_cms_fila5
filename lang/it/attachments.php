@@ -11,10 +11,10 @@ return [
             'label' => 'Descrizione',
         ],
         'slug' => [
-            'label' => 'Slug',
+            'label' => 'Indirizzo (slug)',
         ],
         'disk' => [
-            'label' => 'Disco',
+            'label' => 'Archivio',
         ],
     ],
     'actions' => [
@@ -33,5 +33,17 @@ return [
         'delete' => [
             'label' => 'Elimina',
         ],
+    ],
+    'table' => [
+        'empty_heading' => 'Nessun allegato',
+        'empty_description' => 'Non ci sono allegati da mostrare: carica il primo allegato o rimuovi i filtri attivi.',
+    ],
+    'filters' => [
+        'disk' => [
+            'label' => 'Disco',
+        ],
+    ],
+    'navigation' => [
+        'icon' => 'heroicon-o-paper-clip',
     ],
 ];

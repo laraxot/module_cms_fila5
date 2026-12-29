@@ -12,8 +12,6 @@ use Spatie\QueueableAction\QueueableAction;
  *
  * Ogni versione deve elencare se stessa e tutte le altre con URL assolute
  * (Google: link reciproci); `x-default` punta alla lingua predefinita.
- *
- * @see Modules/Cms/docs/contracts/build-head-schema-action.md
  */
 final class GetHreflangAlternatesAction
 {

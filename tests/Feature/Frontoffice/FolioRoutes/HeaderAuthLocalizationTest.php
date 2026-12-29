@@ -11,22 +11,20 @@ beforeEach(function (): void {
 });
 
 /*
- * L'header di un ospite mostra "accedi" e "registrati" nella lingua dell'URL, con link localizzati.
- * Le parole attese vengono dalle chiavi usate dal blocco header (TestCase::headerAuthLabels), che
- * fallisce anche se la lingua ricade sull'italiano: e' proprio il difetto che il test deve vedere.
+ * Un ospite vede "accedi" e "registrati" nella lingua dell'URL, con link localizzati. Le parole si leggono dalla pagina: se la
+ * lingua ricadesse sull'italiano i due testi sarebbero uguali, ed e' proprio il difetto che il test deve vedere.
  */
-dataset('non-italian locales', ['en', 'de']);
+it('localizes the guest auth links', function (string $page): void {
+    $locales = array_keys(config()->array('laravellocalization.supportedLocales'));
+    expect($locales)->toContain('it')->and(count($locales))->toBeGreaterThan(1);
 
-it('localizes guest auth labels in the header', function (string $locale): void {
-    $labels = TestCase::headerAuthLabels($locale);
-    $italian = TestCase::headerAuthLabels('it');
+    $texts = [];
+    foreach ($locales as $locale) {
+        $html = (string) cmsGet('/'.$locale.$page)->assertOk()->assertSee('lang="'.$locale.'"', false)->getContent();
+        $texts[$locale] = TestCase::localizedLinkText($html, (string) $locale, 'auth/register');
+    }
 
-    cmsGet('/'.$locale)
-        ->assertOk()
-        ->assertSee('lang="'.$locale.'"', false)
-        ->assertSeeText($labels['login'])
-        ->assertSeeText($labels['register'])
-        ->assertDontSeeText($italian['login'])
-        ->assertSee('/'.$locale.'/auth/login', false)
-        ->assertSee('/'.$locale.'/auth/register', false);
-})->with('non-italian locales');
+    foreach (array_diff($locales, ['it']) as $locale) {
+        expect($texts[$locale])->not->toBe($texts['it'], "`{$locale}` ricade sull'italiano");
+    }
+})->with(['home' => [''], 'login' => ['/auth/login']]);

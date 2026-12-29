@@ -174,7 +174,7 @@ class PageSlugMiddleware
 
         $slug0 = $route->parameter('slug0');
         if (\is_string($container0) && $container0 !== '' && \is_string($slug0) && $slug0 !== '') {
-            // Stesso ordine di ResolvePageAction: pagina esatta '{c}.{s}', poi la vista generica '{c}.view'
+            // Stesso ordine di GetPageAction: pagina esatta '{c}.{s}', poi la vista generica '{c}.view'
             // (dettaglio dinamico, es. /predicts/{slug}). Senza '{c}.view' i middleware dichiarati dalla
             // pagina di dettaglio non venivano applicati.
             $candidates[] = $container0.'.'.$slug0;

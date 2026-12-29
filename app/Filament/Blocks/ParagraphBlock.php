@@ -13,7 +13,7 @@ class ParagraphBlock extends XotBaseBlock
     {
         return [
             RichEditor::make('content')
-                ->label('Contenuto')
+                ->label(__('cms::hardcoded_ui.content'))
                 ->required()
                 ->toolbarButtons([
                     'bold',

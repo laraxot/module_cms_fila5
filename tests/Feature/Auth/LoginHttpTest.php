@@ -19,7 +19,7 @@ test('the localized login page renders the login widget and recovery link', func
     get('/'.$locale.'/auth/login')
         ->assertOk()
         ->assertSee('wire:name="'.LoginWidget::class.'"', false)
-        ->assertSee(__('pub_theme::auth.login.forgot_password'))
+        ->assertSee(__('user::auth.login.forgot_password.text'))
         ->assertSee(route('password.request'), false);
 })->with(['it', 'en']);
 

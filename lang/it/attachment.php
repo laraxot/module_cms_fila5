@@ -102,14 +102,14 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea',
+            'label' => 'Crea allegato',
         ],
         'edit' => 'Modifica allegato',
         'delete' => 'Elimina allegato',
         'view' => 'Visualizza allegato',
         'download' => 'Scarica file',
         'activeLocale' => [
-            'label' => 'activeLocale',
+            'label' => 'Lingua',
         ],
     ],
     'messages' => [
@@ -183,6 +183,6 @@ return [
     'model' => [
         'label' => 'attachment.model',
     ],
-    'label' => 'Allegato',
+    'label' => 'allegato',
     'plural_label' => 'Allegati',
 ];

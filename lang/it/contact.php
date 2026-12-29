@@ -5,7 +5,7 @@ declare(strict_types=1);
 return [
     'navigation' => [
         'label' => 'Contatti',
-        'group' => 'Gestione Contenuti',
+        'group' => 'Gestione contenuti',
         'icon' => 'heroicon-o-phone',
         'color' => 'primary',
         'sort' => 10,
@@ -17,7 +17,7 @@ return [
     ],
     'fields' => [
         'title' => [
-            'label' => 'Titolo Contatto',
+            'label' => 'Titolo contatto',
             'placeholder' => 'Inserisci il titolo (es. Studio Dentistico]',
             'help' => 'Nome o titolo principale per identificare il contatto',
             'tooltip' => '',
@@ -29,19 +29,19 @@ return [
             'tooltip' => '',
         ],
         'email' => [
-            'label' => 'Email di Contatto',
+            'label' => 'Email di contatto',
             'placeholder' => 'inserisci@email.it',
             'help' => 'Indirizzo email principale per le comunicazioni',
             'tooltip' => '',
         ],
         'phone' => [
-            'label' => 'Numero di Telefono',
+            'label' => 'Numero di telefono',
             'placeholder' => '+39 06 1234567',
             'help' => 'Numero di telefono principale dello studio',
             'tooltip' => '',
         ],
         'address' => [
-            'label' => 'Indirizzo Completo',
+            'label' => 'Indirizzo completo',
             'placeholder' => 'Via Roma, 123 - 00100 Roma',
             'help' => 'Indirizzo fisico completo dello studio',
             'tooltip' => '',
@@ -55,7 +55,7 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Nuovo Contatto',
+            'label' => 'Nuovo contatto',
             'modal_heading' => 'Aggiungi nuovo contatto',
             'modal_description' => 'Inserisci le informazioni di contatto',
             'success' => 'Contatto creato con successo',

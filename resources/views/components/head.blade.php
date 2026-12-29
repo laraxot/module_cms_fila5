@@ -15,7 +15,7 @@
     @head
     <style>[x-cloak] { display: none !important; }</style>
     @if ($panelAssets)
-        <script>
+        <script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
             if (typeof Storage !== 'undefined' && localStorage.getItem('dark_mode') === 'true') {
                 document.documentElement.classList.add('dark');
             }

@@ -10,23 +10,23 @@ return [
         ],
         'alt' => [
             'tooltip' => '',
-            'label' => 'alt',
+            'label' => 'Testo alternativo',
         ],
         'text' => [
             'tooltip' => '',
-            'label' => 'text',
+            'label' => 'Testo',
         ],
         'type' => [
             'tooltip' => '',
-            'label' => 'type',
+            'label' => 'Tipo',
         ],
         'width' => [
             'tooltip' => '',
-            'label' => 'width',
+            'label' => 'Larghezza',
         ],
         'height' => [
             'tooltip' => '',
-            'label' => 'height',
+            'label' => 'Altezza',
         ],
         'url' => [
             'tooltip' => '',
@@ -48,13 +48,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Logo',
+            'label' => 'Crea logo',
         ],
         'edit' => [
-            'label' => 'Modifica Logo',
+            'label' => 'Modifica logo',
         ],
         'delete' => [
-            'label' => 'Elimina Logo',
+            'label' => 'Elimina logo',
         ],
     ],
 ];

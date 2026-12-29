@@ -7,7 +7,7 @@ return [
         'name' => 'Menu',
         'plural' => 'Menus',
         'group' => [
-            'name' => 'Menu Management',
+            'name' => 'Content',
             'description' => 'Manage website menus',
         ],
         'label' => 'Menus',
@@ -66,6 +66,22 @@ return [
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
+        ],
+        'target' => [
+            'label' => 'Open in',
+            'options' => [
+                '_self' => 'Current tab',
+                '_blank' => 'New tab or window',
+            ],
+        ],
+        'items' => [
+            'label' => 'Items',
+        ],
+        'url' => [
+            'label' => 'Link',
+        ],
+        'icon' => [
+            'label' => 'Icon',
         ],
         'toggleColumns' => [
             'tooltip' => '',
@@ -130,6 +146,6 @@ return [
     'model' => [
         'label' => 'menu.model',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'menu',
+    'plural_label' => 'Menus',
 ];

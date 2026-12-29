@@ -25,7 +25,7 @@ declare(strict_types=1);
 
         @if(isset($pageContent['content']))
             <div class="page-body">
-                {!! $pageContent['content'] !!}
+                {!! str($pageContent['content'])->sanitizeHtml() !!}
             </div>
         @endif
 

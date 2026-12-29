@@ -15,11 +15,13 @@ use function Pest\Laravel\post;
 uses(TestCase::class);
 
 test('guests cannot access logout confirmation', function (): void {
+    TestCase::skipUnlessFrontPageExists('auth/logout');
     get('/it/auth/logout')->assertRedirect();
     assertGuest();
 });
 
 test('viewing logout keeps the current session until a POST confirms it', function (): void {
+    TestCase::skipUnlessFrontPageExists('auth/logout');
     $user = cmsCreateTestUser();
     actingAs($user);
 

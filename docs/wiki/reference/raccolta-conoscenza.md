@@ -3,7 +3,8 @@ title: "Cms · Conoscenza"
 type: reference
 qmd: "Cms Conoscenza indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Cms · Conoscenza
@@ -15,10 +16,10 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [path naming](#path-naming-f2d5e243e4) · `best-practices/conventions/path-naming.md`
 - [namespace conventions](#namespace-conventions-fd9226d9d2) · `best-practices/namespace-conventions.md`
 - [page rendering](#page-rendering-361188c973) · `best-practices/page-rendering.md`
-- [best practices](#best-practices-85c42c903f) · `best-practices.md`
-- [Decision Log — Cms Homepage Audit](#decision-log-bb8b5a454e) · `decision-log.md`
+- [Best Practices – Cms](#best-practices-85c42c903f) · `best-practices.md` · stato draft
+- [Decision Log — Cms Homepage Audit](#decision-log-bb8b5a454e) · `decision-log.md` · stato draft
 - [folio volt best practices](#folio-volt-best-practices-c484da2994) · `folio-volt-best-practices.md`
-- [glossary](#glossary-69341bc40c) · `glossary.md`
+- [Glossario Tecnico](#glossary-69341bc40c) · `glossary.md` · stato draft
 - [guida implementation ux](#guida-implementation-ux-b99034ced8) · `guida-implementation-ux.md`
 - [guida implementazione ux](#guida-implementazione-ux-562194b241) · `guida-implementazione-ux.md`
 - [guida implementazione ux](#guida-implementazione-ux-562133745e) · `guida_implementazione_ux.md`
@@ -27,17 +28,17 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [module guidelines](#module-guidelines-0cdbe3ac06) · `module_guidelines.md`
 - [modules integration reference](#modules-integration-reference-d3e4311202) · `modules-integration-reference.md`
 - [Cms philosophy, religion e zen](#philosophy-religion-cbc0b11f52) · `philosophy-religion.md`
-- [Cms philosophy](#philosophy-7b0270b522) · `philosophy.md`
+- [CMS Module Philosophy](#philosophy-7b0270b522) · `philosophy.md` · stato draft
 - [guidelines](#guidelines-ff5806c39c) · `responsive/guidelines.md`
 - [concept](#concept-edb7cbf03a) · `wiki/_templates/concept.md`
 - [entity](#entity-922e32c903) · `wiki/_templates/entity.md`
 - [source](#source-5f481e8442) · `wiki/_templates/source.md`
-- [Memories Index](#index-ea9abe25cb) · `wiki/memories/index.md`
-- [README](#readme-33175a5247) · `wiki/readme.md`
+- [Memories Index](#index-ea9abe25cb) · `wiki/memories/index.md` · stato draft
+- [LLM Wiki (module)](#readme-33175a5247) · `wiki/readme.md`
 - [resource table columns](#resource-table-columns-05dd232eca) · `wiki/resource-table-columns.md`
 - [Rules Index](#index-fb08723a83) · `wiki/rules/index.md`
 - [schema](#schema-ea76a1bc83) · `wiki/schema.md`
-- [Cms — scopo (wiki)](#scopo-48181c2483) · `wiki/scopo.md`
+- [Cms — Scopo (BMAD)](#scopo-48181c2483) · `wiki/scopo.md` · stato active
 - [Topic footer-ui](#footer-ui-7141051429) · `wiki/topics/footer-ui.md`
 
 <a id="philosophy-0ecf9cd08d"></a>
@@ -46,643 +47,18 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 
 Fonte `PHILOSOPHY.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [CMS Module Philosophy](#philosophy-7b0270b522). Originale: `git show f6c6bfbc93:laravel/Modules/Cms/docs/wiki/reference/raccolta-conoscenza.md`.
 
-~~~yaml
-title: "PHILOSOPHY"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "PHILOSOPHY"
-issues: []
-discussions: []
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# CMS Module Philosophy
+**CMS Module Philosophy**
 
-## Religione: Core Dogmas
 
-The Cms module rests on three immutable pillars:
-
-### 1. Pages
-- Single-routable content documents with optional middleware guards
-- Slug-based identity: `container.slug` or `container.view` fallback
-- Multi-zone block composition: `content_blocks`, `sidebar_blocks`, `footer_blocks`
-- Translatable fields: title, blocks, description (language switching at query time)
-- Primary use: civic/structural pages (homepage, about, contact, FAQ)
-
-### 2. Sections
-- Reusable block containers without routing
-- Single `blocks` zone (not subdivided into sidebar/footer)
-- Slug-referenced from Pages or embedded in inline block data
-- Primary use: shared content fragments (hero sections, testimonial grids, CTAs)
-
-### 3. Blocks
-- Atomic rendering units with type + data + view mapping
-- Each block instance: `{type, data, view, slug?, side?, active?}`
-- Data is heterogeneous JSON, validated only at render time
-- Views are Blade or Volt components (auto-detection of Livewire reactivity)
-- Single responsibility: render one piece of UI given structured input
-
-**Why this matters**: The trinity ensures flexibility without collapse. Pages set structure, Sections enable reuse, Blocks enable composition. Each layer is independent—missing a section doesn't break the page; swapping a block type doesn't require migration.
-
----
+**3. Blocks**
 
 title: "PHILOSOPHY"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
 qmd: "PHILOSOPHY"
-issues: []
-discussions: []
-## Filosofia: Headless CMS Principles
-
-### Content and Presentation are Divorced
-
-The CMS owns **data structure and semantics**. The Theme owns **layout, CSS, and JavaScript**.
-
-```
-┌─────────────────────────────────────────┐
-│ CMS (Cms Module)                        │
-│ ├─ JSON schema (blocks, fields, zones)  │
-│ ├─ Translation layers                   │
-│ ├─ Database models (Page, Section)      │
-│ └─ Admin UI (Filament)                  │
-└──────────────────┬──────────────────────┘
-                   │ JSON payload
-                   ▼
-┌─────────────────────────────────────────┐
-│ Theme (e.g., Themes/Sixteen)            │
-│ ├─ Blade/Volt components for blocks     │
-│ ├─ Tailwind CSS for styling             │
-│ ├─ Alpine/Livewire for interactivity    │
-│ └─ Responsive grid, typography, UX      │
-└─────────────────────────────────────────┘
-```
-
-This split means:
-- Swap themes without touching content.
-- Swap block implementations without migrating data.
-- Multiple tenants, one CMS model.
-
-### Block-Based Composition
-
-Every page is an **array of blocks**, not a monolithic template.
-
-Each block is a **form-like data object** describing: *what* it displays and *how* to fetch it.
-
-```json
-{
-  "type": "hero",
-  "data": {
-    "heading": "Benvenuti a FixCity",
-    "subheading": "Segnalate i problemi, risolvete la città",
-    "image": "hero.jpg",
-    "cta": { "text": "Inizia", "url": "/report" }
-  },
-  "view": "pub_theme::components.blocks.hero",
-  "active": true
-}
-```
-
-No Blade hardcoding. No controller logic polluting content. Data in, HTML out.
-
-### Dynamic Query Resolution
-
-Blocks can fetch **live data** at render time via a `query` key:
-
-```json
-{
-  "type": "recent_events",
-  "data": {
-    "query": {
-      "model": "Modules\\Meetup\\Models\\Event",
-      "method": "published",
-      "limit": 5
-    }
-  },
-  "view": "pub_theme::components.blocks.event_list"
-}
-```
-
-The `GetBlockQueryAction` executes the query and merges results into `data`. This keeps content static while binding to live database content. **Static structure, dynamic payload.**
-
-### Translation and Localization
-
-Pages, Sections, and PageContent use **Spatie Translatable** pattern:
-
-- Fields marked `translatable = ['title', 'blocks', ...]` store JSON-per-locale.
-- Reads auto-detect active locale via `XotData::primary_lang`.
-- Blade rendering: `{{ $page->getTranslation('blocks', 'it') }}` or implicit via `getBlocks()`.
-- Admin edits multi-language in a single Filament tab.
-
-**Single source of truth per locale**, no duplication logic.
-
----
-
-## Politica: Publishing, Drafting, Versioning
-
-### Current State
-
-**No native draft/published distinction exists yet.** All records in the database are treated as live.
-
-- Soft deletes (`deleted_at`) provide removal history.
-- `created_by`, `updated_by`, `deleted_by` track audit trail.
-- Middleware can gate pages: `middleware: ['auth', 'verified']` stored in JSON.
-
-### Future Road
-
-1. **Draft/Published States**: Add `status` column (draft, published, archived) and filter on render.
-2. **Versioning**: Store version snapshots in JSON history or separate `PageVersion` table.
-3. **Scheduled Publishing**: Add `published_at` datetime for future releases.
-4. **Rollback**: Version history enables revert to prior state.
-
-For now, **assume all database records are live**. Use Filament policies to control who edits.
-
----
-
-## Scopo: FixCity Content Governance
-
-The Cms module enables **content-driven governance** for the FixCity platform, specifically for civic pages (Design Comuni parity).
-
-**What it solves:**
-- Avoid hardcoding 50+ municipal pages in Blade files.
-- Allow non-developers to edit page content via Filament without touching code.
-- Separate Design Comuni CSS/layout (Theme) from content structure (CMS).
-- Route homepage, FAQs, and service pages without static controller code.
-
-**What it doesn't do:**
-- Provide a WYSIWYG page builder UI (admin uses structured Filament forms).
-- Support media library management (relies on Theme for image paths).
-- Handle comments or user-generated content (out of scope).
-
----
-
-## Zen: The Essence of Content Freedom
-
-**Zen is simplicity married to power.**
-
-The CMS achieves zen through:
-
-1. **Single Source of Truth**: JSON (local dev) or database (production). No dual-sync nightmare.
-2. **Composability Without Constraint**: Blocks are just objects. No widget registry, no schema validation at DB layer. Freedom to experiment.
-3. **Separation of Concerns**: CMS owns structure; Theme owns beauty. Neither bleeds into the other.
-4. **Reversibility**: JSON-stored blocks can be read, modified, or regenerated by migrations or actions without losing intent.
-5. **Clarity**: A page is literally just a list of blocks and some metadata. No magic, no hidden nesting.
-
-The zen breaks when:
-- Blocks are tightly coupled to views (type string + view reference = fragile).
-- Middleware complexity grows without per-block guards.
-- Query resolution is misused for business logic instead of data fetching.
-
----
-
-## Librerie Da Installare
-
-### Already Included
-
-- **Spatie Translatable**: I18n for model fields.
-- **Spatie Data**: Type-safe DTOs (`BlockData`, `ResolvePageData`).
-- **Spatie QueueableAction**: Long-running operations (not yet used heavily; ready for future import of large datasets).
-- **Sushi**: In-memory models from closures (used for virtual `Conf` model).
-- **Filament**: Admin panel for Cms resource management.
-
-### Recommended for Future Enhancement
-
-1. **Spatie Ignition / Filament Debugbar**
-   - Enhanced debug views in Filament.
-   - Helps diagnose block resolution failures.
-
-2. **Laravel Scout + Meilisearch / Algolia**
-   - Full-text search across pages and sections.
-   - Critical for municipal site search (e.g., finding service pages by keyword).
-
-3. **Spatie Sluggable**
-   - Auto-generate slug from title (currently manual).
-   - Prevents slug collisions.
-
-4. **Spatie MediaLibrary** (Optional)
-   - Attach images/documents to Pages and Blocks.
-   - Handles CDN proxying, resizing.
-   - More complex than needed for static theme images; worth evaluating.
-
-5. **TinyMCE / Markdown Editor in Filament**
-   - Rich-text editing for block data (currently plain JSON input).
-   - UX win for content teams.
-
-6. **Laravel Horizon / Telescope**
-   - Monitor QueueableAction jobs and block query resolution.
-   - Essential in production.
-
----
-
-## Future Implementazioni
-
-### Multilingual Content (Scheduled)
-- Extend `translatable` fields to all block zones.
-- Admin UI: separate tab per language with full block builder.
-- Runtime: route-based locale detection in Folio middleware.
-
-### Content Scheduling
-- Add `published_at` (datetime) to Pages and Sections.
-- Filament action: "Schedule Publish".
-- Middleware: `whereDate('published_at', '<=', now())` before render.
-- Bonus: `expired_at` for archive.
-
-### Block Revision History
-- Store JSON snapshots in `page_revisions` table on each save.
-- Filament modal: "View Changes" showing before/after diffs.
-- Revert capability for accidental deletions.
-
-### CDN Asset Pipeline
-- Move block images to CDN (S3, Cloudinary).
-- Query parameters in Filament: `?resize=400x300&quality=80`.
-- Lazy-load images in Theme with Alpine.
-
-### Permission-Based Block Visibility
-- Add `visibility` field: public, authenticated, role-based.
-- BlockData honors visibility at render time.
-- Filament select: "Show to: Public / Staff / Admins".
-
-### A/B Testing Blocks
-- Variant field: `variant_id`, `variant_percentage`.
-- HashId-based traffic split in Session/Cookie.
-- Metrics: clicks, conversions per variant.
-
----
-
-## Competitors & Inspirations
-
-### Statamic
-- **Philosophy match**: File-based content, field-driven forms.
-- **Differs**: Statamic is monolithic; Cms is modular within Laravel.
-- **Lesson**: Statamic's tag syntax is powerful; Cms uses Data objects instead.
-
-### Filament
-- **Philosophy match**: Admin UI as a first-class concern.
-- **Differs**: Filament manages models; Cms is one use case of Filament.
-- **Lesson**: Form field composition (repeaters, builders) informs block structure.
-
-### Strapi
-- **Philosophy match**: Headless CMS, JSON REST API, multi-tenant.
-- **Differs**: Strapi is a standalone service; Cms is embedded in Laravel app.
-- **Lesson**: Strapi's permission matrix (field-level, user-role) should inspire future Cms policies.
-
-### Sanity
-- **Philosophy match**: Portable text (nested blocks), single schema per type.
-- **Lesson**: Schema as code (TS/JSON) beats UI-driven schema definition.
-
-### WordPress with Gutenberg
-- **Philosophy match**: Block-based content editing.
-- **Differs**: Gutenberg is UI-first; Cms is data-first.
-- **Lesson**: Gutenberg's nested blocks (columns > paragraphs) vs. Cms flat array. Evaluate nesting for future.
-
-### Laravel Nova
-- **Philosophy match**: Admin UI built on Laravel models.
-- **Differs**: Nova resource-centric; Cms is content-centric.
-- **Lesson**: Nova's field validation could replace current lenient JSON approach.
-
-**Synthesis**: The Cms module is a **Laravel-native headless CMS** inspired by Statamic's content philosophy and Filament's admin UX, with a flat block model (not Gutenberg's nesting yet) and QueueableAction integration for data fetching.
-
----
-
-## Best Practices
-
-1. **Name slugs consistently**: Use kebab-case, namespace them (`container.slug`). Example: `comuni.homepage`, `comuni.faq`, `events.detail`.
-
-2. **Store immutable data in blocks**: Prefer `query` over static copies. If an event date changes, fetch live. If branding changes, fetch live.
-
-3. **Keep block data schemas small**: One responsibility per block. A `hero` block should only hold heading, subheading, image, CTA. Not a full page.
-
-4. **Translate at the field level, not the block level**: Let Spatie Translatable handle i18n. Don't store duplicate blocks per language.
-
-5. **Use Volt components for interactive blocks**: If a block needs state (filters, pagination), use Volt. Blade is for static rendering.
-
-6. **Leverage Filament repeaters for block arrays**: Admin creates 10 blocks in one form; Filament serializes to JSON automatically.
-
-7. **Test block resolution with factories**: Write Pest tests for Pages with various block configurations. Catch missing views early.
-
-8. **Profile block queries**: Use `DB::listen()` in tests to ensure block queries don't N+1.
-
-9. **Version your block schema**: If you change a block's data structure, document the migration (future: add to `page_versions`).
-
-10. **Use middleware sparingly**: Guard pages with auth, not individual blocks. Blocks should be theme-agnostic; access control belongs to the Page.
-
----
-
-## Bad Practices
-
-1. **Storing logic in block data**
-   - ❌ `{ "type": "filter", "data": { "query_builder_code": "...PHP..." } }`
-   - ✅ `{ "type": "filter", "data": { "query": { "model": "Event", "method": "upcoming" } } }`
-
-2. **Duplicating content across languages in the DB**
-   - ❌ Creating separate Page records per language.
-   - ✅ Using Spatie Translatable JSON columns (one record, multiple languages).
-
-3. **Hardcoding block types in the controller**
-   - ❌ `if ($block['type'] === 'hero') { ... }`
-   - ✅ Delegating to `BlockData->view` and Blade/Volt dispatch.
-
-4. **Storing HTML in block data**
-   - ❌ `{ "data": { "content": "<p>Escaped HTML...</p>" } }`
-   - ✅ `{ "data": { "content": "Plain text or Markdown", "view": "..." } }`
-
-5. **Ignoring N+1 queries in block resolution**
-   - ❌ `foreach ($blocks as $block) { $block->query(); }` (10 queries per page).
-   - ✅ Batch-load via eager loading or single query with `take()` limits.
-
-6. **Mixing CMS content with theme variables**
-   - ❌ Passing `$tailwind_classes` from block data to Blade.
-   - ✅ CSS classes in Blade/component context, not data.
-
-7. **Creating "god blocks" that do everything**
-   - ❌ A single block type for hero, features, testimonials.
-   - ✅ One block type per UI pattern.
-
-8. **Not validating block data in factories**
-   - ❌ Creating factory records with invalid `view` references.
-   - ✅ Assert view exists in factory and tests.
-
----
-
-## False Friends: Common Pitfalls
-
-### N+1 Queries in Block Rendering
-
-**Trap**: `foreach ($page->getBlocks() as $block)` and inside loop, `$block->query()` fires separately.
-
-```php
-// ❌ N+1 disaster
-$page = Page::first();
-foreach ($page->getBlocks() as $block) {
-    if ($block->data['query']) {
-        app(GetBlockQueryAction::class)->execute($block->data['query']);
-    }
-}
-```
-
-**Fix**: Resolve all queries in bulk or cache them.
-
-```php
-// ✅ Eagerly resolved during BlockData construction
-$blocks = $page->getBlocks(); // All queries resolved in constructor
-```
-
-### Nested Blocks Complexity
-
-Current design is **flat arrays** of blocks. Adding nesting (columns > rows > blocks) will require:
-- New schema validation.
-- Recursive rendering in Blade.
-- Filament builder UI becomes complex.
-
-**Don't introduce nesting unless you have a clear use case.** It sounds elegant but compounds admin UX and query resolution.
-
-### Middleware Per-Block
-
-Pages store middleware at the page level; blocks don't have individual guards. Attempting to add per-block middleware:
-
-```php
-// ❌ Tempting but complicates resolution
-$page->blocks = [
-    { "type": "..." },
-    { "type": "...", "middleware": ["verified"] } // Blocks can't gate themselves
-];
-```
-
-**Keep it simple**: If a block should only appear for verified users, gate the page. If you need conditional visibility, use `BlockData->active` flag set by controller logic, not configuration.
-
-### Dynamic Queries as Business Logic
-
-The `query` system is for **data fetching**, not **computation**.
-
-```php
-// ❌ Misusing query for business logic
-"query": {
-    "code": "return Event::where('user_id', auth()->id())->get();"
-}
-
-// ✅ Query for simple model lookups
-"query": {
-    "model": "Event",
-    "method": "published",
-    "limit": 10
-}
-```
-
-If you need conditional filtering (user-specific data), resolve it in the controller and pass to the block view, not in block JSON.
-
-### Over-Translating
-
-Spatie Translatable is powerful but don't translate every field:
-
-```php
-// ❌ Excessive translatable fields
-translatable = [
-    'title', 'description', 'blocks', 'sidebar_blocks', 'footer_blocks',
-    'metadata', 'seo_title', 'seo_description', 'og_image'
-];
-
-// ✅ Translate user-visible content only
-translatable = ['title', 'description', 'blocks'];
-// Store SEO metadata separately in config or use XotData
-```
-
-Large translatable payloads bloat the JSON column. Keep it focused on content.
-
----
-
-## Come Usarlo: Creating Pages and Blocks
-
-### Step 1: Create a Page via Filament
-
-1. Navigate to **Admin > CMS > Pages**.
-2. Click **Create Page**.
-3. Fill in:
-   - **Title** (translatable): "Richieste di Intervento"
-   - **Slug**: `comuni.richieste`
-   - **Description**: "Segnalate le problematiche della città"
-   - **Middleware** (JSON array): `["auth", "verified"]` (optional)
-4. **Content Blocks** (repeater):
-   - Add block 1: Type = `hero`, View = `pub_theme::components.blocks.hero`, Data = `{ "heading": "...", "subheading": "..." }`
-   - Add block 2: Type = `cta`, View = `pub_theme::components.blocks.cta`, Data = `{ "text": "Inizia", "url": "/report" }`
-5. **Sidebar Blocks** (repeater): (optional, same structure)
-6. **Footer Blocks** (repeater): (optional, same structure)
-7. Click **Save**.
-
-### Step 2: Create a Block Component in Theme
-
-In `Themes/Sixteen/resources/views/components/blocks/hero.blade.php`:
-
-```blade
-@props(['block'])
-
-<section class="bg-gradient-to-r from-blue-600 to-blue-800 py-20">
-    <div class="container mx-auto px-4 text-center">
-        <h1 class="text-5xl font-bold text-white mb-4">
-            {{ $block->data['heading'] ?? '' }}
-        </h1>
-        <p class="text-xl text-blue-100 mb-8">
-            {{ $block->data['subheading'] ?? '' }}
-        </p>
-        @if(isset($block->data['cta']))
-            <a href="{{ $block->data['cta']['url'] }}" class="btn btn-primary">
-                {{ $block->data['cta']['text'] }}
-            </a>
-        @endif
-    </div>
-</section>
-```
-
-### Step 3: Render the Page in a Folio Template
-
-In `Themes/Sixteen/resources/views/pages/tests/[slug].blade.php`:
-
-```blade
-<?php use function Laravel\Folio\{name, middleware};
-use Modules\Cms\Actions\GetPageAction;
-
-name('page');
-middleware(\Modules\Cms\Http\Middleware\PageSlugMiddleware::class);
-?>
-
-<x-layouts.app>
-    @php
-        $page = app(GetPageAction::class)->execute(request()->route('container'), request()->route('slug'));
-        // $page->pageSlug, $page->renderMode, $page->item
-    @endphp
-
-    @if ($page->renderMode === 'cms')
-        <x-cms::page :slug="$page->pageSlug" />
-    @else
-        <!-- Handle model rendering -->
-    @endif
-</x-layouts.app>
-```
-
-The `x-cms::page` component iterates blocks and dispatches to their views.
-
-### Step 4: Test Rendering
-
-Visit `/it/comuni/richieste` in the browser. The middleware guards are applied, blocks are resolved, and the theme renders them.
-
----
-
-## Come Installarlo
-
-### Prerequisites
-
-- Laravel 13+ application with Laraxot module structure.
-- Filament 5+ installed.
-- Database migrations run.
-- Spatie packages already installed (Translatable, Data).
-
-### Installation Steps
-
-1. **Publish module config** (if needed):
-   ```bash
-   php artisan vendor:publish --tag=cms-config
-   ```
-
-2. **Run migrations**:
-   ```bash
-   php artisan migrate
-   ```
-
-3. **Publish Filament resources**:
-   ```bash
-   php artisan filament:install
-   ```
-
-4. **Register Filament resource** (should auto-register via service provider):
-   - If not auto-registered, add to your Filament config:
-   ```php
-   'resources' => [
-       Modules\Cms\Filament\Resources\PageResource::class,
-       Modules\Cms\Filament\Resources\SectionResource::class,
-   ],
-   ```
-
-5. **Seed sample data** (optional):
-   ```bash
-   php artisan db:seed --class=Modules\\Cms\\Database\\Seeders\\CmsSeeder
-   ```
-
-6. **Create a theme or use existing**:
-   - Ensure block components exist in theme views.
-   - Example: `Themes/Sixteen/resources/views/components/blocks/hero.blade.php`.
-
-7. **Set up Folio routes**:
-   - Create Folio page template: `Themes/Sixteen/resources/views/pages/[container]/[slug].blade.php`.
-   - Use middleware: `PageSlugMiddleware`.
-
-8. **Test**:
-   ```bash
-   php artisan tinker
-   >>> $page = \Modules\Cms\Models\Page::first();
-   >>> $page->getBlocks(); // Should return BlockData instances
-   ```
-
-### Configuration
-
-- **Multi-tenancy**: If using tenants, seed per-tenant pages in seeder or migrate with `--tenant` flag.
-- **Locales**: Configure primary language in `config('xot.primary_lang')` (default: 'it').
-- **Asset URLs**: Update block view paths to match your theme structure.
-
----
-
-## Coverage Analysis
-
-### What's Well-Covered
-
-- **Models**: Page, Section, PageContent, Conf, Menu, Module, Attachment—all defined with factories.
-- **Actions**: 10+ actions for resolving pages, blocks, queries, and theme metadata.
-- **Traits**: `HasBlocks` (core block interface), `SushiToJsons` (virtual JSON models), `BaseTreeModel` (hierarchical support).
-- **Data Classes**: BlockData, ResolvePageData, BlockData, ThemeData—fully typed DTOs.
-- **Filament Resources**: Page, Section, PageContent, Menu, Module, Conf—all have admin panels.
-
-### What's Missing or Under-Implemented
-
-1. **Draft/Published States**: No published_at or status enum. All DB records are live.
-2. **Versioning**: No `page_revisions` table or rollback capability.
-3. **API Endpoints**: No REST API for headless consumption (could use Filament API or Laravel API Resources).
-4. **Full-Text Search**: No Scout integration; search across pages would require raw LIKE queries.
-5. **Block Validation Schema**: No JSON schema validation; block data is accepted as-is.
-6. **Audit Trail UI**: Audit fields (`created_by`, `updated_by`) exist but not exposed in Filament.
-7. **Media Library**: No built-in media picker; image URLs stored as strings in block data.
-8. **Test Coverage**: Story files mention 0% coverage; needs Pest test suite expansion.
-
-### Recommended Coverage Priorities
-
-1. Write Pest tests for `GetPageAction` with various slug fallback scenarios.
-2. Add block resolution tests: missing views, malformed queries.
-3. Test translatable field switching (locale detection).
-4. Integration test: Folio render end-to-end.
-5. Admin tests: Filament form submission, validation, and policy enforcement.
-
----
-
-## Summary
-
-The Cms module is a **lean, composable content management system** embedded in Laravel. It separates content (JSON data) from presentation (Theme components) and enables non-developers to compose pages from reusable blocks via Filament.
-
-**Strength**: Simplicity. A page is a list of blocks; a block is type + data + view. No magical nesting, no rigid schema.
-
-**Weakness**: Lacks versioning, drafting, and API layer for headless consumption. Future iterations should add these.
-
-**Best suited for**: Municipal websites (Design Comuni), landing pages, and content-driven sites where SEO and multi-language are critical.
-
-**Not suited for**: E-commerce product pages (use catalog models), user-generated content (no comment systems), or real-time collaborative editing (no CRDT or conflict resolution).
-
----
-
-**Author**: CMS Module Analysis
-**Date**: 2026-09-06
-**Status**: Production-ready (draft/versioning pending)
 
 
 <a id="namespaces-964aff13bc"></a>
@@ -690,22 +66,6 @@ The Cms module is a **lean, composable content management system** embedded in L
 ## namespaces
 
 Fonte `best-practices/conventions/namespaces.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "namespaces"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "namespaces"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Convenzioni Namespace
 
@@ -816,22 +176,6 @@ return [
 ## path naming
 
 Fonte `best-practices/conventions/path-naming.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "path naming"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "path naming"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Convenzioni dei Percorsi nei Moduli
 
@@ -994,22 +338,6 @@ ls -la
 
 Fonte `best-practices/namespace-conventions.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "namespace conventions"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "namespace conventions"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Convenzioni dei Namespace
 
 ## Struttura Base dei Namespace
@@ -1171,22 +499,6 @@ it('uses correct namespace for view models', function () {
 ## page rendering
 
 Fonte `best-practices/page-rendering.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "page rendering"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "page rendering"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Best Practices per il Rendering delle Pagine
 
@@ -1391,51 +703,18 @@ discussions: []
 
 <a id="best-practices-85c42c903f"></a>
 
-## best practices
+## Best Practices – Cms
 
-Fonte `best-practices.md`
+Fonte `best-practices.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "best practices"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "best practices"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Best Practices – Cms
-
-## Principi DRY/KISS
-- **DRY**: Centralizza parsing pagine in `CmsService`. Usa cache per output renderizzato.
-- **KISS**: Mantieni template semplici; evita logica complessa nelle view.
-- **Clean Code**: Segui struttura `Model -> Repository -> Controller`.
-
-## Componenti
-- Usa `PageRepository` per query ricorrenti.
-- Usa `BlockRenderer` per componenti modulari.
-
-## Test
-- Testa endpoint CMS con snapshot testing.
-- Copri edge case per permessi pagina (draft vs published).
-
-## Documentazione
-- Aggiorna `docs/index.md` con nuovi blocchi disponibili.
-- Documenta flusso approvazione contenuti.
+Testo uguale o quasi a [Best Practices – Cms](../argomenti/architettura.md#best-practices-782e283aa7). Originale: `git cat-file -p 2263faa4e4cda1b9dc01283fbe4a048cb3a9f7e4`.
 
 
 <a id="decision-log-bb8b5a454e"></a>
 
 ## Decision Log — Cms Homepage Audit
 
-Fonte `decision-log.md`
+Fonte `decision-log.md` · stato draft
 
 <details><summary>Metadati della fonte</summary>
 
@@ -1497,22 +776,6 @@ qmd: "decision log   cms homepage audit cms"
 ## folio volt best practices
 
 Fonte `folio-volt-best-practices.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "folio volt best practices"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "folio volt best practices"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Laravel Folio + Volt - Best Practices and Patterns Analysis
 
@@ -1621,38 +884,20 @@ middleware(['auth', 'verified']);
 
 <a id="glossary-69341bc40c"></a>
 
-## glossary
+## Glossario Tecnico
 
-Fonte `glossary.md`
+Fonte `glossary.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+#### Elementi Strutturali
 
-~~~yaml
-title: "glossary"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "glossary"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Glossario Tecnico
-
-## Elementi Strutturali
-
-### Header
+##### Header
 L'header è la sezione iniziale di una pagina web, posizionata sopra il corpo (body). È la prima regione ad essere visualizzata dall'utente e contiene gli elementi distintivi del sito come:
 - Logo
 - Menu di navigazione
 - Elementi grafici
 - Motto aziendale
 
-### Footer
+##### Footer
 Il footer è la sezione finale della pagina web (piè di pagina) posizionata sotto il corpo (body). Contiene tipicamente:
 - Dati e informazioni importanti
 - Indirizzi e recapiti
@@ -1660,94 +905,94 @@ Il footer è la sezione finale della pagina web (piè di pagina) posizionata sot
 - Copyright
 - Link utili
 
-### Body
+##### Body
 Il body rappresenta la sezione centrale della pagina web che contiene i contenuti principali:
 - Testo
 - Immagini
 - Collegamenti
 - Altri elementi visualizzati dal browser
 
-### Layout
+##### Layout
 Il layout definisce la struttura e la veste grafica del sito web, includendo:
 - Impaginazione
 - Caratteristiche grafiche-estetiche
 - Disposizione degli elementi
 - Stile visivo complessivo
 
-## Elementi di Navigazione
+#### Elementi di Navigazione
 
-### Menu
+##### Menu
 Lista delle pagine web o sezioni del sito che permette:
 - Accesso ai contenuti tramite click
 - Visualizzazione di sottomenu
 - Navigazione tra le diverse sezioni
 
-### Carousel
+##### Carousel
 Pannello orizzontale che contiene elementi multipli che scorrono ciclicamente:
 - Visualizzazione simultanea di più elementi
 - Rotazione automatica
 - Ideale per thumbnail, loghi, anteprime
 
-### Slider
+##### Slider
 Pannello per la presentazione di immagini scorrevoli:
 - Scorrimento automatico
 - Forte impatto visivo
 - Singola immagine per volta
 
-## Elementi di Design
+#### Elementi di Design
 
-### Responsive
+##### Responsive
 Tecnica di web design che permette alle pagine di:
 - Riadattarsi automaticamente al dispositivo
 - Ottimizzare la visualizzazione
 - Ridurre lo scorrimento orizzontale
 - Adattarsi a diverse risoluzioni
 
-### Template
+##### Template
 Modello base che definisce:
 - Struttura del sito
 - Stile grafico
 - Font e colori
 - Layout delle sezioni
 
-## Elementi Funzionali
+#### Elementi Funzionali
 
-### Widget
+##### Widget
 Componente grafico dell'interfaccia che:
 - Facilita l'interazione utente
 - Fornisce funzionalità specifiche
 - Si integra nel design complessivo
 
-### Toggle
+##### Toggle
 Elemento interattivo che:
 - Funziona come interruttore
 - Mostra/nasconde contenuti
 - Ottimizza lo spazio della pagina
 
-## Best Practices
+#### Best Practices
 
-### Accessibilità
+##### Accessibilità
 - Utilizzare contrasto adeguato
 - Fornire alternative testuali
 - Supportare la navigazione da tastiera
 - Seguire le linee guida WCAG
 
-### Performance
+##### Performance
 - Ottimizzare le risorse
 - Implementare lazy loading
 - Minimizzare CSS/JS
 - Gestire il caching
 
-### SEO
+##### SEO
 - Ottimizzare per i motori di ricerca
 - Strutturare correttamente i contenuti
 - Utilizzare meta tag appropriati
 - Gestire le performance
 
-## Collegamenti
+#### Collegamenti
 - [Documentazione Componenti](raccolta-interfaccia.md#readme-84e458b4ef)
-- [Guida allo Stile](./style/README.md)
-- [Convenzioni Layout](./layout/README.md)
+- [Guida allo Stile](../../style/README.md)
+- [Convenzioni Layout](../../layout/README.md)
 
 [Fonte: sopralerighe.org](https://www.sopralerighe.org/sito-web-glossario-tecnico/)
 
@@ -1758,35 +1003,19 @@ Elemento interattivo che:
 
 Fonte `guida-implementation-ux.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "guida implementation ux"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "guida implementation ux"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Guida all'Implementazione UX in il progetto
 
 Questa guida fornisce indicazioni pratiche su come implementare i principi UX documentati in [Leggi di UX](/docs/07-frontend/leggi-ux.md) nel progetto il progetto. È rivolta agli sviluppatori e ai designer che lavorano sul progetto.
 
 ## Indice
-1. [Principi Generali](#principi-generali)
-2. [Implementazione nei Form](#implementazione-nei-form)
-3. [Implementazione nelle Dashboard](#implementazione-nelle-dashboard)
-4. [Implementazione nelle Pagine Dettaglio](#implementazione-nelle-pagine-dettaglio)
-5. [Checklist UX](#checklist-ux)
-6. [Librerie e Componenti](#librerie-e-componenti)
+1. [Principi Generali](#guida-implementation-ux-b99034ced8-principi-generali)
+2. [Implementazione nei Form](#guida-implementation-ux-b99034ced8-implementazione-nei-form)
+3. [Implementazione nelle Dashboard](#guida-implementation-ux-b99034ced8-implementazione-nelle-dashboard)
+4. [Implementazione nelle Pagine Dettaglio](#guida-implementation-ux-b99034ced8-implementazione-nelle-pagine-dettaglio)
+5. [Checklist UX](#guida-implementation-ux-b99034ced8-checklist-ux)
+6. [Librerie e Componenti](#guida-implementation-ux-b99034ced8-librerie-e-componenti)
 
-## Principi Generali
+## <a id="guida-implementation-ux-b99034ced8-principi-generali"></a>Principi Generali
 
 ### Coerenza Visiva
 
@@ -1859,7 +1088,7 @@ Questa guida fornisce indicazioni pratiche su come implementare i principi UX do
 - Errore: Highlight + messaggio
 - Form validation: Inline + messaggio
 
-## Implementazione nei Form
+## <a id="guida-implementation-ux-b99034ced8-implementazione-nei-form"></a>Implementazione nei Form
 
 ### Struttura Base Form
 
@@ -1937,7 +1166,7 @@ TextInput::make('name')
     ->id('patient-name')
 ```
 
-## Implementazione nelle Dashboard
+## <a id="guida-implementation-ux-b99034ced8-implementazione-nelle-dashboard"></a>Implementazione nelle Dashboard
 
 ### Grid Layout
 
@@ -1984,7 +1213,7 @@ Organizzare gli elementi dashboard in ordine di importanza:
 4. Attività recenti (seconda riga)
 5. Funzionalità secondarie (in basso)
 
-## Implementazione nelle Pagine Dettaglio
+## <a id="guida-implementation-ux-b99034ced8-implementazione-nelle-pagine-dettaglio"></a>Implementazione nelle Pagine Dettaglio
 
 ### Struttura Base
 
@@ -2084,7 +1313,7 @@ Organizzare gli elementi dashboard in ordine di importanza:
 </ul>
 ```
 
-## Checklist UX
+## <a id="guida-implementation-ux-b99034ced8-checklist-ux"></a>Checklist UX
 
 Utilizzare questa checklist per verificare che ogni interfaccia rispetti i principi UX:
 
@@ -2119,7 +1348,7 @@ Utilizzare questa checklist per verificare che ogni interfaccia rispetti i princ
   - [ ] Terminologia consistente
   - [ ] Layout consistente tra schermate simili
 
-## Librerie e Componenti
+## <a id="guida-implementation-ux-b99034ced8-librerie-e-componenti"></a>Librerie e Componenti
 
 ### DaisyUI
 
@@ -2251,517 +1480,21 @@ Per approfondimenti, consultare:
 
 Fonte `guida-implementazione-ux.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "guida implementazione ux"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "guida implementazione ux"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Guida all'Implementazione UX in il progetto
-
-Questa guida fornisce indicazioni pratiche su come implementare i principi UX documentati in [Leggi di UX](/project_docs/07-frontend/leggi-ux.md) nel progetto il progetto. È rivolta agli sviluppatori e ai designer che lavorano sul progetto.
-
-## Indice
-1. [Principi Generali](#principi-generali)
-2. [Implementazione nei Form](#implementazione-nei-form)
-3. [Implementazione nelle Dashboard](#implementazione-nelle-dashboard)
-4. [Implementazione nelle Pagine Dettaglio](#implementazione-nelle-pagine-dettaglio)
-5. [Checklist UX](#checklist-ux)
-6. [Librerie e Componenti](#librerie-e-componenti)
-
-## Principi Generali
-
-### Coerenza Visiva
-
-**Tipografia**:
-- Font principale: Inter
-- Dimensioni font:
-  - Titoli principali: 24px (1.5rem)
-  - Sottotitoli: 18px (1.125rem)
-  - Testo corpo: 16px (1rem)
-  - Testo secondario: 14px (0.875rem)
-  - Etichette piccole: 12px (0.75rem)
-
-**Colori**:
-```css
-:root {
-  /* Colori primari */
-  --primary: hsl(220, 70%, 50%);
-  --primary-focus: hsl(220, 70%, 40%);
-  --primary-content: hsl(220, 70%, 98%);
-
-  /* Colori secondari */
-  --secondary: hsl(250, 60%, 50%);
-  --secondary-focus: hsl(250, 60%, 40%);
-  --secondary-content: hsl(250, 60%, 98%);
-
-  /* Colori neutrali */
-  --neutral: hsl(220, 10%, 40%);
-  --neutral-focus: hsl(220, 10%, 30%);
-  --neutral-content: hsl(220, 10%, 98%);
-
-  /* Colori di stato */
-  --success: hsl(150, 80%, 40%);
-  --warning: hsl(40, 90%, 50%);
-  --error: hsl(0, 90%, 60%);
-  --info: hsl(200, 90%, 60%);
-
-  /* Background e testo */
-  --base-100: hsl(220, 20%, 98%);
-  --base-200: hsl(220, 20%, 95%);
-  --base-300: hsl(220, 20%, 90%);
-  --base-content: hsl(220, 20%, 20%);
-}
-```
-
-**Spaziatura**:
-- Unità base: 4px
-- Padding contenuto: 16px (1rem)
-- Margin tra componenti: 16px (1rem)
-- Padding interno card: 16px (1rem)
-- Gap grid: 16px (1rem)
-
-**Bordi e Ombre**:
-- Border radius: 8px (0.5rem)
-- Border width: 1px
-- Ombra card: `0 2px 4px rgba(0, 0, 0, 0.1)`
-- Ombra dialog: `0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.08)`
-
-### Feedback Utente
-
-**Tempistiche**:
-- Transizioni hover: 150ms
-- Animazioni feedback: 200-300ms
-- Tempo massimo senza feedback: 400ms (soglia di Doherty)
-
-**Tipi di Feedback**:
-- Stato hover: Cambio colore e cursor
-- Click: Feedback visivo (ripple effect)
-- Loading: Spinner o progress bar
-- Successo: Animazione + messaggio
-- Errore: Highlight + messaggio
-- Form validation: Inline + messaggio
-
-## Implementazione nei Form
-
-### Struttura Base Form
-
-```php
-// Campo di testo base
-TextInput::make('name')
-    ->label('Nome')
-    ->required()
-    ->maxLength(255)
-    ->placeholder('Inserisci il nome')
-    ->helperText('Nome del paziente')
-
-// Gruppo di campi correlati
-Grid::make(2)
-    ->schema([
-        TextInput::make('nome')
-            ->required(),
-        TextInput::make('cognome')
-            ->required(),
-    ])
-
-// Sezione logica
-Section::make('Informazioni Personali')
-    ->description('Dati anagrafici del paziente')
-    ->schema([
-        // campi sezione
-    ])
-```
-
-### Wizard Form
-
-```php
-Wizard::make([
-    Step::make('Dati Personali')
-        ->icon('heroicon-o-user')
-        ->description('Inserisci i dati personali')
-        ->schema([
-            // campi step
-        ]),
-    // altri step
-])
-->nextAction(
-    fn (Action $action) => $action->label('Avanti')
-)
-->previousAction(
-    fn (Action $action) => $action->label('Indietro')
-)
-```
-
-### Validazione Form
-
-```php
-TextInput::make('codice_fiscale')
-    ->required()
-    ->unique(Patient::class, 'fiscal_code')
-    ->length(16)
-    ->regex('/^[A-Z0-9]+$/')
-    ->validationMessages([
-        'required' => 'Il codice fiscale è obbligatorio',
-        'unique' => 'Questo codice fiscale è già registrato',
-        'length' => 'Il codice fiscale deve essere di 16 caratteri',
-        'regex' => 'Il codice fiscale può contenere solo lettere maiuscole e numeri',
-    ])
-```
-
-### Accessibilità Form
-
-```php
-TextInput::make('name')
-    ->label('Nome')
-    ->required()
-    ->placeholder('Inserisci il nome')
-    ->helperText('Nome del paziente')
-    ->aria('describedby', 'name-helper-text')
-    ->id('patient-name')
-```
-
-## Implementazione nelle Dashboard
-
-### Grid Layout
-
-```php
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-    <x-dashboard.card title="Pazienti">
-        <!-- contenuto card -->
-    </x-dashboard.card>
-
-    <x-dashboard.card title="Appuntamenti">
-        <!-- contenuto card -->
-    </x-dashboard.card>
-
-    <x-dashboard.card title="Dati ISEE">
-        <!-- contenuto card -->
-    </x-dashboard.card>
-</div>
-```
-
-### Card Component
-
-```blade
-<!-- resources/views/components/dashboard/card.blade.php -->
-<div {{ $attributes->merge(['class' => 'bg-white rounded-lg shadow p-4']) }}>
-    <div class="mb-4 flex justify-between items-center">
-        <h3 class="text-lg font-semibold">{{ $title }}</h3>
-        @if(isset($action))
-            <div>{{ $action }}</div>
-        @endif
-    </div>
-
-    <div>
-        {{ $slot }}
-    </div>
-</div>
-```
-
-### Priorità Visiva
-
-Organizzare gli elementi dashboard in ordine di importanza:
-1. Avvisi critici (in alto a sinistra)
-2. Azioni principali (in alto a destra)
-3. KPI e statistiche (prima riga)
-4. Attività recenti (seconda riga)
-5. Funzionalità secondarie (in basso)
-
-## Implementazione nelle Pagine Dettaglio
-
-### Struttura Base
-
-```blade
-<div class="container mx-auto py-6 px-4">
-    <!-- Intestazione -->
-    <div class="mb-6 flex justify-between items-center">
-        <div>
-            <h1 class="text-2xl font-bold">{{ $patient->full_name }}</h1>
-            <p class="text-neutral">Codice Fiscale: {{ $patient->fiscal_code }}</p>
-        </div>
-        <div class="flex space-x-2">
-            <button class="btn btn-primary">Modifica</button>
-            <button class="btn btn-outline">Documenti</button>
-        </div>
-    </div>
-
-    <!-- Contenuto principale -->
-    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-        <!-- Colonna sinistra -->
-        <div class="lg:col-span-2">
-            <!-- Sezioni principali -->
-            <div class="card bg-white shadow rounded-lg mb-6">
-                <!-- Contenuto card -->
-            </div>
-
-            <!-- Altre sezioni -->
-        </div>
-
-        <!-- Colonna destra (sidebar) -->
-        <div>
-            <!-- Informazioni riassuntive e azioni -->
-            <div class="card bg-white shadow rounded-lg sticky top-4">
-                <!-- Contenuto sidebar -->
-            </div>
-        </div>
-    </div>
-</div>
-```
-
-### Tabs Navigation
-
-```blade
-<div x-data="{ activeTab: 'info' }">
-    <div class="border-b mb-4">
-        <nav class="flex -mb-px">
-            <button
-                @click="activeTab = 'info'"
-                :class="{'border-primary text-primary': activeTab === 'info', 'border-transparent': activeTab !== 'info'}"
-                class="px-4 py-2 border-b-2 font-medium text-sm">
-                Informazioni
-            </button>
-            <button
-                @click="activeTab = 'documents'"
-                :class="{'border-primary text-primary': activeTab === 'documents', 'border-transparent': activeTab !== 'documents'}"
-                class="px-4 py-2 border-b-2 font-medium text-sm">
-                Documenti
-            </button>
-            <button
-                @click="activeTab = 'appointments'"
-                :class="{'border-primary text-primary': activeTab === 'appointments', 'border-transparent': activeTab !== 'appointments'}"
-                class="px-4 py-2 border-b-2 font-medium text-sm">
-                Appuntamenti
-            </button>
-        </nav>
-    </div>
-
-    <div x-show="activeTab === 'info'">
-        <!-- Contenuto tab info -->
-    </div>
-    <div x-show="activeTab === 'documents'" x-cloak>
-        <!-- Contenuto tab documenti -->
-    </div>
-    <div x-show="activeTab === 'appointments'" x-cloak>
-        <!-- Contenuto tab appuntamenti -->
-    </div>
-</div>
-```
-
-### Visualizzazione Dati
-
-```blade
-<!-- Lista con raggruppamento visivo -->
-<ul class="divide-y">
-    <li class="py-3">
-        <div class="text-sm text-neutral">Email</div>
-        <div>{{ $patient->email }}</div>
-    </li>
-    <li class="py-3">
-        <div class="text-sm text-neutral">Telefono</div>
-        <div>{{ $patient->phone }}</div>
-    </li>
-    <li class="py-3">
-        <div class="text-sm text-neutral">Indirizzo</div>
-        <div>{{ $patient->address }}</div>
-    </li>
-</ul>
-```
-
-## Checklist UX
-
-Utilizzare questa checklist per verificare che ogni interfaccia rispetti i principi UX:
-
-- [ ] **Carico Cognitivo**
-  - [ ] Ogni schermata ha uno scopo chiaro
-  - [ ] Le informazioni sono raggruppate logicamente
-  - [ ] Gli elementi non essenziali sono nascosti/collassati
-
-- [ ] **Feedback Utente**
-  - [ ] Ogni azione ha un feedback visivo
-  - [ ] Le operazioni lunghe mostrano progress/loading
-  - [ ] Gli errori sono chiaramente evidenziati
-
-- [ ] **Usabilità**
-  - [ ] Gli elementi interattivi sono facilmente distinguibili
-  - [ ] I punti di tatto (touch targets) sono sufficientemente grandi
-  - [ ] L'interfaccia ha una gerarchia visiva chiara
-
-- [ ] **Accessibilità**
-  - [ ] Contrasto sufficiente testo/sfondo
-  - [ ] Elementi non solo identificati dal colore
-  - [ ] Focus indicators sono visibili
-  - [ ] Markup semantico appropriato
-
-- [ ] **Efficienza**
-  - [ ] Azioni comuni facilmente accessibili
-  - [ ] Percorsi di navigazione chiari
-  - [ ] Scorciatoie per utenti esperti
-
-- [ ] **Coerenza**
-  - [ ] Pattern di design consistenti
-  - [ ] Terminologia consistente
-  - [ ] Layout consistente tra schermate simili
-
-## Librerie e Componenti
-
-### DaisyUI
-
-il progetto utilizza DaisyUI per la maggior parte dei componenti UI. Questi sono alcuni componenti comuni e come usarli secondo i principi UX:
-
-**Buttons**:
-```html
-<!-- Azione primaria (Legge di Fitts + Effetto Von Restorff) -->
-<button class="btn btn-primary">Azione principale</button>
-
-<!-- Azione secondaria -->
-<button class="btn btn-outline">Azione secondaria</button>
-
-<!-- Azione distruttiva -->
-<button class="btn btn-error">Elimina</button>
-
-<!-- Button with icon (Suggerimento visivo) -->
-<button class="btn btn-primary">
-    <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6"></path>
-    </svg>
-    Aggiungi
-</button>
-```
-
-**Forms**:
-```html
-<!-- Input con label, hint e validazione (Riduce carico cognitivo + feedback) -->
-<div class="form-control w-full mb-4">
-    <label class="label">
-        <span class="label-text">Email</span>
-    </label>
-    <input type="email" class="input input-bordered w-full" placeholder="email@esempio.com" />
-    <label class="label">
-        <span class="label-text-alt text-error">Email non valida</span>
-        <span class="label-text-alt">Esempio: nome@dominio.it</span>
-    </label>
-</div>
-```
-
-**Alert/Notification**:
-```html
-<!-- Alert per feedback importante (Effetto Von Restorff) -->
-<div class="alert alert-success mb-4">
-    <svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
-    </svg>
-    <span>Paziente registrato con successo!</span>
-</div>
-```
-
-**Tabs**:
-```html
-<!-- Tabs per raggruppare contenuti correlati (Chunking) -->
-<div class="tabs mb-4">
-    <a class="tab tab-bordered tab-active">Informazioni</a>
-    <a class="tab tab-bordered">Documenti</a>
-    <a class="tab tab-bordered">Appuntamenti</a>
-</div>
-```
-
-**Card**:
-```html
-<!-- Card per raggruppare informazioni correlate (Legge della Regione Comune) -->
-<div class="card bg-base-100 shadow-lg">
-    <div class="card-body">
-        <h2 class="card-title">Informazioni paziente</h2>
-        <p>Contenuto della card</p>
-        <div class="card-actions justify-end">
-            <button class="btn btn-primary">Azione</button>
-        </div>
-    </div>
-</div>
-```
-
-### Filament Components
-
-Filament fornisce componenti avanzati per form e tabelle. Ecco come usarli secondo i principi UX:
-
-**Select con ricerca**:
-```php
-// Riduce il carico cognitivo (Legge di Hick)
-Select::make('provincia')
-    ->label('Provincia')
-    ->options(Province::all()->pluck('name', 'id'))
-    ->searchable()
-    ->preload()
-```
-
-**DatePicker**:
-```php
-// Format consistente (Legge di Postel)
-DatePicker::make('birth_date')
-    ->label('Data di nascita')
-    ->required()
-    ->displayFormat('d/m/Y')
-    ->maxDate(now())
-```
-
-**Repeater**:
-```php
-// Chunking per item complessi
-Repeater::make('documents')
-    ->label('Documenti')
-    ->schema([
-        // campi documento
-    ])
-    ->itemLabel(fn (array $state): ?string =>
-        $state['title'] ?? null
-    )
-    ->collapsible()
-    ->maxItems(5)
-```
-
-## Conclusione
-
-Applicando sistematicamente queste linee guida, il progetto il progetto manterrà una UX coerente, intuitiva ed efficiente. Ricordate che l'obiettivo finale è rendere l'interfaccia il più possibile trasparente, permettendo agli utenti di concentrarsi sul loro lavoro piuttosto che sull'interazione con il sistema.
-
-Per approfondimenti, consultare:
-- [Leggi di UX applicate a il progetto](/project_docs/07-frontend/leggi-ux.md)
-- [UX del Wizard di Registrazione](/project_docs/07-frontend/ux-wizard-registrazione-paziente.md)
-- [DaisyUI Documentation](https://daisyui.com/components/)
-- [Filament Documentation](https://filamentphp.com/project_docs/forms)
+<a id="guida-implementazione-ux-562194b241-principi-generali"></a>
+<a id="guida-implementazione-ux-562194b241-implementazione-nei-form"></a>
+<a id="guida-implementazione-ux-562194b241-implementazione-nelle-dashboard"></a>
+<a id="guida-implementazione-ux-562194b241-implementazione-nelle-pagine-dettaglio"></a>
+<a id="guida-implementazione-ux-562194b241-checklist-ux"></a>
+<a id="guida-implementazione-ux-562194b241-librerie-e-componenti"></a>
+
+Testo uguale o quasi a [guida implementation ux](#guida-implementation-ux-b99034ced8). Originale: `git cat-file -p 4efe700f83571e23df9601f7d14f6024842f2ca7`.
 
 
 <a id="guida-implementazione-ux-562133745e"></a>
 
 ## guida implementazione ux
 
-Fonte `guida_implementazione_ux.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "guida implementazione ux"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "guida implementazione ux"
-issues: []
-discussions: []
-module: theme
-topic: guida_implementazione_ux
-canonical: ../../../Themes/docs/shared-components/guida-implementazione-ux.md
-status: stub
-~~~
-
-</details>
+Fonte `guida_implementazione_ux.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/guida-implementazione-ux.md
 
@@ -2771,22 +1504,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/guida-implem
 ## laravel localization guide
 
 Fonte `laravel-localization-guide.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "laravel localization guide"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "laravel localization guide"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Laravel Localization — Project Integration Guide
 
@@ -2940,22 +1657,6 @@ Modules/{Module}/lang/{locale}/{resource}.php
 
 Fonte `module-guidelines.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "module guidelines"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "module guidelines"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Linee Guida per la Documentazione dei Moduli
 
 ## Principi Fondamentali
@@ -3046,9 +1747,9 @@ Modifica il file `header.blade.php` in questa posizione per personalizzare l'hea
 - [Architettura](raccolta-architettura.md#architecture-177dd4024e) - Architettura del modulo
 - [Struttura](structure.md) - Struttura del modulo
 - [Namespace](namespace-moduli-laravel-<nome progetto>.md) - Convenzioni namespace
-- [Case Sensitivity](raccolta-funzionalita-parte-a.md#case-sensitivity-percorsi-moduli-0558c5095c) - Gestione case sensitivity
-- [Frontoffice](raccolta-funzionalita-parte-c.md#frontoffice-7cbe5b69bf) - Documentazione frontend
-- [Componenti](raccolta-interfaccia-parte-a.md#components-000ec40866) - Componenti disponibili
+- [Case Sensitivity](raccolta-funzionalita.md#case-sensitivity-percorsi-moduli-0558c5095c) - Gestione case sensitivity
+- [Frontoffice](raccolta-funzionalita.md#frontoffice-7cbe5b69bf) - Documentazione frontend
+- [Componenti](raccolta-interfaccia.md#components-000ec40866) - Componenti disponibili
 
 ## Vedi Anche
 - [Modulo Xot](../xot/project_docs/README.md) - Linee guida generali
@@ -3093,22 +1794,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/module-guide
 ## modules integration reference
 
 Fonte `modules-integration-reference.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "modules integration reference"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "modules integration reference"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Modules Integration Reference
 
@@ -3875,42 +2560,57 @@ This reference provides a comprehensive understanding of how all modules integra
 
 Fonte `philosophy-religion.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [CMS Module Philosophy](#philosophy-7b0270b522). Originale: `git show f6c6bfbc93:laravel/Modules/Cms/docs/wiki/reference/raccolta-conoscenza.md`.
 
-~~~yaml
-title: "Cms philosophy, religion e zen"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-10-25
-qmd: "cms philosophy religion dogmi pagine sezioni blocchi"
-issues: []
-discussions: []
-status: draft
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# CMS Module Philosophy
+**Dynamic Query Resolution**
 
-## Religione: Core Dogmas
+The `ResolveBlockQueryAction` executes the query and merges results into `data`. This keeps content static while binding to live database content. **Static structure, dynamic payload.**
+
+**N+1 Queries in Block Rendering**
+
+```text
+        app(ResolveBlockQueryAction::class)->execute($block->data['query']);
+```
+
+**Step 3: Render the Page in a Folio Template**
+
+```text
+use Modules\Cms\Actions\ResolvePageAction;
+        $page = app(ResolvePageAction::class)->execute(request()->route('container'), request()->route('slug'));
+```
+
+**Recommended Coverage Priorities**
+
+1. Write Pest tests for `ResolvePageAction` with various slug fallback scenarios.
+
+
+<a id="philosophy-7b0270b522"></a>
+
+## CMS Module Philosophy
+
+Fonte `philosophy.md` · stato draft
+
+#### Religione: Core Dogmas
 
 The Cms module rests on three immutable pillars:
 
-### 1. Pages
+##### 1. Pages
 - Single-routable content documents with optional middleware guards
 - Slug-based identity: `container.slug` or `container.view` fallback
 - Multi-zone block composition: `content_blocks`, `sidebar_blocks`, `footer_blocks`
 - Translatable fields: title, blocks, description (language switching at query time)
 - Primary use: civic/structural pages (homepage, about, contact, FAQ)
 
-### 2. Sections
+##### 2. Sections
 - Reusable block containers without routing
 - Single `blocks` zone (not subdivided into sidebar/footer)
 - Slug-referenced from Pages or embedded in inline block data
 - Primary use: shared content fragments (hero sections, testimonial grids, CTAs)
 
-### 3. Blocks
+##### 3. Blocks
 - Atomic rendering units with type + data + view mapping
 - Each block instance: `{type, data, view, slug?, side?, active?}`
 - Data is heterogeneous JSON, validated only at render time
@@ -3919,10 +2619,9 @@ The Cms module rests on three immutable pillars:
 
 **Why this matters**: The trinity ensures flexibility without collapse. Pages set structure, Sections enable reuse, Blocks enable composition. Each layer is independent—missing a section doesn't break the page; swapping a block type doesn't require migration.
 
----
-## Filosofia: Headless CMS Principles
+#### Filosofia: Headless CMS Principles
 
-### Content and Presentation are Divorced
+##### Content and Presentation are Divorced
 
 The CMS owns **data structure and semantics**. The Theme owns **layout, CSS, and JavaScript**.
 
@@ -3950,7 +2649,7 @@ This split means:
 - Swap block implementations without migrating data.
 - Multiple tenants, one CMS model.
 
-### Block-Based Composition
+##### Block-Based Composition
 
 Every page is an **array of blocks**, not a monolithic template.
 
@@ -3972,7 +2671,7 @@ Each block is a **form-like data object** describing: *what* it displays and *ho
 
 No Blade hardcoding. No controller logic polluting content. Data in, HTML out.
 
-### Dynamic Query Resolution
+##### Dynamic Query Resolution
 
 Blocks can fetch **live data** at render time via a `query` key:
 
@@ -3990,9 +2689,9 @@ Blocks can fetch **live data** at render time via a `query` key:
 }
 ```
 
-The `ResolveBlockQueryAction` executes the query and merges results into `data`. This keeps content static while binding to live database content. **Static structure, dynamic payload.**
+The `GetBlockQueryAction` executes the query and merges results into `data`. This keeps content static while binding to live database content. **Static structure, dynamic payload.**
 
-### Translation and Localization
+##### Translation and Localization
 
 Pages, Sections, and PageContent use **Spatie Translatable** pattern:
 
@@ -4005,9 +2704,9 @@ Pages, Sections, and PageContent use **Spatie Translatable** pattern:
 
 ---
 
-## Politica: Publishing, Drafting, Versioning
+#### Politica: Publishing, Drafting, Versioning
 
-### Current State
+##### Current State
 
 **No native draft/published distinction exists yet.** All records in the database are treated as live.
 
@@ -4015,7 +2714,7 @@ Pages, Sections, and PageContent use **Spatie Translatable** pattern:
 - `created_by`, `updated_by`, `deleted_by` track audit trail.
 - Middleware can gate pages: `middleware: ['auth', 'verified']` stored in JSON.
 
-### Future Road
+##### Future Road
 
 1. **Draft/Published States**: Add `status` column (draft, published, archived) and filter on render.
 2. **Versioning**: Store version snapshots in JSON history or separate `PageVersion` table.
@@ -4026,7 +2725,7 @@ For now, **assume all database records are live**. Use Filament policies to cont
 
 ---
 
-## Scopo: FixCity Content Governance
+#### Scopo: FixCity Content Governance
 
 The Cms module enables **content-driven governance** for the FixCity platform, specifically for civic pages (Design Comuni parity).
 
@@ -4043,7 +2742,7 @@ The Cms module enables **content-driven governance** for the FixCity platform, s
 
 ---
 
-## Zen: The Essence of Content Freedom
+#### Zen: The Essence of Content Freedom
 
 **Zen is simplicity married to power.**
 
@@ -4062,9 +2761,9 @@ The zen breaks when:
 
 ---
 
-## Librerie Da Installare
+#### Librerie Da Installare
 
-### Already Included
+##### Already Included
 
 - **Spatie Translatable**: I18n for model fields.
 - **Spatie Data**: Type-safe DTOs (`BlockData`, `ResolvePageData`).
@@ -4072,7 +2771,7 @@ The zen breaks when:
 - **Sushi**: In-memory models from closures (used for virtual `Conf` model).
 - **Filament**: Admin panel for Cms resource management.
 
-### Recommended for Future Enhancement
+##### Recommended for Future Enhancement
 
 1. **Spatie Ignition / Filament Debugbar**
    - Enhanced debug views in Filament.
@@ -4101,68 +2800,68 @@ The zen breaks when:
 
 ---
 
-## Future Implementazioni
+#### Future Implementazioni
 
-### Multilingual Content (Scheduled)
+##### Multilingual Content (Scheduled)
 - Extend `translatable` fields to all block zones.
 - Admin UI: separate tab per language with full block builder.
 - Runtime: route-based locale detection in Folio middleware.
 
-### Content Scheduling
+##### Content Scheduling
 - Add `published_at` (datetime) to Pages and Sections.
 - Filament action: "Schedule Publish".
 - Middleware: `whereDate('published_at', '<=', now())` before render.
 - Bonus: `expired_at` for archive.
 
-### Block Revision History
+##### Block Revision History
 - Store JSON snapshots in `page_revisions` table on each save.
 - Filament modal: "View Changes" showing before/after diffs.
 - Revert capability for accidental deletions.
 
-### CDN Asset Pipeline
+##### CDN Asset Pipeline
 - Move block images to CDN (S3, Cloudinary).
 - Query parameters in Filament: `?resize=400x300&quality=80`.
 - Lazy-load images in Theme with Alpine.
 
-### Permission-Based Block Visibility
+##### Permission-Based Block Visibility
 - Add `visibility` field: public, authenticated, role-based.
 - BlockData honors visibility at render time.
 - Filament select: "Show to: Public / Staff / Admins".
 
-### A/B Testing Blocks
+##### A/B Testing Blocks
 - Variant field: `variant_id`, `variant_percentage`.
 - HashId-based traffic split in Session/Cookie.
 - Metrics: clicks, conversions per variant.
 
 ---
 
-## Competitors & Inspirations
+#### Competitors & Inspirations
 
-### Statamic
+##### Statamic
 - **Philosophy match**: File-based content, field-driven forms.
 - **Differs**: Statamic is monolithic; Cms is modular within Laravel.
 - **Lesson**: Statamic's tag syntax is powerful; Cms uses Data objects instead.
 
-### Filament
+##### Filament
 - **Philosophy match**: Admin UI as a first-class concern.
 - **Differs**: Filament manages models; Cms is one use case of Filament.
 - **Lesson**: Form field composition (repeaters, builders) informs block structure.
 
-### Strapi
+##### Strapi
 - **Philosophy match**: Headless CMS, JSON REST API, multi-tenant.
 - **Differs**: Strapi is a standalone service; Cms is embedded in Laravel app.
 - **Lesson**: Strapi's permission matrix (field-level, user-role) should inspire future Cms policies.
 
-### Sanity
+##### Sanity
 - **Philosophy match**: Portable text (nested blocks), single schema per type.
 - **Lesson**: Schema as code (TS/JSON) beats UI-driven schema definition.
 
-### WordPress with Gutenberg
+##### WordPress with Gutenberg
 - **Philosophy match**: Block-based content editing.
 - **Differs**: Gutenberg is UI-first; Cms is data-first.
 - **Lesson**: Gutenberg's nested blocks (columns > paragraphs) vs. Cms flat array. Evaluate nesting for future.
 
-### Laravel Nova
+##### Laravel Nova
 - **Philosophy match**: Admin UI built on Laravel models.
 - **Differs**: Nova resource-centric; Cms is content-centric.
 - **Lesson**: Nova's field validation could replace current lenient JSON approach.
@@ -4171,7 +2870,7 @@ The zen breaks when:
 
 ---
 
-## Best Practices
+#### Best Practices
 
 1. **Name slugs consistently**: Use kebab-case, namespace them (`container.slug`). Example: `comuni.homepage`, `comuni.faq`, `events.detail`.
 
@@ -4195,7 +2894,7 @@ The zen breaks when:
 
 ---
 
-## Bad Practices
+#### Bad Practices
 
 1. **Storing logic in block data**
    - ❌ `{ "type": "filter", "data": { "query_builder_code": "...PHP..." } }`
@@ -4231,9 +2930,9 @@ The zen breaks when:
 
 ---
 
-## False Friends: Common Pitfalls
+#### False Friends: Common Pitfalls
 
-### N+1 Queries in Block Rendering
+##### N+1 Queries in Block Rendering
 
 **Trap**: `foreach ($page->getBlocks() as $block)` and inside loop, `$block->query()` fires separately.
 
@@ -4242,7 +2941,7 @@ The zen breaks when:
 $page = Page::first();
 foreach ($page->getBlocks() as $block) {
     if ($block->data['query']) {
-        app(ResolveBlockQueryAction::class)->execute($block->data['query']);
+        app(GetBlockQueryAction::class)->execute($block->data['query']);
     }
 }
 ```
@@ -4254,7 +2953,7 @@ foreach ($page->getBlocks() as $block) {
 $blocks = $page->getBlocks(); // All queries resolved in constructor
 ```
 
-### Nested Blocks Complexity
+##### Nested Blocks Complexity
 
 Current design is **flat arrays** of blocks. Adding nesting (columns > rows > blocks) will require:
 - New schema validation.
@@ -4263,7 +2962,7 @@ Current design is **flat arrays** of blocks. Adding nesting (columns > rows > bl
 
 **Don't introduce nesting unless you have a clear use case.** It sounds elegant but compounds admin UX and query resolution.
 
-### Middleware Per-Block
+##### Middleware Per-Block
 
 Pages store middleware at the page level; blocks don't have individual guards. Attempting to add per-block middleware:
 
@@ -4277,7 +2976,7 @@ $page->blocks = [
 
 **Keep it simple**: If a block should only appear for verified users, gate the page. If you need conditional visibility, use `BlockData->active` flag set by controller logic, not configuration.
 
-### Dynamic Queries as Business Logic
+##### Dynamic Queries as Business Logic
 
 The `query` system is for **data fetching**, not **computation**.
 
@@ -4297,7 +2996,7 @@ The `query` system is for **data fetching**, not **computation**.
 
 If you need conditional filtering (user-specific data), resolve it in the controller and pass to the block view, not in block JSON.
 
-### Over-Translating
+##### Over-Translating
 
 Spatie Translatable is powerful but don't translate every field:
 
@@ -4317,9 +3016,9 @@ Large translatable payloads bloat the JSON column. Keep it focused on content.
 
 ---
 
-## Come Usarlo: Creating Pages and Blocks
+#### Come Usarlo: Creating Pages and Blocks
 
-### Step 1: Create a Page via Filament
+##### Step 1: Create a Page via Filament
 
 1. Navigate to **Admin > CMS > Pages**.
 2. Click **Create Page**.
@@ -4335,7 +3034,7 @@ Large translatable payloads bloat the JSON column. Keep it focused on content.
 6. **Footer Blocks** (repeater): (optional, same structure)
 7. Click **Save**.
 
-### Step 2: Create a Block Component in Theme
+##### Step 2: Create a Block Component in Theme
 
 In `Themes/Sixteen/resources/views/components/blocks/hero.blade.php`:
 
@@ -4359,13 +3058,13 @@ In `Themes/Sixteen/resources/views/components/blocks/hero.blade.php`:
 </section>
 ```
 
-### Step 3: Render the Page in a Folio Template
+##### Step 3: Render the Page in a Folio Template
 
 In `Themes/Sixteen/resources/views/pages/tests/[slug].blade.php`:
 
 ```blade
 <?php use function Laravel\Folio\{name, middleware};
-use Modules\Cms\Actions\ResolvePageAction;
+use Modules\Cms\Actions\GetPageAction;
 
 name('page');
 middleware(\Modules\Cms\Http\Middleware\PageSlugMiddleware::class);
@@ -4373,7 +3072,7 @@ middleware(\Modules\Cms\Http\Middleware\PageSlugMiddleware::class);
 
 <x-layouts.app>
     @php
-        $page = app(ResolvePageAction::class)->execute(request()->route('container'), request()->route('slug'));
+        $page = app(GetPageAction::class)->execute(request()->route('container'), request()->route('slug'));
         // $page->pageSlug, $page->renderMode, $page->item
     @endphp
 
@@ -4387,22 +3086,22 @@ middleware(\Modules\Cms\Http\Middleware\PageSlugMiddleware::class);
 
 The `x-cms::page` component iterates blocks and dispatches to their views.
 
-### Step 4: Test Rendering
+##### Step 4: Test Rendering
 
 Visit `/it/comuni/richieste` in the browser. The middleware guards are applied, blocks are resolved, and the theme renders them.
 
 ---
 
-## Come Installarlo
+#### Come Installarlo
 
-### Prerequisites
+##### Prerequisites
 
 - Laravel 13+ application with Laraxot module structure.
 - Filament 5+ installed.
 - Database migrations run.
 - Spatie packages already installed (Translatable, Data).
 
-### Installation Steps
+##### Installation Steps
 
 1. **Publish module config** (if needed):
    ```bash
@@ -4448,7 +3147,7 @@ Visit `/it/comuni/richieste` in the browser. The middleware guards are applied, 
    >>> $page->getBlocks(); // Should return BlockData instances
    ```
 
-### Configuration
+##### Configuration
 
 - **Multi-tenancy**: If using tenants, seed per-tenant pages in seeder or migrate with `--tenant` flag.
 - **Locales**: Configure primary language in `config('xot.primary_lang')` (default: 'it').
@@ -4456,9 +3155,9 @@ Visit `/it/comuni/richieste` in the browser. The middleware guards are applied, 
 
 ---
 
-## Coverage Analysis
+#### Coverage Analysis
 
-### What's Well-Covered
+##### What's Well-Covered
 
 - **Models**: Page, Section, PageContent, Conf, Menu, Module, Attachment—all defined with factories.
 - **Actions**: 10+ actions for resolving pages, blocks, queries, and theme metadata.
@@ -4466,7 +3165,7 @@ Visit `/it/comuni/richieste` in the browser. The middleware guards are applied, 
 - **Data Classes**: BlockData, ResolvePageData, BlockData, ThemeData—fully typed DTOs.
 - **Filament Resources**: Page, Section, PageContent, Menu, Module, Conf—all have admin panels.
 
-### What's Missing or Under-Implemented
+##### What's Missing or Under-Implemented
 
 1. **Draft/Published States**: No published_at or status enum. All DB records are live.
 2. **Versioning**: No `page_revisions` table or rollback capability.
@@ -4477,9 +3176,9 @@ Visit `/it/comuni/richieste` in the browser. The middleware guards are applied, 
 7. **Media Library**: No built-in media picker; image URLs stored as strings in block data.
 8. **Test Coverage**: Story files mention 0% coverage; needs Pest test suite expansion.
 
-### Recommended Coverage Priorities
+##### Recommended Coverage Priorities
 
-1. Write Pest tests for `ResolvePageAction` with various slug fallback scenarios.
+1. Write Pest tests for `GetPageAction` with various slug fallback scenarios.
 2. Add block resolution tests: missing views, malformed queries.
 3. Test translatable field switching (locale detection).
 4. Integration test: Folio render end-to-end.
@@ -4487,7 +3186,7 @@ Visit `/it/comuni/richieste` in the browser. The middleware guards are applied, 
 
 ---
 
-## Summary
+#### Summary
 
 The Cms module is a **lean, composable content management system** embedded in Laravel. It separates content (JSON data) from presentation (Theme components) and enables non-developers to compose pages from reusable blocks via Filament.
 
@@ -4501,48 +3200,19 @@ The Cms module is a **lean, composable content management system** embedded in L
 
 ---
 
-**Author**: CMS Module Analysis
-**Date**: 2026-09-06
+**Author**: CMS Module Analysis  
+**Date**: 2026-09-06  
 **Status**: Production-ready (draft/versioning pending)
 
+#### Filosofia, religione, politica, zen (versione italiana)
 
-<a id="philosophy-7b0270b522"></a>
-
-## Cms philosophy
-
-Fonte `philosophy.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Cms philosophy"
-type: documentation
-tags: [cms, philosophy, recursive-relationships, content]
-module: Cms
-created: 2026-06-11
-updated: 2026-06-11
-qmd: "Cms philosophy menu recursive relationships vendor trait direct Xot contract"
-story: STORY-346
-issues:
-  - "https://github.com/laraxot/module_xot_fila5/issues/39"
-discussions:
-  - "https://github.com/laraxot/module_xot_fila5/discussions/40"
-related:
-  - ../../Xot/docs/recursive-relationships-vendor-direct.md
-status: draft
-~~~
-
-</details>
-
-# Modulo Cms - Filosofia, Religione, Politica, Zen
-
-## 🎯 Panoramica
+##### 🎯 Panoramica
 
 Il modulo Cms è il sistema di gestione dei contenuti per l'architettura Laraxot, responsabile della gestione di pagine, menu, sezioni e blocchi di contenuto. La sua filosofia è incentrata sulla **flessibilità, la modularità e la type safety**, garantendo che i contenuti siano facilmente gestibili, traducibili e renderizzabili in modo coerente.
 
-## 🏛️ Filosofia: Contenuto Strutturato e Modulare
+##### 🏛️ Filosofia: Contenuto Strutturato e Modulare
 
-### Principio: Il Contenuto è un Sistema di Blocchi Compositi
+###### Principio: Il Contenuto è un Sistema di Blocchi Compositi
 
 La filosofia di Cms si basa sull'idea che il contenuto web debba essere strutturato in blocchi modulari e componibili, piuttosto che in pagine monolitiche. Questo approccio permette la massima flessibilità nella creazione e gestione dei contenuti, facilitando la riusabilità e la manutenzione.
 
@@ -4551,9 +3221,9 @@ La filosofia di Cms si basa sull'idea che il contenuto web debba essere struttur
 - **Multi-Localizzazione**: Supporto nativo per contenuti multi-lingua attraverso `BaseModelLang` e il trait `HasTranslations`.
 - **Sushi Models**: Utilizzo di modelli Sushi (`SushiToJsons`) per configurazioni leggere e performanti.
 
-## 📜 Religione: La Sacra Gerarchia dei Contenuti
+##### 📜 Religione: La Sacra Gerarchia dei Contenuti
 
-### Principio: Ogni Contenuto ha il Suo Posto nella Gerarchia
+###### Principio: Ogni Contenuto ha il Suo Posto nella Gerarchia
 
 La "religione" di Cms si manifesta nella rigorosa aderenza a una gerarchia ben definita dei contenuti, dove ogni elemento ha un ruolo preciso e relazioni chiare con gli altri.
 
@@ -4562,7 +3232,7 @@ La "religione" di Cms si manifesta nella rigorosa aderenza a una gerarchia ben d
 - **Sezioni e Blocchi**: `Section` contiene `blocks`, che a loro volta sono composti da `BlockData`.
 - **BaseTreeModel**: Modello astratto per entità gerarchiche, garantendo coerenza nell'implementazione delle relazioni ricorsive.
 
-### Esempio: Struttura Gerarchica di `Menu`
+###### Esempio: Struttura Gerarchica di `Menu`
 
 ```php
 // Modules/Cms/app/Models/Menu.php
@@ -4574,16 +3244,16 @@ use Staudenmeir\LaravelAdjacencyList\Eloquent\HasRecursiveRelationships;
 class Menu extends BaseModel implements HasRecursiveRelationshipsContract
 {
     use HasRecursiveRelationships;
-
+    
     // Menu può avere parent e children, formando una struttura ad albero
     // Utilizza i metodi del contratto: parent(), children(), ancestors(), descendants()
 }
 ```
 Questa implementazione garantisce che i menu seguano una struttura gerarchica rigorosa e type-safe, un pilastro della "religione" di Cms.
 
-## ⚖️ Politica: Type Safety e Compilazione Sicura (PHPStan Livello 10)
+##### ⚖️ Politica: Type Safety e Compilazione Sicura (PHPStan Livello 10)
 
-### Principio: Ogni Blocco è Type-Safe, Ogni View è Verificata
+###### Principio: Ogni Blocco è Type-Safe, Ogni View è Verificata
 
 La "politica" di Cms è l'applicazione rigorosa della type safety, specialmente nella gestione dei blocchi di contenuto e nella compilazione delle view. Ogni blocco deve essere validato e ogni view deve esistere prima del rendering.
 
@@ -4592,7 +3262,7 @@ La "politica" di Cms è l'applicazione rigorosa della type safety, specialmente 
 - **`HasBlocks` Trait**: Il trait `HasBlocks` gestisce la compilazione sicura dei blocchi, supportando Blade rendering e traduzioni.
 - **`SushiToJsons`**: I modelli Sushi garantiscono che i dati JSON siano sempre validi e type-safe.
 
-### Esempio: `BlockData` e Validazione View
+###### Esempio: `BlockData` e Validazione View
 
 ```php
 // Modules/Cms/app/Datas/BlockData.php
@@ -4621,9 +3291,9 @@ class BlockData extends Data implements Wireable
 ```
 Questo approccio garantisce che ogni blocco sia sempre valido e che la sua view esista prima del rendering, un aspetto cruciale della "politica" di Cms.
 
-## 🧘 Zen: Semplicità e Auto-Scoperta
+##### 🧘 Zen: Semplicità e Auto-Scoperta
 
-### Principio: Il Contenuto si Auto-Organizza
+###### Principio: Il Contenuto si Auto-Organizza
 
 Lo "zen" di Cms si manifesta nella preferenza per l'auto-scoperta e le convenzioni rispetto alla configurazione esplicita. Il modulo mira a rendere la gestione dei contenuti il più intuitiva possibile.
 
@@ -4632,7 +3302,7 @@ Lo "zen" di Cms si manifesta nella preferenza per l'auto-scoperta e le convenzio
 - **Traduzione Automatica**: I modelli `BaseModelLang` gestiscono automaticamente le traduzioni, utilizzando la lingua primaria come fallback.
 - **View Components**: I componenti Blade (`Page`, `PageContent`) gestiscono automaticamente il rendering dei blocchi, senza configurazione esplicita.
 
-### Esempio: `PageContent` Component
+###### Esempio: `PageContent` Component
 
 ```php
 // Modules/Cms/app/View/Components/PageContent.php
@@ -4660,14 +3330,14 @@ class PageContent extends Component
 ```
 Questo componente incarna lo zen dell'auto-scoperta, creando automaticamente la pagina se non esiste e gestendo le traduzioni senza configurazione esplicita.
 
-## 📚 Riferimenti Interni
+##### 📚 Riferimenti Interni
 
-- [Documentazione Master del Progetto](../../../../docs/project-master-analysis.md)
-- [Filosofia Completa Laraxot](../../xot/docs/philosophy-complete.md)
-- [Regole Critiche di Architettura](../../xot/docs/critical-architecture-rules.md)
-- [Relazioni Ricorsive (Contratto)](../../xot/docs/recursive-relationships-contract.md)
-- [Documentazione Cms Blocks System](raccolta-funzionalita-parte-a.md#content-blocks-system-402f18952b)
-- [Documentazione Cms Architecture](../../architecture)
+- [Documentazione Master del Progetto](../../../../../../docs/project-master-analysis.md)
+- [Filosofia Completa Laraxot](../../../../xot/docs/philosophy-complete.md)
+- [Regole Critiche di Architettura](../../../../xot/docs/critical-architecture-rules.md)
+- [Relazioni Ricorsive (Contratto)](../../../../xot/docs/recursive-relationships-contract.md)
+- [Documentazione Cms Blocks System](raccolta-funzionalita.md#content-blocks-system-402f18952b)
+- [Documentazione Cms Architecture](raccolta-architettura.md)
 
 
 <a id="guidelines-ff5806c39c"></a>
@@ -4675,22 +3345,6 @@ Questo componente incarna lo zen dell'auto-scoperta, creando automaticamente la 
 ## guidelines
 
 Fonte `responsive/guidelines.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "guidelines"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "guidelines"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Linee Guida Responsive Design
 
@@ -4839,26 +3493,7 @@ Il design responsive è fondamentale per il successo di un sito web moderno, con
 
 ## concept
 
-Fonte `wiki/_templates/concept.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "concept"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "concept"
-issues: []
-discussions: []
-module: theme
-topic: concept
-canonical: ../../../../../Themes/docs/shared-components/concept.md
-status: stub
-~~~
-
-</details>
+Fonte `wiki/_templates/concept.md` · stato stub
 
 See canonical documentation: ../../../../../Themes/docs/shared-components/concept.md
 
@@ -4867,26 +3502,7 @@ See canonical documentation: ../../../../../Themes/docs/shared-components/concep
 
 ## entity
 
-Fonte `wiki/_templates/entity.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "entity"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "entity"
-issues: []
-discussions: []
-module: theme
-topic: entity
-canonical: ../../../../../Themes/docs/shared-components/entity-Modules.md
-status: stub
-~~~
-
-</details>
+Fonte `wiki/_templates/entity.md` · stato stub
 
 See canonical documentation: ../../../../../Themes/docs/shared-components/entity-Modules.md
 
@@ -4895,26 +3511,7 @@ See canonical documentation: ../../../../../Themes/docs/shared-components/entity
 
 ## source
 
-Fonte `wiki/_templates/source.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "source"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "source"
-issues: []
-discussions: []
-module: theme
-topic: source
-canonical: ../../../../../Themes/docs/shared-components/source.md
-status: stub
-~~~
-
-</details>
+Fonte `wiki/_templates/source.md` · stato stub
 
 See canonical documentation: ../../../../../Themes/docs/shared-components/source.md
 
@@ -4923,41 +3520,20 @@ See canonical documentation: ../../../../../Themes/docs/shared-components/source
 
 ## Memories Index
 
-Fonte `wiki/memories/index.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "index"
-issues: []
-discussions: []
-title: "Memories Index"
-type: index
-created: 2026-05-11
-updated: 2026-05-11
-tags: [memories, index, on-demand]
-related:
-  - ../rules/00-TRIGGER_MAP.md
-  - ../rules/on-demand-pattern.md
-status: draft
-~~~
-
-</details>
-
-# Memories Index
+Fonte `wiki/memories/index.md` · stato draft
 
 Le Memories progettuali vivono qui, nel wiki del Module **Cms**, e vengono caricate **on-demand**.
 
 > Vedi anche → [Trigger Map](../rules/00-TRIGGER_MAP.md)
 
-## Regola
+#### Regola
 
 1. individua il trigger del task
 2. consulta `../rules/00-TRIGGER_MAP.md`
 3. se serve, esegui `qmd search "<topic>"`
 4. leggi solo la Memories wiki pertinente
 
-## Pattern di caricamento
+#### Pattern di caricamento
 
 | Pattern | Comando |
 |---------|---------|
@@ -4965,13 +3541,13 @@ Le Memories progettuali vivono qui, nel wiki del Module **Cms**, e vengono caric
 | Ricerca semantica | `qmd search "<topic>"` |
 | Via trigger map | Consulta `../rules/00-TRIGGER_MAP.md` |
 
-## Note
+#### Note
 
 - La sorgente di verita' per le Memories e' sempre il wiki locale
 - Non embeddare Memories nei prompt di avvio
 - Per Memories globali, consulta il [wiki root](../../docs/wiki/memories/index.md)
 
-## Aggiungere una Nuova MEMORIES
+#### Aggiungere una Nuova MEMORIES
 
 1. Crea `../memories/<nome>.md` con contenuto completo
 2. Aggiungi la voce in `../rules/00-TRIGGER_MAP.md`
@@ -4981,26 +3557,9 @@ Le Memories progettuali vivono qui, nel wiki del Module **Cms**, e vengono caric
 
 <a id="readme-33175a5247"></a>
 
-## README
+## LLM Wiki (module)
 
 Fonte `wiki/readme.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "README"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "README"
-issues: []
-discussions: []
-~~~
-
-</details>
-
-# LLM Wiki (module)
 
 This folder is the module's LLM wiki (docs/wiki). Use it to store synthesized, curated docs optimized for LLM ingestion.
 
@@ -5010,7 +3569,7 @@ Structure:
 - archived/: historical/obsolete docs
 
 Use qmd to serve or convert these documents (https://github.com/tobi/qmd).
-# LLM Wiki
+### LLM Wiki
 
 Questa cartella contiene pagine curate per l'uso con LLM (wiki). Mettere qui sintesi, convenzioni e pagine curate.
 
@@ -5020,22 +3579,6 @@ Questa cartella contiene pagine curate per l'uso con LLM (wiki). Mettere qui sin
 ## resource table columns
 
 Fonte `wiki/resource-table-columns.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "resource table columns"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "resource table columns"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Resource table columns
 
@@ -5054,38 +3597,18 @@ Sources: `app/Models`, `database/migrations`, existing resource `Pages/List*.php
 
 Fonte `wiki/rules/index.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "index"
-issues: []
-discussions: []
-title: "Rules Index"
-type: index
-created: 2026-05-11
-updated: 2026-05-11
-tags: [rules, index, on-demand]
-related:
-  - ../rules/00-TRIGGER_MAP.md
-  - ../rules/on-demand-pattern.md
-~~~
-
-</details>
-
-# Rules Index
-
 Le Rules progettuali vivono qui, nel wiki del Module **Cms**, e vengono caricate **on-demand**.
 
 > Vedi anche → [Trigger Map](../rules/00-TRIGGER_MAP.md)
 
-## Regola
+#### Regola
 
 1. individua il trigger del task
 2. consulta `../rules/00-TRIGGER_MAP.md`
 3. se serve, esegui `qmd search "<topic>"`
 4. leggi solo la Rules wiki pertinente
 
-## Pattern di caricamento
+#### Pattern di caricamento
 
 | Pattern | Comando |
 |---------|---------|
@@ -5093,13 +3616,13 @@ Le Rules progettuali vivono qui, nel wiki del Module **Cms**, e vengono caricate
 | Ricerca semantica | `qmd search "<topic>"` |
 | Via trigger map | Consulta `../rules/00-TRIGGER_MAP.md` |
 
-## Note
+#### Note
 
 - La sorgente di verita' per le Rules e' sempre il wiki locale
 - Non embeddare Rules nei prompt di avvio
 - Per Rules globali, consulta il [wiki root](../../docs/wiki/rules/index.md)
 
-## Aggiungere una Nuova RULES
+#### Aggiungere una Nuova RULES
 
 1. Crea `../rules/<nome>.md` con contenuto completo
 2. Aggiungi la voce in `../rules/00-TRIGGER_MAP.md`
@@ -5112,22 +3635,6 @@ Le Rules progettuali vivono qui, nel wiki del Module **Cms**, e vengono caricate
 ## schema
 
 Fonte `wiki/schema.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "schema"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "schema"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Cms Module — Wiki Schema
 
@@ -5166,30 +3673,36 @@ qmd search "cms page" -c mod-cms
 
 <a id="scopo-48181c2483"></a>
 
-## Cms — scopo (wiki)
+## Cms — Scopo (BMAD)
 
-Fonte `wiki/scopo.md`
+Fonte `wiki/scopo.md` · stato active
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
-qmd: "cms wiki scopo rimando docs/scopo"
+qmd: "scopo"
 issues: []
 discussions: []
-title: "Cms — scopo (wiki)"
-type: note
+title: "Scopo"
 status: active
-updated: 2026-10-20
-tags: [docs, cms, wiki]
 ~~~
 
 </details>
 
+**Bold**: Gestione contenuti, pagine Folio, blocchi, componenti Blade, CMS pubblico.
+**Minimal**: Actions (GetCmsViewAction), Filament Resources, Model/Presenters; docs/wiki e docs/bmad presenti.
+**Actionable**: Riferimento: `docs/bmad/stories/0002-cms-folio-locale-auth-redirect.md`; `docs/architecture/`.
+**Durable**: Scopo CMS (contenuti + frontoffice); PHPStan non corretto, solo documentato stato docs.
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
 # Cms — Scopo (wiki)
-
-Canonico: [../scopo.md](raccolta-funzionalita-parte-f.md#scopo-5d013d0bdc).
-
+Canonico: [../scopo.md](raccolta-funzionalita-parte-a.md#scopo-5d013d0bdc).
 Breve: contenuti pubblici, pagine Folio, blocchi tipizzati; la resa visuale e' del tema. Story utile: `docs/bmad/stories/` e [../architecture/](../../architecture).
+~~~~~~
+
+</details>
 
 
 <a id="footer-ui-7141051429"></a>

@@ -3,7 +3,8 @@ title: "Cms · Architettura parte a"
 type: reference
 qmd: "Cms Architettura parte a indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Cms · Architettura parte a
@@ -12,10 +13,10 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 
 - [Rimando a modular_architecture_update_summary.md](#modular-architecture-update-sumy-371c9b677d) · `modular-architecture-update-sumy.md`
 - [NestedSet Migration Best Practices - CMS Module](#nestedset-migration-best-practices-fa92d045a3) · `nestedset-migration-best-practices.md`
-- [On-Demand Pattern — Module Cms](#on-demand-pattern-1df90351a0) · `on-demand-pattern.md`
+- [On-Demand Pattern — Module **Cms**](#on-demand-pattern-1df90351a0) · `on-demand-pattern.md` · stato draft
 - [page block data resolution](#page-block-data-resolution-5a027ba864) · `page-block-data-resolution.md`
 - [state pattern](#state-pattern-55f03a09d8) · `patterns/state-pattern.md`
-- [state](#state-c3b0f832ef) · `patterns/state.md`
+- [Pattern State in Laravel](#state-c3b0f832ef) · `patterns/state.md` · stato draft
 - [Queueable Actions — Cms Module](#queueable-actions-c2ff2aa791) · `queueable-actions.md`
 - [modular architecture update summary 1](#modular-architecture-update-summary-1-2a6cda0291) · `raw/root-import/modular-architecture-update-summary-1.md`
 - [modular architecture update summary 2](#modular-architecture-update-summary-2-6ac6086c94) · `raw/root-import/modular-architecture-update-summary-2.md`
@@ -34,24 +35,7 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 
 ## Rimando a modular_architecture_update_summary.md
 
-Fonte `modular-architecture-update-sumy.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "modular architecture update sumy"
-issues: []
-discussions: []
-title: "Rimando a modular_architecture_update_summary.md"
-description: "Documento unificato: il contenuto canonico vive in modular_architecture_update_summary.md."
-status: merged
-~~~
-
-</details>
+Fonte `modular-architecture-update-sumy.md` · stato merged
 
 # Documento unificato
 
@@ -63,28 +47,6 @@ Questo file era un duplicato esatto. Il contenuto canonico si trova in [modular_
 ## NestedSet Migration Best Practices - CMS Module
 
 Fonte `nestedset-migration-best-practices.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "NestedSet Migration Best Practices - CMS Module"
-type: documentation
-tags: [cms, nestedset, recursive-relationships, migrations]
-module: Cms
-created: 2026-06-11
-updated: 2026-06-11
-qmd: "Cms nestedset migration menu recursive relationships vendor trait direct"
-story: STORY-346
-issues:
-  - "https://github.com/laraxot/module_xot_fila5/issues/39"
-discussions:
-  - "https://github.com/laraxot/module_xot_fila5/discussions/40"
-related:
-  - ../../Xot/docs/recursive-relationships-vendor-direct.md
-status: draft
-~~~
-
-</details>
 
 # NestedSet Migration Best Practices - CMS Module
 
@@ -390,52 +352,31 @@ return new class extends XotBaseMigration
 
 <a id="on-demand-pattern-1df90351a0"></a>
 
-## On-Demand Pattern — Module Cms
+## On-Demand Pattern — Module **Cms**
 
-Fonte `on-demand-pattern.md`
+Fonte `on-demand-pattern.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+**Fonte canonica**: [../../docs/wiki/rules/on-demand-pattern.md](../../../../../../docs/wiki/rules/on-demand-pattern.md)
 
-~~~yaml
-qmd: "on demand pattern"
-issues: []
-discussions: []
-title: "On-Demand Pattern — Module Cms"
-type: documentation
-created: 2026-05-11
-updated: 2026-05-11
-tags: [on-demand, pattern, wiki, qmd]
-related:
-  - ../../../../docs/wiki/rules/on-demand-pattern.md
-  - ../../../../docs/wiki/concepts/llm-wiki-operational-discipline.md
-status: draft
-~~~
-
-</details>
-
-# On-Demand Pattern — Module **Cms**
-
-**Fonte canonica**: [../../docs/wiki/rules/on-demand-pattern.md](../../../../docs/wiki/rules/on-demand-pattern.md)
-
-## Principio
+#### Principio
 
 Questo Module segue il **pattern on-demand** per rules, skills, commands e memories:
 
 - ✅ **Vivono solo nel wiki** — ../../docs/wiki/
-- ✅ **Caricati on-demand** — via trigger map o
+- ✅ **Caricati on-demand** — via trigger map o 
 - ❌ **NON pre-caricati** — mai embeddare nei bootstrap files
 - ❌ **Nessuna duplicazione** — wiki = sorgente di verità unica
 
-## Perché On-Demand?
+#### Perché On-Demand?
 
 1. **Contesto minimo** — Carico solo le regole pertinenti al task corrente
 2. **Token efficient** — Nessun carico inutile all'avvio (~50K → ~2K token)
 3. **Scalabile** — Aggiungere nuove rules non richiede modifiche ai bootstrap
 4. **Manutenibile** — Una sola fonte di verità (wiki)
 
-## Come Funziona
+#### Come Funziona
 
-### Step-by-Step
+##### Step-by-Step
 
 ```bash
 # 1. Identifico il trigger nel task
@@ -450,12 +391,12 @@ qmd search "<topic>"
 # 4. Applico la regola/skill/command/memory
 ```
 
-### Local vs Global
+##### Local vs Global
 
 - **Locali** → Usa  (module-specific)
 - **Globali** → Usa  (project-wide)
 
-## Struttura di Questo Modulo
+#### Struttura di Questo Modulo
 
 ```
 ./laravel/Modules/Cms/docs/
@@ -467,7 +408,7 @@ qmd search "<topic>"
 └── on-demand-pattern.md     # Questo file
 ```
 
-## Quick Reference
+#### Quick Reference
 
 | Bisogno | Azione |
 |---------|--------|
@@ -476,22 +417,22 @@ qmd search "<topic>"
 | Ricerca locale | `qmd search "topic" -c Cms` |
 | Wiki locale | `Read ./laravel/Modules/Cms/docs/wiki/index.md` |
 
-## Regole Critiche per Module
+#### Regole Critiche per Module
 
 1. **Nessun bootstrap pesante** — Non elencare rules in AGENTS.md o CLAUDE.md
 2. **Carica only what you need** — Ogni task carica max 3-5 file
 3. **Mantieni la wiki aggiornata** — Dopo ogni task, aggiorna ./laravel/Modules/Cms/docs/wiki/log.md
 4. **Rispetta la trigger map** — Se esiste, usala; altrimenti usa qmd search
 
-## Eccezioni
+#### Eccezioni
 
 - **Emergency fixes**: Puoi caricare regole aggiuntive se bloccante
 - **Cross-module**: Quando un task tocca più moduli, carica i rispettivi local wiki
 
-## Riferimenti
+#### Riferimenti
 
-- [Global On-Demand Pattern](../../../../docs/wiki/rules/on-demand-pattern.md)
-- [LLM Wiki Operational Discipline](../../../../docs/wiki/concepts/llm-wiki-operational-discipline.md)
+- [Global On-Demand Pattern](../../../../../../docs/wiki/rules/on-demand-pattern.md)
+- [LLM Wiki Operational Discipline](../../../../../../docs/wiki/concepts/llm-wiki-operational-discipline.md)
 - [Trigger Map](../../../../../../docs/wiki/rules/00-TRIGGER_MAP.md)
 - [Module Wiki Index](../index.md)
 
@@ -504,22 +445,6 @@ qmd search "<topic>"
 ## page block data resolution
 
 Fonte `page-block-data-resolution.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "page block data resolution"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "page block data resolution"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Page Block Data Resolution
 
@@ -552,22 +477,6 @@ This fix ensures that when `events.json` specifies a `query`, the `GetBlockQuery
 ## state pattern
 
 Fonte `patterns/state-pattern.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "state pattern"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "state pattern"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Pattern State in Laravel
 
@@ -858,37 +767,19 @@ class StateTest extends TestCase
 
 <a id="state-c3b0f832ef"></a>
 
-## state
+## Pattern State in Laravel
 
-Fonte `patterns/state.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "state"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "state"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Pattern State in Laravel
+Fonte `patterns/state.md` · stato draft
 
 Questa documentazione descrive l'implementazione del pattern State in Laravel, basata sulla serie "Laravel Beyond CRUD" e adattata alle esigenze del progetto il progetto.
 
-## Introduzione
+#### Introduzione
 
 Il pattern State è uno dei modi migliori per aggiungere comportamenti specifici agli stati dei modelli, mantenendo il codice pulito e organizzato. È particolarmente utile quando si ha a che fare con modelli che possono trovarsi in diversi stati e devono comportarsi in modo diverso in base al loro stato corrente.
 
-## Implementazione Base
+#### Implementazione Base
 
-### 1. Classe State Astratta
+##### 1. Classe State Astratta
 
 ```php
 <?php
@@ -915,7 +806,7 @@ abstract class InvoiceState
 }
 ```
 
-### 2. Stati Concreti
+##### 2. Stati Concreti
 
 ```php
 <?php
@@ -955,7 +846,7 @@ class PaidState extends InvoiceState
 }
 ```
 
-### 3. Integrazione nel Modello
+##### 3. Integrazione nel Modello
 
 ```php
 <?php
@@ -990,9 +881,9 @@ class Invoice extends Model
 }
 ```
 
-## Transizioni di Stato
+#### Transizioni di Stato
 
-### 1. Classe Base per Transizioni
+##### 1. Classe Base per Transizioni
 
 ```php
 <?php
@@ -1024,7 +915,7 @@ abstract class InvoiceStateTransition
 }
 ```
 
-### 2. Transizione Specifica
+##### 2. Transizione Specifica
 
 ```php
 <?php
@@ -1054,23 +945,23 @@ class PendingToPaidTransition extends InvoiceStateTransition
 }
 ```
 
-## Utilizzo
+#### Utilizzo
 
-### 1. Transizione Base
+##### 1. Transizione Base
 
 ```php
 $invoice->state = new PaidState($invoice);
 $invoice->save();
 ```
 
-### 2. Transizione con Classe Dedicata
+##### 2. Transizione con Classe Dedicata
 
 ```php
 $transition = new PendingToPaidTransition($invoice);
 $transition->handle();
 ```
 
-### 3. Query Builder Personalizzato
+##### 3. Query Builder Personalizzato
 
 ```php
 <?php
@@ -1089,7 +980,7 @@ class InvoiceQueryBuilder extends Builder
 }
 ```
 
-## Best Practices
+#### Best Practices
 
 1. **Separazione delle Responsabilità**
    - Ogni stato dovrebbe essere una classe separata
@@ -1136,7 +1027,7 @@ class InvoiceStateTest extends TestCase
 }
 ```
 
-## Vantaggi del Pattern State
+#### Vantaggi del Pattern State
 
 1. **Manutenibilità**
    - Codice più organizzato e facile da mantenere
@@ -1153,7 +1044,7 @@ class InvoiceStateTest extends TestCase
    - Regole di business esplicite
    - Facile da testare
 
-## Casi d'Uso in il progetto
+#### Casi d'Uso in il progetto
 
 1. **Gestione Appuntamenti**
    ```php
@@ -1183,7 +1074,7 @@ class InvoiceStateTest extends TestCase
    - DocumentRejectedState
    ```
 
-## Riferimenti
+#### Riferimenti
 
 - [Laravel Beyond CRUD: States](https://stitcher.io/blog/laravel-beyond-crud-05-states)
 - [Spatie State Package](https://github.com/spatie/laravel-model-states)
@@ -1195,25 +1086,6 @@ class InvoiceStateTest extends TestCase
 ## Queueable Actions — Cms Module
 
 Fonte `queueable-actions.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "queueable actions"
-issues: []
-discussions: []
-title: "Queueable Actions — Cms Module"
-type: concept
-created: 2026-07-12
-updated: 2026-07-12
-confidence: high
-tags: [queueable-action, spatie, architecture, laraxot, cms]
-related:
-  - Modules/Xot/docs/queueable-actions.md
-status: draft
-~~~
-
-</details>
 
 # Queueable Actions — Cms Module Doctrine
 
@@ -1274,259 +1146,15 @@ vendor/bin/pint Modules/Cms/app/Actions
 
 Fonte `raw/root-import/modular-architecture-update-summary-1.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [🏗️ RIEPILOGO AGGIORNAMENTO: Regole Architetturali Modulari](../argomenti/architettura.md#modular-architecture-update-summary-a8359244d5). Originale: `git show f6c6bfbc93:laravel/Modules/Cms/docs/wiki/reference/raccolta-architettura-parte-a.md`.
 
-~~~yaml
-title: "modular architecture update summary 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "modular architecture update summary 1"
-issues: []
-discussions: []
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# 🏗️ RIEPILOGO AGGIORNAMENTO: Regole Architetturali Modulari
-
-## PRINCIPIO FONDAMENTALE CRISTALLIZZATO
-
-**Il modulo User è un modulo BASE che NON può MAI dipendere da <nome progetto>. È <nome progetto> che può dipendere da User, non il contrario!**
-
-Ho aggiornato COMPLETAMENTE il sistema di memoria e documentazione per cristallizzare questa regola architetturale critica.
-
-## 📐 GERARCHIA MODULARE DEFINITA
-
-### Livello 1: Moduli Base
-- **Xot** - Framework base
-- **User** - Autenticazione base
-- **Geo** - Gestione geografica base
-- **UI** - Componenti UI base
-
-### Livello 2: Moduli Specifici
-- **<nome progetto>** - Business logic sanitaria
-- **Patient** - Gestione pazienti
-- **Studio** - Gestione studi medici
-- **Appointment** - Gestione appuntamenti
-
-### REGOLA ASSOLUTA IMPLEMENTATA
-```
-Livello 2 → Livello 1    ✅ SEMPRE
-Livello 1 → Livello 2    ❌ MAI
-```
-
-## 📋 AGGIORNAMENTI COMPLETATI
-
-### 🧠 **Memoria AI**
-- ✅ Memory ID: 6918979 - Aggiornata con principio architetturale ASSOLUTO
-- ✅ Violazione identificata: UserTypeRegistrationsChartWidget da spostare
-- ✅ Gerarchia modulare completa definita
-
-### 📁 **Laravel AI Guidelines**
-- ✅ `modular-architecture-critical-rules.md` - Regole complete e dettagliate
-- ✅ `dependency-direction-enforcement.md` - Sistema di enforcement
-- ✅ `modular-architecture-dependency-rules.md` - Regole base esistenti
-
-### 📚 **Documentazione Root**
-- ✅ `modular-architecture-dependency-rules.md` - Documentazione completa
-- ✅ `modular-architecture-enforcement.md` - Sistema di controllo e correzione
-- ✅ `architectural-principles-index.md` - NUOVO indice supremo
-- ✅ `ARCHITECTURAL_VIOLATION_FIX_PLAN.md` - Piano correzione violazione
-
-### ⚙️ **Regole Sistema**
-- ✅ `.windsurf/rules/modular-architecture-critical.mdc` - NUOVO
-- ✅ `.cursor/rules/modular-architecture-critical.mdc` - NUOVO
-- ✅ `.windsurf/rules/modular-architecture-dependency-rules.mdc` - Aggiornato
-- ✅ `.cursor/rules/modular-architecture-dependency-rules.mdc` - Aggiornato
-
-## 🚨 VIOLAZIONE CRITICA IDENTIFICATA E DOCUMENTATA
-
-### Problema Trovato
-- **File**: `Modules/User/app/Filament/Widgets/UserTypeRegistrationsChartWidget.php`
-- **Violazione**: `use Modules\<nome progetto>\Models\Patient;`
-- **Impatto**: Modulo BASE che dipende da modulo SPECIFICO
-
-### Documentazione Violazione
-- ✅ `ARCHITECTURAL_VIOLATION_FIX_PLAN.md` - Piano dettagliato
-- ✅ Script di verifica per identificare violazioni
-- ✅ Procedura di correzione step-by-step
-- ✅ Sistema di prevenzione future violazioni
-
-## 🎯 BENEFICI DELL'ARCHITETTURA CORRETTA
-
-### 1. **Riusabilità Massima**
-- Moduli base utilizzabili in progetti diversi
-- User riutilizzabile per e-commerce, blog, CRM
-- Geo riutilizzabile per qualsiasi app geografica
-
-### 2. **Manutenibilità Ottimale**
-- Modifiche isolate nei moduli specifici
-- Evoluzione indipendente dei domini
-- Refactoring sicuro e controllato
-
-### 3. **Testabilità Superiore**
-- Test indipendenti dei moduli base
-- Mock e stub semplificati
-- Test di integrazione focalizzati
-
-### 4. **Scalabilità Architettuale**
-- Aggiunta moduli senza impatti
-- Estensione naturale del sistema
-- Crescita controllata e sostenibile
-
-## 🔍 SISTEMA DI CONTROLLO IMPLEMENTATO
-
-### Comandi di Verifica
-```bash
-# Deve restituire NIENTE per architettura pulita
-grep -r "<nome progetto>" Modules/User/ --include="*.php"
-grep -r "Patient" Modules/User/ --include="*.php"
-grep -r "Studio" Modules/User/ --include="*.php"
-```
-
-### Script Automatici
-- ✅ `check-architecture.sh` - Controllo violazioni
-- ✅ `fix-dependencies.sh` - Correzione automatica
-- ✅ Pre-commit hooks - Prevenzione violazioni
-- ✅ CI/CD integration - Controllo continuo
-
-## 📋 CHECKLIST ARCHITETTUALE DEFINITA
-
-Prima di aggiungere QUALSIASI dipendenza:
-
-- [ ] Ho identificato quale modulo è BASE e quale è SPECIFICO?
-- [ ] La dipendenza va dal SPECIFICO verso il BASE?
-- [ ] NON sto facendo dipendere un modulo BASE da uno SPECIFICO?
-- [ ] Il modulo BASE può essere riutilizzato in altri progetti?
-- [ ] Non sto creando dipendenze circolari?
-- [ ] Il widget/componente è nel modulo giusto per la sua responsabilità?
-
-## 🔧 PATTERN DI IMPLEMENTAZIONE CORRETTI
-
-### ✅ Modulo Base (User)
-```php
-namespace Modules\User\Models;
-class User extends BaseModel
-{
-    // SOLO funzionalità base
-    // NESSUN riferimento a moduli specifici
-}
-```
-
-### ✅ Modulo Specifico (<nome progetto>)
-```php
-namespace Modules\<nome progetto>\Models;
-use Modules\User\Models\User as BaseUser; // CORRETTO
-
-class User extends BaseUser
-{
-    public function appointments() { ... }
-    public function patientProfile() { ... }
-}
-```
-
-### ❌ Violazione Critica
-```php
-// Nel modulo User - VIETATO!
-use Modules\<nome progetto>\Models\Appointment; // ERRORE!
-use Modules\<nome progetto>\Models\Patient;     // ERRORE!
-```
-
-## 📈 METRICHE DI QUALITÀ DEFINITE
-
-### KPI Target
-- **Violazioni dipendenze**: 0 (zero assoluto)
-- **Moduli base riutilizzabili**: 100%
-- **Accoppiamento cross-module**: Minimo
-- **Time to fix violations**: < 24h
-
-### KPI Attuali (DA CORREGGERE)
-- **Violazioni dipendenze**: 1 ❌
-- **Moduli base riutilizzabili**: 75% ❌
-- **Riusabilità User**: 0% ❌
-- **Accoppiamento cross-module**: Alto ❌
-
-## 🎯 AZIONI IMMEDIATE RICHIESTE
-
-### Priorità 1 (24h): Correzione Violazione
-- [ ] Spostare `UserTypeRegistrationsChartWidget` da User a <nome progetto>
-- [ ] Aggiornare namespace del widget
-- [ ] Rimuovere file originale dal modulo User
-- [ ] Verificare pulizia con script di controllo
-
-### Priorità 2 (48h): Sistema di Prevenzione
-- [ ] Implementare script di controllo automatico
-- [ ] Configurare git hooks pre-commit
-- [ ] Aggiungere controlli CI/CD
-
-### Priorità 3 (1 settimana): Certificazione Architettuale
-- [ ] Audit completo di tutti i moduli
-- [ ] Documentazione aggiornata
-- [ ] Training team su principi architetturali
-- [ ] Metriche di qualità implementate
-
-## ⚖️ FILOSOFIA ARCHITETTUALE IMPLEMENTATA
-
-> **"I moduli base devono essere completamente ignoranti della logica business specifica. Devono fornire solo le fondamenta su cui costruire, mai dettare cosa costruire."**
-
-### Principi Guida Assoluti
-1. **Separation of Concerns**: Ogni modulo ha una responsabilità precisa
-2. **Dependency Inversion**: Dipendi da astrazioni, non da implementazioni
-3. **Open/Closed Principle**: Base chiusi per modifiche, aperti per estensioni
-4. **Single Responsibility**: Un modulo, una responsabilità, un livello
-
-## 🔗 COLLEGAMENTI COMPLETI IMPLEMENTATI
-
-### Documentazione Principale
-- [Architectural Principles Index](docs/architectural-principles-index.md)
-- [Modular Architecture Dependency Rules](docs/modular-architecture-dependency-rules.md)
-- [Modular Architecture Enforcement](docs/modular-architecture-enforcement.md)
-
-### Guidelines AI
-- [Laravel AI - Critical Rules](laravel/.ai/guidelines/modular-architecture-critical-rules.md)
-- [Laravel AI - Enforcement](laravel/.ai/guidelines/dependency-direction-enforcement.md)
-
-### Regole Sistema
-- [Windsurf Rules](..windsurf/rules/modular-architecture-critical.mdc)
-- [Cursor Rules](.cursor/rules/modular-architecture-critical.mdc)
-
-## ✅ STATUS FINALE
-
-🏗️ **REGOLA ARCHITETTURALE COMPLETAMENTE IMPLEMENTATA**
-
-La regola "Il modulo User è un modulo BASE che NON può MAI dipendere da <nome progetto>" è ora:
-
-- ✅ Memorizzata nell'AI con dettagli completi
-- ✅ Documentata in 8 file di guidelines e documentazione
-- ✅ Presente nelle regole di sistema (Windsurf/Cursor)
-- ✅ Collegata bidirezionalmente tra tutti i file
-- ✅ Violazione identificata e piano di correzione creato
-- ✅ Sistema di controllo e prevenzione documentato
-- ✅ Impostata come CRITICA e NON NEGOZIABILE
-
-## 🚨 PROSSIMO STEP CRITICO
-
-**CORREGGERE IMMEDIATAMENTE** la violazione identificata spostando il widget dal modulo User al modulo <nome progetto>.
-
-Questa correzione è **CRITICA** per l'integrità architettuale del sistema.
-
----
+**🚨 PROSSIMO STEP CRITICO**
 
 title: "modular architecture update summary 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
 qmd: "modular architecture update summary 1"
-issues: []
-discussions: []
-**Questa regola è ora SUPREMA e ha precedenza su qualsiasi altra considerazione architettuale.**
-
-**Data implementazione**: Gennaio 2025
-**Status**: COMPLETATO - VIOLAZIONE DA CORREGGERE
-**Applicabilità**: UNIVERSALE - tutto il sistema modulare**
 
 
 <a id="modular-architecture-update-summary-2-6ac6086c94"></a>
@@ -1535,259 +1163,15 @@ discussions: []
 
 Fonte `raw/root-import/modular-architecture-update-summary-2.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [🏗️ RIEPILOGO AGGIORNAMENTO: Regole Architetturali Modulari](../argomenti/architettura.md#modular-architecture-update-summary-a8359244d5). Originale: `git show f6c6bfbc93:laravel/Modules/Cms/docs/wiki/reference/raccolta-architettura-parte-a.md`.
 
-~~~yaml
-title: "modular architecture update summary 2"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "modular architecture update summary 2"
-issues: []
-discussions: []
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# 🏗️ RIEPILOGO AGGIORNAMENTO: Regole Architetturali Modulari
-
-## PRINCIPIO FONDAMENTALE CRISTALLIZZATO
-
-**Il modulo User è un modulo BASE che NON può MAI dipendere da <nome progetto>. È <nome progetto> che può dipendere da User, non il contrario!**
-
-Ho aggiornato COMPLETAMENTE il sistema di memoria e documentazione per cristallizzare questa regola architetturale critica.
-
-## 📐 GERARCHIA MODULARE DEFINITA
-
-### Livello 1: Moduli Base
-- **Xot** - Framework base
-- **User** - Autenticazione base
-- **Geo** - Gestione geografica base
-- **UI** - Componenti UI base
-
-### Livello 2: Moduli Specifici
-- **<nome progetto>** - Business logic sanitaria
-- **Patient** - Gestione pazienti
-- **Studio** - Gestione studi medici
-- **Appointment** - Gestione appuntamenti
-
-### REGOLA ASSOLUTA IMPLEMENTATA
-```
-Livello 2 → Livello 1    ✅ SEMPRE
-Livello 1 → Livello 2    ❌ MAI
-```
-
-## 📋 AGGIORNAMENTI COMPLETATI
-
-### 🧠 **Memoria AI**
-- ✅ Memory ID: 6918979 - Aggiornata con principio architetturale ASSOLUTO
-- ✅ Violazione identificata: UserTypeRegistrationsChartWidget da spostare
-- ✅ Gerarchia modulare completa definita
-
-### 📁 **Laravel AI Guidelines**
-- ✅ `modular-architecture-critical-rules.md` - Regole complete e dettagliate
-- ✅ `dependency-direction-enforcement.md` - Sistema di enforcement
-- ✅ `modular-architecture-dependency-rules.md` - Regole base esistenti
-
-### 📚 **Documentazione Root**
-- ✅ `modular-architecture-dependency-rules.md` - Documentazione completa
-- ✅ `modular-architecture-enforcement.md` - Sistema di controllo e correzione
-- ✅ `architectural-principles-index.md` - NUOVO indice supremo
-- ✅ `ARCHITECTURAL_VIOLATION_FIX_PLAN.md` - Piano correzione violazione
-
-### ⚙️ **Regole Sistema**
-- ✅ `.windsurf/rules/modular-architecture-critical.mdc` - NUOVO
-- ✅ `.cursor/rules/modular-architecture-critical.mdc` - NUOVO
-- ✅ `.windsurf/rules/modular-architecture-dependency-rules.mdc` - Aggiornato
-- ✅ `.cursor/rules/modular-architecture-dependency-rules.mdc` - Aggiornato
-
-## 🚨 VIOLAZIONE CRITICA IDENTIFICATA E DOCUMENTATA
-
-### Problema Trovato
-- **File**: `Modules/User/app/Filament/Widgets/UserTypeRegistrationsChartWidget.php`
-- **Violazione**: `use Modules\<nome progetto>\Models\Patient;`
-- **Impatto**: Modulo BASE che dipende da modulo SPECIFICO
-
-### Documentazione Violazione
-- ✅ `ARCHITECTURAL_VIOLATION_FIX_PLAN.md` - Piano dettagliato
-- ✅ Script di verifica per identificare violazioni
-- ✅ Procedura di correzione step-by-step
-- ✅ Sistema di prevenzione future violazioni
-
-## 🎯 BENEFICI DELL'ARCHITETTURA CORRETTA
-
-### 1. **Riusabilità Massima**
-- Moduli base utilizzabili in progetti diversi
-- User riutilizzabile per e-commerce, blog, CRM
-- Geo riutilizzabile per qualsiasi app geografica
-
-### 2. **Manutenibilità Ottimale**
-- Modifiche isolate nei moduli specifici
-- Evoluzione indipendente dei domini
-- Refactoring sicuro e controllato
-
-### 3. **Testabilità Superiore**
-- Test indipendenti dei moduli base
-- Mock e stub semplificati
-- Test di integrazione focalizzati
-
-### 4. **Scalabilità Architettuale**
-- Aggiunta moduli senza impatti
-- Estensione naturale del sistema
-- Crescita controllata e sostenibile
-
-## 🔍 SISTEMA DI CONTROLLO IMPLEMENTATO
-
-### Comandi di Verifica
-```bash
-# Deve restituire NIENTE per architettura pulita
-grep -r "<nome progetto>" Modules/User/ --include="*.php"
-grep -r "Patient" Modules/User/ --include="*.php"
-grep -r "Studio" Modules/User/ --include="*.php"
-```
-
-### Script Automatici
-- ✅ `check-architecture.sh` - Controllo violazioni
-- ✅ `fix-dependencies.sh` - Correzione automatica
-- ✅ Pre-commit hooks - Prevenzione violazioni
-- ✅ CI/CD integration - Controllo continuo
-
-## 📋 CHECKLIST ARCHITETTUALE DEFINITA
-
-Prima di aggiungere QUALSIASI dipendenza:
-
-- [ ] Ho identificato quale modulo è BASE e quale è SPECIFICO?
-- [ ] La dipendenza va dal SPECIFICO verso il BASE?
-- [ ] NON sto facendo dipendere un modulo BASE da uno SPECIFICO?
-- [ ] Il modulo BASE può essere riutilizzato in altri progetti?
-- [ ] Non sto creando dipendenze circolari?
-- [ ] Il widget/componente è nel modulo giusto per la sua responsabilità?
-
-## 🔧 PATTERN DI IMPLEMENTAZIONE CORRETTI
-
-### ✅ Modulo Base (User)
-```php
-namespace Modules\User\Models;
-class User extends BaseModel
-{
-    // SOLO funzionalità base
-    // NESSUN riferimento a moduli specifici
-}
-```
-
-### ✅ Modulo Specifico (<nome progetto>)
-```php
-namespace Modules\<nome progetto>\Models;
-use Modules\User\Models\User as BaseUser; // CORRETTO
-
-class User extends BaseUser
-{
-    public function appointments() { ... }
-    public function patientProfile() { ... }
-}
-```
-
-### ❌ Violazione Critica
-```php
-// Nel modulo User - VIETATO!
-use Modules\<nome progetto>\Models\Appointment; // ERRORE!
-use Modules\<nome progetto>\Models\Patient;     // ERRORE!
-```
-
-## 📈 METRICHE DI QUALITÀ DEFINITE
-
-### KPI Target
-- **Violazioni dipendenze**: 0 (zero assoluto)
-- **Moduli base riutilizzabili**: 100%
-- **Accoppiamento cross-module**: Minimo
-- **Time to fix violations**: < 24h
-
-### KPI Attuali (DA CORREGGERE)
-- **Violazioni dipendenze**: 1 ❌
-- **Moduli base riutilizzabili**: 75% ❌
-- **Riusabilità User**: 0% ❌
-- **Accoppiamento cross-module**: Alto ❌
-
-## 🎯 AZIONI IMMEDIATE RICHIESTE
-
-### Priorità 1 (24h): Correzione Violazione
-- [ ] Spostare `UserTypeRegistrationsChartWidget` da User a <nome progetto>
-- [ ] Aggiornare namespace del widget
-- [ ] Rimuovere file originale dal modulo User
-- [ ] Verificare pulizia con script di controllo
-
-### Priorità 2 (48h): Sistema di Prevenzione
-- [ ] Implementare script di controllo automatico
-- [ ] Configurare git hooks pre-commit
-- [ ] Aggiungere controlli CI/CD
-
-### Priorità 3 (1 settimana): Certificazione Architettuale
-- [ ] Audit completo di tutti i moduli
-- [ ] Documentazione aggiornata
-- [ ] Training team su principi architetturali
-- [ ] Metriche di qualità implementate
-
-## ⚖️ FILOSOFIA ARCHITETTUALE IMPLEMENTATA
-
-> **"I moduli base devono essere completamente ignoranti della logica business specifica. Devono fornire solo le fondamenta su cui costruire, mai dettare cosa costruire."**
-
-### Principi Guida Assoluti
-1. **Separation of Concerns**: Ogni modulo ha una responsabilità precisa
-2. **Dependency Inversion**: Dipendi da astrazioni, non da implementazioni
-3. **Open/Closed Principle**: Base chiusi per modifiche, aperti per estensioni
-4. **Single Responsibility**: Un modulo, una responsabilità, un livello
-
-## 🔗 COLLEGAMENTI COMPLETI IMPLEMENTATI
-
-### Documentazione Principale
-- [Architectural Principles Index](docs/architectural-principles-index.md)
-- [Modular Architecture Dependency Rules](docs/modular-architecture-dependency-rules.md)
-- [Modular Architecture Enforcement](docs/modular-architecture-enforcement.md)
-
-### Guidelines AI
-- [Laravel AI - Critical Rules](laravel/.ai/guidelines/modular-architecture-critical-rules.md)
-- [Laravel AI - Enforcement](laravel/.ai/guidelines/dependency-direction-enforcement.md)
-
-### Regole Sistema
-- [Windsurf Rules](..windsurf/rules/modular-architecture-critical.mdc)
-- [Cursor Rules](.cursor/rules/modular-architecture-critical.mdc)
-
-## ✅ STATUS FINALE
-
-🏗️ **REGOLA ARCHITETTURALE COMPLETAMENTE IMPLEMENTATA**
-
-La regola "Il modulo User è un modulo BASE che NON può MAI dipendere da <nome progetto>" è ora:
-
-- ✅ Memorizzata nell'AI con dettagli completi
-- ✅ Documentata in 8 file di guidelines e documentazione
-- ✅ Presente nelle regole di sistema (Windsurf/Cursor)
-- ✅ Collegata bidirezionalmente tra tutti i file
-- ✅ Violazione identificata e piano di correzione creato
-- ✅ Sistema di controllo e prevenzione documentato
-- ✅ Impostata come CRITICA e NON NEGOZIABILE
-
-## 🚨 PROSSIMO STEP CRITICO
-
-**CORREGGERE IMMEDIATAMENTE** la violazione identificata spostando il widget dal modulo User al modulo <nome progetto>.
-
-Questa correzione è **CRITICA** per l'integrità architettuale del sistema.
-
----
+**🚨 PROSSIMO STEP CRITICO**
 
 title: "modular architecture update summary 2"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
 qmd: "modular architecture update summary 2"
-issues: []
-discussions: []
-**Questa regola è ora SUPREMA e ha precedenza su qualsiasi altra considerazione architettuale.**
-
-**Data implementazione**: Gennaio 2025
-**Status**: COMPLETATO - VIOLAZIONE DA CORREGGERE
-**Applicabilità**: UNIVERSALE - tutto il sistema modulare**
 
 
 <a id="modular-architecture-update-summary-3-a5f906fcc0"></a>
@@ -1796,489 +1180,15 @@ discussions: []
 
 Fonte `raw/root-import/modular-architecture-update-summary-3.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [🏗️ RIEPILOGO AGGIORNAMENTO: Regole Architetturali Modulari](../argomenti/architettura.md#modular-architecture-update-summary-a8359244d5). Originale: `git show f6c6bfbc93:laravel/Modules/Cms/docs/wiki/reference/raccolta-architettura-parte-a.md`.
 
-~~~yaml
-title: "modular architecture update summary 3"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "modular architecture update summary 3"
-issues: []
-discussions: []
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# 🏗️ RIEPILOGO AGGIORNAMENTO: Regole Architetturali Modulari
-
-## PRINCIPIO FONDAMENTALE CRISTALLIZZATO
-
-**Il modulo User è un modulo BASE che NON può MAI dipendere da <nome progetto>. È <nome progetto> che può dipendere da User, non il contrario!**
-
-Ho aggiornato COMPLETAMENTE il sistema di memoria e documentazione per cristallizzare questa regola architetturale critica.
-
-## 📐 GERARCHIA MODULARE DEFINITA
-
-### Livello 1: Moduli Base
-- **Xot** - Framework base
-- **User** - Autenticazione base
-- **Geo** - Gestione geografica base
-- **UI** - Componenti UI base
-
-### Livello 2: Moduli Specifici
-- **<nome progetto>** - Business logic sanitaria
-- **Patient** - Gestione pazienti
-- **Studio** - Gestione studi medici
-- **Appointment** - Gestione appuntamenti
-
-### REGOLA ASSOLUTA IMPLEMENTATA
-```
-Livello 2 → Livello 1    ✅ SEMPRE
-Livello 1 → Livello 2    ❌ MAI
-```
-
-## 📋 AGGIORNAMENTI COMPLETATI
-
-### 🧠 **Memoria AI**
-- ✅ Memory ID: 6918979 - Aggiornata con principio architetturale ASSOLUTO
-- ✅ Violazione identificata: UserTypeRegistrationsChartWidget da spostare
-- ✅ Gerarchia modulare completa definita
-
-### 📁 **Laravel AI Guidelines**
-- ✅ `modular-architecture-critical-rules.md` - Regole complete e dettagliate
-- ✅ `dependency-direction-enforcement.md` - Sistema di enforcement
-- ✅ `modular-architecture-dependency-rules.md` - Regole base esistenti
-
-### 📚 **Documentazione Root**
-- ✅ `modular-architecture-dependency-rules.md` - Documentazione completa
-- ✅ `modular-architecture-enforcement.md` - Sistema di controllo e correzione
-- ✅ `architectural-principles-index.md` - NUOVO indice supremo
-- ✅ `ARCHITECTURAL_VIOLATION_FIX_PLAN.md` - Piano correzione violazione
-
-### ⚙️ **Regole Sistema**
-- ✅ `.windsurf/rules/modular-architecture-critical.mdc` - NUOVO
-- ✅ `.cursor/rules/modular-architecture-critical.mdc` - NUOVO
-- ✅ `.windsurf/rules/modular-architecture-dependency-rules.mdc` - Aggiornato
-- ✅ `.cursor/rules/modular-architecture-dependency-rules.mdc` - Aggiornato
-
-## 🚨 VIOLAZIONE CRITICA IDENTIFICATA E DOCUMENTATA
-
-### Problema Trovato
-- **File**: `Modules/User/app/Filament/Widgets/UserTypeRegistrationsChartWidget.php`
-- **Violazione**: `use Modules\<nome progetto>\Models\Patient;`
-- **Impatto**: Modulo BASE che dipende da modulo SPECIFICO
-
-### Documentazione Violazione
-- ✅ `ARCHITECTURAL_VIOLATION_FIX_PLAN.md` - Piano dettagliato
-- ✅ Script di verifica per identificare violazioni
-- ✅ Procedura di correzione step-by-step
-- ✅ Sistema di prevenzione future violazioni
-
-## 🎯 BENEFICI DELL'ARCHITETTURA CORRETTA
-
-### 1. **Riusabilità Massima**
-- Moduli base utilizzabili in progetti diversi
-- User riutilizzabile per e-commerce, blog, CRM
-- Geo riutilizzabile per qualsiasi app geografica
-
-### 2. **Manutenibilità Ottimale**
-- Modifiche isolate nei moduli specifici
-- Evoluzione indipendente dei domini
-- Refactoring sicuro e controllato
-
-### 3. **Testabilità Superiore**
-- Test indipendenti dei moduli base
-- Mock e stub semplificati
-- Test di integrazione focalizzati
-
-### 4. **Scalabilità Architettuale**
-- Aggiunta moduli senza impatti
-- Estensione naturale del sistema
-- Crescita controllata e sostenibile
-
-## 🔍 SISTEMA DI CONTROLLO IMPLEMENTATO
-
-### Comandi di Verifica
-```bash
-# Deve restituire NIENTE per architettura pulita
-grep -r "<nome progetto>" Modules/User/ --include="*.php"
-grep -r "Patient" Modules/User/ --include="*.php"
-grep -r "Studio" Modules/User/ --include="*.php"
-```
-
-### Script Automatici
-- ✅ `check-architecture.sh` - Controllo violazioni
-- ✅ `fix-dependencies.sh` - Correzione automatica
-- ✅ Pre-commit hooks - Prevenzione violazioni
-- ✅ CI/CD integration - Controllo continuo
-
-## 📋 CHECKLIST ARCHITETTUALE DEFINITA
-
-Prima di aggiungere QUALSIASI dipendenza:
-
-- [ ] Ho identificato quale modulo è BASE e quale è SPECIFICO?
-- [ ] La dipendenza va dal SPECIFICO verso il BASE?
-- [ ] NON sto facendo dipendere un modulo BASE da uno SPECIFICO?
-- [ ] Il modulo BASE può essere riutilizzato in altri progetti?
-- [ ] Non sto creando dipendenze circolari?
-- [ ] Il widget/componente è nel modulo giusto per la sua responsabilità?
-
-## 🔧 PATTERN DI IMPLEMENTAZIONE CORRETTI
-
-### ✅ Modulo Base (User)
-```php
-namespace Modules\User\Models;
-class User extends BaseModel
-{
-    // SOLO funzionalità base
-    // NESSUN riferimento a moduli specifici
-}
-```
-
-### ✅ Modulo Specifico (<nome progetto>)
-```php
-namespace Modules\<nome progetto>\Models;
-use Modules\User\Models\User as BaseUser; // CORRETTO
-
-class User extends BaseUser
-{
-    public function appointments() { ... }
-    public function patientProfile() { ... }
-}
-```
-
-### ❌ Violazione Critica
-```php
-// Nel modulo User - VIETATO!
-use Modules\<nome progetto>\Models\Appointment; // ERRORE!
-use Modules\<nome progetto>\Models\Patient;     // ERRORE!
-```
-
-## 📈 METRICHE DI QUALITÀ DEFINITE
-
-### KPI Target
-- **Violazioni dipendenze**: 0 (zero assoluto)
-- **Moduli base riutilizzabili**: 100%
-- **Accoppiamento cross-module**: Minimo
-- **Time to fix violations**: < 24h
-
-### KPI Attuali (DA CORREGGERE)
-- **Violazioni dipendenze**: 1 ❌
-- **Moduli base riutilizzabili**: 75% ❌
-- **Riusabilità User**: 0% ❌
-- **Accoppiamento cross-module**: Alto ❌
-
-## 🎯 AZIONI IMMEDIATE RICHIESTE
-
-### Priorità 1 (24h): Correzione Violazione
-- [ ] Spostare `UserTypeRegistrationsChartWidget` da User a <nome progetto>
-- [ ] Aggiornare namespace del widget
-- [ ] Rimuovere file originale dal modulo User
-- [ ] Verificare pulizia con script di controllo
-
-### Priorità 2 (48h): Sistema di Prevenzione
-- [ ] Implementare script di controllo automatico
-- [ ] Configurare git hooks pre-commit
-- [ ] Aggiungere controlli CI/CD
-
-### Priorità 3 (1 settimana): Certificazione Architettuale
-- [ ] Audit completo di tutti i moduli
-- [ ] Documentazione aggiornata
-- [ ] Training team su principi architetturali
-- [ ] Metriche di qualità implementate
-
-## ⚖️ FILOSOFIA ARCHITETTUALE IMPLEMENTATA
-
-> **"I moduli base devono essere completamente ignoranti della logica business specifica. Devono fornire solo le fondamenta su cui costruire, mai dettare cosa costruire."**
-
-### Principi Guida Assoluti
-1. **Separation of Concerns**: Ogni modulo ha una responsabilità precisa
-2. **Dependency Inversion**: Dipendi da astrazioni, non da implementazioni
-3. **Open/Closed Principle**: Base chiusi per modifiche, aperti per estensioni
-4. **Single Responsibility**: Un modulo, una responsabilità, un livello
-
-## 🔗 COLLEGAMENTI COMPLETI IMPLEMENTATI
-
-### Documentazione Principale
-- [Architectural Principles Index](docs/architectural-principles-index.md)
-- [Modular Architecture Dependency Rules](docs/modular-architecture-dependency-rules.md)
-- [Modular Architecture Enforcement](docs/modular-architecture-enforcement.md)
-
-### Guidelines AI
-- [Laravel AI - Critical Rules](laravel/.ai/guidelines/modular-architecture-critical-rules.md)
-- [Laravel AI - Enforcement](laravel/.ai/guidelines/dependency-direction-enforcement.md)
-
-### Regole Sistema
-- [Windsurf Rules](..windsurf/rules/modular-architecture-critical.mdc)
-- [Cursor Rules](.cursor/rules/modular-architecture-critical.mdc)
-
-## ✅ STATUS FINALE
-
-🏗️ **REGOLA ARCHITETTURALE COMPLETAMENTE IMPLEMENTATA**
-
-La regola "Il modulo User è un modulo BASE che NON può MAI dipendere da <nome progetto>" è ora:
-
-- ✅ Memorizzata nell'AI con dettagli completi
-- ✅ Documentata in 8 file di guidelines e documentazione
-- ✅ Presente nelle regole di sistema (Windsurf/Cursor)
-- ✅ Collegata bidirezionalmente tra tutti i file
-- ✅ Violazione identificata e piano di correzione creato
-- ✅ Sistema di controllo e prevenzione documentato
-- ✅ Impostata come CRITICA e NON NEGOZIABILE
-
-## 🚨 PROSSIMO STEP CRITICO
-
-**CORREGGERE IMMEDIATAMENTE** la violazione identificata spostando il widget dal modulo User al modulo <nome progetto>.
-
-Questa correzione è **CRITICA** per l'integrità architettuale del sistema.
-
----
+**🚨 PROSSIMO STEP CRITICO**
 
 title: "modular architecture update summary 3"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
 qmd: "modular architecture update summary 3"
-issues: []
-discussions: []
-**Questa regola è ora SUPREMA e ha precedenza su qualsiasi altra considerazione architettuale.**
-
-**Data implementazione**: Gennaio 2025
-**Status**: COMPLETATO - VIOLAZIONE DA CORREGGERE
-**Applicabilità**: UNIVERSALE - tutto il sistema modulare**
-# 🏗️ RIEPILOGO AGGIORNAMENTO: Regole Architetturali Modulari
-
-## PRINCIPIO FONDAMENTALE CRISTALLIZZATO
-
-**Il modulo User è un modulo BASE che NON può MAI dipendere da <nome progetto>. È <nome progetto> che può dipendere da User, non il contrario!**
-
-Ho aggiornato COMPLETAMENTE il sistema di memoria e documentazione per cristallizzare questa regola architetturale critica.
-
-## 📐 GERARCHIA MODULARE DEFINITA
-
-### Livello 1: Moduli Base
-- **Xot** - Framework base
-- **User** - Autenticazione base
-- **Geo** - Gestione geografica base
-- **UI** - Componenti UI base
-
-### Livello 2: Moduli Specifici
-- **<nome progetto>** - Business logic sanitaria
-- **Patient** - Gestione pazienti
-- **Studio** - Gestione studi medici
-- **Appointment** - Gestione appuntamenti
-
-### REGOLA ASSOLUTA IMPLEMENTATA
-```
-Livello 2 → Livello 1    ✅ SEMPRE
-Livello 1 → Livello 2    ❌ MAI
-```
-
-## 📋 AGGIORNAMENTI COMPLETATI
-
-### 🧠 **Memoria AI**
-- ✅ Memory ID: 6918979 - Aggiornata con principio architetturale ASSOLUTO
-- ✅ Violazione identificata: UserTypeRegistrationsChartWidget da spostare
-- ✅ Gerarchia modulare completa definita
-
-### 📁 **Laravel AI Guidelines**
-- ✅ `modular-architecture-critical-rules.md` - Regole complete e dettagliate
-- ✅ `dependency-direction-enforcement.md` - Sistema di enforcement
-- ✅ `modular-architecture-dependency-rules.md` - Regole base esistenti
-
-### 📚 **Documentazione Root**
-- ✅ `modular-architecture-dependency-rules.md` - Documentazione completa
-- ✅ `modular-architecture-enforcement.md` - Sistema di controllo e correzione
-- ✅ `architectural-principles-index.md` - NUOVO indice supremo
-- ✅ `ARCHITECTURAL_VIOLATION_FIX_PLAN.md` - Piano correzione violazione
-
-### ⚙️ **Regole Sistema**
-- ✅ `.windsurf/rules/modular-architecture-critical.mdc` - NUOVO
-- ✅ `.cursor/rules/modular-architecture-critical.mdc` - NUOVO
-- ✅ `.windsurf/rules/modular-architecture-dependency-rules.mdc` - Aggiornato
-- ✅ `.cursor/rules/modular-architecture-dependency-rules.mdc` - Aggiornato
-
-## 🚨 VIOLAZIONE CRITICA IDENTIFICATA E DOCUMENTATA
-
-### Problema Trovato
-- **File**: `Modules/User/app/Filament/Widgets/UserTypeRegistrationsChartWidget.php`
-- **Violazione**: `use Modules\<nome progetto>\Models\Patient;`
-- **Impatto**: Modulo BASE che dipende da modulo SPECIFICO
-
-### Documentazione Violazione
-- ✅ `ARCHITECTURAL_VIOLATION_FIX_PLAN.md` - Piano dettagliato
-- ✅ Script di verifica per identificare violazioni
-- ✅ Procedura di correzione step-by-step
-- ✅ Sistema di prevenzione future violazioni
-
-## 🎯 BENEFICI DELL'ARCHITETTURA CORRETTA
-
-### 1. **Riusabilità Massima**
-- Moduli base utilizzabili in progetti diversi
-- User riutilizzabile per e-commerce, blog, CRM
-- Geo riutilizzabile per qualsiasi app geografica
-
-### 2. **Manutenibilità Ottimale**
-- Modifiche isolate nei moduli specifici
-- Evoluzione indipendente dei domini
-- Refactoring sicuro e controllato
-
-### 3. **Testabilità Superiore**
-- Test indipendenti dei moduli base
-- Mock e stub semplificati
-- Test di integrazione focalizzati
-
-### 4. **Scalabilità Architettuale**
-- Aggiunta moduli senza impatti
-- Estensione naturale del sistema
-- Crescita controllata e sostenibile
-
-## 🔍 SISTEMA DI CONTROLLO IMPLEMENTATO
-
-### Comandi di Verifica
-```bash
-# Deve restituire NIENTE per architettura pulita
-grep -r "<nome progetto>" Modules/User/ --include="*.php"
-grep -r "Patient" Modules/User/ --include="*.php"
-grep -r "Studio" Modules/User/ --include="*.php"
-```
-
-### Script Automatici
-- ✅ `check-architecture.sh` - Controllo violazioni
-- ✅ `fix-dependencies.sh` - Correzione automatica
-- ✅ Pre-commit hooks - Prevenzione violazioni
-- ✅ CI/CD integration - Controllo continuo
-
-## 📋 CHECKLIST ARCHITETTUALE DEFINITA
-
-Prima di aggiungere QUALSIASI dipendenza:
-
-- [ ] Ho identificato quale modulo è BASE e quale è SPECIFICO?
-- [ ] La dipendenza va dal SPECIFICO verso il BASE?
-- [ ] NON sto facendo dipendere un modulo BASE da uno SPECIFICO?
-- [ ] Il modulo BASE può essere riutilizzato in altri progetti?
-- [ ] Non sto creando dipendenze circolari?
-- [ ] Il widget/componente è nel modulo giusto per la sua responsabilità?
-
-## 🔧 PATTERN DI IMPLEMENTAZIONE CORRETTI
-
-### ✅ Modulo Base (User)
-```php
-namespace Modules\User\Models;
-class User extends BaseModel
-{
-    // SOLO funzionalità base
-    // NESSUN riferimento a moduli specifici
-}
-```
-
-### ✅ Modulo Specifico (<nome progetto>)
-```php
-namespace Modules\<nome progetto>\Models;
-use Modules\User\Models\User as BaseUser; // CORRETTO
-
-class User extends BaseUser
-{
-    public function appointments() { ... }
-    public function patientProfile() { ... }
-}
-```
-
-### ❌ Violazione Critica
-```php
-// Nel modulo User - VIETATO!
-use Modules\<nome progetto>\Models\Appointment; // ERRORE!
-use Modules\<nome progetto>\Models\Patient;     // ERRORE!
-```
-
-## 📈 METRICHE DI QUALITÀ DEFINITE
-
-### KPI Target
-- **Violazioni dipendenze**: 0 (zero assoluto)
-- **Moduli base riutilizzabili**: 100%
-- **Accoppiamento cross-module**: Minimo
-- **Time to fix violations**: < 24h
-
-### KPI Attuali (DA CORREGGERE)
-- **Violazioni dipendenze**: 1 ❌
-- **Moduli base riutilizzabili**: 75% ❌
-- **Riusabilità User**: 0% ❌
-- **Accoppiamento cross-module**: Alto ❌
-
-## 🎯 AZIONI IMMEDIATE RICHIESTE
-
-### Priorità 1 (24h): Correzione Violazione
-- [ ] Spostare `UserTypeRegistrationsChartWidget` da User a <nome progetto>
-- [ ] Aggiornare namespace del widget
-- [ ] Rimuovere file originale dal modulo User
-- [ ] Verificare pulizia con script di controllo
-
-### Priorità 2 (48h): Sistema di Prevenzione
-- [ ] Implementare script di controllo automatico
-- [ ] Configurare git hooks pre-commit
-- [ ] Aggiungere controlli CI/CD
-
-### Priorità 3 (1 settimana): Certificazione Architettuale
-- [ ] Audit completo di tutti i moduli
-- [ ] Documentazione aggiornata
-- [ ] Training team su principi architetturali
-- [ ] Metriche di qualità implementate
-
-## ⚖️ FILOSOFIA ARCHITETTUALE IMPLEMENTATA
-
-> **"I moduli base devono essere completamente ignoranti della logica business specifica. Devono fornire solo le fondamenta su cui costruire, mai dettare cosa costruire."**
-
-### Principi Guida Assoluti
-1. **Separation of Concerns**: Ogni modulo ha una responsabilità precisa
-2. **Dependency Inversion**: Dipendi da astrazioni, non da implementazioni
-3. **Open/Closed Principle**: Base chiusi per modifiche, aperti per estensioni
-4. **Single Responsibility**: Un modulo, una responsabilità, un livello
-
-## 🔗 COLLEGAMENTI COMPLETI IMPLEMENTATI
-
-### Documentazione Principale
-- [Architectural Principles Index](docs/architectural-principles-index.md)
-- [Modular Architecture Dependency Rules](docs/modular-architecture-dependency-rules.md)
-- [Modular Architecture Enforcement](docs/modular-architecture-enforcement.md)
-
-### Guidelines AI
-- [Laravel AI - Critical Rules](laravel/.ai/guidelines/modular-architecture-critical-rules.md)
-- [Laravel AI - Enforcement](laravel/.ai/guidelines/dependency-direction-enforcement.md)
-
-### Regole Sistema
-- [Windsurf Rules](..windsurf/rules/modular-architecture-critical.mdc)
-- [Cursor Rules](.cursor/rules/modular-architecture-critical.mdc)
-
-## ✅ STATUS FINALE
-
-🏗️ **REGOLA ARCHITETTURALE COMPLETAMENTE IMPLEMENTATA**
-
-La regola "Il modulo User è un modulo BASE che NON può MAI dipendere da <nome progetto>" è ora:
-
-- ✅ Memorizzata nell'AI con dettagli completi
-- ✅ Documentata in 8 file di guidelines e documentazione
-- ✅ Presente nelle regole di sistema (Windsurf/Cursor)
-- ✅ Collegata bidirezionalmente tra tutti i file
-- ✅ Violazione identificata e piano di correzione creato
-- ✅ Sistema di controllo e prevenzione documentato
-- ✅ Impostata come CRITICA e NON NEGOZIABILE
-
-## 🚨 PROSSIMO STEP CRITICO
-
-**CORREGGERE IMMEDIATAMENTE** la violazione identificata spostando il widget dal modulo User al modulo <nome progetto>.
-
-Questa correzione è **CRITICA** per l'integrità architettuale del sistema.
-
----
-
-**Questa regola è ora SUPREMA e ha precedenza su qualsiasi altra considerazione architettuale.**
-
-**Data implementazione**: Gennaio 2025
-**Status**: COMPLETATO - VIOLAZIONE DA CORREGGERE
-**Applicabilità**: UNIVERSALE - tutto il sistema modulare**
 
 
 <a id="modular-architecture-update-summary-4-b84b3ec67c"></a>
@@ -2287,259 +1197,15 @@ Questa correzione è **CRITICA** per l'integrità architettuale del sistema.
 
 Fonte `raw/root-import/modular-architecture-update-summary-4.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [🏗️ RIEPILOGO AGGIORNAMENTO: Regole Architetturali Modulari](../argomenti/architettura.md#modular-architecture-update-summary-a8359244d5). Originale: `git show f6c6bfbc93:laravel/Modules/Cms/docs/wiki/reference/raccolta-architettura-parte-a.md`.
 
-~~~yaml
-title: "modular architecture update summary 4"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "modular architecture update summary 4"
-issues: []
-discussions: []
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# 🏗️ RIEPILOGO AGGIORNAMENTO: Regole Architetturali Modulari
-
-## PRINCIPIO FONDAMENTALE CRISTALLIZZATO
-
-**Il modulo User è un modulo BASE che NON può MAI dipendere da <nome progetto>. È <nome progetto> che può dipendere da User, non il contrario!**
-
-Ho aggiornato COMPLETAMENTE il sistema di memoria e documentazione per cristallizzare questa regola architetturale critica.
-
-## 📐 GERARCHIA MODULARE DEFINITA
-
-### Livello 1: Moduli Base
-- **Xot** - Framework base
-- **User** - Autenticazione base
-- **Geo** - Gestione geografica base
-- **UI** - Componenti UI base
-
-### Livello 2: Moduli Specifici
-- **<nome progetto>** - Business logic sanitaria
-- **Patient** - Gestione pazienti
-- **Studio** - Gestione studi medici
-- **Appointment** - Gestione appuntamenti
-
-### REGOLA ASSOLUTA IMPLEMENTATA
-```
-Livello 2 → Livello 1    ✅ SEMPRE
-Livello 1 → Livello 2    ❌ MAI
-```
-
-## 📋 AGGIORNAMENTI COMPLETATI
-
-### 🧠 **Memoria AI**
-- ✅ Memory ID: 6918979 - Aggiornata con principio architetturale ASSOLUTO
-- ✅ Violazione identificata: UserTypeRegistrationsChartWidget da spostare
-- ✅ Gerarchia modulare completa definita
-
-### 📁 **Laravel AI Guidelines**
-- ✅ `modular-architecture-critical-rules.md` - Regole complete e dettagliate
-- ✅ `dependency-direction-enforcement.md` - Sistema di enforcement
-- ✅ `modular-architecture-dependency-rules.md` - Regole base esistenti
-
-### 📚 **Documentazione Root**
-- ✅ `modular-architecture-dependency-rules.md` - Documentazione completa
-- ✅ `modular-architecture-enforcement.md` - Sistema di controllo e correzione
-- ✅ `architectural-principles-index.md` - NUOVO indice supremo
-- ✅ `ARCHITECTURAL_VIOLATION_FIX_PLAN.md` - Piano correzione violazione
-
-### ⚙️ **Regole Sistema**
-- ✅ `.windsurf/rules/modular-architecture-critical.mdc` - NUOVO
-- ✅ `.cursor/rules/modular-architecture-critical.mdc` - NUOVO
-- ✅ `.windsurf/rules/modular-architecture-dependency-rules.mdc` - Aggiornato
-- ✅ `.cursor/rules/modular-architecture-dependency-rules.mdc` - Aggiornato
-
-## 🚨 VIOLAZIONE CRITICA IDENTIFICATA E DOCUMENTATA
-
-### Problema Trovato
-- **File**: `Modules/User/app/Filament/Widgets/UserTypeRegistrationsChartWidget.php`
-- **Violazione**: `use Modules\<nome progetto>\Models\Patient;`
-- **Impatto**: Modulo BASE che dipende da modulo SPECIFICO
-
-### Documentazione Violazione
-- ✅ `ARCHITECTURAL_VIOLATION_FIX_PLAN.md` - Piano dettagliato
-- ✅ Script di verifica per identificare violazioni
-- ✅ Procedura di correzione step-by-step
-- ✅ Sistema di prevenzione future violazioni
-
-## 🎯 BENEFICI DELL'ARCHITETTURA CORRETTA
-
-### 1. **Riusabilità Massima**
-- Moduli base utilizzabili in progetti diversi
-- User riutilizzabile per e-commerce, blog, CRM
-- Geo riutilizzabile per qualsiasi app geografica
-
-### 2. **Manutenibilità Ottimale**
-- Modifiche isolate nei moduli specifici
-- Evoluzione indipendente dei domini
-- Refactoring sicuro e controllato
-
-### 3. **Testabilità Superiore**
-- Test indipendenti dei moduli base
-- Mock e stub semplificati
-- Test di integrazione focalizzati
-
-### 4. **Scalabilità Architettuale**
-- Aggiunta moduli senza impatti
-- Estensione naturale del sistema
-- Crescita controllata e sostenibile
-
-## 🔍 SISTEMA DI CONTROLLO IMPLEMENTATO
-
-### Comandi di Verifica
-```bash
-# Deve restituire NIENTE per architettura pulita
-grep -r "<nome progetto>" Modules/User/ --include="*.php"
-grep -r "Patient" Modules/User/ --include="*.php"
-grep -r "Studio" Modules/User/ --include="*.php"
-```
-
-### Script Automatici
-- ✅ `check-architecture.sh` - Controllo violazioni
-- ✅ `fix-dependencies.sh` - Correzione automatica
-- ✅ Pre-commit hooks - Prevenzione violazioni
-- ✅ CI/CD integration - Controllo continuo
-
-## 📋 CHECKLIST ARCHITETTUALE DEFINITA
-
-Prima di aggiungere QUALSIASI dipendenza:
-
-- [ ] Ho identificato quale modulo è BASE e quale è SPECIFICO?
-- [ ] La dipendenza va dal SPECIFICO verso il BASE?
-- [ ] NON sto facendo dipendere un modulo BASE da uno SPECIFICO?
-- [ ] Il modulo BASE può essere riutilizzato in altri progetti?
-- [ ] Non sto creando dipendenze circolari?
-- [ ] Il widget/componente è nel modulo giusto per la sua responsabilità?
-
-## 🔧 PATTERN DI IMPLEMENTAZIONE CORRETTI
-
-### ✅ Modulo Base (User)
-```php
-namespace Modules\User\Models;
-class User extends BaseModel
-{
-    // SOLO funzionalità base
-    // NESSUN riferimento a moduli specifici
-}
-```
-
-### ✅ Modulo Specifico (<nome progetto>)
-```php
-namespace Modules\<nome progetto>\Models;
-use Modules\User\Models\User as BaseUser; // CORRETTO
-
-class User extends BaseUser
-{
-    public function appointments() { ... }
-    public function patientProfile() { ... }
-}
-```
-
-### ❌ Violazione Critica
-```php
-// Nel modulo User - VIETATO!
-use Modules\<nome progetto>\Models\Appointment; // ERRORE!
-use Modules\<nome progetto>\Models\Patient;     // ERRORE!
-```
-
-## 📈 METRICHE DI QUALITÀ DEFINITE
-
-### KPI Target
-- **Violazioni dipendenze**: 0 (zero assoluto)
-- **Moduli base riutilizzabili**: 100%
-- **Accoppiamento cross-module**: Minimo
-- **Time to fix violations**: < 24h
-
-### KPI Attuali (DA CORREGGERE)
-- **Violazioni dipendenze**: 1 ❌
-- **Moduli base riutilizzabili**: 75% ❌
-- **Riusabilità User**: 0% ❌
-- **Accoppiamento cross-module**: Alto ❌
-
-## 🎯 AZIONI IMMEDIATE RICHIESTE
-
-### Priorità 1 (24h): Correzione Violazione
-- [ ] Spostare `UserTypeRegistrationsChartWidget` da User a <nome progetto>
-- [ ] Aggiornare namespace del widget
-- [ ] Rimuovere file originale dal modulo User
-- [ ] Verificare pulizia con script di controllo
-
-### Priorità 2 (48h): Sistema di Prevenzione
-- [ ] Implementare script di controllo automatico
-- [ ] Configurare git hooks pre-commit
-- [ ] Aggiungere controlli CI/CD
-
-### Priorità 3 (1 settimana): Certificazione Architettuale
-- [ ] Audit completo di tutti i moduli
-- [ ] Documentazione aggiornata
-- [ ] Training team su principi architetturali
-- [ ] Metriche di qualità implementate
-
-## ⚖️ FILOSOFIA ARCHITETTUALE IMPLEMENTATA
-
-> **"I moduli base devono essere completamente ignoranti della logica business specifica. Devono fornire solo le fondamenta su cui costruire, mai dettare cosa costruire."**
-
-### Principi Guida Assoluti
-1. **Separation of Concerns**: Ogni modulo ha una responsabilità precisa
-2. **Dependency Inversion**: Dipendi da astrazioni, non da implementazioni
-3. **Open/Closed Principle**: Base chiusi per modifiche, aperti per estensioni
-4. **Single Responsibility**: Un modulo, una responsabilità, un livello
-
-## 🔗 COLLEGAMENTI COMPLETI IMPLEMENTATI
-
-### Documentazione Principale
-- [Architectural Principles Index](docs/architectural-principles-index.md)
-- [Modular Architecture Dependency Rules](docs/modular-architecture-dependency-rules.md)
-- [Modular Architecture Enforcement](docs/modular-architecture-enforcement.md)
-
-### Guidelines AI
-- [Laravel AI - Critical Rules](laravel/.ai/guidelines/modular-architecture-critical-rules.md)
-- [Laravel AI - Enforcement](laravel/.ai/guidelines/dependency-direction-enforcement.md)
-
-### Regole Sistema
-- [Windsurf Rules](..windsurf/rules/modular-architecture-critical.mdc)
-- [Cursor Rules](.cursor/rules/modular-architecture-critical.mdc)
-
-## ✅ STATUS FINALE
-
-🏗️ **REGOLA ARCHITETTURALE COMPLETAMENTE IMPLEMENTATA**
-
-La regola "Il modulo User è un modulo BASE che NON può MAI dipendere da <nome progetto>" è ora:
-
-- ✅ Memorizzata nell'AI con dettagli completi
-- ✅ Documentata in 8 file di guidelines e documentazione
-- ✅ Presente nelle regole di sistema (Windsurf/Cursor)
-- ✅ Collegata bidirezionalmente tra tutti i file
-- ✅ Violazione identificata e piano di correzione creato
-- ✅ Sistema di controllo e prevenzione documentato
-- ✅ Impostata come CRITICA e NON NEGOZIABILE
-
-## 🚨 PROSSIMO STEP CRITICO
-
-**CORREGGERE IMMEDIATAMENTE** la violazione identificata spostando il widget dal modulo User al modulo <nome progetto>.
-
-Questa correzione è **CRITICA** per l'integrità architettuale del sistema.
-
----
+**🚨 PROSSIMO STEP CRITICO**
 
 title: "modular architecture update summary 4"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
 qmd: "modular architecture update summary 4"
-issues: []
-discussions: []
-**Questa regola è ora SUPREMA e ha precedenza su qualsiasi altra considerazione architettuale.**
-
-**Data implementazione**: Gennaio 2025
-**Status**: COMPLETATO - VIOLAZIONE DA CORREGGERE
-**Applicabilità**: UNIVERSALE - tutto il sistema modulare**
 
 
 <a id="modular-architecture-update-summary-5-0f1d58f1f4"></a>
@@ -2548,259 +1214,15 @@ discussions: []
 
 Fonte `raw/root-import/modular-architecture-update-summary-5.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [🏗️ RIEPILOGO AGGIORNAMENTO: Regole Architetturali Modulari](../argomenti/architettura.md#modular-architecture-update-summary-a8359244d5). Originale: `git show f6c6bfbc93:laravel/Modules/Cms/docs/wiki/reference/raccolta-architettura-parte-a.md`.
 
-~~~yaml
-title: "modular architecture update summary 5"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "modular architecture update summary 5"
-issues: []
-discussions: []
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# 🏗️ RIEPILOGO AGGIORNAMENTO: Regole Architetturali Modulari
-
-## PRINCIPIO FONDAMENTALE CRISTALLIZZATO
-
-**Il modulo User è un modulo BASE che NON può MAI dipendere da <nome progetto>. È <nome progetto> che può dipendere da User, non il contrario!**
-
-Ho aggiornato COMPLETAMENTE il sistema di memoria e documentazione per cristallizzare questa regola architetturale critica.
-
-## 📐 GERARCHIA MODULARE DEFINITA
-
-### Livello 1: Moduli Base
-- **Xot** - Framework base
-- **User** - Autenticazione base
-- **Geo** - Gestione geografica base
-- **UI** - Componenti UI base
-
-### Livello 2: Moduli Specifici
-- **<nome progetto>** - Business logic sanitaria
-- **Patient** - Gestione pazienti
-- **Studio** - Gestione studi medici
-- **Appointment** - Gestione appuntamenti
-
-### REGOLA ASSOLUTA IMPLEMENTATA
-```
-Livello 2 → Livello 1    ✅ SEMPRE
-Livello 1 → Livello 2    ❌ MAI
-```
-
-## 📋 AGGIORNAMENTI COMPLETATI
-
-### 🧠 **Memoria AI**
-- ✅ Memory ID: 6918979 - Aggiornata con principio architetturale ASSOLUTO
-- ✅ Violazione identificata: UserTypeRegistrationsChartWidget da spostare
-- ✅ Gerarchia modulare completa definita
-
-### 📁 **Laravel AI Guidelines**
-- ✅ `modular-architecture-critical-rules.md` - Regole complete e dettagliate
-- ✅ `dependency-direction-enforcement.md` - Sistema di enforcement
-- ✅ `modular-architecture-dependency-rules.md` - Regole base esistenti
-
-### 📚 **Documentazione Root**
-- ✅ `modular-architecture-dependency-rules.md` - Documentazione completa
-- ✅ `modular-architecture-enforcement.md` - Sistema di controllo e correzione
-- ✅ `architectural-principles-index.md` - NUOVO indice supremo
-- ✅ `ARCHITECTURAL_VIOLATION_FIX_PLAN.md` - Piano correzione violazione
-
-### ⚙️ **Regole Sistema**
-- ✅ `.windsurf/rules/modular-architecture-critical.mdc` - NUOVO
-- ✅ `.cursor/rules/modular-architecture-critical.mdc` - NUOVO
-- ✅ `.windsurf/rules/modular-architecture-dependency-rules.mdc` - Aggiornato
-- ✅ `.cursor/rules/modular-architecture-dependency-rules.mdc` - Aggiornato
-
-## 🚨 VIOLAZIONE CRITICA IDENTIFICATA E DOCUMENTATA
-
-### Problema Trovato
-- **File**: `Modules/User/app/Filament/Widgets/UserTypeRegistrationsChartWidget.php`
-- **Violazione**: `use Modules\<nome progetto>\Models\Patient;`
-- **Impatto**: Modulo BASE che dipende da modulo SPECIFICO
-
-### Documentazione Violazione
-- ✅ `ARCHITECTURAL_VIOLATION_FIX_PLAN.md` - Piano dettagliato
-- ✅ Script di verifica per identificare violazioni
-- ✅ Procedura di correzione step-by-step
-- ✅ Sistema di prevenzione future violazioni
-
-## 🎯 BENEFICI DELL'ARCHITETTURA CORRETTA
-
-### 1. **Riusabilità Massima**
-- Moduli base utilizzabili in progetti diversi
-- User riutilizzabile per e-commerce, blog, CRM
-- Geo riutilizzabile per qualsiasi app geografica
-
-### 2. **Manutenibilità Ottimale**
-- Modifiche isolate nei moduli specifici
-- Evoluzione indipendente dei domini
-- Refactoring sicuro e controllato
-
-### 3. **Testabilità Superiore**
-- Test indipendenti dei moduli base
-- Mock e stub semplificati
-- Test di integrazione focalizzati
-
-### 4. **Scalabilità Architettuale**
-- Aggiunta moduli senza impatti
-- Estensione naturale del sistema
-- Crescita controllata e sostenibile
-
-## 🔍 SISTEMA DI CONTROLLO IMPLEMENTATO
-
-### Comandi di Verifica
-```bash
-# Deve restituire NIENTE per architettura pulita
-grep -r "<nome progetto>" Modules/User/ --include="*.php"
-grep -r "Patient" Modules/User/ --include="*.php"
-grep -r "Studio" Modules/User/ --include="*.php"
-```
-
-### Script Automatici
-- ✅ `check-architecture.sh` - Controllo violazioni
-- ✅ `fix-dependencies.sh` - Correzione automatica
-- ✅ Pre-commit hooks - Prevenzione violazioni
-- ✅ CI/CD integration - Controllo continuo
-
-## 📋 CHECKLIST ARCHITETTUALE DEFINITA
-
-Prima di aggiungere QUALSIASI dipendenza:
-
-- [ ] Ho identificato quale modulo è BASE e quale è SPECIFICO?
-- [ ] La dipendenza va dal SPECIFICO verso il BASE?
-- [ ] NON sto facendo dipendere un modulo BASE da uno SPECIFICO?
-- [ ] Il modulo BASE può essere riutilizzato in altri progetti?
-- [ ] Non sto creando dipendenze circolari?
-- [ ] Il widget/componente è nel modulo giusto per la sua responsabilità?
-
-## 🔧 PATTERN DI IMPLEMENTAZIONE CORRETTI
-
-### ✅ Modulo Base (User)
-```php
-namespace Modules\User\Models;
-class User extends BaseModel
-{
-    // SOLO funzionalità base
-    // NESSUN riferimento a moduli specifici
-}
-```
-
-### ✅ Modulo Specifico (<nome progetto>)
-```php
-namespace Modules\<nome progetto>\Models;
-use Modules\User\Models\User as BaseUser; // CORRETTO
-
-class User extends BaseUser
-{
-    public function appointments() { ... }
-    public function patientProfile() { ... }
-}
-```
-
-### ❌ Violazione Critica
-```php
-// Nel modulo User - VIETATO!
-use Modules\<nome progetto>\Models\Appointment; // ERRORE!
-use Modules\<nome progetto>\Models\Patient;     // ERRORE!
-```
-
-## 📈 METRICHE DI QUALITÀ DEFINITE
-
-### KPI Target
-- **Violazioni dipendenze**: 0 (zero assoluto)
-- **Moduli base riutilizzabili**: 100%
-- **Accoppiamento cross-module**: Minimo
-- **Time to fix violations**: < 24h
-
-### KPI Attuali (DA CORREGGERE)
-- **Violazioni dipendenze**: 1 ❌
-- **Moduli base riutilizzabili**: 75% ❌
-- **Riusabilità User**: 0% ❌
-- **Accoppiamento cross-module**: Alto ❌
-
-## 🎯 AZIONI IMMEDIATE RICHIESTE
-
-### Priorità 1 (24h): Correzione Violazione
-- [ ] Spostare `UserTypeRegistrationsChartWidget` da User a <nome progetto>
-- [ ] Aggiornare namespace del widget
-- [ ] Rimuovere file originale dal modulo User
-- [ ] Verificare pulizia con script di controllo
-
-### Priorità 2 (48h): Sistema di Prevenzione
-- [ ] Implementare script di controllo automatico
-- [ ] Configurare git hooks pre-commit
-- [ ] Aggiungere controlli CI/CD
-
-### Priorità 3 (1 settimana): Certificazione Architettuale
-- [ ] Audit completo di tutti i moduli
-- [ ] Documentazione aggiornata
-- [ ] Training team su principi architetturali
-- [ ] Metriche di qualità implementate
-
-## ⚖️ FILOSOFIA ARCHITETTUALE IMPLEMENTATA
-
-> **"I moduli base devono essere completamente ignoranti della logica business specifica. Devono fornire solo le fondamenta su cui costruire, mai dettare cosa costruire."**
-
-### Principi Guida Assoluti
-1. **Separation of Concerns**: Ogni modulo ha una responsabilità precisa
-2. **Dependency Inversion**: Dipendi da astrazioni, non da implementazioni
-3. **Open/Closed Principle**: Base chiusi per modifiche, aperti per estensioni
-4. **Single Responsibility**: Un modulo, una responsabilità, un livello
-
-## 🔗 COLLEGAMENTI COMPLETI IMPLEMENTATI
-
-### Documentazione Principale
-- [Architectural Principles Index](docs/architectural-principles-index.md)
-- [Modular Architecture Dependency Rules](docs/modular-architecture-dependency-rules.md)
-- [Modular Architecture Enforcement](docs/modular-architecture-enforcement.md)
-
-### Guidelines AI
-- [Laravel AI - Critical Rules](laravel/.ai/guidelines/modular-architecture-critical-rules.md)
-- [Laravel AI - Enforcement](laravel/.ai/guidelines/dependency-direction-enforcement.md)
-
-### Regole Sistema
-- [Windsurf Rules](..windsurf/rules/modular-architecture-critical.mdc)
-- [Cursor Rules](.cursor/rules/modular-architecture-critical.mdc)
-
-## ✅ STATUS FINALE
-
-🏗️ **REGOLA ARCHITETTURALE COMPLETAMENTE IMPLEMENTATA**
-
-La regola "Il modulo User è un modulo BASE che NON può MAI dipendere da <nome progetto>" è ora:
-
-- ✅ Memorizzata nell'AI con dettagli completi
-- ✅ Documentata in 8 file di guidelines e documentazione
-- ✅ Presente nelle regole di sistema (Windsurf/Cursor)
-- ✅ Collegata bidirezionalmente tra tutti i file
-- ✅ Violazione identificata e piano di correzione creato
-- ✅ Sistema di controllo e prevenzione documentato
-- ✅ Impostata come CRITICA e NON NEGOZIABILE
-
-## 🚨 PROSSIMO STEP CRITICO
-
-**CORREGGERE IMMEDIATAMENTE** la violazione identificata spostando il widget dal modulo User al modulo <nome progetto>.
-
-Questa correzione è **CRITICA** per l'integrità architettuale del sistema.
-
----
+**🚨 PROSSIMO STEP CRITICO**
 
 title: "modular architecture update summary 5"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
 qmd: "modular architecture update summary 5"
-issues: []
-discussions: []
-**Questa regola è ora SUPREMA e ha precedenza su qualsiasi altra considerazione architettuale.**
-
-**Data implementazione**: Gennaio 2025
-**Status**: COMPLETATO - VIOLAZIONE DA CORREGGERE
-**Applicabilità**: UNIVERSALE - tutto il sistema modulare**
 
 
 <a id="modular-architecture-update-summary-81730de1f6"></a>
@@ -2809,489 +1231,7 @@ discussions: []
 
 Fonte `raw/root-import/modular-architecture-update-summary.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "modular architecture update summary"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "modular architecture update summary"
-issues: []
-discussions: []
-~~~
-
-</details>
-
-# 🏗️ RIEPILOGO AGGIORNAMENTO: Regole Architetturali Modulari
-
-## PRINCIPIO FONDAMENTALE CRISTALLIZZATO
-
-**Il modulo User è un modulo BASE che NON può MAI dipendere da <nome progetto>. È <nome progetto> che può dipendere da User, non il contrario!**
-
-Ho aggiornato COMPLETAMENTE il sistema di memoria e documentazione per cristallizzare questa regola architetturale critica.
-
-## 📐 GERARCHIA MODULARE DEFINITA
-
-### Livello 1: Moduli Base
-- **Xot** - Framework base
-- **User** - Autenticazione base
-- **Geo** - Gestione geografica base
-- **UI** - Componenti UI base
-
-### Livello 2: Moduli Specifici
-- **<nome progetto>** - Business logic sanitaria
-- **Patient** - Gestione pazienti
-- **Studio** - Gestione studi medici
-- **Appointment** - Gestione appuntamenti
-
-### REGOLA ASSOLUTA IMPLEMENTATA
-```
-Livello 2 → Livello 1    ✅ SEMPRE
-Livello 1 → Livello 2    ❌ MAI
-```
-
-## 📋 AGGIORNAMENTI COMPLETATI
-
-### 🧠 **Memoria AI**
-- ✅ Memory ID: 6918979 - Aggiornata con principio architetturale ASSOLUTO
-- ✅ Violazione identificata: UserTypeRegistrationsChartWidget da spostare
-- ✅ Gerarchia modulare completa definita
-
-### 📁 **Laravel AI Guidelines**
-- ✅ `modular-architecture-critical-rules.md` - Regole complete e dettagliate
-- ✅ `dependency-direction-enforcement.md` - Sistema di enforcement
-- ✅ `modular-architecture-dependency-rules.md` - Regole base esistenti
-
-### 📚 **Documentazione Root**
-- ✅ `modular-architecture-dependency-rules.md` - Documentazione completa
-- ✅ `modular-architecture-enforcement.md` - Sistema di controllo e correzione
-- ✅ `architectural-principles-index.md` - NUOVO indice supremo
-- ✅ `ARCHITECTURAL_VIOLATION_FIX_PLAN.md` - Piano correzione violazione
-
-### ⚙️ **Regole Sistema**
-- ✅ `.windsurf/rules/modular-architecture-critical.mdc` - NUOVO
-- ✅ `.cursor/rules/modular-architecture-critical.mdc` - NUOVO
-- ✅ `.windsurf/rules/modular-architecture-dependency-rules.mdc` - Aggiornato
-- ✅ `.cursor/rules/modular-architecture-dependency-rules.mdc` - Aggiornato
-
-## 🚨 VIOLAZIONE CRITICA IDENTIFICATA E DOCUMENTATA
-
-### Problema Trovato
-- **File**: `Modules/User/app/Filament/Widgets/UserTypeRegistrationsChartWidget.php`
-- **Violazione**: `use Modules\<nome progetto>\Models\Patient;`
-- **Impatto**: Modulo BASE che dipende da modulo SPECIFICO
-
-### Documentazione Violazione
-- ✅ `ARCHITECTURAL_VIOLATION_FIX_PLAN.md` - Piano dettagliato
-- ✅ Script di verifica per identificare violazioni
-- ✅ Procedura di correzione step-by-step
-- ✅ Sistema di prevenzione future violazioni
-
-## 🎯 BENEFICI DELL'ARCHITETTURA CORRETTA
-
-### 1. **Riusabilità Massima**
-- Moduli base utilizzabili in progetti diversi
-- User riutilizzabile per e-commerce, blog, CRM
-- Geo riutilizzabile per qualsiasi app geografica
-
-### 2. **Manutenibilità Ottimale**
-- Modifiche isolate nei moduli specifici
-- Evoluzione indipendente dei domini
-- Refactoring sicuro e controllato
-
-### 3. **Testabilità Superiore**
-- Test indipendenti dei moduli base
-- Mock e stub semplificati
-- Test di integrazione focalizzati
-
-### 4. **Scalabilità Architettuale**
-- Aggiunta moduli senza impatti
-- Estensione naturale del sistema
-- Crescita controllata e sostenibile
-
-## 🔍 SISTEMA DI CONTROLLO IMPLEMENTATO
-
-### Comandi di Verifica
-```bash
-# Deve restituire NIENTE per architettura pulita
-grep -r "<nome progetto>" Modules/User/ --include="*.php"
-grep -r "Patient" Modules/User/ --include="*.php"
-grep -r "Studio" Modules/User/ --include="*.php"
-```
-
-### Script Automatici
-- ✅ `check-architecture.sh` - Controllo violazioni
-- ✅ `fix-dependencies.sh` - Correzione automatica
-- ✅ Pre-commit hooks - Prevenzione violazioni
-- ✅ CI/CD integration - Controllo continuo
-
-## 📋 CHECKLIST ARCHITETTUALE DEFINITA
-
-Prima di aggiungere QUALSIASI dipendenza:
-
-- [ ] Ho identificato quale modulo è BASE e quale è SPECIFICO?
-- [ ] La dipendenza va dal SPECIFICO verso il BASE?
-- [ ] NON sto facendo dipendere un modulo BASE da uno SPECIFICO?
-- [ ] Il modulo BASE può essere riutilizzato in altri progetti?
-- [ ] Non sto creando dipendenze circolari?
-- [ ] Il widget/componente è nel modulo giusto per la sua responsabilità?
-
-## 🔧 PATTERN DI IMPLEMENTAZIONE CORRETTI
-
-### ✅ Modulo Base (User)
-```php
-namespace Modules\User\Models;
-class User extends BaseModel
-{
-    // SOLO funzionalità base
-    // NESSUN riferimento a moduli specifici
-}
-```
-
-### ✅ Modulo Specifico (<nome progetto>)
-```php
-namespace Modules\<nome progetto>\Models;
-use Modules\User\Models\User as BaseUser; // CORRETTO
-
-class User extends BaseUser
-{
-    public function appointments() { ... }
-    public function patientProfile() { ... }
-}
-```
-
-### ❌ Violazione Critica
-```php
-// Nel modulo User - VIETATO!
-use Modules\<nome progetto>\Models\Appointment; // ERRORE!
-use Modules\<nome progetto>\Models\Patient;     // ERRORE!
-```
-
-## 📈 METRICHE DI QUALITÀ DEFINITE
-
-### KPI Target
-- **Violazioni dipendenze**: 0 (zero assoluto)
-- **Moduli base riutilizzabili**: 100%
-- **Accoppiamento cross-module**: Minimo
-- **Time to fix violations**: < 24h
-
-### KPI Attuali (DA CORREGGERE)
-- **Violazioni dipendenze**: 1 ❌
-- **Moduli base riutilizzabili**: 75% ❌
-- **Riusabilità User**: 0% ❌
-- **Accoppiamento cross-module**: Alto ❌
-
-## 🎯 AZIONI IMMEDIATE RICHIESTE
-
-### Priorità 1 (24h): Correzione Violazione
-- [ ] Spostare `UserTypeRegistrationsChartWidget` da User a <nome progetto>
-- [ ] Aggiornare namespace del widget
-- [ ] Rimuovere file originale dal modulo User
-- [ ] Verificare pulizia con script di controllo
-
-### Priorità 2 (48h): Sistema di Prevenzione
-- [ ] Implementare script di controllo automatico
-- [ ] Configurare git hooks pre-commit
-- [ ] Aggiungere controlli CI/CD
-
-### Priorità 3 (1 settimana): Certificazione Architettuale
-- [ ] Audit completo di tutti i moduli
-- [ ] Documentazione aggiornata
-- [ ] Training team su principi architetturali
-- [ ] Metriche di qualità implementate
-
-## ⚖️ FILOSOFIA ARCHITETTUALE IMPLEMENTATA
-
-> **"I moduli base devono essere completamente ignoranti della logica business specifica. Devono fornire solo le fondamenta su cui costruire, mai dettare cosa costruire."**
-
-### Principi Guida Assoluti
-1. **Separation of Concerns**: Ogni modulo ha una responsabilità precisa
-2. **Dependency Inversion**: Dipendi da astrazioni, non da implementazioni
-3. **Open/Closed Principle**: Base chiusi per modifiche, aperti per estensioni
-4. **Single Responsibility**: Un modulo, una responsabilità, un livello
-
-## 🔗 COLLEGAMENTI COMPLETI IMPLEMENTATI
-
-### Documentazione Principale
-- [Architectural Principles Index](docs/architectural-principles-index.md)
-- [Modular Architecture Dependency Rules](docs/modular-architecture-dependency-rules.md)
-- [Modular Architecture Enforcement](docs/modular-architecture-enforcement.md)
-
-### Guidelines AI
-- [Laravel AI - Critical Rules](laravel/.ai/guidelines/modular-architecture-critical-rules.md)
-- [Laravel AI - Enforcement](laravel/.ai/guidelines/dependency-direction-enforcement.md)
-
-### Regole Sistema
-- [Windsurf Rules](..windsurf/rules/modular-architecture-critical.mdc)
-- [Cursor Rules](.cursor/rules/modular-architecture-critical.mdc)
-
-## ✅ STATUS FINALE
-
-🏗️ **REGOLA ARCHITETTURALE COMPLETAMENTE IMPLEMENTATA**
-
-La regola "Il modulo User è un modulo BASE che NON può MAI dipendere da <nome progetto>" è ora:
-
-- ✅ Memorizzata nell'AI con dettagli completi
-- ✅ Documentata in 8 file di guidelines e documentazione
-- ✅ Presente nelle regole di sistema (Windsurf/Cursor)
-- ✅ Collegata bidirezionalmente tra tutti i file
-- ✅ Violazione identificata e piano di correzione creato
-- ✅ Sistema di controllo e prevenzione documentato
-- ✅ Impostata come CRITICA e NON NEGOZIABILE
-
-## 🚨 PROSSIMO STEP CRITICO
-
-**CORREGGERE IMMEDIATAMENTE** la violazione identificata spostando il widget dal modulo User al modulo <nome progetto>.
-
-Questa correzione è **CRITICA** per l'integrità architettuale del sistema.
-
----
-
-title: "modular architecture update summary"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "modular architecture update summary"
-issues: []
-discussions: []
-**Questa regola è ora SUPREMA e ha precedenza su qualsiasi altra considerazione architettuale.**
-
-**Data implementazione**: Gennaio 2025
-**Status**: COMPLETATO - VIOLAZIONE DA CORREGGERE
-**Applicabilità**: UNIVERSALE - tutto il sistema modulare**
-# 🏗️ RIEPILOGO AGGIORNAMENTO: Regole Architetturali Modulari
-
-## PRINCIPIO FONDAMENTALE CRISTALLIZZATO
-
-**Il modulo User è un modulo BASE che NON può MAI dipendere da <nome progetto>. È <nome progetto> che può dipendere da User, non il contrario!**
-
-Ho aggiornato COMPLETAMENTE il sistema di memoria e documentazione per cristallizzare questa regola architetturale critica.
-
-## 📐 GERARCHIA MODULARE DEFINITA
-
-### Livello 1: Moduli Base
-- **Xot** - Framework base
-- **User** - Autenticazione base
-- **Geo** - Gestione geografica base
-- **UI** - Componenti UI base
-
-### Livello 2: Moduli Specifici
-- **<nome progetto>** - Business logic sanitaria
-- **Patient** - Gestione pazienti
-- **Studio** - Gestione studi medici
-- **Appointment** - Gestione appuntamenti
-
-### REGOLA ASSOLUTA IMPLEMENTATA
-```
-Livello 2 → Livello 1    ✅ SEMPRE
-Livello 1 → Livello 2    ❌ MAI
-```
-
-## 📋 AGGIORNAMENTI COMPLETATI
-
-### 🧠 **Memoria AI**
-- ✅ Memory ID: 6918979 - Aggiornata con principio architetturale ASSOLUTO
-- ✅ Violazione identificata: UserTypeRegistrationsChartWidget da spostare
-- ✅ Gerarchia modulare completa definita
-
-### 📁 **Laravel AI Guidelines**
-- ✅ `modular-architecture-critical-rules.md` - Regole complete e dettagliate
-- ✅ `dependency-direction-enforcement.md` - Sistema di enforcement
-- ✅ `modular-architecture-dependency-rules.md` - Regole base esistenti
-
-### 📚 **Documentazione Root**
-- ✅ `modular-architecture-dependency-rules.md` - Documentazione completa
-- ✅ `modular-architecture-enforcement.md` - Sistema di controllo e correzione
-- ✅ `architectural-principles-index.md` - NUOVO indice supremo
-- ✅ `ARCHITECTURAL_VIOLATION_FIX_PLAN.md` - Piano correzione violazione
-
-### ⚙️ **Regole Sistema**
-- ✅ `.windsurf/rules/modular-architecture-critical.mdc` - NUOVO
-- ✅ `.cursor/rules/modular-architecture-critical.mdc` - NUOVO
-- ✅ `.windsurf/rules/modular-architecture-dependency-rules.mdc` - Aggiornato
-- ✅ `.cursor/rules/modular-architecture-dependency-rules.mdc` - Aggiornato
-
-## 🚨 VIOLAZIONE CRITICA IDENTIFICATA E DOCUMENTATA
-
-### Problema Trovato
-- **File**: `Modules/User/app/Filament/Widgets/UserTypeRegistrationsChartWidget.php`
-- **Violazione**: `use Modules\<nome progetto>\Models\Patient;`
-- **Impatto**: Modulo BASE che dipende da modulo SPECIFICO
-
-### Documentazione Violazione
-- ✅ `ARCHITECTURAL_VIOLATION_FIX_PLAN.md` - Piano dettagliato
-- ✅ Script di verifica per identificare violazioni
-- ✅ Procedura di correzione step-by-step
-- ✅ Sistema di prevenzione future violazioni
-
-## 🎯 BENEFICI DELL'ARCHITETTURA CORRETTA
-
-### 1. **Riusabilità Massima**
-- Moduli base utilizzabili in progetti diversi
-- User riutilizzabile per e-commerce, blog, CRM
-- Geo riutilizzabile per qualsiasi app geografica
-
-### 2. **Manutenibilità Ottimale**
-- Modifiche isolate nei moduli specifici
-- Evoluzione indipendente dei domini
-- Refactoring sicuro e controllato
-
-### 3. **Testabilità Superiore**
-- Test indipendenti dei moduli base
-- Mock e stub semplificati
-- Test di integrazione focalizzati
-
-### 4. **Scalabilità Architettuale**
-- Aggiunta moduli senza impatti
-- Estensione naturale del sistema
-- Crescita controllata e sostenibile
-
-## 🔍 SISTEMA DI CONTROLLO IMPLEMENTATO
-
-### Comandi di Verifica
-```bash
-# Deve restituire NIENTE per architettura pulita
-grep -r "<nome progetto>" Modules/User/ --include="*.php"
-grep -r "Patient" Modules/User/ --include="*.php"
-grep -r "Studio" Modules/User/ --include="*.php"
-```
-
-### Script Automatici
-- ✅ `check-architecture.sh` - Controllo violazioni
-- ✅ `fix-dependencies.sh` - Correzione automatica
-- ✅ Pre-commit hooks - Prevenzione violazioni
-- ✅ CI/CD integration - Controllo continuo
-
-## 📋 CHECKLIST ARCHITETTUALE DEFINITA
-
-Prima di aggiungere QUALSIASI dipendenza:
-
-- [ ] Ho identificato quale modulo è BASE e quale è SPECIFICO?
-- [ ] La dipendenza va dal SPECIFICO verso il BASE?
-- [ ] NON sto facendo dipendere un modulo BASE da uno SPECIFICO?
-- [ ] Il modulo BASE può essere riutilizzato in altri progetti?
-- [ ] Non sto creando dipendenze circolari?
-- [ ] Il widget/componente è nel modulo giusto per la sua responsabilità?
-
-## 🔧 PATTERN DI IMPLEMENTAZIONE CORRETTI
-
-### ✅ Modulo Base (User)
-```php
-namespace Modules\User\Models;
-class User extends BaseModel
-{
-    // SOLO funzionalità base
-    // NESSUN riferimento a moduli specifici
-}
-```
-
-### ✅ Modulo Specifico (<nome progetto>)
-```php
-namespace Modules\<nome progetto>\Models;
-use Modules\User\Models\User as BaseUser; // CORRETTO
-
-class User extends BaseUser
-{
-    public function appointments() { ... }
-    public function patientProfile() { ... }
-}
-```
-
-### ❌ Violazione Critica
-```php
-// Nel modulo User - VIETATO!
-use Modules\<nome progetto>\Models\Appointment; // ERRORE!
-use Modules\<nome progetto>\Models\Patient;     // ERRORE!
-```
-
-## 📈 METRICHE DI QUALITÀ DEFINITE
-
-### KPI Target
-- **Violazioni dipendenze**: 0 (zero assoluto)
-- **Moduli base riutilizzabili**: 100%
-- **Accoppiamento cross-module**: Minimo
-- **Time to fix violations**: < 24h
-
-### KPI Attuali (DA CORREGGERE)
-- **Violazioni dipendenze**: 1 ❌
-- **Moduli base riutilizzabili**: 75% ❌
-- **Riusabilità User**: 0% ❌
-- **Accoppiamento cross-module**: Alto ❌
-
-## 🎯 AZIONI IMMEDIATE RICHIESTE
-
-### Priorità 1 (24h): Correzione Violazione
-- [ ] Spostare `UserTypeRegistrationsChartWidget` da User a <nome progetto>
-- [ ] Aggiornare namespace del widget
-- [ ] Rimuovere file originale dal modulo User
-- [ ] Verificare pulizia con script di controllo
-
-### Priorità 2 (48h): Sistema di Prevenzione
-- [ ] Implementare script di controllo automatico
-- [ ] Configurare git hooks pre-commit
-- [ ] Aggiungere controlli CI/CD
-
-### Priorità 3 (1 settimana): Certificazione Architettuale
-- [ ] Audit completo di tutti i moduli
-- [ ] Documentazione aggiornata
-- [ ] Training team su principi architetturali
-- [ ] Metriche di qualità implementate
-
-## ⚖️ FILOSOFIA ARCHITETTUALE IMPLEMENTATA
-
-> **"I moduli base devono essere completamente ignoranti della logica business specifica. Devono fornire solo le fondamenta su cui costruire, mai dettare cosa costruire."**
-
-### Principi Guida Assoluti
-1. **Separation of Concerns**: Ogni modulo ha una responsabilità precisa
-2. **Dependency Inversion**: Dipendi da astrazioni, non da implementazioni
-3. **Open/Closed Principle**: Base chiusi per modifiche, aperti per estensioni
-4. **Single Responsibility**: Un modulo, una responsabilità, un livello
-
-## 🔗 COLLEGAMENTI COMPLETI IMPLEMENTATI
-
-### Documentazione Principale
-- [Architectural Principles Index](docs/architectural-principles-index.md)
-- [Modular Architecture Dependency Rules](docs/modular-architecture-dependency-rules.md)
-- [Modular Architecture Enforcement](docs/modular-architecture-enforcement.md)
-
-### Guidelines AI
-- [Laravel AI - Critical Rules](laravel/.ai/guidelines/modular-architecture-critical-rules.md)
-- [Laravel AI - Enforcement](laravel/.ai/guidelines/dependency-direction-enforcement.md)
-
-### Regole Sistema
-- [Windsurf Rules](..windsurf/rules/modular-architecture-critical.mdc)
-- [Cursor Rules](.cursor/rules/modular-architecture-critical.mdc)
-
-## ✅ STATUS FINALE
-
-🏗️ **REGOLA ARCHITETTURALE COMPLETAMENTE IMPLEMENTATA**
-
-La regola "Il modulo User è un modulo BASE che NON può MAI dipendere da <nome progetto>" è ora:
-
-- ✅ Memorizzata nell'AI con dettagli completi
-- ✅ Documentata in 8 file di guidelines e documentazione
-- ✅ Presente nelle regole di sistema (Windsurf/Cursor)
-- ✅ Collegata bidirezionalmente tra tutti i file
-- ✅ Violazione identificata e piano di correzione creato
-- ✅ Sistema di controllo e prevenzione documentato
-- ✅ Impostata come CRITICA e NON NEGOZIABILE
-
-## 🚨 PROSSIMO STEP CRITICO
-
-**CORREGGERE IMMEDIATAMENTE** la violazione identificata spostando il widget dal modulo User al modulo <nome progetto>.
-
-Questa correzione è **CRITICA** per l'integrità architettuale del sistema.
-
----
-
-**Questa regola è ora SUPREMA e ha precedenza su qualsiasi altra considerazione architettuale.**
-
-**Data implementazione**: Gennaio 2025
-**Status**: COMPLETATO - VIOLAZIONE DA CORREGGERE
-**Applicabilità**: UNIVERSALE - tutto il sistema modulare**
+Testo uguale o quasi a [🏗️ RIEPILOGO AGGIORNAMENTO: Regole Architetturali Modulari](../argomenti/architettura.md#modular-architecture-update-summary-a8359244d5). Originale: `git show f6c6bfbc93:laravel/Modules/Cms/docs/wiki/reference/raccolta-architettura-parte-a.md`.
 
 
 <a id="modular-architecture-update-sumy-1-917a223ac0"></a>
@@ -3300,259 +1240,15 @@ Questa correzione è **CRITICA** per l'integrità architettuale del sistema.
 
 Fonte `raw/root-import/modular-architecture-update-sumy-1.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [🏗️ RIEPILOGO AGGIORNAMENTO: Regole Architetturali Modulari](../argomenti/architettura.md#modular-architecture-update-summary-a8359244d5). Originale: `git show f6c6bfbc93:laravel/Modules/Cms/docs/wiki/reference/raccolta-architettura-parte-a.md`.
 
-~~~yaml
-title: "modular architecture update sumy 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "modular architecture update sumy 1"
-issues: []
-discussions: []
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# 🏗️ RIEPILOGO AGGIORNAMENTO: Regole Architetturali Modulari
-
-## PRINCIPIO FONDAMENTALE CRISTALLIZZATO
-
-**Il modulo User è un modulo BASE che NON può MAI dipendere da <nome progetto>. È <nome progetto> che può dipendere da User, non il contrario!**
-
-Ho aggiornato COMPLETAMENTE il sistema di memoria e documentazione per cristallizzare questa regola architetturale critica.
-
-## 📐 GERARCHIA MODULARE DEFINITA
-
-### Livello 1: Moduli Base
-- **Xot** - Framework base
-- **User** - Autenticazione base
-- **Geo** - Gestione geografica base
-- **UI** - Componenti UI base
-
-### Livello 2: Moduli Specifici
-- **<nome progetto>** - Business logic sanitaria
-- **Patient** - Gestione pazienti
-- **Studio** - Gestione studi medici
-- **Appointment** - Gestione appuntamenti
-
-### REGOLA ASSOLUTA IMPLEMENTATA
-```
-Livello 2 → Livello 1    ✅ SEMPRE
-Livello 1 → Livello 2    ❌ MAI
-```
-
-## 📋 AGGIORNAMENTI COMPLETATI
-
-### 🧠 **Memoria AI**
-- ✅ Memory ID: 6918979 - Aggiornata con principio architetturale ASSOLUTO
-- ✅ Violazione identificata: UserTypeRegistrationsChartWidget da spostare
-- ✅ Gerarchia modulare completa definita
-
-### 📁 **Laravel AI Guidelines**
-- ✅ `modular-architecture-critical-rules.md` - Regole complete e dettagliate
-- ✅ `dependency-direction-enforcement.md` - Sistema di enforcement
-- ✅ `modular-architecture-dependency-rules.md` - Regole base esistenti
-
-### 📚 **Documentazione Root**
-- ✅ `modular-architecture-dependency-rules.md` - Documentazione completa
-- ✅ `modular-architecture-enforcement.md` - Sistema di controllo e correzione
-- ✅ `architectural-principles-index.md` - NUOVO indice supremo
-- ✅ `ARCHITECTURAL_VIOLATION_FIX_PLAN.md` - Piano correzione violazione
-
-### ⚙️ **Regole Sistema**
-- ✅ `.windsurf/rules/modular-architecture-critical.mdc` - NUOVO
-- ✅ `.cursor/rules/modular-architecture-critical.mdc` - NUOVO
-- ✅ `.windsurf/rules/modular-architecture-dependency-rules.mdc` - Aggiornato
-- ✅ `.cursor/rules/modular-architecture-dependency-rules.mdc` - Aggiornato
-
-## 🚨 VIOLAZIONE CRITICA IDENTIFICATA E DOCUMENTATA
-
-### Problema Trovato
-- **File**: `Modules/User/app/Filament/Widgets/UserTypeRegistrationsChartWidget.php`
-- **Violazione**: `use Modules\<nome progetto>\Models\Patient;`
-- **Impatto**: Modulo BASE che dipende da modulo SPECIFICO
-
-### Documentazione Violazione
-- ✅ `ARCHITECTURAL_VIOLATION_FIX_PLAN.md` - Piano dettagliato
-- ✅ Script di verifica per identificare violazioni
-- ✅ Procedura di correzione step-by-step
-- ✅ Sistema di prevenzione future violazioni
-
-## 🎯 BENEFICI DELL'ARCHITETTURA CORRETTA
-
-### 1. **Riusabilità Massima**
-- Moduli base utilizzabili in progetti diversi
-- User riutilizzabile per e-commerce, blog, CRM
-- Geo riutilizzabile per qualsiasi app geografica
-
-### 2. **Manutenibilità Ottimale**
-- Modifiche isolate nei moduli specifici
-- Evoluzione indipendente dei domini
-- Refactoring sicuro e controllato
-
-### 3. **Testabilità Superiore**
-- Test indipendenti dei moduli base
-- Mock e stub semplificati
-- Test di integrazione focalizzati
-
-### 4. **Scalabilità Architettuale**
-- Aggiunta moduli senza impatti
-- Estensione naturale del sistema
-- Crescita controllata e sostenibile
-
-## 🔍 SISTEMA DI CONTROLLO IMPLEMENTATO
-
-### Comandi di Verifica
-```bash
-# Deve restituire NIENTE per architettura pulita
-grep -r "<nome progetto>" Modules/User/ --include="*.php"
-grep -r "Patient" Modules/User/ --include="*.php"
-grep -r "Studio" Modules/User/ --include="*.php"
-```
-
-### Script Automatici
-- ✅ `check-architecture.sh` - Controllo violazioni
-- ✅ `fix-dependencies.sh` - Correzione automatica
-- ✅ Pre-commit hooks - Prevenzione violazioni
-- ✅ CI/CD integration - Controllo continuo
-
-## 📋 CHECKLIST ARCHITETTUALE DEFINITA
-
-Prima di aggiungere QUALSIASI dipendenza:
-
-- [ ] Ho identificato quale modulo è BASE e quale è SPECIFICO?
-- [ ] La dipendenza va dal SPECIFICO verso il BASE?
-- [ ] NON sto facendo dipendere un modulo BASE da uno SPECIFICO?
-- [ ] Il modulo BASE può essere riutilizzato in altri progetti?
-- [ ] Non sto creando dipendenze circolari?
-- [ ] Il widget/componente è nel modulo giusto per la sua responsabilità?
-
-## 🔧 PATTERN DI IMPLEMENTAZIONE CORRETTI
-
-### ✅ Modulo Base (User)
-```php
-namespace Modules\User\Models;
-class User extends BaseModel
-{
-    // SOLO funzionalità base
-    // NESSUN riferimento a moduli specifici
-}
-```
-
-### ✅ Modulo Specifico (<nome progetto>)
-```php
-namespace Modules\<nome progetto>\Models;
-use Modules\User\Models\User as BaseUser; // CORRETTO
-
-class User extends BaseUser
-{
-    public function appointments() { ... }
-    public function patientProfile() { ... }
-}
-```
-
-### ❌ Violazione Critica
-```php
-// Nel modulo User - VIETATO!
-use Modules\<nome progetto>\Models\Appointment; // ERRORE!
-use Modules\<nome progetto>\Models\Patient;     // ERRORE!
-```
-
-## 📈 METRICHE DI QUALITÀ DEFINITE
-
-### KPI Target
-- **Violazioni dipendenze**: 0 (zero assoluto)
-- **Moduli base riutilizzabili**: 100%
-- **Accoppiamento cross-module**: Minimo
-- **Time to fix violations**: < 24h
-
-### KPI Attuali (DA CORREGGERE)
-- **Violazioni dipendenze**: 1 ❌
-- **Moduli base riutilizzabili**: 75% ❌
-- **Riusabilità User**: 0% ❌
-- **Accoppiamento cross-module**: Alto ❌
-
-## 🎯 AZIONI IMMEDIATE RICHIESTE
-
-### Priorità 1 (24h): Correzione Violazione
-- [ ] Spostare `UserTypeRegistrationsChartWidget` da User a <nome progetto>
-- [ ] Aggiornare namespace del widget
-- [ ] Rimuovere file originale dal modulo User
-- [ ] Verificare pulizia con script di controllo
-
-### Priorità 2 (48h): Sistema di Prevenzione
-- [ ] Implementare script di controllo automatico
-- [ ] Configurare git hooks pre-commit
-- [ ] Aggiungere controlli CI/CD
-
-### Priorità 3 (1 settimana): Certificazione Architettuale
-- [ ] Audit completo di tutti i moduli
-- [ ] Documentazione aggiornata
-- [ ] Training team su principi architetturali
-- [ ] Metriche di qualità implementate
-
-## ⚖️ FILOSOFIA ARCHITETTUALE IMPLEMENTATA
-
-> **"I moduli base devono essere completamente ignoranti della logica business specifica. Devono fornire solo le fondamenta su cui costruire, mai dettare cosa costruire."**
-
-### Principi Guida Assoluti
-1. **Separation of Concerns**: Ogni modulo ha una responsabilità precisa
-2. **Dependency Inversion**: Dipendi da astrazioni, non da implementazioni
-3. **Open/Closed Principle**: Base chiusi per modifiche, aperti per estensioni
-4. **Single Responsibility**: Un modulo, una responsabilità, un livello
-
-## 🔗 COLLEGAMENTI COMPLETI IMPLEMENTATI
-
-### Documentazione Principale
-- [Architectural Principles Index](docs/architectural-principles-index.md)
-- [Modular Architecture Dependency Rules](docs/modular-architecture-dependency-rules.md)
-- [Modular Architecture Enforcement](docs/modular-architecture-enforcement.md)
-
-### Guidelines AI
-- [Laravel AI - Critical Rules](laravel/.ai/guidelines/modular-architecture-critical-rules.md)
-- [Laravel AI - Enforcement](laravel/.ai/guidelines/dependency-direction-enforcement.md)
-
-### Regole Sistema
-- [Windsurf Rules](..windsurf/rules/modular-architecture-critical.mdc)
-- [Cursor Rules](.cursor/rules/modular-architecture-critical.mdc)
-
-## ✅ STATUS FINALE
-
-🏗️ **REGOLA ARCHITETTURALE COMPLETAMENTE IMPLEMENTATA**
-
-La regola "Il modulo User è un modulo BASE che NON può MAI dipendere da <nome progetto>" è ora:
-
-- ✅ Memorizzata nell'AI con dettagli completi
-- ✅ Documentata in 8 file di guidelines e documentazione
-- ✅ Presente nelle regole di sistema (Windsurf/Cursor)
-- ✅ Collegata bidirezionalmente tra tutti i file
-- ✅ Violazione identificata e piano di correzione creato
-- ✅ Sistema di controllo e prevenzione documentato
-- ✅ Impostata come CRITICA e NON NEGOZIABILE
-
-## 🚨 PROSSIMO STEP CRITICO
-
-**CORREGGERE IMMEDIATAMENTE** la violazione identificata spostando il widget dal modulo User al modulo <nome progetto>.
-
-Questa correzione è **CRITICA** per l'integrità architettuale del sistema.
-
----
+**🚨 PROSSIMO STEP CRITICO**
 
 title: "modular architecture update sumy 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
 qmd: "modular architecture update sumy 1"
-issues: []
-discussions: []
-**Questa regola è ora SUPREMA e ha precedenza su qualsiasi altra considerazione architettuale.**
-
-**Data implementazione**: Gennaio 2025
-**Status**: COMPLETATO - VIOLAZIONE DA CORREGGERE
-**Applicabilità**: UNIVERSALE - tutto il sistema modulare**
 
 
 <a id="modular-architecture-update-sumy-ba0402c4ce"></a>
@@ -3561,285 +1257,14 @@ discussions: []
 
 Fonte `raw/root-import/modular-architecture-update-sumy.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "modular architecture update sumy"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "modular architecture update sumy"
-issues: []
-discussions: []
-~~~
-
-</details>
-
-# 🏗️ RIEPILOGO AGGIORNAMENTO: Regole Architetturali Modulari
-
-## PRINCIPIO FONDAMENTALE CRISTALLIZZATO
-
-**Il modulo User è un modulo BASE che NON può MAI dipendere da <nome progetto>. È <nome progetto> che può dipendere da User, non il contrario!**
-
-Ho aggiornato COMPLETAMENTE il sistema di memoria e documentazione per cristallizzare questa regola architetturale critica.
-
-## 📐 GERARCHIA MODULARE DEFINITA
-
-### Livello 1: Moduli Base
-- **Xot** - Framework base
-- **User** - Autenticazione base
-- **Geo** - Gestione geografica base
-- **UI** - Componenti UI base
-
-### Livello 2: Moduli Specifici
-- **<nome progetto>** - Business logic sanitaria
-- **Patient** - Gestione pazienti
-- **Studio** - Gestione studi medici
-- **Appointment** - Gestione appuntamenti
-
-### REGOLA ASSOLUTA IMPLEMENTATA
-```
-Livello 2 → Livello 1    ✅ SEMPRE
-Livello 1 → Livello 2    ❌ MAI
-```
-
-## 📋 AGGIORNAMENTI COMPLETATI
-
-### 🧠 **Memoria AI**
-- ✅ Memory ID: 6918979 - Aggiornata con principio architetturale ASSOLUTO
-- ✅ Violazione identificata: UserTypeRegistrationsChartWidget da spostare
-- ✅ Gerarchia modulare completa definita
-
-### 📁 **Laravel AI Guidelines**
-- ✅ `modular-architecture-critical-rules.md` - Regole complete e dettagliate
-- ✅ `dependency-direction-enforcement.md` - Sistema di enforcement
-- ✅ `modular-architecture-dependency-rules.md` - Regole base esistenti
-
-### 📚 **Documentazione Root**
-- ✅ `modular-architecture-dependency-rules.md` - Documentazione completa
-- ✅ `modular-architecture-enforcement.md` - Sistema di controllo e correzione
-- ✅ `architectural-principles-index.md` - NUOVO indice supremo
-- ✅ `ARCHITECTURAL_VIOLATION_FIX_PLAN.md` - Piano correzione violazione
-
-### ⚙️ **Regole Sistema**
-- ✅ `.windsurf/rules/modular-architecture-critical.mdc` - NUOVO
-- ✅ `.cursor/rules/modular-architecture-critical.mdc` - NUOVO
-- ✅ `.windsurf/rules/modular-architecture-dependency-rules.mdc` - Aggiornato
-- ✅ `.cursor/rules/modular-architecture-dependency-rules.mdc` - Aggiornato
-
-## 🚨 VIOLAZIONE CRITICA IDENTIFICATA E DOCUMENTATA
-
-### Problema Trovato
-- **File**: `Modules/User/app/Filament/Widgets/UserTypeRegistrationsChartWidget.php`
-- **Violazione**: `use Modules\<nome progetto>\Models\Patient;`
-- **Impatto**: Modulo BASE che dipende da modulo SPECIFICO
-
-### Documentazione Violazione
-- ✅ `ARCHITECTURAL_VIOLATION_FIX_PLAN.md` - Piano dettagliato
-- ✅ Script di verifica per identificare violazioni
-- ✅ Procedura di correzione step-by-step
-- ✅ Sistema di prevenzione future violazioni
-
-## 🎯 BENEFICI DELL'ARCHITETTURA CORRETTA
-
-### 1. **Riusabilità Massima**
-- Moduli base utilizzabili in progetti diversi
-- User riutilizzabile per e-commerce, blog, CRM
-- Geo riutilizzabile per qualsiasi app geografica
-
-### 2. **Manutenibilità Ottimale**
-- Modifiche isolate nei moduli specifici
-- Evoluzione indipendente dei domini
-- Refactoring sicuro e controllato
-
-### 3. **Testabilità Superiore**
-- Test indipendenti dei moduli base
-- Mock e stub semplificati
-- Test di integrazione focalizzati
-
-### 4. **Scalabilità Architettuale**
-- Aggiunta moduli senza impatti
-- Estensione naturale del sistema
-- Crescita controllata e sostenibile
-
-## 🔍 SISTEMA DI CONTROLLO IMPLEMENTATO
-
-### Comandi di Verifica
-```bash
-# Deve restituire NIENTE per architettura pulita
-grep -r "<nome progetto>" Modules/User/ --include="*.php"
-grep -r "Patient" Modules/User/ --include="*.php"
-grep -r "Studio" Modules/User/ --include="*.php"
-```
-
-### Script Automatici
-- ✅ `check-architecture.sh` - Controllo violazioni
-- ✅ `fix-dependencies.sh` - Correzione automatica
-- ✅ Pre-commit hooks - Prevenzione violazioni
-- ✅ CI/CD integration - Controllo continuo
-
-## 📋 CHECKLIST ARCHITETTUALE DEFINITA
-
-Prima di aggiungere QUALSIASI dipendenza:
-
-- [ ] Ho identificato quale modulo è BASE e quale è SPECIFICO?
-- [ ] La dipendenza va dal SPECIFICO verso il BASE?
-- [ ] NON sto facendo dipendere un modulo BASE da uno SPECIFICO?
-- [ ] Il modulo BASE può essere riutilizzato in altri progetti?
-- [ ] Non sto creando dipendenze circolari?
-- [ ] Il widget/componente è nel modulo giusto per la sua responsabilità?
-
-## 🔧 PATTERN DI IMPLEMENTAZIONE CORRETTI
-
-### ✅ Modulo Base (User)
-```php
-namespace Modules\User\Models;
-class User extends BaseModel
-{
-    // SOLO funzionalità base
-    // NESSUN riferimento a moduli specifici
-}
-```
-
-### ✅ Modulo Specifico (<nome progetto>)
-```php
-namespace Modules\<nome progetto>\Models;
-use Modules\User\Models\User as BaseUser; // CORRETTO
-
-class User extends BaseUser
-{
-    public function appointments() { ... }
-    public function patientProfile() { ... }
-}
-```
-
-### ❌ Violazione Critica
-```php
-// Nel modulo User - VIETATO!
-use Modules\<nome progetto>\Models\Appointment; // ERRORE!
-use Modules\<nome progetto>\Models\Patient;     // ERRORE!
-```
-
-## 📈 METRICHE DI QUALITÀ DEFINITE
-
-### KPI Target
-- **Violazioni dipendenze**: 0 (zero assoluto)
-- **Moduli base riutilizzabili**: 100%
-- **Accoppiamento cross-module**: Minimo
-- **Time to fix violations**: < 24h
-
-### KPI Attuali (DA CORREGGERE)
-- **Violazioni dipendenze**: 1 ❌
-- **Moduli base riutilizzabili**: 75% ❌
-- **Riusabilità User**: 0% ❌
-- **Accoppiamento cross-module**: Alto ❌
-
-## 🎯 AZIONI IMMEDIATE RICHIESTE
-
-### Priorità 1 (24h): Correzione Violazione
-- [ ] Spostare `UserTypeRegistrationsChartWidget` da User a <nome progetto>
-- [ ] Aggiornare namespace del widget
-- [ ] Rimuovere file originale dal modulo User
-- [ ] Verificare pulizia con script di controllo
-
-### Priorità 2 (48h): Sistema di Prevenzione
-- [ ] Implementare script di controllo automatico
-- [ ] Configurare git hooks pre-commit
-- [ ] Aggiungere controlli CI/CD
-
-### Priorità 3 (1 settimana): Certificazione Architettuale
-- [ ] Audit completo di tutti i moduli
-- [ ] Documentazione aggiornata
-- [ ] Training team su principi architetturali
-- [ ] Metriche di qualità implementate
-
-## ⚖️ FILOSOFIA ARCHITETTUALE IMPLEMENTATA
-
-> **"I moduli base devono essere completamente ignoranti della logica business specifica. Devono fornire solo le fondamenta su cui costruire, mai dettare cosa costruire."**
-
-### Principi Guida Assoluti
-1. **Separation of Concerns**: Ogni modulo ha una responsabilità precisa
-2. **Dependency Inversion**: Dipendi da astrazioni, non da implementazioni
-3. **Open/Closed Principle**: Base chiusi per modifiche, aperti per estensioni
-4. **Single Responsibility**: Un modulo, una responsabilità, un livello
-
-## 🔗 COLLEGAMENTI COMPLETI IMPLEMENTATI
-
-### Documentazione Principale
-- [Architectural Principles Index](docs/architectural-principles-index.md)
-- [Modular Architecture Dependency Rules](docs/modular-architecture-dependency-rules.md)
-- [Modular Architecture Enforcement](docs/modular-architecture-enforcement.md)
-
-### Guidelines AI
-- [Laravel AI - Critical Rules](laravel/.ai/guidelines/modular-architecture-critical-rules.md)
-- [Laravel AI - Enforcement](laravel/.ai/guidelines/dependency-direction-enforcement.md)
-
-### Regole Sistema
-- [Windsurf Rules](..windsurf/rules/modular-architecture-critical.mdc)
-- [Cursor Rules](.cursor/rules/modular-architecture-critical.mdc)
-
-## ✅ STATUS FINALE
-
-🏗️ **REGOLA ARCHITETTURALE COMPLETAMENTE IMPLEMENTATA**
-
-La regola "Il modulo User è un modulo BASE che NON può MAI dipendere da <nome progetto>" è ora:
-
-- ✅ Memorizzata nell'AI con dettagli completi
-- ✅ Documentata in 8 file di guidelines e documentazione
-- ✅ Presente nelle regole di sistema (Windsurf/Cursor)
-- ✅ Collegata bidirezionalmente tra tutti i file
-- ✅ Violazione identificata e piano di correzione creato
-- ✅ Sistema di controllo e prevenzione documentato
-- ✅ Impostata come CRITICA e NON NEGOZIABILE
-
-## 🚨 PROSSIMO STEP CRITICO
-
-**CORREGGERE IMMEDIATAMENTE** la violazione identificata spostando il widget dal modulo User al modulo <nome progetto>.
-
-Questa correzione è **CRITICA** per l'integrità architettuale del sistema.
-
----
-
-title: "modular architecture update sumy"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "modular architecture update sumy"
-issues: []
-discussions: []
-**Questa regola è ora SUPREMA e ha precedenza su qualsiasi altra considerazione architettuale.**
-
-**Data implementazione**: Gennaio 2025
-**Status**: COMPLETATO - VIOLAZIONE DA CORREGGERE
-**Applicabilità**: UNIVERSALE - tutto il sistema modulare**
+Testo uguale o quasi a [🏗️ RIEPILOGO AGGIORNAMENTO: Regole Architetturali Modulari](../argomenti/architettura.md#modular-architecture-update-summary-a8359244d5). Originale: `git show f6c6bfbc93:laravel/Modules/Cms/docs/wiki/reference/raccolta-architettura-parte-a.md`.
 
 
 <a id="seo-head-architecture-6f556db3bd"></a>
 
 ## Architettura del componente Head SEO
 
-Fonte `seo-head-architecture.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Architettura del componente Head SEO"
-type: concept
-module: Cms
-status: approved
-created: 2026-10-30
-updated: 2026-11-11
-tags: [cms, seo, blade, architecture, schema-org, theme-two]
-qmd: "cms seo head blade component theme two schema org laravel head"
-related:
-  - "./stories/seo-head-component.story.md"
-  - "./foot-component-architecture.md"
-  - "../../Seo/docs/wiki/concepts/metatag-data-contract.md"
-~~~
-
-</details>
+Fonte `seo-head-architecture.md` · stato approved
 
 # Architettura del componente Head SEO
 
@@ -3882,7 +1307,7 @@ Le pagine non tradotte ricevono `noindex`; la homepage pubblica `Organization` e
 | Tema | Usa `<x-cms::head>` | Dove |
 |------|---------------------|------|
 | TwentyOne | sì | `resources/views/layouts/base.blade.php:3`, `resources/views/components/layouts/app.blade.php:5` |
-| Sixteen | sì: `<x-cms::head>` in `components/layouts/{main,auth,guest}`, `layouts/{base,guest}`, `mobile/layout` | policy tenant in `config/{tenant}/fixcity/head.php`; vedi la [story](../../stories/head-sixteen-layout-migration.story.md) |
+| Sixteen | sì: `<x-cms::head>` in `components/layouts/{main,auth,guest}`, `layouts/{base,guest}`, `mobile/layout` | policy tenant in `config/{tenant}/fixcity/head.php`; vedi la [story](../../bmad/stories/head-sixteen-layout-migration.story.md) |
 | Barthelemy, Meetup | no | — |
 
 Nel repo non esiste un tema «Two»: le versioni precedenti di questo documento lo citavano per errore (testo copiato da un
@@ -3914,22 +1339,6 @@ CMS nel componente head.
 ## utilizzo modelli user in saluteora
 
 Fonte `utilizzo-modelli-user-in-saluteora.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "utilizzo modelli user in saluteora"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "utilizzo modelli user in saluteora"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Utilizzo Corretto dei Modelli User in il progetto
 
@@ -4065,26 +1474,7 @@ L'utilizzo corretto dei modelli User in il progetto è fondamentale per mantener
 
 ## utilizzo modelli user in saluteora
 
-Fonte `utilizzo_modelli_user_in_saluteora.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "utilizzo modelli user in saluteora"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "utilizzo modelli user in saluteora"
-issues: []
-discussions: []
-module: theme
-topic: utilizzo_modelli_user_in_saluteora
-canonical: ../../../Themes/docs/shared-components/utilizzo-modelli-user-in-saluteora.md
-status: stub
-~~~
-
-</details>
+Fonte `utilizzo_modelli_user_in_saluteora.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/utilizzo-modelli-user-in-saluteora.md
 
@@ -4094,22 +1484,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/utilizzo-mod
 ## x page context data rule
 
 Fonte `x-page-context-data-rule.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "x page context data rule"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "x page context data rule"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # X-Page Context Data Rule
 

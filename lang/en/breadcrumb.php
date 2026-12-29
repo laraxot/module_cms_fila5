@@ -39,8 +39,10 @@ return [
         'error' => 'Could not save the settings',
     ],
     'navigation' => [
+        'label' => 'Breadcrumb',
+        'icon' => 'heroicon-o-chevron-double-right',
         'group' => [
-            'name' => 'Site',
+            'name' => 'General',
         ],
     ],
     'title' => 'Breadcrumb',

@@ -29,7 +29,7 @@ return [
             'description' => '',
         ],
         'openFilters' => [
-            'label' => 'Apri Filtri',
+            'label' => 'Apri filtri',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -52,13 +52,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data di Creazione',
+            'label' => 'Data di creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Data di Aggiornamento',
+            'label' => 'Data di aggiornamento',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -184,7 +184,7 @@ return [
             'description' => '',
         ],
         'button_text' => [
-            'label' => 'Testo Bottone',
+            'label' => 'Testo bottone',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',

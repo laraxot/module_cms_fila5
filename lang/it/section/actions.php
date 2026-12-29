@@ -4,34 +4,34 @@ declare(strict_types=1);
 
 return [
     'create' => [
-        'label' => 'Crea Sezione',
+        'label' => 'Crea sezione',
         'modal' => [
-            'heading' => 'Crea Nuova Sezione',
+            'heading' => 'Crea nuova sezione',
             'submit' => 'Crea',
             'cancel' => 'Annulla',
         ],
     ],
     'edit' => [
-        'label' => 'Modifica Sezione',
+        'label' => 'Modifica sezione',
         'modal' => [
-            'heading' => 'Modifica Sezione',
+            'heading' => 'Modifica sezione',
             'submit' => 'Salva',
             'cancel' => 'Annulla',
         ],
     ],
     'delete' => [
-        'label' => 'Elimina Sezione',
+        'label' => 'Elimina sezione',
         'modal' => [
-            'heading' => 'Elimina Sezione',
+            'heading' => 'Elimina sezione',
             'description' => 'Sei sicuro di voler eliminare questa sezione?',
             'submit' => 'Elimina',
             'cancel' => 'Annulla',
         ],
     ],
     'view' => [
-        'label' => 'Visualizza Sezione',
+        'label' => 'Visualizza sezione',
     ],
     'activeLocale' => [
-        'label' => 'Lingua Attiva',
+        'label' => 'Lingua attiva',
     ],
 ];

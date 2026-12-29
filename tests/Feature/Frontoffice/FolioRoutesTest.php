@@ -46,10 +46,10 @@ it('validates Folio routes basic accessibility and localization', function (): v
     $paths = getFolioPaths();
 
     foreach ($paths as $path) {
-        // Root should redirect to /{locale}
+        // Dove porta la radice lo decide il progetto: vedi RootRouteTest.
         if ($path === '/') {
             $response = $this->get($path);
-            $response->assertRedirect('/'.$locale);
+            $response->assertRedirect();
 
             continue;
         }

@@ -11,7 +11,7 @@ updated: 2026-11-26
 
 # SaveFooterConfigAction
 
-Contratto di comportamento (regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`). Sorgente:
+Contratto di comportamento (regola: `Modules/Xot/docs/adr/rules/action-behavioral-contract.md`). Sorgente:
 `app/Actions/SaveFooterConfigAction.php`. Chiamante: la pagina Filament `Modules\Cms\Filament\Clusters\Appearance\Pages\Footer`
 (`app/Filament/Clusters/Appearance/Pages/Footer.php`, `updateData()`). Gemella di
 [SaveHeadernavConfigAction](save-headernav-config-action.md).

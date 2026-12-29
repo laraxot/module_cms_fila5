@@ -10,9 +10,11 @@ use Illuminate\Support\Facades\Session;
 use Livewire\Livewire;
 use Modules\Cms\Tests\TestCase;
 use Modules\User\Filament\Widgets\Auth\LoginWidget;
+use PHPUnit\Framework\Assert;
 
 use function Pest\Laravel\assertAuthenticated;
 use function Pest\Laravel\assertGuest;
+use function Safe\preg_match;
 
 uses(TestCase::class);
 
@@ -391,12 +393,10 @@ describe('LoginWidget Accessibility', function (): void {
     test('component handles keyboard navigation', function (): void {
         $component = Livewire::test(LoginWidget::class);
 
-        $component->assertSee('wire:submit="login"', false)->assertSee('type="submit"', false);
-    });
-});
+        $html = $component->assertSee('type="submit"', false)->html();
 
-test('the login form can be submitted from the keyboard', function (): void {
-    Livewire::test(LoginWidget::class)
-        ->assertSee('wire:submit.prevent="login"', false)
-        ->assertSee('type="submit"', false);
+        // Invio da tastiera: il form chiama un metodo pubblico del widget, qualunque nome usi la vista attiva.
+        Assert::assertSame(1, preg_match('/<form[^>]*wire:submit(?:\.prevent)?="(\w+)"/', $html, $matches));
+        Assert::assertTrue(is_callable([$component->instance(), $matches[1] ?? '']));
+    });
 });

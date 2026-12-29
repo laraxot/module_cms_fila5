@@ -17,8 +17,6 @@ use Spatie\QueueableAction\QueueableAction;
  *
  * Solo dati reali: una data mancante non si inventa (manca anche la proprietà); la pubblicazione ripiega sulla modifica.
  * Funzione pura, nessun effetto collaterale.
- *
- * @see Modules/Seo/docs/adr/0002-search-engine-presence.md
  */
 final class EnrichPageSchemaAction
 {

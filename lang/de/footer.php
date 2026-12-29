@@ -3,9 +3,19 @@
 declare(strict_types=1);
 
 return [
+    'sections' => [
+        'background' => [
+            'heading' => 'Hintergrund',
+            'description' => 'Farbe und Bild hinter dem Inhalt.',
+        ],
+        'layout' => [
+            'heading' => 'Vorlage und Stil',
+            'description' => 'Von der Website genutzte Ansicht und zusätzliche CSS-Klassen.',
+        ],
+    ],
     'fields' => [
         'view' => [
-            'label' => 'Visualizzazione',
+            'label' => 'Vorlage',
             'tooltip' => 'Seleziona la visualizzazione da mostrare',
             'helper_text' => '',
             'description' => '',
@@ -15,17 +25,21 @@ return [
         'updateAction' => [
             'label' => 'Aggiorna Footer',
             'tooltip' => 'Aggiorna le impostazioni del footer',
-            'icon' => 'heroicon-o-pencil',
             'color' => 'primary',
         ],
     ],
     'navigation' => [
-        'label' => 'Missing Navigation Label',
-        'plural_label' => 'Missing Navigation Plural Label',
-        'group' => 'Missing Group',
+        'label' => 'Fußzeile',
+        'plural_label' => 'Fußzeile',
+        'group' => 'Allgemein',
         'icon' => 'heroicon-o-puzzle-piece',
         'sort' => 100,
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'Fußzeile',
+    'plural_label' => 'Fußzeile',
+    'title' => 'Fußzeile der Website',
+    'messages' => [
+        'saved' => 'Einstellungen gespeichert',
+        'error' => 'Fehler beim Speichern',
+    ],
 ];

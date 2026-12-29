@@ -7,9 +7,9 @@ return [
         'label' => 'Logo',
         'fields' => [
             'image' => 'Immagine',
-            'alt' => 'Testo Alternativo',
-            'text' => 'Testo Logo',
-            'type' => 'Tipo Logo',
+            'alt' => 'Testo alternativo',
+            'text' => 'Testo logo',
+            'type' => 'Tipo logo',
             'width' => 'Larghezza',
             'height' => 'Altezza',
             'url' => 'Link',
@@ -33,8 +33,8 @@ return [
         'fields' => [
             'label' => 'Etichetta',
             'url' => 'URL',
-            'data_element' => 'Data Element',
-            'nav_group' => 'Gruppo Navigazione',
+            'data_element' => 'Data element',
+            'nav_group' => 'Gruppo navigazione',
             'type' => 'Tipo',
             'order' => 'Ordine',
             'enabled' => 'Abilitato',
@@ -81,10 +81,10 @@ return [
         'fields' => [
             'title' => 'Titolo',
             'description' => 'Descrizione',
-            'button_text' => 'Testo Pulsante',
+            'button_text' => 'Testo pulsante',
             'placeholder' => 'Placeholder Email',
-            'success_message' => 'Messaggio di Successo',
-            'error_message' => 'Messaggio di Errore',
+            'success_message' => 'Messaggio di successo',
+            'error_message' => 'Messaggio di errore',
         ],
     ],
     'links' => [
@@ -132,7 +132,7 @@ return [
         ],
     ],
     'rich_text' => [
-        'label' => 'Testo Formattato',
+        'label' => 'Testo formattato',
         'fields' => [
             'content' => 'Contenuto',
             'style' => 'Stile',
@@ -143,7 +143,7 @@ return [
         'fields' => [
             'title' => 'Titolo',
             'sections' => 'Sezioni',
-            'section_title' => 'Titolo Sezione',
+            'section_title' => 'Titolo sezione',
             'description' => 'Descrizione',
             'icon' => 'Icona',
         ],
@@ -167,13 +167,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',

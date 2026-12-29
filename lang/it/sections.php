@@ -11,7 +11,7 @@ return [
             'description' => '',
         ],
         'slug' => [
-            'label' => 'Slug',
+            'label' => 'Indirizzo (slug)',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -29,13 +29,13 @@ return [
             'description' => '',
         ],
         'background_color' => [
-            'label' => 'Colore Sfondo',
+            'label' => 'Colore sfondo',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'text_color' => [
-            'label' => 'Colore Testo',
+            'label' => 'Colore testo',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -46,7 +46,7 @@ return [
             'title' => 'Logo',
             'fields' => [
                 'image' => 'Immagine',
-                'alt' => 'Testo Alternativo',
+                'alt' => 'Testo alternativo',
                 'height' => 'Altezza',
             ],
         ],
@@ -81,39 +81,43 @@ return [
         'style' => 'Stile',
         'content' => 'Contenuti',
     ],
-    'label' => 'Sections',
-    'plural_label' => 'Sections (Plurale)',
+    'label' => 'Sezioni',
+    'plural_label' => 'Sezioni',
     'navigation' => [
-        'name' => 'Sections',
-        'plural' => 'Sections',
+        'name' => 'Sezioni',
+        'plural' => 'Sezioni',
         'group' => [
             'name' => 'General',
             'description' => 'General Settings',
         ],
-        'label' => 'Sections',
+        'label' => 'Sezioni',
         'sort' => 1,
         'icon' => 'heroicon-o-rectangle-stack',
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Sections',
+            'label' => 'Crea sezioni',
         ],
         'edit' => [
-            'label' => 'Modifica Sections',
+            'label' => 'Modifica sezioni',
         ],
         'delete' => [
-            'label' => 'Elimina Sections',
+            'label' => 'Elimina sezioni',
         ],
         'layout' => [
-            'label' => 'layout',
+            'label' => 'Layout',
         ],
         'view' => [
-            'label' => 'view',
+            'label' => 'Visualizza',
         ],
     ],
     'preview' => [
         'empty' => 'Nessun contenuto disponibile per questa sezione',
         'no_blocks' => 'Nessun blocco configurato per questa sezione',
         'no_translation' => 'Nessuna traduzione disponibile per la lingua corrente',
+    ],
+    'table' => [
+        'empty_heading' => 'Nessuna sezione',
+        'empty_description' => 'Non ci sono sezioni da mostrare: crea la prima sezione.',
     ],
 ];

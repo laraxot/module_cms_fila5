@@ -16,12 +16,12 @@ class NavigationBlock extends XotBaseBlock
     {
         return [
             Repeater::make('items')
-                ->label('Voci di menu')
+                ->label(__('cms::hardcoded_ui.menu_items'))
                 ->schema([
-                    TextInput::make('label')->label('Etichetta')->required(),
-                    TextInput::make('url')->label('URL')->required(),
+                    TextInput::make('label')->label(__('cms::hardcoded_ui.label'))->required(),
+                    TextInput::make('url')->label(__('cms::hardcoded_ui.url'))->required(),
                     Select::make('type')
-                        ->label('Tipo')
+                        ->label(__('cms::hardcoded_ui.type'))
                         ->options([
                             'link' => 'Link',
                             'button' => 'Pulsante',
@@ -30,7 +30,7 @@ class NavigationBlock extends XotBaseBlock
                         ->default('link')
                         ->live(),
                     Select::make('style')
-                        ->label('Stile')
+                        ->label(__('cms::hardcoded_ui.style'))
                         ->options([
                             'default' => 'Default',
                             'primary' => 'Primario',
@@ -39,12 +39,12 @@ class NavigationBlock extends XotBaseBlock
                         ->default('default')
                         ->visible(fn (Get $get) => $get('type') === 'button'),
                     Repeater::make('children')
-                        ->label('Sottomenu')
+                        ->label(__('cms::hardcoded_ui.submenu'))
                         ->schema([
-                            TextInput::make('label')->label('Etichetta')->required(),
-                            TextInput::make('url')->label('URL')->required(),
+                            TextInput::make('label')->label(__('cms::hardcoded_ui.label'))->required(),
+                            TextInput::make('url')->label(__('cms::hardcoded_ui.url'))->required(),
                             Select::make('type')
-                                ->label('Tipo')
+                                ->label(__('cms::hardcoded_ui.type'))
                                 ->options([
                                     'link' => 'Link',
                                     'button' => 'Pulsante',
@@ -57,7 +57,7 @@ class NavigationBlock extends XotBaseBlock
                 ->collapsible()
                 ->reorderable(),
             Select::make('alignment')
-                ->label('Allineamento')
+                ->label(__('cms::hardcoded_ui.alignment'))
                 ->options([
                     'start' => 'Sinistra',
                     'center' => 'Centro',
@@ -65,7 +65,7 @@ class NavigationBlock extends XotBaseBlock
                 ])
                 ->default('start'),
             Select::make('orientation')
-                ->label('Orientamento')
+                ->label(__('cms::hardcoded_ui.orientation'))
                 ->options([
                     'horizontal' => 'Orizzontale',
                     'vertical' => 'Verticale',

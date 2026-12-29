@@ -13,7 +13,7 @@ updated: 2026-11-26
 # Contratto `PageSlugMiddleware`
 
 Contratto di comportamento di un middleware (non è un'Action, ma segue lo stesso formato: regola
-`Modules/Xot/docs/rules/action-behavioral-contract.md`). Applica la protezione dichiarata dal JSON CMS sulle rotte Folio senza
+`Modules/Xot/docs/adr/rules/action-behavioral-contract.md`). Applica la protezione dichiarata dal JSON CMS sulle rotte Folio senza
 conoscere domini applicativi. Sorgente: `app/Http/Middleware/PageSlugMiddleware.php`. Perché esiste: [ADR
 0001](../adr/0001-cms-owns-page-resolution.md) e [ADR 0004](../adr/0004-page-middleware-allowlist.md). Allowlist:
 [ValidatePageMiddlewareAction](validate-page-middleware-action.md). Risoluzione del modello:

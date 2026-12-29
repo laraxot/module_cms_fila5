@@ -8,6 +8,7 @@ use Illuminate\Http\Request;
 use Illuminate\Routing\Router;
 use Modules\Cms\Actions\RedirectUnlocalizedPathAction;
 use Symfony\Component\HttpFoundation\Response;
+use Webmozart\Assert\Assert;
 
 /**
  * Middleware globale: un URL pubblico senza prefisso di lingua (/events) va alla pagina localizzata (/it/events).
@@ -21,7 +22,8 @@ class RedirectUnlocalizedPath
 {
     public function __construct(
         private readonly Router $router,
-    ) {}
+    ) {
+    }
 
     public function handle(Request $request, \Closure $next): Response
     {
@@ -33,7 +35,7 @@ class RedirectUnlocalizedPath
         }
 
         $response = $next($request);
-        \assert($response instanceof Response);
+        Assert::isInstanceOf($response, Response::class);
 
         return $response;
     }

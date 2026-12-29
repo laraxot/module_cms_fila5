@@ -7,7 +7,7 @@ declare(strict_types=1);
 // File: lang/it/section/fields/button_text.php
 // Cms section.fields.button_text — LangServiceProvider SSoT.
 return [
-    'label' => 'Testo Bottone',
+    'label' => 'Testo bottone',
     'tooltip' => '',
     'helper_text' => '',
     'description' => '',

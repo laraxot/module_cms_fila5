@@ -11,6 +11,7 @@ use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Hash;
 use Illuminate\Support\Facades\Password;
 use Illuminate\Support\Str;
+use Illuminate\Validation\Rules\Password as PasswordRule;
 use Livewire\Attributes\Validate;
 use Livewire\Volt\Component;
 use Modules\Xot\Contracts\UserContract;
@@ -29,7 +30,6 @@ class TokenComponent extends Component
     #[Validate('required|email')]
     public string $email = '';
 
-    #[Validate('required|min:8|same:passwordConfirmation')]
     public string $password;
 
     public string $passwordConfirmation;
@@ -43,7 +43,14 @@ class TokenComponent extends Component
 
     public function resetPassword(): Redirector|RedirectResponse
     {
-        $this->validate();
+        // Policy unica (PasswordData via Password::defaults()): il solo minimo di 8
+        // accettava `12345678` e password compromesse.
+        $this->validate([
+            'token' => ['required', 'string'],
+            'email' => ['required', 'email'],
+            'password' => ['required', 'string', PasswordRule::defaults(), 'same:passwordConfirmation'],
+            'passwordConfirmation' => ['required'],
+        ]);
 
         $response = Password::broker()->reset(
             [

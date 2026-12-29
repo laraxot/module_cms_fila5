@@ -6,7 +6,7 @@ return [
     'fields' => [
         'content' => [
             'tooltip' => '',
-            'label' => 'content',
+            'label' => 'Contenuto',
         ],
     ],
     'label' => 'Paragraph',
@@ -24,13 +24,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Paragraph',
+            'label' => 'Crea paragraph',
         ],
         'edit' => [
-            'label' => 'Modifica Paragraph',
+            'label' => 'Modifica paragraph',
         ],
         'delete' => [
-            'label' => 'Elimina Paragraph',
+            'label' => 'Elimina paragraph',
         ],
     ],
 ];

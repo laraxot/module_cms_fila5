@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 return [
     'name' => 'Cms',
-    'icon' => 'cms-icon', // icon on dashboard
-    'navigation_sort' => 1,
+    'icon' => 'heroicon-o-newspaper', // registro PanelModuleAdapter (#1315)
+    'navigation_sort' => 60,
 
     /*
      * DCP-283 (C-03): nomi dei middleware che il campo `middleware` del JSON di una pagina puo' dichiarare.

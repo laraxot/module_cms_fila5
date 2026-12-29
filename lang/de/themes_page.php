@@ -3,12 +3,12 @@
 declare(strict_types=1);
 
 return [
+    'active' => [
+        'label' => 'In Verwendung',
+    ],
     'actions' => [
         'activate' => [
             'label' => 'Aktivieren',
-        ],
-        'preview' => [
-            'label' => 'Vorschau',
         ],
     ],
     'empty' => [

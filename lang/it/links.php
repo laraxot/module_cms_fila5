@@ -10,7 +10,7 @@ return [
         ],
         'links' => [
             'tooltip' => '',
-            'label' => 'links',
+            'label' => 'Collegamenti',
         ],
         'label' => [
             'tooltip' => '',
@@ -22,7 +22,7 @@ return [
         ],
         'icon' => [
             'tooltip' => '',
-            'label' => 'icon',
+            'label' => 'Icona',
         ],
     ],
     'label' => 'Links',
@@ -40,13 +40,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Links',
+            'label' => 'Crea links',
         ],
         'edit' => [
-            'label' => 'Modifica Links',
+            'label' => 'Modifica links',
         ],
         'delete' => [
-            'label' => 'Elimina Links',
+            'label' => 'Elimina links',
         ],
     ],
 ];

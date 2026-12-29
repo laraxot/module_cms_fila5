@@ -7,10 +7,10 @@ return [
         'name' => 'Pagine',
         'plural' => 'Pagine',
         'group' => [
-            'name' => 'Gestione Contenuti',
+            'name' => 'Inhalte',
             'description' => 'Gestione delle pagine del sito',
         ],
-        'label' => 'Pagine',
+        'label' => 'Seiten',
         'sort' => '5',
         'icon' => 'heroicon-o-document',
     ],
@@ -201,6 +201,6 @@ return [
     'model' => [
         'label' => 'page.model',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'Seite',
+    'plural_label' => 'Seiten',
 ];

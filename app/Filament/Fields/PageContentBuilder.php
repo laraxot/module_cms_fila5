@@ -7,6 +7,7 @@ namespace Modules\Cms\Filament\Fields;
 use Filament\Forms\Components\Builder;
 use Filament\Forms\Components\Builder\Block;
 use Filament\Notifications\Notification;
+use Illuminate\Support\Str;
 use Modules\UI\Actions\Block\GetAllBlocksAction;
 use Modules\Xot\Datas\ComponentFileData;
 use Spatie\LaravelData\DataCollection;
@@ -24,7 +25,36 @@ class PageContentBuilder
         /* @var list<Block> $blockList */
         return Builder::make($name)
             ->blocks($blockList)
+            ->addActionLabel(__('cms::page_content_builder.add_block'))
             ->collapsible();
+    }
+
+    /**
+     * Nome leggibile di un tipo di blocco (`images_gallery` -> «Galleria di immagini»); senza traduzione, il codice con gli spazi.
+     */
+    public static function blockLabel(string $type): string
+    {
+        $key = 'cms::page_content_builder.blocks.'.$type;
+        $label = trans($key);
+
+        return \is_string($label) && $label !== $key ? $label : Str::headline($type);
+    }
+
+    /**
+     * Nomi dei blocchi salvati, per le schede di sola lettura: il contenuto e' JSON e non si mostra grezzo.
+     *
+     * @return list<string>
+     */
+    public static function blockLabels(mixed $blocks): array
+    {
+        $labels = [];
+        foreach (\is_array($blocks) ? $blocks : [] as $block) {
+            if (\is_array($block) && \is_string($block['type'] ?? null)) {
+                $labels[] = self::blockLabel($block['type']);
+            }
+        }
+
+        return $labels;
     }
 
     /**
@@ -67,7 +97,7 @@ class PageContentBuilder
                 Block::class,
                 '['.__LINE__.']['.__FILE__.']'
             );
-            $blockList[] = $blockInstance;
+            $blockList[] = $blockInstance->label(self::blockLabel($block->name));
         }
 
         return $blockList;

@@ -26,7 +26,7 @@ discussions: ["https://github.com/laraxot/theme_sixteen_fila5/discussions/95"]
 ## Fase BMAD
 
 **Analysis** chiusa con misura; **decisione aperta** (PO). Nessun codice scritto. Origine: difetto `F-07` dell'audit anonimo del front office
-([story madre](../../../../Themes/Sixteen/docs/stories/0028-front-office-production-readiness-audit.story.md)). La story di chiusura dell'head
+([story madre](../../../../../Themes/Sixteen/docs/stories/0028-front-office-production-readiness-audit.story.md)). La story di chiusura dell'head
 ([head-sixteen-parity-closeout](0025-head-sixteen-parity-closeout.story.md)) lo cita in una riga come «decisione di prodotto separata»: questa è quella decisione. ECC: `seo-specialist` come riferimento, `browser-qa` per la misura.
 
 ## Sintomo (misurato il 2026-11-12 sul dev, un articolo)
@@ -53,7 +53,7 @@ Misurato su **un** articolo; estendere a tutti gli articoli e a tutti gli eventi
 1. **Contenuto duplicato in italiano** sotto `/de/` e `/es/`, indicizzabile, con canonical proprio.
 2. **hreflang che annuncia lingue non scritte**: l'opposto di D-5.
 3. **`<html lang>` non corrisponde al testo**: i lettori di schermo leggono italiano con la pronuncia tedesca o spagnola (WCAG 3.1.1, lingua della pagina).
-4. Il difetto non dà errori né test rossi: è un difetto muto (vedi [piano di hardening](../../../../Themes/Sixteen/docs/plans/front-office-hardening-plan.md)).
+4. Il difetto non dà errori né test rossi: è un difetto muto (vedi [piano di hardening](../../../../../Themes/Sixteen/docs/plans/front-office-hardening-plan.md)).
 
 ## Opzioni
 
@@ -64,7 +64,7 @@ Misurato su **un** articolo; estendere a tutti gli articoli e a tutti gli eventi
 | **C. Tradurre i contenuti** (de/es nel catalogo demo e nei contenuti reali) | dati, non codice | Risolve il sintomo alla radice per i contenuti scritti | Non protegge dal caso successivo; i contenuti reali sono dell'ente | dipende |
 | **D. Redirect delle lingue non scritte alla versione italiana** | 301/302 | Niente duplicati | Cambia l'esperienza del cittadino e il selettore lingua; più invasiva | M |
 
-**Proposta:** **A**, con **B** come primo passo se serve chiudere prima. **C** è lavoro sui dati ([F-08](../../../Blog/docs/stories/0016-demo-catalog-summary-localization.story.md)) e non sostituisce la regola.
+**Proposta:** **A**, con **B** come primo passo se serve chiudere prima. **C** è lavoro sui dati ([F-08](../../../../Blog/docs/stories/0016-demo-catalog-summary-localization.story.md)) e non sostituisce la regola.
 
 ## Fuori perimetro
 

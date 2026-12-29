@@ -7,7 +7,7 @@ declare(strict_types=1);
 // File: lang/it/section/fields/text_color.php
 // Cms section.fields.text_color — LangServiceProvider SSoT.
 return [
-    'label' => 'Colore Testo',
+    'label' => 'Colore testo',
     'tooltip' => '',
     'helper_text' => '',
     'description' => '',

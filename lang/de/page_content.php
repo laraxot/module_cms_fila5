@@ -7,10 +7,10 @@ return [
         'name' => 'Contenuti Pagina',
         'plural' => 'Contenuti Pagina',
         'group' => [
-            'name' => 'Gestione Contenuti',
+            'name' => 'Inhalte',
             'description' => 'Gestione dei contenuti delle pagine del sito',
         ],
-        'label' => 'Contenuti Pagina',
+        'label' => 'Seiteninhalte',
         'sort' => '87',
         'icon' => 'heroicon-o-document-text',
     ],
@@ -126,6 +126,6 @@ return [
     'model' => [
         'label' => 'page content.model',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'Seiteninhalt',
+    'plural_label' => 'Seiteninhalte',
 ];

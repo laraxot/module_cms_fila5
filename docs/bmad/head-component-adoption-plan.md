@@ -1,4 +1,6 @@
 ---
+created: 2026-12-01
+updated: 2026-12-28
 title: "Cms Head adoption plan for Sixteen"
 type: bmad-plan
 status: active
@@ -11,7 +13,7 @@ related:
   - ../stories/0025-head-sixteen-parity-closeout.story.md
   - ../../../../Themes/Sixteen/docs/bmad/front-office-readiness-brainstorming.md
   - ../../../../Themes/Sixteen/docs/bmad/front-office-production-readiness-plan.md
-  - ./filament-blueprint.md
+  - ../wiki/argomenti/filament.md
 ---
 
 # Cms Head adoption plan for Sixteen
@@ -79,5 +81,5 @@ The existing migration story reports earlier diffs and tests; this plan does not
 
 - [GitHub discussion #93 — Head SEO decision differences](https://github.com/laraxot/theme_sixteen_fila5/discussions/93)
 - [Migration story](../stories/0024-head-sixteen-layout-migration.story.md)
-- [Parity closeout story](../wiki/reference/raccolta-storie-e-requisiti-parte-b.md#0025-head-sixteen-parity-closeout-story-fb118cdd85)
+- [Parity closeout story](../wiki/reference/raccolta-storie-e-requisiti-parte-a.md#0025-head-sixteen-parity-closeout-story-fb118cdd85)
 - [Theme readiness plan](../../../../Themes/Sixteen/docs/bmad/front-office-production-readiness-plan.md)

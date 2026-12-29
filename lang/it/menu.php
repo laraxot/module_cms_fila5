@@ -7,7 +7,7 @@ return [
         'name' => 'Menu',
         'plural' => 'Menu',
         'group' => [
-            'name' => 'Gestione Menu',
+            'name' => 'Contenuti',
             'description' => 'Gestione dei menu del sito',
         ],
         'label' => 'Menu',
@@ -139,6 +139,10 @@ return [
         ],
         'target' => [
             'label' => 'Apri in',
+            'options' => [
+                '_self' => 'Scheda corrente',
+                '_blank' => 'Nuova scheda o finestra',
+            ],
             'placeholder' => '',
             'helper_text' => '',
             'description' => '',
@@ -154,17 +158,12 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'create',
+            'label' => 'Crea menu',
         ],
         'edit' => 'Modifica Menu',
         'delete' => 'Elimina Menu',
         'sort' => 'Ordina Voci',
         'add_item' => 'Aggiungi Voce',
-        'logout' => [
-            'tooltip' => '',
-            'icon' => 'logout',
-            'label' => 'logout',
-        ],
     ],
     'messages' => [
         'created' => 'Menu creato con successo',
@@ -183,6 +182,6 @@ return [
         'tooltip' => 'Modello dati del menu',
         'description' => 'Rappresentazione del modello del menu nel sistema',
     ],
-    'label' => 'Menu',
-    'plural_label' => 'Menu (Plurale)',
+    'label' => 'menu',
+    'plural_label' => 'Menu',
 ];

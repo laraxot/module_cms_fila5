@@ -11,7 +11,7 @@ updated: 2026-11-26
 
 # SaveHeadernavConfigAction
 
-Contratto di comportamento (regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`). Salva la testata del sito nella
+Contratto di comportamento (regola: `Modules/Xot/docs/adr/rules/action-behavioral-contract.md`). Salva la testata del sito nella
 config `appearance` del tenant. Sorgente: `app/Actions/SaveHeadernavConfigAction.php`; delega a
 `Modules\Tenant\Actions\Config\SaveTenantConfigAction`. Chiamante: la pagina Filament
 `Modules\Cms\Filament\Clusters\Appearance\Pages\Headernav` (`app/Filament/Clusters/Appearance/Pages/Headernav.php`, riga 95).

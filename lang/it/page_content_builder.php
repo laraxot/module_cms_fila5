@@ -5,6 +5,7 @@ declare(strict_types=1);
 return [
     'fields' => [
         'blocks' => [
+            'label' => 'Blocchi',
             'tooltip' => '',
         ],
         'content_blocks' => [
@@ -23,7 +24,7 @@ return [
             'tooltip' => '',
         ],
         'view' => [
-            'label' => 'view',
+            'label' => 'Modello',
         ],
     ],
     'label' => 'Page Content Builder',
@@ -41,19 +42,49 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Page Content Builder',
+            'label' => 'Crea page content builder',
         ],
         'edit' => [
-            'label' => 'Modifica Page Content Builder',
+            'label' => 'Modifica page content builder',
         ],
         'delete' => [
-            'label' => 'Elimina Page Content Builder',
+            'label' => 'Elimina page content builder',
         ],
     ],
     'messages' => [
         'block_unavailable' => [
             'title' => 'Blocco non disponibile',
-            'body' => 'Il blocco ":block" non puo essere caricato e non e mostrato nell\'editor. Controllare il log prima di salvare.',
+            'body' => 'Il blocco ":block" non può essere caricato e non è mostrato nell\'editor. Controllare il log prima di salvare.',
         ],
     ],
+    'blocks' => [
+        'actions' => 'Pulsanti',
+        'contact' => 'Contatti',
+        'cta' => 'Invito all\'azione',
+        'feature_sections' => 'Sezioni in evidenza',
+        'header_nav' => 'Barra di navigazione',
+        'hero' => 'Apertura (hero)',
+        'info' => 'Informazioni',
+        'links' => 'Link',
+        'logo' => 'Logo',
+        'navigation' => 'Navigazione',
+        'newsletter' => 'Newsletter',
+        'paragraph' => 'Paragrafo',
+        'quick_links' => 'Link rapidi',
+        'social' => 'Social',
+        'social_links' => 'Link ai social',
+        'stats' => 'Numeri',
+        'map' => 'Mappa',
+        'category' => 'Categoria',
+        'heading' => 'Intestazione',
+        'image' => 'Immagine',
+        'image_spatie' => 'Immagine da archivio',
+        'images_gallery' => 'Galleria di immagini',
+        'page' => 'Pagina',
+        'post' => 'Articolo',
+        'slider' => 'Slider',
+        'title' => 'Titolo',
+        'video_spatie' => 'Video da archivio',
+    ],
+    'add_block' => 'Aggiungi blocco',
 ];

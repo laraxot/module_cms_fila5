@@ -16,7 +16,6 @@ use Laravel\Folio\FolioManager;
 use Laravel\Folio\Router;
 use Livewire\Exceptions\ComponentNotFoundException;
 use Livewire\Livewire;
-use Livewire\Volt\FragmentAlias;
 use Modules\Cms\Models\Page;
 use Modules\Tenant\Actions\Config\GetTenantFilePathAction;
 use Modules\User\Models\User;
@@ -29,25 +28,13 @@ use PHPUnit\Framework\MockObject\MockObject;
 use function Safe\file_get_contents;
 use function Safe\json_decode;
 use function Safe\json_encode;
+use function Safe\parse_url;
 
 /**
  * TestCase base per il modulo Cms.
  */
 abstract class TestCase extends XotBaseTestCase
 {
-    /** Risolve il frammento della pagina attiva senza scandire i temi e le copie non montate. */
-    public static function themePasswordFragment(string $page): string
-    {
-        $view = match ($page) {
-            'confirm' => 'pub_theme::pages.auth.password.confirm',
-            'reset' => 'pub_theme::pages.auth.password.reset',
-            'token' => 'pub_theme::pages.auth.password.[token]',
-            default => throw new \InvalidArgumentException('Unknown password page: '.$page),
-        };
-
-        return FragmentAlias::encode('auth.password.'.$page, View::getFinder()->find($view));
-    }
-
     use DatabaseTransactions;
 
     /** @var list<string> La classe base aggiunge sempre la connessione predefinita. */
@@ -202,28 +189,39 @@ abstract class TestCase extends XotBaseTestCase
     }
 
     /**
-     * Etichette dei pulsanti ospite dell'header (blocco `auth/simple` del tema) in una lingua.
-     *
-     * Vengono dalle chiavi che il blocco usa davvero, non da frasi scritte nel test: ogni progetto
-     * ha le sue parole ("Sign in" qui, "Log in" altrove). Una lingua diversa dall'italiano deve
-     * avere etichette diverse da quelle italiane, altrimenti la traduzione manca e il test fallisce.
-     *
-     * @return array{login: string, register: string}
+     * Salta il test se il dominio di prova non accende il tema pubblico: il guscio del sito (header, footer, meta) lo mette il tema.
      */
-    public static function headerAuthLabels(string $locale): array
+    public static function skipUnlessPublicThemeIsOn(): void
     {
-        $login = trans('user::auth.login-in.text', [], $locale);
-        $register = trans('user::auth.sign-up', [], $locale);
-        if (! is_string($login) || ! is_string($register)) {
-            Assert::fail('Header auth labels for locale "'.$locale.'" are not strings (translation key shape mismatch).');
+        if (! XotData::make()->register_pub_theme) {
+            Assert::markTestSkipped('Il dominio di prova non registra il tema pubblico (`register_pub_theme`): esegui con APP_URL di un dominio che lo accende.');
+        }
+    }
+
+    /**
+     * Testo del primo link verso `/{locale}/{$path}` nell'HTML reso.
+     *
+     * Le parole cambiano da un tema all'altro ("Sign in" qui, "Log in" altrove): si legge quello che la pagina mostra davvero.
+     * Fallisce se il link manca o se mostra la chiave di traduzione al posto del testo.
+     */
+    public static function localizedLinkText(string $html, string $locale, string $path): string
+    {
+        $document = new \DOMDocument;
+        // L'HTML5 fa emettere avvisi al parser di libxml: qui contano solo i link.
+        @$document->loadHTML('<?xml encoding="utf-8">'.$html);
+
+        foreach ($document->getElementsByTagName('a') as $link) {
+            if (parse_url($link->getAttribute('href'), PHP_URL_PATH) !== '/'.$locale.'/'.$path) {
+                continue;
+            }
+            $text = trim($link->textContent);
+            Assert::assertNotSame('', $text, 'Il link a /'.$locale.'/'.$path.' non ha testo.');
+            Assert::assertStringNotContainsString('::', $text, 'Il link a /'.$locale.'/'.$path.' mostra una chiave di traduzione.');
+
+            return $text;
         }
 
-        if ($locale !== 'it') {
-            Assert::assertNotSame(trans('user::auth.login-in.text', [], 'it'), $login, 'user::auth.login-in.text is not translated for "'.$locale.'" (falls back to Italian).');
-            Assert::assertNotSame(trans('user::auth.sign-up', [], 'it'), $register, 'user::auth.sign-up is not translated for "'.$locale.'" (falls back to Italian).');
-        }
-
-        return ['login' => $login, 'register' => $register];
+        Assert::fail('Nessun link a /'.$locale.'/'.$path.' nella pagina.');
     }
 
     /**

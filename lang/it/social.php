@@ -10,11 +10,11 @@ return [
         ],
         'social_links' => [
             'tooltip' => '',
-            'label' => 'social_links',
+            'label' => 'Collegamenti social',
         ],
         'platform' => [
             'tooltip' => '',
-            'label' => 'platform',
+            'label' => 'Piattaforma',
         ],
         'url' => [
             'tooltip' => '',
@@ -36,13 +36,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Social',
+            'label' => 'Crea social',
         ],
         'edit' => [
-            'label' => 'Modifica Social',
+            'label' => 'Modifica social',
         ],
         'delete' => [
-            'label' => 'Elimina Social',
+            'label' => 'Elimina social',
         ],
     ],
 ];

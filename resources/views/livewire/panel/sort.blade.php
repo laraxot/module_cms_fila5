@@ -24,5 +24,5 @@ declare(strict_types=1);
 </div>
 
 @push('scripts')
-    <script src="https://cdn.jsdelivr.net/gh/livewire/sortable@v0.x.x/dist/livewire-sortable.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/livewire/sortable@v0.2.2/dist/livewire-sortable.js" integrity="sha384-IzfyUcGU50Ne/Hq6FYhptgYS/7rG/0AmXHv9LQTlFrxAN2vzYdEEMAjTd9KHn6c2" crossorigin="anonymous"></script>
 @endpush

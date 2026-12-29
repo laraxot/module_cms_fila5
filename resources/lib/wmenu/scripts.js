@@ -519,7 +519,8 @@ function myJQueryCode()
             if ("string" == typeof b) {
                 if (g = {}, d = b.split("."), b = d.shift(), d.length) {
                     for (e = g[b] = a.widget.extend({}, this.options[b]), f = 0; f < d.length - 1; f++) {
-                        e[d[f]] = e[d[f]] || }, e = e[d[f]];
+                        e[d[f]] = e[d[f]] || {}, e = e[d[f]];
+                    }
                     if (b = d.pop(), 1 === arguments.length) {
                         return void 0 === e[b] ? null : e[b];
                     }
@@ -1354,10 +1355,11 @@ function myJQueryCode()
             },
             _getRelativeOffset: function () {
                 if ("relative" !== this.cssPosition) {
-                    return
-                    top: 0,
-                    left: 0
-                };
+                    return {
+                        top: 0,
+                        left: 0
+                    };
+                }
                 var a = this.element.position(),
                     b = this._isRootNode(this.scrollParent[0]);
                 return {

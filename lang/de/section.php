@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 return [
     'navigation' => [
-        'label' => 'Sektionen',
-        'group' => 'Inhaltsverwaltung',
+        'label' => 'Abschnitte',
+        'group' => 'Inhalte',
         'icon' => 'heroicon-o-rectangle-stack',
         'sort' => '85',
     ],
@@ -455,6 +455,6 @@ return [
         'deleted' => 'Sezione eliminata con successo',
         'bulk_deleted' => 'Sezioni eliminate con successo',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'Abschnitt',
+    'plural_label' => 'Abschnitte',
 ];

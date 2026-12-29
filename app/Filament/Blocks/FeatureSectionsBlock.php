@@ -14,14 +14,14 @@ class FeatureSectionsBlock extends XotBaseBlock
     public static function getBlockSchema(): array
     {
         return [
-            TextInput::make('title')->label('Title')->required(),
+            TextInput::make('title')->label(__('cms::hardcoded_ui.title'))->required(),
             Repeater::make('sections')
-                ->label('Sezioni')
+                ->label(__('cms::hardcoded_ui.sections'))
                 ->schema([
-                    TextInput::make('title')->label('Title')->required(),
-                    TextInput::make('description')->label('Description')->required(),
+                    TextInput::make('title')->label(__('cms::hardcoded_ui.title'))->required(),
+                    TextInput::make('description')->label(__('cms::hardcoded_ui.description'))->required(),
                     Select::make('icon')
-                        ->label('Icona')
+                        ->label(__('cms::hardcoded_ui.icon'))
                         ->options([
                             'heroicon-o-shield-check' => 'Scudo',
                             'heroicon-o-heart' => 'Cuore',

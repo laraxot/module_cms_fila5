@@ -9,7 +9,7 @@ Cms gestisce pagine, contenuti, sezioni, menu e moduli tramite modelli e risorse
 | Attore | Capacita' verificata | Verifica |
 |---|---|---|
 | Ospite | Puo' raggiungere una pagina front office solo quando la pagina/configurazione non impone middleware di autenticazione; capacita' amministrative N/A verificato. | [PageManagementBusinessLogicTest](../tests/Feature/PageManagementBusinessLogicTest.php#L248-L258); [README](README.md). |
-| Utente normale autenticato | Puo' operare sulle risorse solo con il relativo permesso (`page.*`, `page_content.*`, `section.*`, `menu.*`, `module.*`). | [PagePolicy](../app/Models/Policies/PagePolicy.php#L15-L65) e policy analoghe. |
+| Utente normale autenticato | Puo' operare sulle risorse solo con il relativo permesso (`page.*`, `page_content.*`, `section.*`, `menu.*`). Allegati: solo bypass `cms::admin`/`super-admin`. Aspetto, Temi e Impostazioni: solo super-admin. Non esiste una risorsa Filament Module (`ModulePolicy` senza resource). | [PagePolicy](../app/Models/Policies/PagePolicy.php#L15-L65) e policy analoghe. |
 | Utente in gruppo/ruolo | I permessi assegnati al ruolo determinano le azioni; il solo ruolo non bypassa le policy, salvo `cms::admin` o `super-admin`. | [CmsBasePolicy](../app/Models/Policies/CmsBasePolicy.php#L14-L25). |
 | Admin | Il ruolo `cms::admin` ha bypass verificato su tutte le policy Cms che estendono `CmsBasePolicy`; un ruolo generico `admin` e' N/A verificato. | [CmsBasePolicy](../app/Models/Policies/CmsBasePolicy.php#L14-L25). |
 | Super-admin | Bypass verificato su tutte le policy Cms che estendono `CmsBasePolicy`. | [CmsBasePolicy](../app/Models/Policies/CmsBasePolicy.php#L14-L25). |

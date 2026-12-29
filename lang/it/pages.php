@@ -37,4 +37,16 @@ return [
             'label' => 'Visualizza',
         ],
     ],
+    'table' => [
+        'empty_heading' => 'Nessuna pagina',
+        'empty_description' => 'Non ci sono pagine da mostrare: crea la prima pagina o rimuovi i filtri attivi.',
+    ],
+    'filters' => [
+        'middleware' => [
+            'label' => 'Middleware',
+        ],
+    ],
+    'navigation' => [
+        'icon' => 'heroicon-o-document-text',
+    ],
 ];

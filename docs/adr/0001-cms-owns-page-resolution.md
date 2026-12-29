@@ -92,7 +92,7 @@ Fixcity/Ticket"). Misurato il 2026-11-26:
   middleware risponde 503 se la protezione non è determinabile, applica `auth` e `throttle`, lascia passare se nessuna pagina
   CMS corrisponde (invarianti `CMS-PAGE-SLUG-INV-1` ... `-INV-3`, `-INV-5`, `-INV-7`, `-INV-8`, `-INV-9` del
   [contratto](../contracts/page-slug-middleware.md); `-INV-6` e `-INV-10` non sono dimostrate).
-- `Modules/Cms/tests/Unit/Actions/ResolvePageActionTest.php`: ordine di risoluzione dello slug (`CMS-RESOLVE-PAGE-INV-6`).
+- `Modules/Cms/tests/Unit/Actions/GetPageActionTest.php`: ordine di risoluzione dello slug (`CMS-RESOLVE-PAGE-INV-6`).
 - `Modules/Cms/tests/Unit/Views/PageComponentDataMergeTest.php`: `<x-page>` unisce il contesto di rotta nel data bag dei
   blocchi senza trasformare gli identificativi in slug.
 - `Modules/Cms/tests/Feature/ResolvePageModelExposureTest.php`: `profile`, `user` e `users` non diventano un fallback pubblico

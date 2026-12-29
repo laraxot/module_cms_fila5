@@ -10,11 +10,11 @@ return [
         ],
         'links' => [
             'tooltip' => '',
-            'label' => 'links',
+            'label' => 'Collegamenti',
         ],
         'platform' => [
             'tooltip' => '',
-            'label' => 'platform',
+            'label' => 'Piattaforma',
         ],
         'url' => [
             'tooltip' => '',
@@ -22,7 +22,7 @@ return [
         ],
         'icon' => [
             'tooltip' => '',
-            'label' => 'icon',
+            'label' => 'Icona',
         ],
     ],
     'label' => 'Social Links',
@@ -40,13 +40,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Social Links',
+            'label' => 'Crea social links',
         ],
         'edit' => [
-            'label' => 'Modifica Social Links',
+            'label' => 'Modifica social links',
         ],
         'delete' => [
-            'label' => 'Elimina Social Links',
+            'label' => 'Elimina social links',
         ],
     ],
 ];

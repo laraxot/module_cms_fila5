@@ -26,27 +26,27 @@ function localizedFolioLocales(): array
 }
 
 describe('Localized Folio named routes', function (): void {
-    test('container0.view usa il prefisso della lingua corrente', function (): void {
+    test('una rotta con parametro usa il prefisso della lingua corrente', function (): void {
         $original = app()->getLocale();
 
         foreach (localizedFolioLocales() as $locale) {
             app()->setLocale($locale);
 
-            $url = route('container0.view', ['container0' => 'tickets', 'slug0' => 'create'], false);
+            $url = route('password.reset', ['token' => 'abc'], false);
 
-            Assert::assertSame('/'.$locale.'/tickets/create', $url, "locale {$locale}");
+            Assert::assertSame('/'.$locale.'/auth/password/abc', $url, "locale {$locale}");
         }
 
         app()->setLocale($original);
     });
 
-    test('container0.index usa il prefisso della lingua corrente', function (): void {
+    test('una rotta senza parametri usa il prefisso della lingua corrente', function (): void {
         $original = app()->getLocale();
 
         foreach (localizedFolioLocales() as $locale) {
             app()->setLocale($locale);
 
-            Assert::assertSame('/'.$locale.'/tickets', route('container0.index', ['container0' => 'tickets'], false), "locale {$locale}");
+            Assert::assertSame('/'.$locale.'/auth/password/reset', route('password.request', [], false), "locale {$locale}");
         }
 
         app()->setLocale($original);
@@ -54,11 +54,11 @@ describe('Localized Folio named routes', function (): void {
 
     test('l\'URL assoluto mantiene host e cambia solo il prefisso lingua', function (): void {
         $original = app()->getLocale();
-        app()->setLocale('de');
+        app()->setLocale('en');
 
-        $url = route('container0.view', ['container0' => 'tickets', 'slug0' => 'track']);
+        $url = route('password.reset', ['token' => 'abc']);
 
-        Assert::assertSame('/de/tickets/track', parse_url($url, PHP_URL_PATH));
+        Assert::assertSame('/en/auth/password/abc', parse_url($url, PHP_URL_PATH));
         Assert::assertSame(parse_url(url('/'), PHP_URL_HOST), parse_url($url, PHP_URL_HOST));
 
         app()->setLocale($original);

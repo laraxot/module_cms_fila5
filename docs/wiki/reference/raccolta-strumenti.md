@@ -3,7 +3,8 @@ title: "Cms · Strumenti"
 type: reference
 qmd: "Cms Strumenti indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Cms · Strumenti
@@ -12,29 +13,29 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 
 - [bashscripts script location](#bashscripts-script-location-fac492f8b6) · `bashscripts-script-location.md`
 - [chaos readiness toolkit](#chaos-readiness-toolkit-f56e15c882) · `chaos-readiness-toolkit.md`
-- [configuration](#configuration-ab78ec9b49) · `configuration.md`
-- [git conflict resolution 2026 07 31](#git-conflict-resolution-c07f1dea9b) · `git-conflict-resolution.md`
+- [Configurazione](#configuration-ab78ec9b49) · `configuration.md` · stato draft
+- [Audit collisioni Git committate in bashscripts](#git-conflict-resolution-c07f1dea9b) · `git-conflict-resolution.md` · stato draft
 - [git conflicts list](#git-conflicts-list-069505b2cc) · `git-conflicts-list.md`
 - [git conflicts resolution impact](#git-conflicts-resolution-impact-38c5ae831e) · `git-conflicts-resolution-impact.md`
 - [Agenti: wiki Cms](#agents-5697e42d78) · `llm-wiki/AGENTS.md`
 - [localization setup](#localization-setup-69bb19b765) · `localization/localization-setup.md`
-- [mcp configuration](#mcp-configuration-c715fd125d) · `mcp-configuration.md`
-- [mcp server recommended](#mcp-server-recommended-f8a928a871) · `mcp-server-recommended.md`
+- [MCP Server Configuration - Cms Module](#mcp-configuration-c715fd125d) · `mcp-configuration.md` · stato draft
+- [MCP Server Consigliati per il Modulo Cms](#mcp-server-recommended-f8a928a871) · `mcp-server-recommended.md` · stato draft
 - [mcp ui ux](#mcp-ui-ux-147c41118b) · `mcp-ui-ux.md`
 - [mcp server recommended](#mcp-server-recommended-1a40b1adf4) · `mcp_server_recommended.md`
 - [No AI/tool scaffold directories in module tree](#no-ai-tool-scaffold-dirs-00691c6c10) · `no-ai-tool-scaffold-dirs.md`
-- [Regole per i prompt di Cms](#prompt-rules-link-71d9abed53) · `prompt-rules-link.md`
+- [Regole per i Prompt](#prompt-rules-link-71d9abed53) · `prompt-rules-link.md`
 - [01](#01-02b0eb4941) · `prompts/01.md`
 - [Prompt 02 — Filament layout Cms head/foot](#02-d7a6c3b25b) · `prompts/02.md`
 - [debugbar](#debugbar-9b006de2c5) · `prompts/debugbar.md`
 - [wcag](#wcag-4231407abc) · `prompts/wcag.md`
-- [QMD Setup — Module Cms](#qmd-setup-aae4857211) · `qmd-setup.md`
+- [QMD Setup per Module **Cms**](#qmd-setup-aae4857211) · `qmd-setup.md` · stato draft
 - [script placement governance](#script-placement-governance-e365e4abcd) · `script-placement-governance.md`
-- [script placement rules](#script-placement-rules-96f053d88f) · `script-placement-rules.md`
+- [script placement rules](#script-placement-rules-96f053d88f) · `script-placement-rules.md` · stato superseded
 - [script placement rules](#script-placement-rules-470ac814ce) · `script_placement_rules.md`
 - [Taste-Skill Config — CMS Homepage](#taste-skill-config-48fd19f45d) · `taste-skill-config.md`
 - [Agenti: wiki Cms](#agents-254792b8f5) · `wiki/AGENTS.md`
-- [git merge conflict inventory 2026 04 28](#git-merge-conflict-inventory-537ef5e8b0) · `wiki/troubleshooting/git-merge-conflict-inventory.md`
+- [Git Conflict Inventory](#git-merge-conflict-inventory-537ef5e8b0) · `wiki/troubleshooting/git-merge-conflict-inventory.md` · stato superseded
 - [git merge](#git-merge-e594136512) · `wiki/troubleshooting/git-merge.md`
 
 <a id="bashscripts-script-location-fac492f8b6"></a>
@@ -42,22 +43,6 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 ## bashscripts script location
 
 Fonte `bashscripts-script-location.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "bashscripts script location"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "bashscripts script location"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Bashscripts Script Location
 
@@ -81,22 +66,6 @@ Riferimenti:
 ## chaos readiness toolkit
 
 Fonte `chaos-readiness-toolkit.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "chaos readiness toolkit"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "chaos readiness toolkit"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Chaos Readiness Toolkit - CMS
 
@@ -128,37 +97,19 @@ bashscripts/quality/chaos-readiness-check.sh --tenant=laravelpizza
 
 <a id="configuration-ab78ec9b49"></a>
 
-## configuration
+## Configurazione
 
-Fonte `configuration.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "configuration"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "configuration"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Configurazione
+Fonte `configuration.md` · stato draft
 
 Questo documento descrive le opzioni di configurazione disponibili per il modulo CMS.
 
-## File di Configurazione
+#### File di Configurazione
 
 Il file di configurazione principale è `config/cms.php`. Tutte le opzioni possono essere sovrascritte tramite variabili d'ambiente.
 
-## Opzioni Principali
+#### Opzioni Principali
 
-### Cache
+##### Cache
 
 ```php
 'cache' => [
@@ -176,7 +127,7 @@ Il file di configurazione principale è `config/cms.php`. Tutte le opzioni posso
 ],
 ```
 
-### Media
+##### Media
 
 ```php
 'media' => [
@@ -208,7 +159,7 @@ Il file di configurazione principale è `config/cms.php`. Tutte le opzioni posso
 ],
 ```
 
-### API
+##### API
 
 ```php
 'api' => [
@@ -230,7 +181,7 @@ Il file di configurazione principale è `config/cms.php`. Tutte le opzioni posso
 ],
 ```
 
-### Database
+##### Database
 
 ```php
 'database' => [
@@ -245,7 +196,7 @@ Il file di configurazione principale è `config/cms.php`. Tutte le opzioni posso
 ],
 ```
 
-### Views
+##### Views
 
 ```php
 'views' => [
@@ -263,9 +214,9 @@ Il file di configurazione principale è `config/cms.php`. Tutte le opzioni posso
 ],
 ```
 
-## Personalizzazione
+#### Personalizzazione
 
-### Override delle Configurazioni
+##### Override delle Configurazioni
 
 Per sovrascrivere le configurazioni predefinite:
 
@@ -278,7 +229,7 @@ php artisan vendor:publish --tag=cms-config
 
 3. Utilizzare variabili d'ambiente nel `.env`
 
-### Estensione delle Configurazioni
+##### Estensione delle Configurazioni
 
 Per estendere le configurazioni esistenti:
 
@@ -288,48 +239,49 @@ Config::set('cms.custom_option', [
 ]);
 ```
 
-## Validazione
+#### Validazione
 
+Il modulo include validatori per le configurazioni:
+
+```php
+use Modules\Cms\Support\ConfigValidator;
+
+$validator = new ConfigValidator();
+$result = $validator->validate();
+
+if (!$result->isValid()) {
+    $errors = $result->getErrors();
+}
+```
+
+#### Collegamenti
+
+- [Installazione](../../installation.md)
+- [Architettura](../../architecture.md)
+- [API](../../api.md)
+- [Cache](../../cache.md)
+
+#### Collegamenti tra versioni di configuration.md
+* [configuration.md](../../docs/configuration.md)
+* [configuration.md](../../laravel/modules/xot/docs/configuration.md)
+* [configuration.md](../../laravel/modules/cms/docs/configuration.md)
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
 `Modules\Cms\Support\ConfigValidator` **non esiste** (religione no `app/Support`).
 Lo schema pagina pubblica passa da `BuildPageSchemaAction` (`app/Actions/`).
-Vedi [no-app-support-queueable-actions](../concepts/no-app-support-queueable-actions.md).
+Vedi [no-app-support-queueable-actions](../argomenti/architettura.md#no-app-support-queueable-actions-ec58e48fe3).
+~~~~~~
 
-## Collegamenti
-
-- [Installazione](installation.md)
-- [Architettura](raccolta-architettura.md#architecture-177dd4024e)
-- [API](api.md)
-- [Cache](cache.md)
-
-## Collegamenti tra versioni di configuration.md
-* [configuration.md](docs/configuration.md)
-* [configuration.md](laravel/modules/xot/docs/configuration.md)
-* [configuration.md](laravel/modules/cms/docs/configuration.md)
+</details>
 
 
 <a id="git-conflict-resolution-c07f1dea9b"></a>
 
-## git conflict resolution 2026 07 31
+## Audit collisioni Git committate in bashscripts
 
-Fonte `git-conflict-resolution.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "git conflict resolution 2026 07 31"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git conflict resolution 2026 07 31"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Audit collisioni Git committate in bashscripts
+Fonte `git-conflict-resolution.md` · stato draft
 
 Risoluzione deterministica per singolo blocco: lato non vuoto, superset, metadata `updated` più recente, quindi HEAD come spareggio conservativo.
 
@@ -343,22 +295,6 @@ Risoluzione deterministica per singolo blocco: lato non vuoto, superset, metadat
 ## git conflicts list
 
 Fonte `git-conflicts-list.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "git conflicts list"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git conflicts list"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Git Conflicts List
 
@@ -390,226 +326,7 @@ Updated: 2026-04-22
 
 Fonte `git-conflicts-resolution-impact.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "git conflicts resolution impact"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git conflicts resolution impact"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Impatto Risoluzione Conflitti Git - Modulo Cms
-
-## Data: [DATE]
-
-## Contesto
-Il modulo Cms è stato coinvolto indirettamente nella risoluzione di conflitti Git che hanno interessato moduli correlati. Questo documento analizza l'impatto e le implicazioni per il sistema di gestione contenuti.
-
-## Conflitti Risolti (Indiretti)
-
-### 1. Modulo Geo (Correlato)
-**Impatto su Cms**:
-- ✅ Funzionalità di mappe mantenute
-- ✅ Integrazione con indirizzi funzionante
-- ✅ Traduzioni coerenti per contenuti geografici
-
-### 2. Tema Two (Correlato)
-**Impatto su Cms**:
-- ✅ Stati utente funzionanti per moderazione contenuti
-- ✅ Badge colorati corretti per stati contenuti
-- ✅ Traduzioni coerenti per interfaccia utente
-
-## Impatto su Funzionalità Cms
-
-### 1. Gestione Contenuti
-- ✅ Creazione/modifica contenuti mantenuta
-- ✅ Sistema di blocchi funzionante
-- ✅ Gestione pagine e sezioni operativa
-
-### 2. Integrazione Filament
-- ✅ Resources Cms funzionanti
-- ✅ Widget di registrazione operativo
-- ✅ Form personalizzati mantenuti
-
-### 3. Traduzioni Contenuti
-- ✅ Traduzioni contenuti coerenti
-- ✅ Gestione multilingua funzionante
-- ✅ Localizzazione mantenuta
-
-## Lezioni Apprese per Cms
-
-### 1. Gestione Dipendenze
-**Problema**: Conflitti in moduli correlati possono impattare Cms
-**Soluzione**:
-- Monitorare sempre i moduli correlati (Geo, User)
-- Testare integrazioni dopo risoluzioni
-- Documentare dipendenze cross-modulo
-
-### 2. Traduzioni Contenuti
-**Problema**: Inconsistenze nei file di traduzione
-**Soluzione**:
-- Standardizzare struttura traduzioni contenuti
-- Usare sempre `declare(strict_types=1);`
-- Evitare duplicazioni di chiavi
-
-### 3. Integrazione Filament
-**Problema**: Conflitti in risorse Filament
-**Soluzione**:
-- Seguire sempre convenzioni XotBase
-- Mantenere coerenza tra moduli
-- Testare integrazioni cross-modulo
-
-## Best Practices per Cms
-
-### 1. Gestione Contenuti
-```php
-// SEMPRE verificare dipendenze
-use Modules\Geo\Models\Address;
-use Modules\Xot\Contracts\UserContract;
-
-// SEMPRE usare tipizzazione rigorosa
-declare(strict_types=1);
-
-// SEMPRE gestire contenuti in modo sicuro
-use function Safe\json_decode;
-```
-
-### 2. Traduzioni Contenuti
-```php
-// SEMPRE struttura coerente
-return [
-    'content' => [
-        'label' => 'Contenuto',
-        'type' => 'text',
-    ],
-];
-
-// MAI duplicazioni
-// MAI chiavi mancanti
-// SEMPRE declare(strict_types=1);
-```
-
-### 3. Integrazione Filament
-```php
-// SEMPRE estendere classi base Xot
-class PageResource extends XotBaseResource
-{
-    // SEMPRE seguire convenzioni
-    protected static ?string $navigationGroup = "Cms";
-}
-```
-
-## Verifiche Post-Correzione
-
-### 1. Test Integrazione
-```bash
-# Test modulo Cms
-php artisan test --filter=Cms
-
-# Test integrazione con Geo
-php artisan test --filter=Geo
-
-# Test integrazione con User
-php artisan test --filter=User
-```
-
-### 2. Validazione PHPStan
-```bash
-./vendor/bin/phpstan analyze Modules/Cms --level=9
-```
-
-### 3. Controllo Traduzioni
-```bash
-php artisan lang:check
-```
-
-## Impatto su Cms
-
-### 1. Funzionalità Mantenute
-- ✅ Gestione pagine e contenuti
-- ✅ Sistema di blocchi
-- ✅ Gestione sezioni
-- ✅ Integrazione mappe
-- ✅ Sistema notifiche
-
-### 2. Miglioramenti Applicati
-- ✅ Codice più pulito
-- ✅ Traduzioni coerenti
-- ✅ Errori PHPStan risolti
-- ✅ Documentazione aggiornata
-
-### 3. Stabilità Sistema
-- ✅ Nessun conflitto rimanente
-- ✅ Dipendenze funzionanti
-- ✅ Integrazioni testate
-
-## Documentazione Correlata
-
-### Moduli Correlati
-- [Geo Conflict Resolution](../../../../Geo/docs/wiki/reference/raccolta-diagnostica.md#conflict-resolution-a4141ba3a2)
-- [User Theme Conflicts](../../../../User/docs/wiki/reference/raccolta-interfaccia.md#theme-translation-conflicts-resolution-eea0e8dd3f)
-- [Xot Git Conflicts](../../xot/project_docs/git-conflicts-resolution-[date].md)
-
-### Documentazione Cms
-- [Content Management](raccolta-funzionalita-parte-b.md#content-management-3600db2496)
-- [Filament Integration](raccolta-interfaccia-parte-b.md#filament-integration-565a2b0d77)
-- [Architecture](raccolta-architettura.md#architecture-177dd4024e)
-
-## Note per Sviluppatori Cms
-
-### 1. Prevenzione Conflitti
-- **Sempre** fare pull prima di modifiche
-- **Sempre** testare integrazioni con moduli correlati
-- **Sempre** verificare traduzioni contenuti
-- **Sempre** documentare modifiche
-
-### 2. Manutenzione
-- **Sempre** aggiornare documentazione correlata
-- **Sempre** testare funzionalità cross-modulo
-- **Sempre** verificare PHPStan
-- **Sempre** controllare traduzioni contenuti
-
-### 3. Qualità Codice
-- **Sempre** seguire convenzioni Laraxot
-- **Sempre** usare tipizzazione rigorosa
-- **Sempre** gestire contenuti in modo sicuro
-- **Sempre** testare in ambiente di sviluppo
-
-## Checklist Post-Correzione
-
-- [x] Tutti i conflitti Git risolti
-- [x] Integrazioni con moduli correlati testate
-- [x] Traduzioni contenuti coerenti
-- [x] PHPStan passa senza errori
-- [x] Funzionalità Cms mantenute
-- [x] Documentazione aggiornata
-- [x] Collegamenti bidirezionali creati
-
-## Collegamenti Correlati
-
-### Documentazione Moduli
-- [Geo Conflict Resolution](../../../../Geo/docs/wiki/reference/raccolta-diagnostica.md#conflict-resolution-a4141ba3a2)
-- [User Theme Conflicts](../../../../User/docs/wiki/reference/raccolta-interfaccia.md#theme-translation-conflicts-resolution-eea0e8dd3f)
-- [Xot Git Conflicts](../../xot/project_docs/git-conflicts-resolution-[date].md)
-
-### Documentazione Cms
-- [Content Management](raccolta-funzionalita-parte-b.md#content-management-3600db2496)
-- [Filament Integration](raccolta-interfaccia-parte-b.md#filament-integration-565a2b0d77)
-- [Architecture](raccolta-architettura.md#architecture-177dd4024e)
-
----
-
-**Ultimo aggiornamento**: [DATE]
-**Autore**: Sistema di correzione automatica
-**Stato**: ✅ Completato
+Testo uguale o quasi a [git conflicts resolution impact](raccolta-diagnostica.md#git-conflicts-resolution-impact-41f1235d02). Originale: `git cat-file -p 819787066c1ddb5c8f0bcfb335ded188325cab33`. Pagina prima della riduzione: `git show f6c6bfbc93:laravel/Modules/Cms/docs/wiki/reference/raccolta-strumenti.md`.
 
 
 <a id="agents-5697e42d78"></a>
@@ -618,20 +335,9 @@ php artisan lang:check
 
 Fonte `llm-wiki/AGENTS.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Agenti: wiki Cms"
-type: reference
-created: 2026-09-26
-updated: 2026-12-16
-~~~
-
-</details>
-
 # AGENTS.md — wiki Cms
 
-Fonte canonica: [istruzioni per le wiki di moduli e temi](../../../../../../docs/project/llm-wiki-qmd-workflow.md).
+Fonte canonica: [istruzioni per le wiki di moduli e temi](../../../../../../docs/progetto/project/llm-wiki-qmd-workflow.md).
 
 Conserva le fonti grezze in `docs/raw/`. Aggiorna la wiki locale con riferimenti verificabili, frontmatter YAML e collegamenti agli indici.
 
@@ -641,22 +347,6 @@ Conserva le fonti grezze in `docs/raw/`. Aggiorna la wiki locale con riferimenti
 ## localization setup
 
 Fonte `localization/localization-setup.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "localization setup"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "localization setup"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Configurazione della Localizzazione
 
@@ -741,13 +431,15 @@ Significa che la locale predefinita configurata in `APP_LOCALE` non è presente 
 
 <a id="mcp-configuration-c715fd125d"></a>
 
-## mcp configuration
+## MCP Server Configuration - Cms Module
 
-Fonte `mcp-configuration.md`
+Fonte `mcp-configuration.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+**Status**: ✅ Configured
+**MCP Servers**: Asana, ClickUp, Filesystem, Database, Redmine (Planned)
 
-~~~yaml
+---
+
 title: "mcp configuration"
 type: note
 tags: [documentation]
@@ -756,20 +448,7 @@ updated: 2026-09-26
 qmd: "mcp configuration"
 issues: []
 discussions: []
-status: draft
-~~~
-
-</details>
-
-# MCP Server Configuration - Cms Module
-
-
-**Status**: ✅ Configured
-**MCP Servers**: Asana, ClickUp, Filesystem, Database, Redmine (Planned)
-
----
-
-## 📋 Overview
+#### 📋 Overview
 
 The Cms module's MCP configuration enables AI assistants to interact with:
 - **Asana Work Graph** - Task and project management
@@ -780,9 +459,9 @@ The Cms module's MCP configuration enables AI assistants to interact with:
 
 ---
 
-## 🔧 Configuration
+#### 🔧 Configuration
 
-### Active MCP Servers
+##### Active MCP Servers
 
 ```json
 {
@@ -816,9 +495,9 @@ The Cms module's MCP configuration enables AI assistants to interact with:
 
 ---
 
-## 🚀 Usage Examples
+#### 🚀 Usage Examples
 
-### Asana Integration
+##### Asana Integration
 ```bash
 # Create task
 "Create task in 'LaravelPizza - Cms Module' project: 'Complete blocks system implementation'"
@@ -830,7 +509,7 @@ The Cms module's MCP configuration enables AI assistants to interact with:
 "Log 4 hours on task 'Complete blocks system implementation'"
 ```
 
-### ClickUp Integration
+##### ClickUp Integration
 ```bash
 # Create task
 "Create task in 'Cms Development' space: 'Complete blocks system implementation'"
@@ -842,7 +521,7 @@ The Cms module's MCP configuration enables AI assistants to interact with:
 "Log 4 hours on task 'Complete blocks system implementation'"
 ```
 
-### Redmine Integration (Planned)
+##### Redmine Integration (Planned)
 ```bash
 # Create issue
 "Create issue in project 'Cms Module': task 'Complete blocks system implementation' (Priority: High)"
@@ -850,7 +529,7 @@ The Cms module's MCP configuration enables AI assistants to interact with:
 
 ---
 
-## 📊 MCP Servers Comparison
+#### 📊 MCP Servers Comparison
 
 | Server | Status | Auth | Best For |
 |--------|--------|------|----------|
@@ -862,7 +541,7 @@ The Cms module's MCP configuration enables AI assistants to interact with:
 
 ---
 
-## 📝 Best Practices
+#### 📝 Best Practices
 
 1. **Task Naming Convention**: Include module prefix `[Cms]`
 2. **Tagging**: Use consistent tags across platforms
@@ -872,16 +551,16 @@ The Cms module's MCP configuration enables AI assistants to interact with:
 
 ---
 
-## 📚 Related Documentation
+#### 📚 Related Documentation
 
-- [Asana MCP Configuration](../../../../docs/mcp-asana-configuration.md)
-- [ClickUp MCP Configuration](../../../../docs/mcp-clickup-configuration.md)
-- [Redmine MCP Configuration](../../../../docs/mcp-redmine-configuration.md)
-- [Cms Module Roadmap](./roadmap-[date].md)
+- [Asana MCP Configuration](../../../../../../docs/mcp-asana-configuration.md)
+- [ClickUp MCP Configuration](../../../../../../docs/mcp-clickup-configuration.md)
+- [Redmine MCP Configuration](../../../../../../docs/mcp-redmine-configuration.md)
+- [Cms Module Roadmap](../../roadmap-%5Bdate%5D.md)
 
 ---
 
-## 🔄 Updates
+#### 🔄 Updates
 
 - **[DATE]**: Added ClickUp support
 - **[DATE]**: Planned Redmine integration
@@ -896,37 +575,19 @@ The Cms module's MCP configuration enables AI assistants to interact with:
 
 <a id="mcp-server-recommended-f8a928a871"></a>
 
-## mcp server recommended
+## MCP Server Consigliati per il Modulo Cms
 
-Fonte `mcp-server-recommended.md`
+Fonte `mcp-server-recommended.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "mcp server recommended"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "mcp server recommended"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# MCP Server Consigliati per il Modulo Cms
-
-## Scopo del Modulo
+#### Scopo del Modulo
 Gestione contenuti, pagine, menu e asset digitali del sito.
 
-## Server MCP Consigliati
+#### Server MCP Consigliati
 - `filesystem`: Per gestione asset, immagini, file e media.
 - `fetch`: Per integrazione con API esterne (es. import/export contenuti).
 - `memory`: Per caching temporaneo dei contenuti durante l'editing.
 
-## Configurazione Minima Esempio
+#### Configurazione Minima Esempio
 ```json
 {
   "mcpServers": {
@@ -937,7 +598,7 @@ Gestione contenuti, pagine, menu e asset digitali del sito.
 }
 ```
 
-## Note
+#### Note
 - Estendi la configurazione se il CMS gestisce workflow avanzati o automazioni.
 
 
@@ -946,22 +607,6 @@ Gestione contenuti, pagine, menu e asset digitali del sito.
 ## mcp ui ux
 
 Fonte `mcp-ui-ux.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "mcp ui ux"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "mcp ui ux"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # MCP Servers per UI/UX - Modulo Cms
 
@@ -1005,26 +650,7 @@ Il modulo Cms gestisce il rendering dei temi frontend (pub_theme) e la registraz
 
 ## mcp server recommended
 
-Fonte `mcp_server_recommended.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "mcp server recommended"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "mcp server recommended"
-issues: []
-discussions: []
-module: theme
-topic: mcp_server_recommended
-canonical: ../../../Themes/docs/shared-components/mcp-server-recommended.md
-status: stub
-~~~
-
-</details>
+Fonte `mcp_server_recommended.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/mcp-server-recommended.md
 
@@ -1034,22 +660,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/mcp-server-r
 ## No AI/tool scaffold directories in module tree
 
 Fonte `no-ai-tool-scaffold-dirs.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "no ai tool scaffold dirs"
-issues: []
-discussions: []
-title: No AI/tool scaffold directories in module tree
-status: draft
-~~~
-
-</details>
 
 # Perché queste cartelle non devono esistere qui
 
@@ -1062,26 +672,9 @@ Rimosse in questo modulo: `_docs/`, `scripts/`, `bashscripts/`, `docs/archive|ar
 
 <a id="prompt-rules-link-71d9abed53"></a>
 
-## Regole per i prompt di Cms
+## Regole per i Prompt
 
 Fonte `prompt-rules-link.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Regole per i prompt di Cms"
-type: reference
-tags: [cms, prompts, xot]
-created: 2026-09-26
-updated: 2026-12-23
-qmd: "Regole per i prompt di Cms Laraxot cms prompts xot"
-issues:
-  - "https://github.com/laraxot/base_predict_fila5/issues/221"
-discussions:
-  - "https://github.com/laraxot/base_predict_fila5/discussions/222"
-~~~
-
-</details>
 
 # Regole per i prompt di Cms
 
@@ -1093,22 +686,6 @@ Per distinguere i prompt su una riga dalle guide Markdown e riusare i controlli 
 ## 01
 
 Fonte `prompts/01.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "01"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "01"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # 01
 
@@ -1200,22 +777,6 @@ cd laravel && ./vendor/bin/pest Modules/Cms/tests/Unit/Views/FilamentLayoutDirec
 
 Fonte `prompts/debugbar.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "debugbar"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "debugbar"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Debugbar
 
 studia a fondo
@@ -1232,22 +793,6 @@ poi cerca di capire come mai non si vede la debugbar dentro l'indirizzo http://1
 ## wcag
 
 Fonte `prompts/wcag.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "wcag"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "wcag"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Wcag
 
@@ -1276,33 +821,13 @@ ricordandoti che questo preciso prompt lo sto dando a piu' agenti ai , percio' r
 
 <a id="qmd-setup-aae4857211"></a>
 
-## QMD Setup — Module Cms
+## QMD Setup per Module **Cms**
 
-Fonte `qmd-setup.md`
+Fonte `qmd-setup.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+#### Configurazione QMD per Questo Module
 
-~~~yaml
-qmd: "qmd setup"
-issues: []
-discussions: []
-title: "QMD Setup — Module Cms"
-type: documentation
-created: 2026-05-11
-updated: 2026-05-11
-tags: [qmd, search, docs, performance]
-related:
-  - ../../../../docs/wiki/concepts/llm-wiki-operational-discipline.md
-status: draft
-~~~
-
-</details>
-
-# QMD Setup per Module **Cms**
-
-## Configurazione QMD per Questo Module
-
-### Collection Configuration
+##### Collection Configuration
 
 Il progetto usa una collection QMD centralizzata in  che include:
 
@@ -1310,7 +835,7 @@ Il progetto usa una collection QMD centralizzata in  che include:
 collection:
   name: fixcity
   source: docs/wiki  # Include tutti i moduli
-
+  
 paths:
   include:
     - docs/wiki/rules/**/*.md
@@ -1320,7 +845,7 @@ paths:
     - ./laravel/Modules/Cms/docs/wiki/**/*.md  # ← Questo modulo
 ```
 
-### Ricerca Locale vs Globale
+##### Ricerca Locale vs Globale
 
 **Ricerca locale** (solo questo modulo):
 ```bash
@@ -1334,13 +859,13 @@ qmd search "<topic>"
 # Cerca in docs/wiki/ + tutti i moduli
 ```
 
-### Cache Location
+##### Cache Location
 
 - **Cache path**: ${HOME}/.cache/qmd-cache/
 - **Fuori dal repo**: ✅ OK — non committata
 - **Pulizia cache**: `rm -rf ~/.cache/qmd-cache/`
 
-### Performance Tips
+##### Performance Tips
 
 1. **Rebuild index dopo modifiche**:
 ```bash
@@ -1354,7 +879,7 @@ qmd search "form" -c Cms   # Solo questo modulo
 
 3. **Evita query troppo generiche** — più specifico = risultati migliori
 
-## Integrazione con l'On-Demand Pattern
+#### Integrazione con l'On-Demand Pattern
 
 ```mermaid
 graph TD
@@ -1366,7 +891,7 @@ graph TD
     C --> F[Apply Rule/Skill]
 ```
 
-## Troubleshooting
+#### Troubleshooting
 
 | Problema | Soluzione |
 |----------|-----------|
@@ -1374,10 +899,10 @@ graph TD
 | Ricerca lenta | Limita con `-c Cms` |
 | Cache corrotta | `rm -rf ~/.cache/qmd-cache/` |
 
-## Riferimenti
+#### Riferimenti
 
-- [Global QMD Config](../qmd.md) (root docs)
-- [Operational Discipline](../../../../docs/wiki/concepts/llm-wiki-operational-discipline.md)
+- [Global QMD Config](../../../qmd.md) (root docs)
+- [Operational Discipline](../../../../../../docs/wiki/concepts/llm-wiki-operational-discipline.md)
 - [On-Demand Pattern](raccolta-architettura-parte-a.md#on-demand-pattern-1df90351a0)
 
 ---
@@ -1389,22 +914,6 @@ graph TD
 ## script placement governance
 
 Fonte `script-placement-governance.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "script placement governance"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "script placement governance"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Script Placement Governance
 
@@ -1435,7 +944,7 @@ Se uno script standalone e' nel posto sbagliato, il fix corretto non e' solo tip
 
 ## script placement rules
 
-Fonte `script-placement-rules.md`
+Fonte `script-placement-rules.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -1454,71 +963,7 @@ superseded_by: script_placement_rules.md
 
 </details>
 
-# Script Placement Rules
-
-## Rule: Standalone Operational Scripts Location
-
-**CRITICAL**: Standalone operational scripts MUST NOT be placed inside `Modules/*/` directories.
-
-### Correct Location
-All standalone operational scripts (test data generators, database populators, utility scripts) belong under:
-
-```
-bashscripts/{module_name}/
-```
-
-### Examples
-
-| Script Type | WRONG Location | CORRECT Location |
-|-------------|----------------|------------------|
-| Test data generator | `Modules/Cms/generate_test_data.php` | `bashscripts/cms/generate_test_data.php` |
-| Database populator | `Modules/Cms/populate_database_comprehensive.php` | `bashscripts/cms/populate_database_comprehensive.php` |
-| Module utility | `Modules/Predict/utility.php` | `bashscripts/predict/utility.php` |
-
-### Why This Rule Exists
-
-1. **PHPStan Compliance**: Scripts in Modules are analyzed and cause type errors
-2. **Clean Architecture**: Modules should contain only application code
-3. **Separation of Concerns**: Operational scripts are dev/ops tools, not app code
-4. **phpstan.neon excludePaths**: The `excludePaths` in `phpstan.neon` already excludes `bashscripts/`
-
-### Files Affected by This Rule
-
-- `generate_test_data.php` → moved to `bashscripts/cms/`
-- `populate_database_comprehensive.php` → moved to `bashscripts/cms/`
-- `tinker_commands.php` → should be in `bashscripts/cms/`
-- Any `*.php` scripts at module root level (not in app/, database/, etc.)
-
-### Module Structure
-
-Modules should follow this structure:
-```
-ModuleName/
-├── app/
-├── config/
-├── database/
-├── docs/
-├── resources/
-├── routes/
-├── tests/
-├── module.json
-└── composer.json
-```
-
-**NO** `.php` files should exist at the module root level unless they are:
-- `module.json`
-- `composer.json`
-- Configuration files that belong there
-
-### Reference Projects
-
-- `base_laravelpizza`: Fully PHPStan compliant (0 errors)
-- `base_quaeris_fila5_mono`: Follows same pattern
-
-### Update History
-
-- 2026-03-12: Rule established after discovering misplaced scripts causing PHPStan errors
-- Files moved: `generate_test_data.php`, `populate_database_comprehensive.php`
+Testo uguale o quasi a [script placement rules](#script-placement-rules-470ac814ce). Originale: `git cat-file -p 1c97f5ee56e1e043966cfd96e7b0eadfd6bcfa24`.
 
 
 <a id="script-placement-rules-470ac814ce"></a>
@@ -1526,21 +971,6 @@ ModuleName/
 ## script placement rules
 
 Fonte `script_placement_rules.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "script placement rules"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-11-23
-qmd: "script placement rules"
-issues: []
-discussions: []
-~~~
-
-</details>
 
 # Script Placement Rules
 
@@ -1615,21 +1045,6 @@ ModuleName/
 
 Fonte `taste-skill-config.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: taste-skill-config
-title: "Taste-Skill Config — CMS Homepage"
-description: "Config taste-skill dials per homepage redesign. Reads DESIGN.md tokens."
-links: {github_issue: "#500", taste-skill-repo: leonxlnx/taste-skill}
-status: draft
-updated: 2026-10-08
-tags: [docs, cms]
-qmd: "taste-skill config   cms homepage cms"
-~~~
-
-</details>
-
 # Taste-Skill Config — CMS Homepage
 
 ## Design Read (before anything)
@@ -1685,29 +1100,18 @@ Homepage = landing page / redesign (preserve brand, modernize). Direction: edito
 
 Fonte `wiki/AGENTS.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Agenti: wiki Cms"
-type: reference
-created: 2026-09-26
-updated: 2026-12-16
-~~~
-
-</details>
-
 # AGENTS.md — wiki Cms
 
-Fonte canonica: [istruzioni per le wiki di moduli e temi](../../../../../../docs/project/llm-wiki-qmd-workflow.md). Indice di questa wiki: [index.md](../index.md).
+Fonte canonica: [istruzioni per le wiki di moduli e temi](../../../../../../docs/progetto/project/llm-wiki-qmd-workflow.md). Indice di questa wiki: [index.md](../index.md).
 
 Conserva le fonti grezze in `docs/raw/`. Aggiorna la wiki locale con riferimenti verificabili, frontmatter YAML e collegamenti agli indici.
 
 
 <a id="git-merge-conflict-inventory-537ef5e8b0"></a>
 
-## git merge conflict inventory 2026 04 28
+## Git Conflict Inventory
 
-Fonte `wiki/troubleshooting/git-merge-conflict-inventory.md`
+Fonte `wiki/troubleshooting/git-merge-conflict-inventory.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -1716,7 +1120,7 @@ title: "git merge conflict inventory 2026 04 28"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "git merge conflict inventory 2026 04 28"
 issues: []
 discussions: []
@@ -1726,28 +1130,20 @@ superseded_by: git-merge.md
 
 </details>
 
-# Git Conflict Inventory
+Testo uguale o quasi a [git merge](#git-merge-e594136512). Originale: `git cat-file -p e8c9e9b5bd914089b245c966cec22bdf179e14f0`.
 
-- Date: 2026-04-28
-- Owner: Modules/Cms
-- Files with conflict markers: 9
+Righe presenti solo qui:
 
-## Files
 
-- docs/phpstan-scripts-roadmap.md
-- docs/quality-status.md
-- docs/quality-status-activity-module-november.md
-- docs/roadmap.md
-- docs/roadmap/legacy/legacy-roadmap-content-management.md
-- docs/roadmap/legacy/legacy-roadmap-x.md
-- docs/wiki/README.md
-- docs/wiki/_archive/filament-4x-compatibility.md
-- tests/Feature/FilamentBuilderBlocksTest.php
+**Files**
 
-## Notes
+- docs/quality-status-11.md
+- docs/quality-status-2025-11.md
+- docs/roadmap/legacy/legacy-roadmap-3.md
 
-- Inventory generated from `rg -l "^(<<<<<<<|=======|>>>>>>>)"`.
-- Use this list as a volatile coordination map; re-open each file before editing because other agents may resolve items in parallel.
+**Notes**
+
+- Inventory generated from `rg -l "^(CONFLICT_START|-------|CONFLICT_END)"`.
 
 
 <a id="git-merge-e594136512"></a>
@@ -1755,22 +1151,6 @@ superseded_by: git-merge.md
 ## git merge
 
 Fonte `wiki/troubleshooting/git-merge.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "git merge"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git merge"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Git Conflict Inventory
 

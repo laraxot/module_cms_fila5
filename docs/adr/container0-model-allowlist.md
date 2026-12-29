@@ -9,7 +9,7 @@ status: superseded
 related:
   - ../../app/Actions/GetPageAction.php
   - ../../config/config.php
-  - ../contracts/get-page-action.md
+  - ../contracts/page-resolution-action.md
 superseded_by: ./0002-container0-model-allowlist.md
 ---
 

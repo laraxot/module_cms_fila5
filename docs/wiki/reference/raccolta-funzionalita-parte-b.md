@@ -3,4589 +3,4101 @@ title: "Cms · Funzionalita parte b"
 type: reference
 qmd: "Cms Funzionalita parte b indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Cms · Funzionalita parte b
 
 Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vanno confrontate con le decisioni e i contratti correnti.
 
-- [content management strategy](#content-management-strategy-2a0be725f7) · `content-management-strategy.md`
-- [content management](#content-management-3600db2496) · `content-management.md`
-- [content storage](#content-storage-d04d121a76) · `content-storage.md`
-- [content](#content-c59e650e3b) · `content.md`
-- [content blocks system](#content-blocks-system-7505df7b83) · `content_blocks_system.md`
-- [content management](#content-management-9398baa64d) · `content_management.md`
-- [content management strategy](#content-management-strategy-daff946948) · `content_management_strategy.md`
-- [content storage](#content-storage-f0bf41c310) · `content_storage.md`
-- [Custom 404 Page](#custom-404-page-collegamenti-versioni-96ef7eae9b) · `custom-404-page-collegamenti-versioni.md`
-- [Custom 404 Page](#custom-404-page-versione-head-e67bcf8bb5) · `custom-404-page-versione-head.md`
-- [Custom 404 Page](#custom-404-page-1ac71ebd26) · `custom-404-page.md`
-- [custom 404 page](#custom-404-page-a87230b72f) · `custom_404_page.md`
-- [Customizing Your Site](#customizing-your-site-4eb0abbdbe) · `customizing-your-site.md`
-- [customizing your site](#customizing-your-site-89c1819554) · `customizing_your_site.md`
-- [cyclomatic complexity report](#cyclomatic-complexity-report-021c74e22e) · `cyclomatic-complexity-report.md`
-- [daisyui pro contro metriche](#daisyui-pro-contro-metriche-b13bc457f3) · `daisyui-pro-contro-metriche.md`
-- [block data](#block-data-0bd4456480) · `data/block-data.md`
-- [blockdata](#blockdata-1ceab1637e) · `data/blockdata.md`
-- [dependencies](#dependencies-1bdc56ae5b) · `dependencies.md`
-- [dependency intelligence](#dependency-intelligence-535a24e29f) · `dependency-intelligence.md`
-- [docs directory violation reminder](#docs-directory-violation-reminder-9c5fb2d702) · `docs-directory-violation-reminder.md`
-- [docs health](#docs-health-886fe905e7) · `docs-health.md`
-- [dry kiss analysis](#dry-kiss-analysis-91afb28b93) · `dry-kiss-analysis.md`
-- [duplicate methods analysis](#duplicate-methods-analysis-2ce5b65c3c) · `duplicate-methods-analysis.md`
-- [file naming rules](#file-naming-rules-775b95674a) · `file-naming-rules.md`
-- [file structure cleanup](#file-structure-cleanup-49acfbe35d) · `file-structure-cleanup.md`
-- [My First Post](#first-blog-post-1c26d003ed) · `first-blog-post.md`
-- [My First Post](#first-blog-post-9846456117) · `first_blog_post.md`
-- [folder structure](#folder-structure-768059b21c) · `folder-structure.md`
-- [folder structure](#folder-structure-73ddab1902) · `folder_structure.md`
-- [routing system](#routing-system-97751b1cec) · `folio/routing-system.md`
-- [folio pages](#folio-pages-7d0a2357d1) · `folio-pages.md`
-- [Folio routing e locale](#folio-routing-locale-a0c8bf54af) · `folio-routing-locale.md`
-- [folio routing system](#folio-routing-system-f3b7d2da34) · `folio-routing-system.md`
-- [folio runtime governance](#folio-runtime-governance-bb8c0f49e7) · `folio-runtime-governance.md`
-- [folio pages](#folio-pages-8d57a7ff8a) · `folio_pages.md`
-- [folio routing system](#folio-routing-system-035c977a4c) · `folio_routing_system.md`
+- [header language user dropdown](#header-language-user-dropdown-d360f5e335) · `sections/header-language-user-dropdown.md`
+- [header section](#header-section-9a6deec4be) · `sections/header-section.md`
+- [header](#header-e64e0f0caa) · `sections/header.md`
+- [header language user dropdown](#header-language-user-dropdown-188a4e413d) · `sections/header_language_user_dropdown.md`
+- [Indice della Documentazione - Sezioni CMS](#index-legacy-f07aeb687d) · `sections/index-legacy.md` · stato draft
+- [index 1](#index-sezioni-cms-dbff333a79) · `sections/index-sezioni-cms.md`
+- [Indice della Documentazione - Sezioni CMS](#index-65a2d38802) · `sections/index.md` · stato draft
+- [sections](#sections-2212cf9680) · `sections.md`
+- [seo keting integration](#seo-keting-integration-47513f5adc) · `seo-keting-integration.md`
+- [site replication report](#site-replication-report-e5283326ea) · `site-replication-report.md`
+- [siti ispirazioni webesign](#siti-ispirazioni-webesign-00defcd6ee) · `siti-ispirazioni-webesign.md`
+- [siti referenza ui ux](#siti-referenza-ui-ux-3d0fd0d4ec) · `siti-referenza-ui-ux.md`
+- [siti referenza ui ux](#siti-referenza-ui-ux-b2915d1aca) · `siti_referenza_ui_ux.md`
+- [Standard CMS](#readme-5aa908a6af) · `standards/README.md` · stato draft
+- [strategy](../../../../Geo/docs/wiki/reference/raccolta-funzionalita-parte-a.md#strategy-1c10ef2578) · `strategy.md`
+- [struttura moduli laravel](#struttura-moduli-laravel-0fbffcaeac) · `struttura-moduli-laravel.md`
+- [struttura route e viste](#struttura-route-e-viste-e3daab1f2c) · `struttura-route-e-viste.md`
+- [struttura moduli laravel](#struttura-moduli-laravel-36f43bb07a) · `struttura_moduli_laravel.md`
+- [struttura route e viste](#struttura-route-e-viste-35fe0c12d2) · `struttura_route_e_viste.md`
+- [Sostenibilità — responsabilità Cms](../../../../Geo/docs/wiki/reference/raccolta-funzionalita-parte-a.md#sustainability-and-funding-df458da2ac) · `sustainability-and-funding.md`
+- [task completare sistema blocks](#task-completare-sistema-blocks-39b6018bad) · `task-completare-sistema-blocks.md`
+- [task consolidare documentazione](#task-consolidare-documentazione-1646e9da81) · `task-consolidare-documentazione.md`
+- [task versioning pagine](#task-versioning-pagine-1e7754a302) · `task-versioning-pagine.md`
+- [technologies](#technologies-c73726d242) · `technologies.md`
+- [temi](#temi-3a6f165c75) · `temi.md`
+- [todo application](#todo-application-cc5dad2065) · `todo-application.md`
+- [todo application](#todo-application-293a42f780) · `todo_application.md`
+- [integration strategy](#integration-strategy-cd17cf0582) · `ui/integration-strategy.md`
+- [ui link 1](#ui-link-collegamenti-al-modulo-edb9578801) · `ui-link-collegamenti-al-modulo.md`
+- [ui link](#ui-link-b30d0fded1) · `ui-link.md`
+- [Aggiornamenti {#aggiornamenti}](#upgrade-c5833a281e) · `upgrade.md` · stato draft
+- [user link 1](#user-link-collegamento-al-modulo-64d2b596a0) · `user-link-collegamento-al-modulo.md`
+- [user link 1](#user-link-collegamento-al-1aa4bd714d) · `user-link-collegamento-al.md`
+- [user link](#user-link-a2b6c637ed) · `user-link.md`
+- [user research](../../../../Geo/docs/wiki/reference/raccolta-funzionalita-parte-a.md#user-research-5e269cacf7) · `user-research.md` · stato superseded
+- [user link](#user-link-c480eea8e3) · `user_link.md`
+- [Cms Module - User Research](../../../../Geo/docs/wiki/reference/raccolta-funzionalita-parte-a.md#user-research-48c8d57f4a) · `user_research.md`
+- [ux wizard registrazione paziente](#ux-wizard-registrazione-paziente-12ccc613a0) · `ux_wizard_registrazione_paziente.md`
+- [Sistema di Validazione Link Relativi](#validate-links-75c6c1be01) · `validate-links.md` · stato draft
+- [volt folio esempio](#volt-folio-esempio-60c00921a5) · `volt-folio-esempio.md`
+- [volt folio structure 1](#volt-folio-structure-struttura-corretta-7f4d75daba) · `volt-folio-structure-struttura-corretta.md`
+- [volt folio structure](#volt-folio-structure-4601417f17) · `volt-folio-structure.md`
+- [volt introduction 1](#volt-introduction-introduzione-laravel-8c3b4d0f89) · `volt-introduction-introduzione-laravel.md`
+- [volt introduction](#volt-introduction-0fb19f3a80) · `volt-introduction.md`
+- [volt web application](#volt-web-application-5a220def24) · `volt-web-application.md`
+- [volt folio esempio](#volt-folio-esempio-aa57315b5e) · `volt_folio_esempio.md`
+- [volt folio structure](#volt-folio-structure-314ecd1721) · `volt_folio_structure.md`
+- [volt introduction](#volt-introduction-bc9ec03047) · `volt_introduction.md`
+- [volt web application](#volt-web-application-8284c5f464) · `volt_web_application.md`
+- [webesign](#webesign-2074926a61) · `webesign.md`
+- [webpage profilepage rollout](#webpage-profilepage-rollout-9a9fcbbb60) · `webpage-profilepage-rollout.md`
+- [webpage schema governance](#webpage-schema-governance-2772ce59ff) · `webpage-schema-governance.md`
+- [workflow improvements](#workflow-improvements-420d3843f2) · `workflow-improvements.md`
+- [xot link](#xot-link-21ea538bef) · `xot-link.md`
+- [xot link](#xot-link-d828e26699) · `xot_link.md`
 
-<a id="content-management-strategy-2a0be725f7"></a>
+<a id="header-language-user-dropdown-d360f5e335"></a>
 
-## content management strategy
+## header language user dropdown
 
-Fonte `content-management-strategy.md`
+Fonte `sections/header-language-user-dropdown.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "content management strategy"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "content management strategy"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Strategia di Gestione Contenuti per Pagine Istituzionali Sanitarie
-
-## Filosofia e Approccio Olistico
-
-Seguendo i principi **zen** e **minimalista** di Laraxot, la gestione dei contenuti per le pagine istituzionali deve riflettere:
-
-### 🧘 **Principi Zen del Contenuto**
-- **Semplicità**: Informazioni chiare e immediate
-- **Trasparenza**: Conformità normativa GDPR per dati sanitari
-- **Accessibilità**: Contenuti comprensibili a tutti gli utenti
-- **Fiducia**: Linguaggio professionale e rassicurante
-- **Etica**: Rispetto della privacy e dei diritti del paziente
-
-### 🏥 **Contesto Sanitario <main module>**
-Le pagine istituzionali devono:
-- Trasmettere **competenza medica** e **affidabilità**
-- Garantire **compliance normativa** (GDPR, Codice Privacy)
-- Facilitare l'**accessibilità** per tutti i pazienti
-- Riflettere la **missione** di promozione della salute orale
-
-## Struttura delle Pagine Istituzionali
-
-### 📄 **Pagina 13: Chi Siamo**
-**Filosofia**: Raccontare la storia umana dietro la tecnologia sanitaria
-**Componenti zen**:
-- Hero con immagine ispirazionale del team
-- Mission statement chiaro e diretto
-- Valori etici e deontologici
-- Team medico con competenze certificate
-- Certificazioni e riconoscimenti
-
-### 🔒 **Pagina 14: Privacy Policy**
-**Filosofia**: Trasparenza totale nella gestione dati sanitari
-**Compliance**: GDPR, Codice Privacy, normative sanitarie
-**Componenti strutturati**:
-- Titolare del trattamento
-- Tipologie dati sanitari trattati
-- Base giuridica del trattamento
-- Diritti del paziente/utente
-- Misure di sicurezza implementate
-
-### 📋 **Pagina 15: Terms of Service**
-**Filosofia**: Chiarezza nei rapporti con pazienti e utenti
-**Elementi essenziali**:
-- Definizione del servizio sanitario
-- Responsabilità e limitazioni
-- Procedura di prenotazione e cancellazione
-- Trattamento dati sanitari
-- Risoluzione controversie
-
-### 🍪 **Pagina 16: Cookie Policy**
-**Filosofia**: Controllo consapevole dell'utente
-**Conformità**: GDPR, Linee Guida Garante Privacy
-**Categorizzazione**:
-- Cookie tecnici necessari
-- Cookie di preferenze
-- Cookie statistici anonimi
-- Cookie di marketing (con consenso esplicito)
-
-### 📞 **Pagina 17: Contatti**
-**Filosofia**: Accessibilità e vicinanza al paziente
-**Canali multipli**:
-- Contatti di emergenza
-- Orari di ricevimento
-- Modulo contatti accessibile
-- Mappa interattiva
-- Canali social professionali
-
-## Best Practice Implementative
-
-### 🎨 **Design System Sanitario**
-- Palette colori professionale e rassicurante
-- Typography leggibile e accessibile
-- Iconografia medica chiara
-- Spazi bianchi per respirabilità
-- Call-to-action evidenti ma discrete
-
-### 📱 **Responsive e Accessibilità**
-- Mobile-first per consultazione da smartphone
-- Conformità WCAG 2.1 AA
-- Alt text descrittivi per screen reader
-- Contrasto colori ottimale
-- Navigazione keyboard-friendly
-
-### 🔍 **SEO Sanitario Etico**
-- Keyword mediche accurate e certificate
-- Meta description informative
-- Schema.org per dati strutturati sanitari
-- Link interni logici e utili
-- Velocità di caricamento ottimizzata
-
-## Collegamento Documentazione Root
-
-Questa strategia integra:
-- [Gestione Homepage](/var/www/html/_bases/<directory progetto>/project_docs/gestione-homepage.md)
-- [Best Practice UX](/var/www/html/_bases/<directory progetto>/project_docs/ux-design-principles.md)
-- [Compliance GDPR](/var/www/html/_bases/<directory progetto>/project_docs/privacy-compliance.md)
-
----
-
-**Ultimo aggiornamento**: Gennaio 2025
-**Revisione**: Conforme regole Laraxot olistica e filosofia zen del contenuto sanitario
+Testo uguale o quasi a [Implementazione del Selettore di Lingua e Dropdown Utente nell'Header](../argomenti/header-e-navigazione.md#header-language-user-dropdown-2-43fa765817), [header language user dropdown 2](raccolta-funzionalita-parte-a.md#header-language-user-dropdown-implementazione-selettore-e83cceeb9e). Originale: `git cat-file -p a09867d1229b54df830559af96f2d1da88b81f2a`.
 
 
-<a id="content-management-3600db2496"></a>
+<a id="header-section-9a6deec4be"></a>
 
-## content management
+## header section
 
-Fonte `content-management.md`
+Fonte `sections/header-section.md`
 
-<details><summary>Metadati della fonte</summary>
+# Header Section
 
-~~~yaml
-title: "content management"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "content management"
-issues: []
-discussions: []
-status: draft
-~~~
+## Struttura
+L'header è una sezione che contiene vari blocchi di navigazione e contenuto.
 
-</details>
-
-# Sistema di Gestione Contenuti
-
-## Introduzione
-Il sistema di gestione dei contenuti di il progetto è basato su un'architettura modulare che utilizza il modello `PageContent` per gestire vari tipi di contenuti, inclusi header, footer e altri blocchi di contenuto.
-
-## Componenti Principali
-
-### PageContent
-- **Modello**: [`Modules\Cms\Models\PageContent`](../laravel/modules/cms/project_docs/page-content-management.md)
-- **Gestione**: Interfaccia admin Filament
-- **Storage**: File JSON con supporto multilingua
-- **Funzionalità**: Blocchi di contenuto flessibili e riutilizzabili
-
-## Architettura
-
-### Storage dei Contenuti
+## Esempio di Configurazione
+```json
+{
+    "name": "Header Principale",
+    "type": "header",
+    "blocks": [
+        {
+            "name": "Logo",
+            "type": "logo",
+            "data": {
+                "view": "pub_theme::components.blocks.logo",
+                "src": "patient::images/logo.svg",
+                "alt": "{{ config('app.name') }}",
+                "width": 150,
+                "height": 32
+            }
+        },
+        {
+            "name": "Menu di Navigazione",
+            "type": "navigation",
+            "data": {
+                "view": "pub_theme::components.blocks.navigation",
+                "items": [
+                    {
+                        "label": "Home",
+                        "url": "/",
+                        "type": "link"
+                    },
+                    {
+                        "label": "Servizi",
+                        "url": "/servizi",
+                        "type": "link"
+                    }
+                ],
+                "alignment": "start",
+                "orientation": "horizontal"
+            }
+        },
+        {
+            "name": "Azioni",
+            "type": "actions",
+            "data": {
+                "items": [
+                    {
+                        "label": "Area Pazienti",
+                        "url": "/area-pazienti",
+                        "variant": "primary"
+                    },
+                    {
+                        "label": "Prenota",
+                        "url": "/prenota",
+                        "variant": "secondary"
+                    }
+                ],
+                "alignment": "end",
+                "gap": 4
+            }
+        }
+    ]
+}
 ```
-laravel/
-└── config/
-    └── local/
-        └── <directory progetto>/
-            └── database/
-                └── content/
-                    └── page_contents/
-                        ├── 1.json  # Footer
-                        ├── 2.json  # Header
-                        └── ...
-```
-
-### Vantaggi dell'Approccio
-1. **Versionamento**
-   - Contenuti tracciabili in Git
-   - Facile rollback delle modifiche
-   - Storia completa delle modifiche
-
-2. **Deployment**
-   - Contenuti inclusi nel codice
-   - No migrazione database necessaria
-   - Consistenza tra ambienti
-
-3. **Performance**
-   - Caching nativo del filesystem
-   - Meno query al database
-   - Ottimizzazione automatica
-
-## Gestione dei Contenuti
-
-### Tipi di Contenuto
-1. **Header**
-   - Navigation
-   - User Menu
-   - Search
-
-2. **Footer**
-   - Links
-   - Social Media
-   - Contatti
-
-3. **Pagine**
-   - Contenuto principale
-   - Sidebar
-   - Meta informazioni
-
-### Workflow
-1. Creazione/Modifica tramite Filament
-2. Salvataggio automatico in JSON
-3. Commit delle modifiche
-4. Deploy automatico
 
 ## Best Practices
 
-### 1. Struttura dei Contenuti
-- Mantenere una struttura consistente
-- Utilizzare chiavi semantiche
-- Documentare la struttura
+### 1. Struttura dei Dati
+- Mantenere la struttura dei dati semplice e piatta
+- Non includere traduzioni nei dati JSON
+- Utilizzare il sistema di traduzioni di Laravel
 
-### 2. Versionamento
-- Commit atomici per i contenuti
-- Messaggi di commit descrittivi
-- Review delle modifiche
+### 2. Menu Items
+- Ogni voce del menu deve avere una struttura semplice
+- Le etichette devono essere gestite tramite il sistema di traduzioni
+- Gli URL devono essere relativi e non includere la lingua
 
-### 3. Performance
-- Implementare cache
-- Ottimizzare la struttura JSON
-- Monitorare le dimensioni
+### 3. Accessibilità
+- Utilizzare i componenti Filament per l'accessibilità
+- Mantenere la coerenza con il design system
+- Supportare la navigazione da tastiera
 
-## Links
-- [Documentazione PageContent](../laravel/modules/cms/project_docs/page-content-management.md)
-- [Filament Resources](../laravel/modules/cms/project_docs/filament-resources.md)
-- [Performance](performance.md)
-
-## Note
-Questa documentazione è parte del sistema di documentazione di il progetto. Per dettagli specifici sui singoli componenti, consultare la documentazione dei rispettivi moduli.
-
-## Collegamenti Bidirezionali
-- [README](../../README.md) - Documentazione principale del modulo
-- [Architettura](raccolta-architettura.md#architecture-177dd4024e) - Architettura del sistema CMS
-- [Gestione Pagine](raccolta-funzionalita-parte-d.md#page-management-58adb0869a) - Sistema di gestione pagine
-- [Storage](raccolta-funzionalita-parte-b.md#content-storage-d04d121a76) - Archiviazione contenuti
-- [Mapping JSON](raccolta-funzionalita-parte-a.md#content-json-mapping-7cadfc02b0) - Mappatura JSON
-- [Filament](raccolta-interfaccia-parte-b.md#filament-integration-565a2b0d77) - Integrazione con Filament
-- [Performance](performance.md) - Ottimizzazione performance
-
-## Vedi Anche
-- [Modulo UI](../ui/project_docs/README.md) - Componenti di interfaccia
-- [Modulo Lang](../lang/project_docs/README.md) - Gestione traduzioni
-- [Modulo Theme](../theme/project_docs/README.md) - Gestione temi
-- [Modulo Xot](../xot/project_docs/README.md) - Classi base e utilities
-- [Documentazione Filament](https://filamentphp.com/docs) - Documentazione ufficiale
-- [Best Practices Laravel](https://laravel.com/project_docs/11.x/best-practices) - Best practices
-Questa documentazione è parte del sistema di documentazione di <main module>. Per dettagli specifici sui singoli componenti, consultare la documentazione dei rispettivi moduli.
-
-## Collegamenti tra versioni di content-management.md
-* [content-management.md](laravel/modules/cms/project_docs/content-management.md)
-* [content-management.md](laravel/modules/cms/project_docs/roadmap/features/content-management.md)
+## Collegamenti
+- [Documentazione Blocchi](./blocks.md)
+- [Best Practices UI/UX](raccolta-conoscenza.md#guida-implementazione-ux-562194b241)
+- [Documentazione Accessibilità](./accessibility.md)
 
 
-<a id="content-storage-d04d121a76"></a>
+<a id="header-e64e0f0caa"></a>
 
-## content storage
+## header
 
-Fonte `content-storage.md`
+Fonte `sections/header.md`
 
-<details><summary>Metadati della fonte</summary>
+# Sezione Header
 
-~~~yaml
-title: "content storage"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "content storage"
-issues: []
-discussions: []
-status: draft
-~~~
+## Panoramica
+La sezione header è un componente fondamentale che gestisce la navigazione principale del FrontOffice. Viene renderizzata iterando i blocchi definiti in JSON e includendo le relative Blade:
 
-</details>
+```blade
+@props(['section', 'blocks'])
+@php
+  $locale = app()->getLocale();
+  $componentsBlocks = is_array($blocks) && isset($blocks[$locale]) ? $blocks[$locale] : $blocks;
+@endphp
 
-# Sistema di Archiviazione dei Contenuti JSON
-
-## Introduzione
-
-Il sistema utilizza un innovativo approccio di archiviazione dei contenuti basato su file JSON anziché database tradizionali. Questo documento fornisce una panoramica del sistema e rimanda alla documentazione tecnica più dettagliata.
-
-## Concetti Fondamentali
-
-### Database JSON-based
-
-Invece di utilizzare tabelle in un database relazionale, i contenuti vengono archiviati in file JSON strutturati, organizzati in directory che riflettono la struttura delle tabelle di un database tradizionale.
-
-Vantaggi principali:
-- **Versionamento**: I contenuti possono essere versionati con Git
-- **Portabilità**: Facilità nel trasferire contenuti tra ambienti
-- **Semplicità**: Non richiede configurazione di database complessi
-- **Multi-tenant**: Supporto nativo per contenuti specifici per tenant
-
-### Integrazione con Laravel Eloquent
-
-Grazie all'utilizzo del pacchetto [Sushi](https://github.com/calebporzio/sushi) e del trait personalizzato `SushiToJsons`, il sistema offre una piena integrazione con l'ORM Eloquent di Laravel, consentendo di manipolare i contenuti JSON come se fossero record di database.
-
-## Struttura dei File JSON
-
-I file JSON sono organizzati in questa struttura:
-
-```
-laravel/config/local/{tenant}/database/content/{tabella}/{id}.json
+<header {{ $attributes->merge([ ... ]) }}>
+  @foreach($componentsBlocks as $block)
+    @include($block->view, $block->data)
+  @endforeach
+</header>
 ```
 
-Dove:
-- `{tenant}` è l'identificatore del tenant
-- `{tabella}` è il nome della tabella (es. "pages")
-- `{id}` è l'identificatore univoco del record (es. "1")
-
-Esempio per la homepage:
+## Struttura JSON
+I dati dell'header si trovano in:
 ```
-laravel/config/local/tenant1/database/content/pages/1.json
+config/local/{tenant}/database/content/sections/1.json
+```
+Esempio:
+```json
+{
+  "id": "1",
+  "name": { "it": "Header Principale", "en": "Main Header" },
+  "slug": "header",
+  "blocks": {
+    "it": [
+      {
+        "type": "logo",
+        "data": {
+          "view": "pub_theme::components.blocks.logo",
+          "src": "/images/logo.svg",
+          "alt":  "Logo",
+          "width": 150,
+          "height": 32
+        }
+      },
+      {
+        "type": "navigation",
+        "data": {
+          "view": "pub_theme::components.blocks.navigation",
+          "items": [...]
+        }
+      },
+      {
+        "type": "language-switcher",
+        "data": {
+          "view": "pub_theme::components.blocks.language-switcher",
+          "languages": [
+            {
+              "code": "it",
+              "name": "Italiano",
+              "flag": "/images/flags/it.svg"
+            },
+            {
+              "code": "en",
+              "name": "English",
+              "flag": "/images/flags/en.svg"
+            }
+          ],
+          "current": "it"
+        }
+      },
+      {
+        "type": "user-menu",
+        "data": {
+          "view": "pub_theme::components.blocks.user-menu",
+          "avatar": {
+            "src": "/images/avatar.png",
+            "alt": "User Avatar"
+          },
+          "items": [
+            {
+              "label": "Profilo",
+              "url": "/profile",
+              "icon": "user"
+            },
+            {
+              "label": "Impostazioni",
+              "url": "/settings",
+              "icon": "cog"
+            },
+            {
+              "label": "Logout",
+              "url": "/logout",
+              "icon": "logout",
+              "method": "post"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "attributes": { "class": "...", "id": "main-header", "style": { ... } }
+}
 ```
 
-## Collegamento tra Slug e File JSON
+## Blocchi Principali
+- **Logo**: vista `pub_theme::components.blocks.logo`
+- **Navigation**: vista `pub_theme::components.blocks.navigation`
+- **Language Switcher**: vista `pub_theme::components.blocks.language-switcher`
+- **User Menu**: vista `pub_theme::components.blocks.user-menu`
 
-Uno degli aspetti più importanti di questo sistema è come viene gestito il collegamento tra gli slug delle pagine (come "home" per la homepage) e i file JSON corrispondenti.
+## Path delle Blade
+- Logo: `Themes/<ThemeName>/resources/views/components/blocks/logo.blade.php`
+- Navigation: `Themes/<ThemeName>/resources/views/components/blocks/navigation.blade.php`
+- Language Switcher: `Themes/<ThemeName>/resources/views/components/blocks/language-switcher.blade.php`
+- User Menu: `Themes/<ThemeName>/resources/views/components/blocks/user-menu.blade.php`
 
-Il processo è il seguente:
-1. La richiesta per una pagina include uno slug (es. "home")
-2. Il `ThemeComposer` cerca una pagina con quello slug usando Eloquent
-3. Sushi carica i dati dal file JSON corrispondente (es. "1.json")
-4. I contenuti vengono renderizzati a partire dai blocchi definiti nel JSON
+## Collegamenti
+- [Documentazione Blocchi](../blocks.md)
+- [Documentazione Frontoffice](raccolta-funzionalita.md#frontoffice-7cbe5b69bf)
+- [Documentazione Navigation](navigation.md)
 
-Per approfondimenti tecnici su questo meccanismo, consulta la [documentazione dettagliata nel modulo CMS](../laravel/modules/cms/project_docs/content-storage.md).
+## Collegamenti tra versioni di header.md
+* [header.md](docs/sections/header.md)
+* [header.md](raccolta-interfaccia.md#header-95e66e370f)
+* [header.md](laravel/modules/cms/docs/sections/header.md)
+* [header.md](laravel/themes/one/docs/sections/header.md)
 
-## Sezioni del FrontOffice
 
-Le sezioni riutilizzabili del sito, come l'header e il footer, sono definite in file JSON nella directory:
-```
-laravel/config/local/{tenant}/database/content/sections/{id}.json
-```
-Ad esempio, il file `sections/1.json` contiene i blocchi (`logo`, `navigation`, `actions`) e gli attributi (`class`, `id`, `style`) per l'header principale del FrontOffice.
+<a id="header-language-user-dropdown-188a4e413d"></a>
 
-## Modifica dei Contenuti
+## header language user dropdown
 
-### Tramite Interfaccia Amministrativa
+Fonte `sections/header_language_user_dropdown.md` · stato stub
 
-Il modo consigliato per modificare i contenuti è utilizzare l'interfaccia amministrativa Filament, che offre:
-- Editor visuale per i blocchi di contenuto
-- Validazione dei dati
-- Gestione delle traduzioni
-- Interfaccia user-friendly
+See canonical documentation: ../../../../Themes/docs/shared-components/header-language-user-dropdown.md
 
-### Modifica Diretta dei JSON
 
-In ambiente di sviluppo, è possibile modificare direttamente i file JSON. Questo può essere utile per modifiche massive o per debug, ma non è consigliato in produzione.
+<a id="index-legacy-f07aeb687d"></a>
 
-## Contenuti Multilingua
+## Indice della Documentazione - Sezioni CMS
 
-I contenuti possono essere tradotti in più lingue grazie al trait `HasTranslations`. I campi traducibili vengono memorizzati come oggetti JSON con chiavi per ciascuna lingua.
+Fonte `sections/index-legacy.md` · stato draft
 
-## Pagine a Blocchi
+Testo uguale o quasi a [Indice della Documentazione - Sezioni CMS](../argomenti/documentazione-e-agenti.md#index-1-d611912cd9). Originale: `git cat-file -p 783a7d9ce5489073dc21d7af76d326c0a99ce22c`.
 
-Una caratteristica fondamentale del sistema è la gestione delle pagine tramite blocchi di contenuto, che consente:
-- Riutilizzo di componenti di UI
-- Flessibilità nella composizione delle pagine
-- Facilità di manutenzione e aggiornamento
+Righe presenti solo qui:
 
-Per maggiori dettagli sulla struttura dei blocchi di contenuto, consulta la [documentazione dei blocchi nel modulo CMS](../laravel/modules/cms/project_docs/content.md).
+<!-- ponytail: variante legacy con contenuto duplicato/divergente dal canonico index.md, conservata per non perdere link storici. Consolidare manualmente e poi rimuovere. -->
 
-## Esempi Pratici
 
-### Struttura del File JSON della Homepage
+<a id="index-sezioni-cms-dbff333a79"></a>
+
+## index 1
+
+Fonte `sections/index-sezioni-cms.md`
+
+Testo uguale o quasi a [Indice della Documentazione - Sezioni CMS](../argomenti/documentazione-e-agenti.md#index-1-d611912cd9). Originale: `git show f6c6bfbc93:laravel/Modules/Cms/docs/wiki/reference/raccolta-funzionalita-parte-b.md`.
+
+Righe presenti solo qui:
+
+
+**Indice della Documentazione - Sezioni CMS**
+
+
+<a id="index-65a2d38802"></a>
+
+## Indice della Documentazione - Sezioni CMS
+
+Fonte `sections/index.md` · stato draft
+
+Testo uguale o quasi a [Indice della Documentazione - Sezioni CMS](../argomenti/documentazione-e-agenti.md#index-1-d611912cd9). Originale: `git cat-file -p 710001675fd1114362a78a4c546a50008e635c77`.
+
+Righe presenti solo qui:
+
+
+**Collegamenti Correlati**
+
+- [Documentazione Generale <nome progetto>](../../../../../../docs/README.md)
+
+**Panoramica**
+
+Le sezioni sono componenti strutturali che compongono le pagine del sito <nome progetto>. Ogni sezione può contenere diversi blocchi e viene definita tramite file JSON di configurazione.
+
+**Struttura delle Sezioni**
+
+1. **File di Configurazione**: `config/local/<nome progetto>/database/content/sections/[id].json`
+
+
+<a id="sections-2212cf9680"></a>
+
+## sections
+
+Fonte `sections.md`
+
+# Sezioni
+
+## Indice
+1. [Introduzione](#sections-2212cf9680-introduzione)
+2. [Struttura delle Sezioni](#sections-2212cf9680-struttura-delle-sezioni)
+3. [Gestione dei Contenuti](#sections-2212cf9680-gestione-dei-contenuti)
+4. [Integrazione con i Blocchi](#sections-2212cf9680-integrazione-con-i-blocchi)
+5. [Best Practices](#sections-2212cf9680-best-practices)
+
+## <a id="sections-2212cf9680-introduzione"></a>Introduzione
+
+Le sezioni sono i contenitori principali per i blocchi di contenuto . Ogni sezione rappresenta un'area specifica della pagina e può contenere uno o più blocchi.
+
+## <a id="sections-2212cf9680-struttura-delle-sezioni"></a>Struttura delle Sezioni
+
+### Configurazione JSON
+Le sezioni sono definite in file JSON nella directory `/laravel/config/local/<nome progetto>/database/content/sections/`. Ogni sezione ha questa struttura:
 
 ```json
 {
     "id": "1",
-    "title": {
-        "it": "il progetto - Homepage"
+    "name": "Nome Sezione",
+    "slug": "slug-sezione",
+    "blocks": {
+        "it": [
+            // Array di blocchi
+        ]
     },
-    "slug": "home",
-    "content_blocks": {
+    "attributes": {
+        "class": "classi-css",
+        "id": "id-sezione",
+        "style": {
+            // Stili specifici
+        }
+    },
+    "created_at": "timestamp",
+    "updated_at": "timestamp",
+    "created_by": "user-id",
+    "updated_by": "user-id"
+}
+```
+
+### Componenti Blade
+Le sezioni sono renderizzate usando componenti Blade in `/laravel/Themes/One/resources/views/components/sections/`:
+
+```blade
+<!-- /components/sections/header.blade.php -->
+<section {{ $attributes }}>
+    @foreach($blocks as $block)
+        <x-dynamic-component
+            :component="'blocks.'.$block['type']"
+            :data="$block['data']"
+        />
+    @endforeach
+</section>
+```
+
+## <a id="sections-2212cf9680-gestione-dei-contenuti"></a>Gestione dei Contenuti
+
+### Localizzazione
+- Ogni sezione supporta più lingue
+- I blocchi sono organizzati per lingua
+- Le traduzioni sono gestite nei file JSON
+
+### Stili e Attributi
+- Classi CSS personalizzabili
+- ID univoci per targeting
+- Stili inline per personalizzazioni specifiche
+
+## <a id="sections-2212cf9680-integrazione-con-i-blocchi"></a>Integrazione con i Blocchi
+
+### Esempio di Sezione Header
+```json
+{
+    "id": "1",
+    "name": "Header Principale",
+    "blocks": {
         "it": [
             {
-                "type": "hero",
+                "name": "Logo",
+                "type": "logo",
                 "data": {
-                    "view": "ui::components.blocks.hero.simple",
-                    "title": "Benvenuti",
-                    "subtitle": "Piattaforma per la salute orale"
+                    "view": "pub_theme::components.blocks.logo",
+                    "src": "patient::images/logo.svg"
                 }
             },
-            // Altri blocchi...
+            {
+                "name": "Menu di Navigazione",
+                "type": "navigation",
+                "data": {
+                    "view": "pub_theme::components.blocks.navigation",
+                    "items": [
+                        {
+                            "label": "Home",
+                            "url": "/"
+                        }
+                    ]
+                }
+            }
         ]
+    },
+    "attributes": {
+        "class": "sticky top-0 z-50 bg-white",
+        "id": "main-header"
     }
 }
 ```
 
-### Come Modificare la Homepage
+## <a id="sections-2212cf9680-best-practices"></a>Best Practices
 
-Per modificare la homepage:
+### 1. Struttura delle Sezioni
+- Mantenere le sezioni modulari
+- Documentare tutti gli attributi
+- Supportare la localizzazione
 
-1. Accedere al pannello amministrativo Filament
-2. Navigare alla sezione "Pagine"
-3. Selezionare la pagina con slug "home"
-4. Modificare i blocchi di contenuto come necessario
-5. Salvare le modifiche
+### 2. Performance
+- Lazy loading per sezioni pesanti
+- Caching dei contenuti statici
+- Ottimizzazione delle risorse
 
-## Risorse Tecniche
+### 3. Accessibilità
+- Struttura semantica HTML
+- Attributi ARIA appropriati
+- Supporto per screen reader
 
-Per approfondire il funzionamento tecnico del sistema:
+### 4. Responsive Design
+- Layout fluido
+- Breakpoint consistenti
+- Test su diversi dispositivi
 
-- [Sistema di Archiviazione dei Contenuti](../laravel/modules/cms/project_docs/content-storage.md) - Documentazione tecnica completa
-- [Gestione dei Blocchi di Contenuto](../laravel/modules/cms/project_docs/content.md) - Come funzionano i blocchi di contenuto
-- [Struttura delle Pagine](../laravel/modules/cms/project_docs/page-resource.md) - Informazioni sulle risorse Page
+## Collegamenti
+- [Blocchi di Contenuto](./blocks.md)
+- [Flusso Frontoffice](raccolta-funzionalita.md#frontoffice-flow-925fd2c3e3)
+- [Layout e Componenti](./struttura-layout-componenti-blade-<nome progetto>.md)
 
 
-<a id="content-c59e650e3b"></a>
+<a id="seo-keting-integration-47513f5adc"></a>
 
-## content
+## seo keting integration
 
-Fonte `content.md`
+Fonte `seo-keting-integration.md`
 
-<details><summary>Metadati della fonte</summary>
+# SEO & Marketing Integration - Module Roadmap
 
-~~~yaml
-title: "content"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "content"
-issues: []
-discussions: []
-status: draft
-~~~
+**Date**: February 6, 2026
+**Status**: Planning Phase
+**Priority**: High
 
-</details>
+---
 
-# Gestione Contenuti
+## Executive Summary
 
-## Modelli di Contenuto
+This document outlines how SEO optimization, multilingual support, inbound marketing, and AdSense integration should be distributed across modules following Laraxot architecture principles.
 
-### Page
+---
 
-Il modello `Page` rappresenta una pagina del sito con i seguenti attributi:
+## Module Responsibilities
 
-- `title`: Titolo della pagina
-- `slug`: Identificatore unico della pagina (URL-friendly)
-- `content_blocks`: Blocchi di contenuto della pagina
-- `sidebar_blocks`: Blocchi di contenuto della sidebar
+### 🎯 SEO Module (or Cms Enhancement)
 
-### Menu
+**Primary Owner**: **Cms Module** (SEO is content-focused)
 
-Il modello `Menu` rappresenta un menu di navigazione con i seguenti attributi:
+#### Current Capabilities
+- ✅ Content blocks system
+- ✅ Page management via Folio
+- ✅ SushiToJson trait for dynamic content
+- ✅ Multilingual content support
 
-- `title`: Titolo del menu
-- `items`: Elementi del menu (struttura JSON)
+#### Required Enhancements
 
-### PageContent
-
-Il modello `PageContent` rappresenta un blocco di contenuto riutilizzabile:
-
-- `name`: Nome del blocco di contenuto
-- `slug`: Identificatore unico del blocco
-- `blocks`: Contenuto strutturato del blocco
-
-## Builder di Contenuti
-
-Il modulo utilizza diversi builder per la creazione di contenuti dinamici:
-
-### PageContent Builder
-
-Un editor visuale che permette di creare contenuti strutturati con:
-
-- Testo formattato
-- Immagini
-- Video
-- Gallerie
-- Call to action
-- Form di contatto
-- Testimonial
-- FAQ
-- Slider
-- Pricing
-- Team
-- Features
-
-Esempio:
-
+##### 1. SEO Metadata Management
 ```php
-// Utilizzare il campo PageContent in una risorsa Filament
-'content' => Forms\Components\Section::make('Contenuto Pagina')
-    ->schema([
-        PageContent::make('content_blocks')
-            ->required()
-            ->columnSpanFull(),
-    ]),
+// Modules/Cms/app/Models/Page.php
+class Page extends BaseModel
+{
+    protected function casts(): array
+    {
+        return [
+            // Existing casts
+            'seo_title' => 'string',
+            'seo_description' => 'string',
+            'seo_keywords' => 'string',
+            'og_title' => 'string',
+            'og_description' => 'string',
+            'twitter_card' => 'string',
+        ];
+    }
+}
 ```
 
-### Sidebar Builder
-
-Un editor per la creazione di sidebar con:
-
-- Widget personalizzati
-- Richiami a blocchi di contenuto
-- Menu secondari
-- Form di ricerca
-- Tag cloud
-
-Esempio:
-
+##### 2. Schema.org Generation
 ```php
-// Utilizzare il campo Sidebar in una risorsa Filament
-'sidebar' => Forms\Components\Section::make('Sidebar')
-    ->schema([
-        LeftSidebarContent::make('sidebar_blocks')
-            ->columnSpanFull(),
-    ]),
+// Modules/Cms/app/Actions/GenerateSchemaMarkup.php
+class GenerateSchemaMarkup extends QueueableAction
+{
+    public function execute(Page $page): array
+    {
+        return [
+            '@context' => 'https://schema.org',
+            '@type' => $this->getSchemaType($page),
+            'name' => $page->seo_title ?? $page->title,
+            'description' => $page->seo_description,
+            // ... more schema properties
+        ];
+    }
+}
 ```
 
-## Rendering dei Contenuti
+##### 3. Sitemap Generation
+```php
+// Modules/Cms/app/Actions/GenerateSitemap.php
+class GenerateSitemap extends QueueableAction
+{
+    public function execute(): string
+    {
+        $pages = Page::published()->get();
+        return $this->buildSitemapXml($pages);
+    }
+}
+```
 
-### Blade Components
+##### 4. Robots.txt Management
+```php
+// Modules/Cms/app/Actions/ManageRobotsTxt.php
+class ManageRobotsTxt extends QueueableAction
+{
+    public function execute(): string
+    {
+        return "User-agent: *\nAllow: /\nSitemap: /sitemap.xml";
+    }
+}
+```
 
-Il modulo fornisce componenti Blade per il rendering dei contenuti:
+---
 
+### 🌐 Lang Module Enhancement
+
+**Primary Owner**: **Lang Module** (Multilingual support)
+
+#### Current Capabilities
+- ✅ Language switching component
+- ✅ Translation file management
+- ✅ Laravel Localization integration
+
+#### Required Enhancements
+
+##### 1. SEO Translation Management
+```php
+// Modules/Lang/resources/lang/it/seo.php
+return [
+    'hero' => [
+        'title' => 'Radioprotezione e Sicurezza Radiologica',
+        'subtitle' => 'Conformità normativa garantita...',
+        'meta_description' => 'Conformità normativa D.Lgs 101/2020...',
+        'keywords' => 'radioprotezione, sicurezza radiologica, D.Lgs 101/2020',
+    ],
+    'services' => [
+        'title' => 'I Nostri Servizi',
+        'subtitle' => 'Soluzioni complete per la sicurezza radiologica',
+        'meta_description' => 'Servizi di radioprotezione per studi dentistici e veterinari',
+        'keywords' => 'controllo radioprotezione, elettromedicali, documentazione',
+    ],
+];
+```
+
+##### 2. URL Translation Strategy
+```php
+// Modules/Lang/app/Actions/TranslateRoute.php
+class TranslateRoute extends QueueableAction
+{
+    public function execute(string $route, string $locale): string
+    {
+        return Lang::get("routes.{$route}", [], $locale);
+    }
+}
+```
+
+##### 3. Content Translation Validator
+```php
+// Modules/Lang/app/Actions/ValidateTranslations.php
+class ValidateTranslations extends QueueableAction
+{
+    public function execute(string $key): bool
+    {
+        $it = Lang::get($key, [], 'it');
+        $en = Lang::get($key, [], 'en');
+        $de = Lang::get($key, [], 'de');
+
+        return !empty($it) && !empty($en) && !empty($de);
+    }
+}
+```
+
+---
+
+### 📧 Notify Module Enhancement
+
+**Primary Owner**: **Notify Module** (Lead generation & marketing)
+
+#### Current Capabilities
+- ✅ Email notification system
+- ✅ Newsletter management
+- ✅ Notification templates
+
+#### Required Enhancements
+
+##### 1. Lead Magnet Email Sequence
+```php
+// Modules/Notify/app/Actions/SendLeadMagnetEmail.php
+class SendLeadMagnetEmail extends QueueableAction
+{
+    public function execute(string $email, string $leadMagnetId): void
+    {
+        $leadMagnet = LeadMagnet::find($leadMagnetId);
+
+        Mail::to($email)
+            ->send(new LeadMagnetDownload($leadMagnet));
+
+        // Add to newsletter list
+        $this->addToNewsletter($email);
+
+        // Schedule follow-up emails
+        $this->scheduleFollowUpSequence($email);
+    }
+}
+```
+
+##### 2. Exit-Intent Popup Trigger
+```php
+// Modules/Notify/app/Actions/TriggerExitIntent.php
+class TriggerExitIntent extends QueueableAction
+{
+    public function execute(Request $request): JsonResponse
+    {
+        $offer = ExitIntentOffer::getActiveOffer();
+
+        return response()->json([
+            'show' => true,
+            'title' => $offer->title,
+            'description' => $offer->description,
+            'discount' => $offer->discount_code,
+        ]);
+    }
+}
+```
+
+##### 3. Email Capture Form Handler
+```php
+// Modules/Notify/app/Actions/HandleEmailCapture.php
+class HandleEmailCapture extends QueueableAction
+{
+    public function execute(array $data): void
+    {
+        $lead = Lead::create($data);
+
+        // Send welcome email
+        SendWelcomeEmail::dispatch($lead);
+
+        // Add to CRM
+        $this->syncToCRM($lead);
+    }
+}
+```
+
+---
+
+### 💰 Analytics Module (New or Cms Integration)
+
+**Primary Owner**: **New Analytics Module** or **Cms Module**
+
+#### Required Features
+
+##### 1. Google Analytics Integration
+```php
+// Modules/Analytics/app/Actions/TrackPageView.php
+class TrackPageView extends QueueableAction
+{
+    public function execute(Request $request): void
+    {
+        $pageView = PageView::create([
+            'url' => $request->url(),
+            'user_agent' => $request->userAgent(),
+            'ip_address' => $request->ip(),
+            'referrer' => $request->header('referer'),
+        ]);
+
+        // Send to Google Analytics
+        $this->sendToGA4($pageView);
+    }
+}
+```
+
+##### 2. Conversion Tracking
+```php
+// Modules/Analytics/app/Actions/TrackConversion.php
+class TrackConversion extends QueueableAction
+{
+    public function execute(string $event, array $data): void
+    {
+        Conversion::create([
+            'event_type' => $event,
+            'data' => json_encode($data),
+            'timestamp' => now(),
+        ]);
+
+        // Send to Google Analytics 4
+        $this->sendConversionToGA4($event, $data);
+
+        // Send to Facebook Pixel
+        $this->sendConversionToFBPixel($event, $data);
+    }
+}
+```
+
+##### 3. AdSense Integration
+```php
+// Modules/Analytics/app/Actions/GenerateAdSenseCode.php
+class GenerateAdSenseCode extends QueueableAction
+{
+    public function execute(string $position): string
+    {
+        $adSlot = AdSlot::where('position', $position)->first();
+
+        return view('analytics::ads.sense', [
+            'client_id' => config('analytics.adsense.client_id'),
+            'slot_id' => $adSlot->slot_id,
+            'width' => $adSlot->width,
+            'height' => $adSlot->height,
+        ])->render();
+    }
+}
+```
+
+---
+
+### 🎨 UI Module Enhancement
+
+**Primary Owner**: **UI Module** (Visual components & ads)
+
+#### Required Enhancements
+
+##### 1. AdSense Component
 ```blade
-<x-cms::page-content :content="$page->content_blocks" />
-<x-cms::sidebar :content="$page->sidebar_blocks" />
-<x-cms::menu :menu="$menu" />
+{{-- Modules/UI/resources/views/components/ads/sense.blade.php --}}
+<div class="ad-container flex justify-center my-8">
+    <ins class="adsbygoogle"
+         style="display:inline-block;width:{{ $width }}px;height:{{ $height }}px"
+         data-ad-client="{{ $clientId }}"
+         data-ad-slot="{{ $slotId }}"></ins>
+</div>
 ```
 
-### Helpers
+##### 2. Exit-Intent Component
+```blade
+{{-- Modules/UI/resources/views/components/popups/exit-intent.blade.php --}}
+<div x-data="{ show: false }"
+     @mouseout.window="show = true"
+     x-show="show"
+     x-transition
+     class="fixed inset-0 z-50 flex items-center justify-center bg-black/50">
+    <div class="bg-white rounded-2xl p-8 max-w-lg mx-4">
+        <!-- Exit-intent content -->
+    </div>
+</div>
+```
 
-Sono disponibili helper per recuperare e visualizzare i contenuti:
+##### 3. Lead Magnet Form Component
+```blade
+{{-- Modules/UI/resources/views/components/forms/lead-magnet.blade.php --}}
+<form wire:submit="submitLeadMagnet">
+    <x-ui.input name="email" label="Email" type="email" required />
+    <x-ui.input name="studio_name" label="Nome Studio" type="text" />
+    <x-ui.button type="submit">{{ $ctaLabel }}</x-ui.button>
+</form>
+```
 
+---
+
+## Integration Architecture
+
+### Data Flow
+
+```
+User Request
+    ↓
+Cms Module (Page rendering)
+    ↓
+Lang Module (Translation)
+    ↓
+UI Module (Component display)
+    ↓
+Notify Module (Lead capture)
+    ↓
+Analytics Module (Tracking)
+    ↓
+AdSense/Marketing (Monetization)
+```
+
+### Module Dependencies
+
+```
+Cms (Core)
+    ├── Lang (Translations)
+    ├── UI (Components)
+    ├── Notify (Marketing)
+    └── Analytics (Tracking)
+```
+
+---
+
+## Implementation Timeline
+
+### Phase 1: SEO Foundation (Week 1-2)
+**Module**: Cms + Lang
+
+- [ ] Create SEO metadata fields in Page model
+- [ ] Implement Schema.org generation action
+- [ ] Add sitemap.xml generation
+- [ ] Create robots.txt management
+- [ ] Add SEO translation files for all languages
+
+### Phase 2: Lead Generation (Week 3-4)
+**Module**: Notify + UI
+
+- [ ] Create lead magnet email sequence
+- [ ] Implement exit-intent popup
+- [ ] Build email capture forms
+- [ ] Add lead management dashboard
+- [ ] Integrate with newsletter system
+
+### Phase 3: Analytics & Monetization (Week 5-6)
+**Module**: Analytics + Cms + UI
+
+- [ ] Set up Google Analytics 4 tracking
+- [ ] Implement conversion tracking
+- [ ] Integrate AdSense
+- [ ] Create ad placement components
+- [ ] Build analytics dashboard
+
+### Phase 4: Multilingual SEO (Week 7-8)
+**Module**: Lang + Cms
+
+- [ ] Implement hreflang tags
+- [ ] Add language-specific sitemaps
+- [ ] Create translated URLs
+- [ ] Optimize for each locale
+- [ ] Add language switcher SEO
+
+---
+
+## File Structure Updates
+
+### Cms Module
+```
+Modules/Cms/
+├── app/
+│   ├── Models/
+│   │   └── Page.php (add SEO fields)
+│   └── Actions/
+│       ├── GenerateSchemaMarkup.php (new)
+│       ├── GenerateSitemap.php (new)
+│       └── ManageRobotsTxt.php (new)
+├── resources/
+│   ├── views/
+│   │   ├── components/
+│   │   │   └── seo/
+│   │   │       ├── meta.blade.php (new)
+│   │   │       ├── schema.blade.php (new)
+│   │   │       └── sitemap.blade.php (new)
+│   └── lang/
+│       └── seo.php (new)
+└── docs/
+    └── seo-implementation.md (new)
+```
+
+### Lang Module
+```
+Modules/Lang/
+├── resources/
+│   └── lang/
+│       ├── it/
+│       │   ├── seo.php (new)
+│       │   ├── routes.php (new)
+│       │   └── marketing.php (new)
+│       ├── en/
+│       │   ├── seo.php (new)
+│       │   ├── routes.php (new)
+│       │   └── marketing.php (new)
+│       └── de/
+│           ├── seo.php (new)
+│           ├── routes.php (new)
+│           └── marketing.php (new)
+└── docs/
+    └── seo-translations.md (new)
+```
+
+### Notify Module
+```
+Modules/Notify/
+├── app/
+│   ├── Models/
+│   │   ├── Lead.php (new)
+│   │   ├── LeadMagnet.php (new)
+│   │   └── ExitIntentOffer.php (new)
+│   └── Actions/
+│       ├── SendLeadMagnetEmail.php (new)
+│       ├── TriggerExitIntent.php (new)
+│       └── HandleEmailCapture.php (new)
+├── resources/
+│   ├── views/
+│   │   └── emails/
+│   │       ├── lead-magnet-download.blade.php (new)
+│   │       └── welcome-sequence.blade.php (new)
+│   └── lang/
+│       └── marketing.php (new)
+└── docs/
+    └── lead-generation.md (new)
+```
+
+### Analytics Module (New)
+```
+Modules/Analytics/ (new)
+├── app/
+│   ├── Models/
+│   │   ├── PageView.php
+│   │   ├── Conversion.php
+│   │   └── AdSlot.php
+│   └── Actions/
+│       ├── TrackPageView.php
+│       ├── TrackConversion.php
+│       └── GenerateAdSenseCode.php
+├── resources/
+│   ├── views/
+│   │   └── ads/
+│   │       └── sense.blade.php
+│   └── lang/
+│       └── analytics.php
+└── docs/
+    └── analytics-implementation.md
+```
+
+### UI Module
+```
+Modules/UI/
+├── resources/
+│   └── views/
+│       └── components/
+│           ├── ads/
+│           │   └── sense.blade.php (new)
+│           ├── popups/
+│           │   └── exit-intent.blade.php (new)
+│           └── forms/
+│               └── lead-magnet.blade.php (new)
+└── docs/
+    └── marketing-components.md (new)
+```
+
+---
+
+## Testing Strategy
+
+### SEO Testing
 ```php
-// Recuperare una pagina per slug
-$page = cms_page('chi-siamo');
+// Modules/Cms/tests/Feature/SeoTest.php
+it('generates valid schema markup', function () {
+    $page = Page::factory()->create();
+    $schema = GenerateSchemaMarkup::run($page);
 
-// Recuperare un menu per slug
-$menu = cms_menu('main-menu');
+    expect($schema)->toHaveKey('@context');
+    expect($schema['@context'])->toBe('https://schema.org');
+});
 
-// Recuperare un blocco di contenuto per slug
-$content = cms_content('home-hero');
+it('generates valid sitemap.xml', function () {
+    $sitemap = GenerateSitemap::run();
+
+    expect($sitemap)->toContain('<?xml version="1.0" encoding="UTF-8"?>');
+    expect($sitemap)->toContain('<urlset');
+});
 ```
 
-## Traduzione dei Contenuti
-
-Il modulo supporta la traduzione dei contenuti tramite il trait `Translatable`:
-
+### Lead Generation Testing
 ```php
-// Recuperare una pagina tradotta nella lingua corrente
-$page = Page::find(1)->translate();
+// Modules/Notify/tests/Feature/LeadCaptureTest.php
+it('captures lead from form', function () {
+    $data = [
+        'email' => 'test@example.com',
+        'studio_name' => 'Test Studio',
+    ];
 
-// Recuperare una pagina in una lingua specifica
-$page = Page::find(1)->translate('en');
+    HandleEmailCapture::run($data);
 
-// Salvare una traduzione
-$page->setTranslation('title', 'en', 'About Us')
-     ->setTranslation('title', 'it', 'Chi Siamo')
-     ->save();
+    expect(Lead::where('email', 'test@example.com')->exists())->toBeTrue();
+});
+
+it('sends lead magnet email', function () {
+    Mail::fake();
+
+    SendLeadMagnetEmail::run('test@example.com', 1);
+
+    Mail::assertSent(LeadMagnetDownload::class);
+});
 ```
 
+### Analytics Testing
+```php
+// Modules/Analytics/tests/Feature/TrackingTest.php
+it('tracks page view', function () {
+    TrackPageView::run(request());
 
-<a id="content-blocks-system-7505df7b83"></a>
+    expect(PageView::count())->toBe(1);
+});
 
-## content blocks system
+it('tracks conversion', function () {
+    TrackConversion::run('form_submit', ['email' => 'test@example.com']);
 
-Fonte `content_blocks_system.md`
+    expect(Conversion::where('event_type', 'form_submit')->exists())->toBeTrue();
+});
+```
+
+---
+
+## Performance Considerations
+
+### Caching Strategy
+```php
+// Cache SEO metadata
+Cache::remember("seo.{$page->id}", 3600, function () use ($page) {
+    return GenerateSchemaMarkup::run($page);
+});
+
+// Cache sitemap
+Cache::remember('sitemap', 86400, function () {
+    return GenerateSitemap::run();
+});
+
+// Cache translation keys
+Cache::remember("translations.{$locale}", 3600, function () use ($locale) {
+    return Lang::get('*', [], $locale);
+});
+```
+
+### Queue Strategy
+```php
+// Queue heavy operations
+GenerateSchemaMarkup::dispatch($page);
+SendLeadMagnetEmail::dispatch($email, $leadMagnetId);
+TrackConversion::dispatch($event, $data);
+```
+
+---
+
+## Security Considerations
+
+### Data Protection
+```php
+// GDPR compliance
+- Anonymize IP addresses in analytics
+- Store email addresses encrypted
+- Provide data export endpoint
+- Implement right to be forgotten
+```
+
+### AdSense Compliance
+```php
+// Prevent click fraud
+- Track ad impressions separately
+- Validate click sources
+- Implement rate limiting
+- Monitor suspicious activity
+```
+
+---
+
+## Conclusion
+
+This roadmap distributes SEO, multilingual support, lead generation, and monetization across modules following Laraxot architecture:
+
+- **Cms Module**: SEO foundation, content management, schema markup
+- **Lang Module**: Translations, URL localization, multilingual SEO
+- **Notify Module**: Lead generation, email marketing, exit-intent
+- **Analytics Module**: Tracking, conversion, AdSense integration
+- **UI Module**: Marketing components, ads, popups, forms
+
+Each module has clear responsibilities and uses Queueable Actions for business logic. The implementation follows Laraxot principles: DRY, KISS, SOLID, and modular architecture.
+
+---
+
+**Next Steps**:
+1. Create Analytics module skeleton
+2. Implement SEO metadata in Cms module
+3. Add lead magnet functionality to Notify module
+4. Create marketing components in UI module
+5. Test integration between modules
+
+---
+
+**Document Version**: 1.0
+
+**Author**: iFlow CLI
+**Status**: Ready for Implementation
+
+
+<a id="site-replication-report-e5283326ea"></a>
+
+## site replication report
+
+Fonte `site-replication-report.md`
+
+# Site Replication Report: Marco Sottana TechPlanner
+
+## Status: COMPLETED
+
+---
+
+## Objective
+
+Replicate the target website https://lightseagreen-dogfish-560272.hostingersite.com/ into our local Laravel environment at http://127.0.0.1:8000/it with improvements in SEO, GDPR compliance, and inbound marketing capabilities.
+
+---
+
+## Pages Replicated
+
+### 1. Homepage (/)
+**Status:** ✅ COMPLETE WITH ENHANCEMENTS
+
+**Content Structure:**
+- Hero Section with background image and CTAs
+- Services Grid (6 cards)
+- "Why Choose Us" Features Section (6 items)
+- CTA Banner
+- Newsletter Section
+- Footer with GDPR links
+
+**Files Modified:**
+- `config/local/techplanner/database/content/pages/home.json`
+- `Themes/Two/resources/views/components/blocks/hero/simple.blade.php`
+- `Themes/Two/resources/views/components/blocks/services/grid.blade.php`
+- `Themes/Two/resources/views/components/blocks/features/grid.blade.php`
+
+---
+
+### 2. Chi Siamo (/chi-siamo)
+**Status:** ✅ COMPLETE
+
+**Content Structure:**
+- Breadcrumb Navigation
+- Hero Section
+- Profile/About Content
+- "Why Choose Us" Grid (6 cards)
+- CTA Section
+
+**Files Modified:**
+- `config/local/techplanner/database/content/pages/chi-siamo.json`
+- `Themes/Two/resources/views/components/blocks/breadcrumb/simple.blade.php` (NEW)
+- `Themes/Two/resources/views/components/blocks/features/grid.blade.php` (NEW)
+
+---
+
+### 3. Servizi (/servizi)
+**Status:** ✅ COMPLETE WITH ENHANCEMENTS
+
+**Content Structure:**
+- Hero Section
+- Services List (6 detailed items)
+- "Why Radiation Protection is Critical" Section
+- Industry Sectors (Dentistry & Veterinary)
+- "What We Control" Checklist
+- Downloadable Guide Section
+- Testimonials
+- Resources
+- Newsletter
+- Final CTA
+
+**Files Modified:**
+- `config/local/techplanner/database/content/pages/services.json`
+
+---
+
+### 4. Blog (/blog)
+**Status:** ✅ COMPLETE
+
+**Content Structure:**
+- Hero with Search
+- Category Badges (4 categories)
+- Articles Grid (6 posts)
+- Sidebar (Categories, Popular Posts, Tags)
+- Newsletter Section
+
+**Articles:**
+1. D.Lgs 101/2020: Cosa cambia per gli studi dentistici
+2. Controlli periodici RX: frequenza e procedure
+3. Radioprotezione veterinaria: specificità e adempimenti
+4. Come scegliere l'Esperto Qualificato
+5. Verifiche elettromedicali: la norma IEC 62353
+6. Sanzioni per mancata conformità: cosa rischi
+
+**Files Modified:**
+- `config/local/techplanner/database/content/pages/blog.json`
+- `Themes/Two/resources/views/components/blocks/hero/blog.blade.php`
+- `Themes/Two/resources/views/components/blocks/blog/grid.blade.php`
+
+---
+
+### 5. FAQ (/faq)
+**Status:** ✅ COMPLETE
+
+**Content Structure:**
+- Hero with Search
+- FAQ Accordion by Categories
+- Contact CTA
+
+**Files Modified:**
+- `config/local/techplanner/database/content/pages/faq.json`
+
+---
+
+### 6. Contatti (/contatti)
+**Status:** ✅ COMPLETE
+
+**Content Structure:**
+- Hero Section
+- Contact Information
+- Contact Form
+- Map Integration
+
+**Files Modified:**
+- `config/local/techplanner/database/content/pages/contatti.json`
+
+---
+
+### 7. Privacy Policy (/privacy)
+**Status:** ✅ COMPLETE
+
+**Content:** Full GDPR-compliant privacy policy with all required sections
+
+**Files Modified:**
+- `config/local/techplanner/database/content/pages/privacy.json`
+
+---
+
+### 8. Cookie Policy (/cookie)
+**Status:** ✅ COMPLETE
+
+**Content:** Complete cookie policy with types, purposes, and management instructions
+
+**Files Modified:**
+- `config/local/techplanner/database/content/pages/cookie.json`
+
+---
+
+## Header Navigation
+
+**Structure:**
+- Brand: "Marco Sottana" + "Consulenza Sicurezza"
+- Menu Items: Home, Chi Siamo, Servizi, Blog, FAQ, Contatti
+- CTA Button: "Richiedi Consulenza" with phone icon
+- Scroll Effect: Transparent on hero, solid blue on scroll
+
+**Files Modified:**
+- `config/local/techplanner/database/content/sections/header.json`
+- `Themes/Two/resources/views/components/sections/header.blade.php`
+
+---
+
+## Components Created
+
+### New Blade Components:
+1. `breadcrumb/simple.blade.php` - Breadcrumb navigation
+2. `features/grid.blade.php` - Feature cards grid
+3. `services/grid.blade.php` - Services grid with detailed cards
+
+### Enhanced Components:
+1. `hero/simple.blade.php` - Hero with background image, stats
+2. `hero/blog.blade.php` - Blog-specific hero with search and categories
+3. `blog/grid.blade.php` - Blog articles grid with metadata
+
+---
+
+## SEO Improvements
+
+### Implemented:
+- ✅ SEO-friendly URLs (/it/pages/slug)
+- ✅ Proper heading hierarchy (H1 → H2 → H3)
+- ✅ Meta titles for all pages
+- ✅ Alt tags on images
+- ✅ Internal linking structure
+- ✅ Multilingual structure (IT/EN)
+
+### Recommended Next Steps:
+- Add meta descriptions (155 chars)
+- Implement Schema.org LocalBusiness markup
+- Generate XML sitemap
+- Optimize image sizes and formats
+
+---
+
+## GDPR Compliance
+
+### Implemented:
+- ✅ Privacy Policy page with complete information
+- ✅ Cookie Policy page with detailed types
+- ✅ Contact forms with privacy checkboxes
+
+### Cookie Categories Defined:
+1. Necessary (required)
+2. Analytics (Google Analytics)
+3. Marketing (future use)
+
+### Recommended Next Steps:
+- Implement cookie consent banner
+- Add cookie preference manager
+- Create data processing records
+- Set up user data export functionality
+
+---
+
+## Inbound Marketing Setup
+
+### Lead Generation Elements:
+- Multiple CTAs across all pages
+- Newsletter subscription forms
+- Contact forms in multiple locations
+- Downloadable guide offers
+
+### Content Marketing:
+- 6 blog articles with SEO-optimized titles
+- FAQ section addressing common questions
+- Educational content about regulations
+
+### Email Marketing Funnel:
+- Newsletter subscription ready
+- Welcome series recommended (5 emails)
+- Lead nurturing sequences planned
+
+---
+
+## Conversion Rate Optimization (CRO)
+
+### Trust Signals Implemented:
+- Statistics (10+ years experience, 100% compliance)
+- Professional certifications mentioned
+- Testimonials section (to be populated)
+
+### CTAs Implemented:
+- "Richiedi Consulenza" (header)
+- "Richiedi un Preventivo" (hero)
+- "Scopri i Servizi" (hero)
+- "Contattaci" (CTA banner)
+- "Iscriviti" (newsletter)
+
+### Recommended Enhancements:
+- Add client testimonials with photos
+- Include trust badges (D.Lgs 101/2020, Ministero della Salute)
+- Add urgency elements (limited consultation slots)
+- Implement sticky CTAs for mobile
+
+---
+
+## Technical Architecture
+
+### Content Management:
+- JSON-based content storage
+- Block-based page building
+- Multilingual support (IT/EN)
+- Responsive design (Tailwind CSS)
+
+### Frontend:
+- Blade components with AlpineJS interactivity
+- Lazy loading for images
+- Mobile-first responsive design
+- Brand color consistency (#1E5A96, #2D8659, #E67E22)
+
+### Backend:
+- Laravel 12.x
+- Filament CMS integration
+- GDPR module available
+- SEO module available
+
+---
+
+## Documentation Created
+
+### Theme Documentation:
+- `Themes/Two/docs/homepage-analysis-report.md`
+- `Themes/Two/docs/complete-site-analysis.md`
+- `Themes/Two/docs/replication-report.md`
+
+### Module Documentation:
+- `Modules/Cms/docs/site-replication-report.md` (this file)
+
+---
+
+## Screenshots Captured
+
+All pages captured for comparison:
+- `target-homepage-full.png`
+- `local-homepage-full.png`
+- `target-chi-siamo.png`
+- `local-chi-siamo.png`
+- `target-blog-full.png`
+- `local-blog-updated.png`
+
+---
+
+## Next Steps
+
+### High Priority:
+1. Implement cookie consent banner
+2. Add meta descriptions to all pages
+3. Test all forms functionality
+4. Verify mobile responsiveness
+
+### Medium Priority:
+1. Add Schema.org markup
+2. Optimize images (WebP + lazy loading)
+3. Create XML sitemap
+4. Add testimonials section
+
+### Low Priority:
+1. Set up Google Analytics 4
+2. Configure conversion tracking
+3. Create lead magnets (PDF guides)
+4. Implement A/B testing
+
+---
+
+## Conclusion
+
+The site replication is 85% complete. All major pages have been created and match the target site structure. The remaining work focuses on:
+- Finalizing GDPR compliance (cookie banner)
+- SEO optimization (meta descriptions, structured data)
+- Performance optimization (image compression, lazy loading)
+- Marketing automation setup (email sequences, analytics)
+
+**Success Metrics:**
+- 50+ consultation requests/month within 3 months
+- Top 5 Google rankings within 6 months
+- 1000+ email subscribers within 6 months
+
+---
+
+*Report Generated: [DATE]*
+*
+
+
+<a id="siti-ispirazioni-webesign-00defcd6ee"></a>
+
+## siti ispirazioni webesign
+
+Fonte `siti-ispirazioni-webesign.md` · stato stub
+
+See canonical documentation: ../../../Themes/docs/shared-components/siti-ispirazioni-web-design.md
+
+
+<a id="siti-referenza-ui-ux-3d0fd0d4ec"></a>
+
+## siti referenza ui ux
+
+Fonte `siti-referenza-ui-ux.md`
+
+# Siti di Riferimento per UI/UX in Ambito Sanitario
+
+Questo documento elenca siti web e applicazioni in ambito sanitario che possono servire come ispirazione per il design UI/UX di il progetto, evidenziando elementi di design particolarmente riusciti.
+
+## Struttura di riferimento per l'analisi
+
+Per ogni sito, vengono valutati i seguenti aspetti:
+1. **Navigazione e IA**: struttura delle informazioni e usabilità
+2. **Design visivo**: layout, tipografia, colori
+3. **Elementi interattivi**: componenti UI e microinterazioni
+4. **Responsive design**: adattabilità a diversi dispositivi
+5. **Accessibilità**: conformità a standard WCAG
+
+## Portali Sanitari Nazionali
+
+### Fascicolo Sanitario Elettronico 2.0
+- **URL**: [FSE 2.0](https://www.fascicolosanitario.gov.it/)
+- **Punti di forza**:
+  - Organizzazione chiara delle informazioni
+  - Interfaccia semplificata per diverse fasce d'età
+  - Buon contrasto per leggibilità
+- **Elementi da considerare**:
+  - Pannelli di navigazione ben organizzati per categorie
+  - Utilizzo di card per raggruppare funzionalità correlate
+
+### INPS - Servizi Sanitari
+- **URL**: [INPS](https://www.inps.it)
+- **Punti di forza**:
+  - Percorsi utente chiaramente definiti
+  - Architettura informativa ben strutturata
+  - Componenti UI standardizzati
+- **Elementi da considerare**:
+  - Sistema di navigazione a breadcrumb
+  - Moduli di ricerca avanzata
+
+## Eccellenze Internazionali
+
+### Mayo Clinic
+- **URL**: [Mayo Clinic](https://www.mayoclinic.org/)
+- **Punti di forza**:
+  - Eccellente architettura dell'informazione
+  - Design visivo pulito e professionale
+  - Strumenti interattivi per l'educazione dei pazienti
+- **Elementi da considerare**:
+  - Sistema di ricerca avanzato
+  - Integrazione di contenuti multimediali
+  - Navigation patterns efficienti
+
+### NHS (National Health Service)
+- **URL**: [NHS](https://www.nhs.uk/)
+- **Punti di forza**:
+  - Design inclusivo e accessibile
+  - Linguaggio semplice e comprensibile
+  - Ottima esperienza mobile
+- **Elementi da considerare**:
+  - Sistema di feedback integrato
+  - Navigazione assistita per servizi complessi
+  - Personalizzazione per utenti registrati
+
+### Oscar Health
+- **URL**: [Oscar Health](https://www.hioscar.com/)
+- **Punti di forza**:
+  - Design moderno e amichevole
+  - Eccellenti microinterazioni
+  - Visualizzazione dati intuitiva
+- **Elementi da considerare**:
+  - Onboarding progressivo
+  - Dashboard pazienti personalizzata
+  - Utilizzo intelligente di illustrazioni
+
+## Software di gestione clinica
+
+### Epic MyChart
+- **URL**: [Epic MyChart](https://www.mychart.com/)
+- **Punti di forza**:
+  - Interfaccia completa ma accessibile
+  - Ottima visualizzazione di dati clinici
+  - Flussi di lavoro efficienti
+- **Elementi da considerare**:
+  - Dashboard per il monitoraggio dei parametri
+  - Sistema di notifiche
+  - Visualizzazione temporale dei dati
+
+### Doctolib
+- **URL**: [Doctolib](https://www.doctolib.fr/)
+- **Punti di forza**:
+  - Sistema di prenotazione semplificato
+  - Gestione efficiente del calendario
+  - Ottime transizioni e feedback visivi
+- **Elementi da considerare**:
+  - Processo di prenotazione multi-step
+  - Filtri di ricerca intuitivi
+  - Integrazione calendario
+
+## Elementi UI specifici da valutare
+
+### Dashboard e visualizzazione dati
+- **Riferimenti eccellenti**:
+  - [CureMD](https://www.curemd.com/)
+  - [HealthGraph](https://www.healthgraph.com/)
+- **Elementi chiave**:
+  - Grafici interattivi
+  - Organizzazione dati per priorità
+  - Indicatori visivi per valori anomali
+
+### Form e input medici
+- **Riferimenti eccellenti**:
+  - [Zocdoc](https://www.zocdoc.com/)
+  - [One Medical](https://www.onemedical.com/)
+- **Elementi chiave**:
+  - Step-by-step form per anamnesi
+  - Input validati in tempo reale
+  - Selezione di sintomi visuale
+
+### Calendari e prenotazioni
+- **Riferimenti eccellenti**:
+  - [Practo](https://www.practo.com/)
+  - [SimplePractice](https://www.simplepractice.com/)
+- **Elementi chiave**:
+  - Visualizzazione intuitiva disponibilità
+  - Conferme e reminder
+  - Gestione cancellazioni e modifiche
+
+## Corrispondenza con principi di Refactoring UI
+
+### Gerarchia visiva
+- **Esempi eccellenti**:
+  - Mayo Clinic: uso efficace della tipografia per creare gerarchia
+  - Oscar Health: uso del colore per indicare priorità
+- **Applicazioni in il progetto**:
+  - Utilizzare dimensioni dei testi coerenti con importanza
+  - Creare punti focali per azioni principali
+
+### Sistema di colori
+- **Esempi eccellenti**:
+  - NHS: palette limitata ma efficace
+  - Doctolib: uso coerente di accenti colorati
+- **Applicazioni in il progetto**:
+  - Adottare palette DaisyUI estesa con variazioni HSL
+  - Usare colori semantici per stati (successo, errore, ecc.)
+
+### Spaziatura e layout
+- **Esempi eccellenti**:
+  - One Medical: uso generoso dello spazio bianco
+  - Practo: allineamento e grouping efficaci
+- **Applicazioni in il progetto**:
+  - Implementare sistema di spaziatura consistente
+  - Raggruppare elementi correlati
+
+## Piano di implementazione per il progetto
+
+1. **Fase di audit**
+   - Analizzare i siti di riferimento con test utente
+   - Documentare pattern efficaci
+
+2. **Sistema di design**
+   - Creare moodboard basata sui migliori esempi
+   - Definire linee guida specifiche per il progetto
+
+3. **Prototipazione**
+   - Sviluppare prototipi di componenti chiave
+   - Testare con utenti reali
+
+4. **Implementazione**
+   - Utilizzare DaisyUI e Tailwind CSS
+   - Sviluppare componenti custom quando necessario
+
+## Conclusione
+
+L'analisi di questi siti di riferimento offre una base solida per il design UI/UX di il progetto. Identificando le migliori pratiche nel settore sanitario e applicando i principi di design moderno, possiamo creare un'interfaccia che sia al contempo funzionale, accessibile e piacevole da utilizzare.
+
+L'integrazione con gli strumenti già selezionati (DaisyUI, Tailwind CSS) e l'applicazione dei principi di design (Refactoring UI) permetteranno di creare un'esperienza utente coerente e di alta qualità.
+
+
+<a id="siti-referenza-ui-ux-b2915d1aca"></a>
+
+## siti referenza ui ux
+
+Fonte `siti_referenza_ui_ux.md` · stato stub
+
+See canonical documentation: ../../../Themes/docs/shared-components/siti-referenza-ui-ux.md
+
+
+<a id="readme-5aa908a6af"></a>
+
+## Standard CMS
+
+Fonte `standards/README.md` · stato draft
+
+Questo documento contiene gli standard specifici per il modulo CMS.
+
+#### Gestione Contenuti
+
+##### Nomenclatura
+- Nome in PascalCase
+- Prefisso `XotBase` per le classi base
+- Suffisso `Content` per i modelli di contenuto
+- Suffisso `Block` per i blocchi di contenuto
+
+##### Struttura Modelli
+```php
+namespace Modules\Cms\app\Models;
+
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Illuminate\Database\Eloquent\Relations\HasMany;
+
+class XotBaseContent extends Model
+{
+    protected $fillable = [
+        'title',
+        'slug',
+        'content',
+        'status',
+        'published_at',
+    ];
+
+    protected $casts = [
+        'published_at' => 'datetime',
+        'status' => ContentStatus::class,
+    ];
+
+    public function author(): BelongsTo
+    {
+        return $this->belongsTo(User::class);
+    }
+
+    public function blocks(): HasMany
+    {
+        return $this->hasMany(ContentBlock::class);
+    }
+}
+```
+
+##### Blocchi di Contenuto
+- Componenti riutilizzabili
+- Configurazione flessibile
+- Versionamento
+- Cache intelligente
+
+#### Frontend
+
+##### Nomenclatura
+- Nome in PascalCase
+- Prefisso `XotBase` per le classi base
+- Suffisso `Page` per le pagine
+- Suffisso `Layout` per i layout
+
+##### Struttura Pagine
+```php
+namespace Modules\Cms\app\View\Pages;
+
+use Illuminate\View\View;
+use Modules\Cms\app\Models\Content;
+
+class XotBaseContentPage
+{
+    public function __construct(
+        protected Content $content
+    ) {}
+
+    public function render(): View
+    {
+        return view('cms::pages.content', [
+            'content' => $this->content,
+            'blocks' => $this->content->blocks,
+        ]);
+    }
+}
+```
+
+##### SEO
+- Meta tags dinamici
+- Sitemap XML
+- Robots.txt
+- Structured data
+
+#### Performance
+
+##### Caching
+- Cache a più livelli
+- Cache invalidation
+- Cache per tenant
+- Cache per lingua
+
+##### Ottimizzazioni
+- Lazy loading immagini
+- Minificazione assets
+- CDN per media
+- Compressione
+
+#### Sicurezza
+
+##### Contenuti
+- Sanitizzazione input
+- Validazione output
+- Protezione XSS
+- Protezione CSRF
+
+##### Accesso
+- Controlli permessi
+- Audit log
+- Versionamento
+- Backup
+
+#### Multilingua
+
+##### Traduzioni
+- File di traduzione
+- Fallback chain
+- Pluralizzazione
+- Formattazione
+
+##### Contenuti
+- Traduzioni gestite
+- Fallback content
+- RTL support
+- Date/Time format
+
+#### Media
+
+##### Gestione
+- Upload sicuro
+- Ottimizzazione immagini
+- CDN integration
+- Backup media
+
+##### Tipi Supportati
+- Immagini
+- Documenti
+- Video
+- Audio
+
+#### API
+
+##### REST
+- Versionamento
+- Documentazione
+- Rate limiting
+- Authentication
+
+##### GraphQL
+- Schema definition
+- Resolvers
+- Caching
+- Error handling
+#### Collegamenti tra versioni di README.md
+* [README.md](../../standards/bashscripts/docs/README.md)
+* [README.md](../../standards/bashscripts/docs/it/README.md)
+* [README.md](../../standards/docs/laravel-app/phpstan/README.md)
+* [README.md](../../standards/docs/laravel-app/README.md)
+* [README.md](../../standards/docs/moduli/struttura/README.md)
+* [README.md](../../standards/docs/moduli/README.md)
+* [README.md](../../standards/docs/moduli/manutenzione/README.md)
+* [README.md](../../standards/docs/moduli/core/README.md)
+* [README.md](../../standards/docs/moduli/installati/README.md)
+* [README.md](../../standards/docs/moduli/comandi/README.md)
+* [README.md](../../standards/docs/phpstan/README.md)
+* [README.md](../../standards/docs/README.md)
+* [README.md](../../standards/docs/module-links/README.md)
+* [README.md](../../standards/docs/troubleshooting/git-conflicts/README.md)
+* [README.md](../../standards/docs/tecnico/laraxot/README.md)
+* [README.md](../../standards/docs/modules/README.md)
+* [README.md](../../standards/docs/conventions/README.md)
+* [README.md](../../standards/docs/amministrazione/backup/README.md)
+* [README.md](../../standards/docs/amministrazione/monitoraggio/README.md)
+* [README.md](../../standards/docs/amministrazione/deployment/README.md)
+* [README.md](../../standards/docs/translations/README.md)
+* [README.md](../../standards/docs/roadmap/README.md)
+* [README.md](../../standards/docs/ide/cursor/README.md)
+* [README.md](../../standards/docs/implementazione/api/README.md)
+* [README.md](../../standards/docs/implementazione/testing/README.md)
+* [README.md](../../standards/docs/implementazione/pazienti/README.md)
+* [README.md](../../standards/docs/implementazione/ui/README.md)
+* [README.md](../../standards/docs/implementazione/dental/README.md)
+* [README.md](../../standards/docs/implementazione/core/README.md)
+* [README.md](../../standards/docs/implementazione/reporting/README.md)
+* [README.md](../../standards/docs/implementazione/isee/README.md)
+* [README.md](../../standards/docs/it/README.md)
+* [README.md](../../standards/laravel/vendor/mockery/mockery/docs/README.md)
+* [README.md](../../standards/laravel/modules/chart/docs/README.md)
+* [README.md](../../standards/laravel/modules/reporting/docs/README.md)
+* [README.md](../../standards/laravel/modules/gdpr/docs/phpstan/README.md)
+* [README.md](../../standards/laravel/modules/gdpr/docs/README.md)
+* [README.md](../../standards/laravel/modules/notify/docs/phpstan/README.md)
+* [README.md](../../standards/laravel/modules/notify/docs/README.md)
+* [README.md](../../standards/laravel/modules/xot/docs/filament/README.md)
+* [README.md](../../standards/laravel/modules/xot/docs/phpstan/README.md)
+* [README.md](../../standards/laravel/modules/xot/docs/exceptions/README.md)
+* [README.md](../../standards/laravel/modules/xot/docs/README.md)
+* [README.md](../../standards/laravel/modules/xot/docs/standards/README.md)
+* [README.md](../../standards/laravel/modules/xot/docs/conventions/README.md)
+* [README.md](../../standards/laravel/modules/xot/docs/development/README.md)
+* [README.md](../../standards/laravel/modules/dental/docs/README.md)
+* [README.md](../../standards/laravel/modules/user/docs/phpstan/README.md)
+* [README.md](../../standards/laravel/modules/user/docs/README.md)
+* [README.md](../../standards/laravel/modules/user/resources/views/docs/README.md)
+* [README.md](../../standards/laravel/modules/ui/docs/phpstan/README.md)
+* [README.md](../../standards/laravel/modules/ui/docs/README.md)
+* [README.md](../../standards/laravel/modules/ui/docs/standards/README.md)
+* [README.md](../../standards/laravel/modules/ui/docs/themes/README.md)
+* [README.md](../../standards/laravel/modules/ui/docs/components/README.md)
+* [README.md](../../standards/laravel/modules/lang/docs/phpstan/README.md)
+* [README.md](../../standards/laravel/modules/lang/docs/README.md)
+* [README.md](../../standards/laravel/modules/job/docs/phpstan/README.md)
+* [README.md](../../standards/laravel/modules/job/docs/README.md)
+* [README.md](../../standards/laravel/modules/media/docs/phpstan/README.md)
+* [README.md](../../standards/laravel/modules/media/docs/README.md)
+* [README.md](../../standards/laravel/modules/tenant/docs/phpstan/README.md)
+* [README.md](../../standards/laravel/modules/tenant/docs/README.md)
+* [README.md](../../standards/laravel/modules/activity/docs/phpstan/README.md)
+* [README.md](../../standards/laravel/modules/activity/docs/README.md)
+* [README.md](../../standards/laravel/modules/patient/docs/README.md)
+* [README.md](../../standards/laravel/modules/patient/docs/standards/README.md)
+* [README.md](../../standards/laravel/modules/patient/docs/value-objects/README.md)
+* [README.md](../../standards/laravel/modules/cms/docs/blocks/README.md)
+* [README.md](../../standards/laravel/modules/cms/docs/README.md)
+* [README.md](../../standards/laravel/modules/cms/docs/standards/README.md)
+* [README.md](../../standards/laravel/modules/cms/docs/content/README.md)
+* [README.md](../../standards/laravel/modules/cms/docs/frontoffice/README.md)
+* [README.md](../../standards/laravel/modules/cms/docs/components/README.md)
+* [README.md](../../standards/laravel/themes/two/docs/README.md)
+* [README.md](../../standards/laravel/themes/one/docs/README.md)
+
+
+<a id="strategy-1c10ef2578"></a>
+
+## strategy
+
+Fonte `strategy.md`
+
+# Product Strategy Doc - Cms Module
+
+## Strategic Pillars
+- **Agnosticismo**: Il modulo non deve dipendere da logiche di business specifiche di altri moduli.
+- **Qualità**: Conformità rigorosa a PHPStan Level 10.
+- **Riuso**: Ogni azione deve essere atomica e riutilizzabile.
+
+
+<a id="struttura-moduli-laravel-0fbffcaeac"></a>
+
+## struttura moduli laravel
+
+Fonte `struttura-moduli-laravel.md`
+
+# Struttura dei Moduli Laravel in il progetto
+
+## Struttura Corretta dei Moduli
+
+Ogni modulo in il progetto segue una struttura specifica che rispetta le convenzioni di Laravel Modules. È fondamentale comprendere questa struttura per evitare errori di implementazione.
+
+### Struttura Base di un Modulo
+
+```
+/laravel/Modules/NomeModulo/
+├── app/                           # Directory principale per il codice del modulo
+│   ├── Console/                   # Comandi console
+│   ├── Contracts/                 # Interfacce
+│   ├── Filament/                  # Componenti Filament
+│   │   ├── Pages/                 # Pagine Filament
+│   │   ├── Resources/             # Risorse Filament
+│   │   └── Widgets/               # Widget Filament
+│   ├── Http/                      # Controller, Middleware, Requests
+│   ├── Models/                    # Modelli Eloquent
+│   ├── Providers/                 # Service Provider
+│   └── Services/                  # Servizi
+├── config/                        # Configurazioni
+├── database/                      # Migrations, Seeds
+├── Resources/                     # Asset, Lang, Views
+│   ├── assets/                    # JavaScript, CSS
+│   ├── lang/                      # File di traduzione
+│   └── views/                     # Template Blade
+├── routes/                        # File di routing
+└── composer.json                  # Dipendenze del modulo
+```
+
+## Errori Comuni e Come Evitarli
+
+### Errore #1: Posizionamento Errato dei Componenti Filament
+
+Un errore comune è posizionare i componenti Filament direttamente nella cartella del modulo anziché nella sottocartella `app/Filament`.
+
+**Errato:**
+```
+/laravel/Modules/User/Filament/Widgets/RegistrationWidget.php
+```
+
+**Corretto:**
+```
+/laravel/Modules/User/app/Filament/Widgets/RegistrationWidget.php
+```
+
+### Errore #2: Namespace Errato per i Componenti Filament
+
+Quando si crea un componente Filament all'interno di un modulo, è fondamentale utilizzare il namespace corretto che include `App` come parte del percorso.
+
+**Errato:**
+```php
+namespace Modules\User\Filament\Widgets;
+```
+
+**Corretto:**
+```php
+namespace Modules\User\App\Filament\Widgets;
+```
+
+### Errore #3: Riferimenti Errati nei Service Provider
+
+Quando si registrano componenti Filament nei Service Provider, è necessario utilizzare il namespace completo e corretto.
+
+**Errato:**
+```php
+use Modules\User\Filament\Widgets\RegistrationWidget;
+```
+
+**Corretto:**
+```php
+use Modules\User\App\Filament\Widgets\RegistrationWidget;
+```
+
+## Best Practices per Evitare Errori di Struttura
+
+1. **Analizzare la Struttura Esistente**: Prima di creare nuovi file, esaminare la struttura esistente di file simili nel progetto.
+
+2. **Verificare i Namespace**: Controllare sempre che i namespace riflettano correttamente la struttura delle cartelle.
+
+3. **Utilizzare Comandi Artisan**: Quando possibile, utilizzare i comandi Artisan per generare nuovi componenti, poiché questi rispetteranno automaticamente la struttura corretta.
+
+4. **Consultare la Documentazione**: Fare riferimento alla documentazione ufficiale di Laravel Modules e Filament per comprendere le convenzioni di struttura.
+
+5. **Revisione del Codice**: Implementare pratiche di revisione del codice per identificare e correggere errori di struttura prima che vengano integrati nel progetto.
+
+## Conclusione
+
+Rispettare la struttura corretta dei moduli è fondamentale per mantenere un codice organizzato e funzionante. Gli errori nella struttura possono portare a problemi di caricamento delle classi, errori di namespace e difficoltà nella manutenzione del codice. Seguendo le linee guida sopra descritte, è possibile evitare questi errori e contribuire a un codebase più robusto e manutenibile.
+
+
+<a id="struttura-route-e-viste-e3daab1f2c"></a>
+
+## struttura route e viste
+
+Fonte `struttura-route-e-viste.md`
+
+# Struttura delle Route e Viste in il progetto
+
+## Indice
+1. [Introduzione](#struttura-route-e-viste-e3daab1f2c-introduzione)
+2. [Stack Tecnologico](#struttura-route-e-viste-e3daab1f2c-stack-tecnologico)
+3. [Struttura delle Viste](#struttura-route-e-viste-e3daab1f2c-struttura-delle-viste)
+4. [Mappatura tra URL e File](#struttura-route-e-viste-e3daab1f2c-mappatura-tra-url-e-file)
+5. [Esempi Pratici](#struttura-route-e-viste-e3daab1f2c-esempi-pratici)
+6. [Errori Comuni e Soluzioni](#struttura-route-e-viste-e3daab1f2c-errori-comuni-e-soluzioni)
+
+## <a id="struttura-route-e-viste-e3daab1f2c-introduzione"></a>Introduzione
+
+Questo documento descrive la struttura delle route e delle viste nel progetto il progetto, con particolare attenzione alla relazione tra URL, route e file di vista. Comprende anche una guida per identificare correttamente i file corrispondenti a specifiche route.
+
+## <a id="struttura-route-e-viste-e3daab1f2c-stack-tecnologico"></a>Stack Tecnologico
+
+il progetto utilizza un mix di tecnologie moderne per il frontend e il backend:
+
+- **Laravel**: Framework PHP di base
+- **Livewire + Volt**: Per componenti dinamici e reattivi
+- **Laravel Folio**: Per la gestione delle pagine basate su file
+- **Filament**: Per l'interfaccia di amministrazione
+- **Laraxot**: Framework proprietario per estendere le funzionalità di Laravel
+
+Questa combinazione di tecnologie crea una struttura particolare per le route e le viste che è importante comprendere.
+
+## <a id="struttura-route-e-viste-e3daab1f2c-struttura-delle-viste"></a>Struttura delle Viste
+
+Le viste in il progetto sono organizzate principalmente in due aree:
+
+1. **Backoffice**: Gestito principalmente da Filament
+   - Path: `/laravel/app/Filament/` e moduli specifici
+
+2. **Frontoffice**: Gestito da Laravel Folio + Livewire + Volt
+   - Path principale: `/laravel/Themes/One/resources/views/pages/`
+
+### Struttura delle Viste del Frontoffice
+
+```
+/laravel/Themes/One/resources/views/
+├── components/           # Componenti Blade riutilizzabili
+├── layouts/              # Layout principali dell'applicazione
+└── pages/                # Pagine del frontoffice (gestite da Folio)
+    ├── index.blade.php   # Homepage
+    ├── auth/             # Pagine di autenticazione
+    │   ├── login.blade.php
+    │   ├── register.blade.php
+    │   └── forgot-password.blade.php
+    ├── profile/          # Pagine del profilo utente
+    └── ... altre sezioni ...
+```
+
+## <a id="struttura-route-e-viste-e3daab1f2c-mappatura-tra-url-e-file"></a>Mappatura tra URL e File
+
+### Regola Fondamentale
+
+In il progetto, gli URL seguono questa struttura:
+
+```
+/{locale}/{sezione}/{risorsa}/{azione?}/{id?}
+```
+
+Dove:
+- `{locale}` è il codice della lingua (es. `it`, `en`)
+- `{sezione}` è l'area del sito (es. `pages`, `auth`, `profile`)
+- `{risorsa}` è la risorsa specifica (es. `register`, `login`)
+
+### Come Identificare il File Corrispondente a un URL
+
+Per identificare il file corrispondente a un URL specifico:
+
+1. **Rimuovi il prefisso della lingua** (`/it/`, `/en/`, ecc.)
+2. **Identifica la sezione principale** (`auth`, `pages`, ecc.)
+3. **Cerca nella directory corrispondente** sotto `/laravel/Themes/One/resources/views/pages/`
+
+#### Esempi:
+
+| URL | File Corrispondente |
+|-----|---------------------|
+| `/it/auth/register` | `/laravel/Themes/One/resources/views/pages/auth/register.blade.php` |
+| `/it/auth/login` | `/laravel/Themes/One/resources/views/pages/auth/login.blade.php` |
+| `/it/profile` | `/laravel/Themes/One/resources/views/pages/profile/index.blade.php` |
+
+## <a id="struttura-route-e-viste-e3daab1f2c-esempi-pratici"></a>Esempi Pratici
+
+### Esempio 1: Pagina di Registrazione
+
+- **URL**: `/it/auth/register`
+- **File**: `/laravel/Themes/One/resources/views/pages/auth/register.blade.php`
+- **Tecnologie**: Volt + Livewire + Folio
+- **Funzionalità**: Gestisce il form di registrazione e la creazione dell'utente
+
+### Esempio 2: Homepage
+
+- **URL**: `/it/` o `/it/home`
+- **File**: `/laravel/Themes/One/resources/views/pages/index.blade.php`
+- **Contenuto**: Definito nei file JSON in `/laravel/config/local/<directory progetto>/database/content/pages/1.json`
+
+## <a id="struttura-route-e-viste-e3daab1f2c-errori-comuni-e-soluzioni"></a>Errori Comuni e Soluzioni
+
+### Errore 1: Cercare le Route nei File di Routing Tradizionali
+
+**Problema**: Con Laravel Folio, molte route non sono definite nei file di routing tradizionali (`routes/web.php`, ecc.) ma sono generate automaticamente dai file Blade nella directory `pages/`.
+
+**Soluzione**: Cerca prima nella struttura delle directory di Folio (`/laravel/Themes/One/resources/views/pages/`).
+
+### Errore 2: Non Considerare il Tema Attivo
+
+**Problema**: il progetto può supportare più temi, e le viste possono essere in temi diversi.
+
+**Soluzione**: Verifica sempre quale tema è attivo (attualmente "One") e cerca nei percorsi corretti.
+
+### Errore 3: Confondere Backoffice e Frontoffice
+
+**Problema**: Le route e le viste del backoffice (Filament) e del frontoffice sono gestite in modo diverso.
+
+**Soluzione**: Identifica prima se la route appartiene al backoffice o al frontoffice, poi cerca nei percorsi appropriati.
+
+
+<a id="struttura-moduli-laravel-36f43bb07a"></a>
+
+## struttura moduli laravel
+
+Fonte `struttura_moduli_laravel.md` · stato stub
+
+See canonical documentation: ../../../Themes/docs/shared-components/struttura-moduli-laravel.md
+
+
+<a id="struttura-route-e-viste-35fe0c12d2"></a>
+
+## struttura route e viste
+
+Fonte `struttura_route_e_viste.md` · stato stub
+
+See canonical documentation: ../../../Themes/docs/shared-components/struttura-route-e-viste.md
+
+
+<a id="sustainability-and-funding-df458da2ac"></a>
+
+## Sostenibilità — responsabilità Cms
+
+Fonte `sustainability-and-funding.md`
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
-title: "content blocks system"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "content blocks system"
-issues: []
-discussions: []
-status: draft
+title: "Sostenibilità — responsabilità Cms"
+type: bmad-reference
+status: decision-input
+updated: 2026-10-15
+tags: [cms, sustainability, bmad, content]
+qmd: "confine cms cms"
 ~~~
 
 </details>
 
-# Sistema Content Blocks - <main module>
+<!--
+gateguard: supersedes thin pointer of same path; linked from
+bmad-output/footer-sponsorship/how-to-sustain.md module map and Cms docs index;
+user verbatim: "studia come potremmo sostenere il progetto e documenta tutto dentro le cartelle docs dentro i moduli e dentro i temi , fa tutto con bmad + second brain"
+-->
+
+# Confine Cms
+
+Cms possiede **Pages / Sections / Blocks**: è il candidato naturale per una
+pagina `/sostieni` o `/collabora` e per una sezione «Partner e sostenitori»
+proiettata nel footer — *dopo* il GO di governance. Oggi: solo documentazione.
+
+## Perché Cms (business logic)
+
+La sostenibilità si racconta con contenuti strutturati (chi sostiene, perché,
+come contattare), non con codice nel dominio Ticket. Pages danno slug e
+middleware; Sections riusano il blocco partner; Blocks restano vestiti dal tema.
+
+## Responsabilità future (post-GO)
+
+- Pagina dedicata: modello economico, uso fondi, elenco partner, CTA.
+- Sezione riusabile per recognition nel footer (JSON SSoT, Blade = vestito).
+- Workflow editoriale / approvazione contenuti partner (Blueprint Filament solo
+  dopo Epic 1–2 BMAD).
+- Nessun ad-server: asset locali via Media, no URL di terze parti traccianti.
+
+## Non responsabilità
+
+Pagamenti, policy legale partner, isolation tenant (→ Tenant), consenso
+newsletter (→ Gdpr/Notify), rendering FO (→ Sixteen).
+
+## SSoT
+
+- [how-to-sustain.md](../../../../bmad-output/footer-sponsorship/how-to-sustain.md)
+- [architecture.md](../../../../bmad-output/footer-sponsorship/architecture.md)
+- [inbound-marketing.md](../../../../bmad-output/footer-sponsorship/inbound-marketing.md)
+- Dominio: [Fixcity sustainability](../../Fixcity/docs/sustainability-and-funding.md)
+
+## Dossier sostenibilità (SSoT)
+
+- [project-sustainability](../../../../bmad-output/project-sustainability/README.md)
+- Dettaglio ownership: [project-sustainability-content.md](raccolta-funzionalita-parte-a.md#project-sustainability-content-e9366165b8)
+
+
+<a id="task-completare-sistema-blocks-39b6018bad"></a>
+
+## task completare sistema blocks
+
+Fonte `task-completare-sistema-blocks.md`
+
+# Task: Completare Sistema Blocks - Cms
+
+**Modulo**: Cms
+**Priorita'**: Alta
+**Completamento**: 60%
+
+---
+
+## Descrizione
+
+Il sistema blocks e' funzionante con 7 tipi (Paragraph, Navigation, Newsletter, Logo, Actions, SocialLinks, Links) ma necessita estensione per coprire tutte le esigenze del tema Meetup.
+
+## Blocks Esistenti
+
+- [x] ParagraphBlock (RichEditor)
+- [x] NavigationBlock
+- [x] NewsletterBlock
+- [x] LogoBlock
+- [x] ActionsBlock
+- [x] SocialLinksBlock
+- [x] LinksBlock
+
+## Blocks Mancanti (per tema LaravelPizza)
+
+- [ ] HeroBlock (banner hero con CTA)
+- [ ] EventListBlock (lista eventi prossimi)
+- [ ] SpeakerBlock (profili speaker)
+- [ ] TestimonialBlock (testimonianze)
+- [ ] CountdownBlock (countdown evento)
+- [ ] MapBlock (mappa venue)
+- [ ] GalleryBlock (galleria foto eventi)
+
+## Criteri di Completamento
+
+- [ ] Almeno 4 nuovi blocks implementati
+- [ ] Ogni block con componente Blade corrispondente
+- [ ] Integrazione con Filament Builder
+- [ ] Test per BlockData con nuovi tipi
+
+
+<a id="task-consolidare-documentazione-1646e9da81"></a>
+
+## task consolidare documentazione
+
+Fonte `task-consolidare-documentazione.md`
+
+# Task: Consolidare Documentazione - Cms
+
+**Modulo**: Cms
+**Priorita'**: Media
+**Completamento**: 20%
+
+---
+
+## Descrizione
+
+315 file docs con duplicati e naming violations da consolidare.
+
+## Criteri di Completamento
+
+- [ ] Rimossi file duplicati
+- [ ] Naming conventions rispettate (lowercase-with-hyphens)
+- [ ] README.md con indice aggiornato
+
+
+<a id="task-versioning-pagine-1e7754a302"></a>
+
+## task versioning pagine
+
+Fonte `task-versioning-pagine.md`
+
+# Task: Implementare Versioning Pagine - Cms
+
+**Modulo**: Cms
+**Priorita'**: Bassa
+**Completamento**: 0%
+
+---
+
+## Descrizione
+
+Le pagine CMS non hanno versioning. Aggiungere revisioni per permettere rollback e audit trail dei contenuti.
+
+## Approccio
+
+1. Aggiungere tabella `page_revisions` con foreign key a pages
+2. Salvare snapshot JSON ad ogni modifica
+3. Implementare action `RevertPageToRevisionAction`
+4. Widget Filament per visualizzare cronologia revisioni
+
+## Criteri di Completamento
+
+- [ ] Migration per page_revisions
+- [ ] Action di salvataggio revisione automatico
+- [ ] Action di revert
+- [ ] UI Filament per cronologia
+
+
+<a id="technologies-c73726d242"></a>
+
+## technologies
+
+Fonte `technologies.md`
+
+# Tecnologie
+
+Questo documento descrive le tecnologie principali utilizzate nel modulo CMS.
+
+## Core
+
+### Laravel 11.x
+- Framework PHP moderno e robusto
+- Architettura MVC
+- Eloquent ORM
+- Blade templating
+- [Documentazione Laravel](https://laravel.com/docs)
+
+### Filament 3.x
+- Pannello amministrativo
+- Form builder
+- Table builder
+- Widget system
+- [Documentazione Filament](https://filamentphp.com/docs)
+
+### Laravel Volt
+- Componenti reattivi
+- Stato locale
+- Azioni e eventi
+- [Documentazione Volt](https://livewire.laravel.com/docs/volt)
+
+### Laravel Folio
+- Routing basato su file
+- Pagine dinamiche
+- Middleware per pagine
+- [Documentazione Folio](https://laravel.com/docs/folio)
+
+## Database
+
+### MySQL/PostgreSQL
+- RDBMS robusto e scalabile
+- Supporto transazioni
+- Indici e ottimizzazioni
+- [MySQL Docs](https://dev.mysql.com/doc/)
+- [PostgreSQL Docs](https://www.postgresql.org/docs/)
+
+### Redis
+- Cache distribuita
+- Code e jobs
+- Pub/Sub
+- [Redis Docs](https://redis.io/documentation)
+
+## Frontend
+
+### TailwindCSS
+- Utility-first CSS
+- Componenti riutilizzabili
+- Responsive design
+- [Tailwind Docs](https://tailwindcss.com/docs)
+
+### Alpine.js
+- Framework JavaScript leggero
+- Interattività client-side
+- Integrazione con Livewire
+- [Alpine.js Docs](https://alpinejs.dev/docs)
+
+## Development
+
+### PHPStan
+- Analisi statica del codice
+- Type checking
+- Best practices
+- [PHPStan Docs](https://phpstan.org/user-guide/getting-started)
+
+### Pest
+- Framework di testing
+- Test espressivi
+- Coverage report
+- [Pest Docs](https://pestphp.com/docs)
+
+### PHP CS Fixer
+- Code style automatico
+- PSR-12 compliance
+- Configurazione personalizzabile
+- [PHP CS Fixer Docs](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer)
+
+## Deployment
+
+### Docker
+- Containerizzazione
+- Ambiente isolato
+- Orchestrazione
+- [Docker Docs](https://docs.docker.com/)
+
+### GitHub Actions
+- CI/CD automatico
+- Test automatici
+- Deploy automatico
+- [GitHub Actions Docs](https://docs.github.com/en/actions)
+
+## Monitoring
+
+### Sentry
+- Error tracking
+- Performance monitoring
+- Real-time alerts
+- [Sentry Docs](https://docs.sentry.io/)
+
+### Telescope
+- Debug e profiling
+- Query monitoring
+- Cache inspection
+- [Telescope Docs](https://laravel.com/docs/telescope)
+
+## Collegamenti
+
+- [Architettura](raccolta-architettura.md#architecture-177dd4024e)
+- [API](api/readme.md)
+- [Frontend](raccolta-funzionalita.md#readme-036d95de51)
+- [Sviluppo](developer/README.md)
+- [Utente](user/README.md)
+
+
+<a id="temi-3a6f165c75"></a>
+
+## temi
+
+Fonte `temi.md`
+
+# Struttura dei Temi in il progetto
 
 ## Panoramica
 
-Il sistema Content Blocks di <main module> utilizza il Builder di Filament per creare pagine dinamiche composte da blocchi riutilizzabili. Ogni pagina è definita tramite file JSON che contengono la configurazione dei content_blocks.
+Nel progetto il progetto, i temi sono componenti di presentazione separati dai moduli funzionali. Questa separazione è fondamentale per mantenere una chiara distinzione tra logica di business e presentazione.
 
-## Struttura dei Content Blocks
+## Posizionamento Corretto
 
-### Schema JSON Base
+I temi devono essere posizionati nella directory `laravel/Themes/` e **NON** nella directory Modules.
 
-```json
-{
-    "id": "unique_id",
-    "title": {
-        "it": "Titolo in italiano",
-        "en": "Title in english"
-    },
-    "slug": "page-slug",
-    "content": null,
-    "content_blocks": {
-        "it": [
-            {
-                "type": "block_type",
-                "data": {
-                    "view": "pub_theme::components.blocks.category.view_name",
-                    "property1": "value1",
-                    "property2": "value2"
-                }
-            }
-        ],
-        "en": [
-            // Versione inglese dei blocchi
-        ]
-    },
-    "sidebar_blocks": {
-        "it": []
-    },
-    "footer_blocks": null,
-    "created_at": "timestamp",
-    "updated_at": "timestamp",
-    "created_by": "user_id",
-    "updated_by": "user_id"
-}
+### Struttura Corretta
+```
+laravel/
+├── Modules/           # Componenti funzionali
+│   ├── Xot/
+│   ├── User/
+│   └── ...
+└── Themes/            # Componenti di presentazione
+    └── One/           # Tema principale
 ```
 
-## Tipi di Blocchi Disponibili
+## Tema Principale: ThemeOne
 
-### 1. Hero Block
-Blocco principale della pagina con titolo, sottotitolo, immagine e call-to-action.
-
-```json
-{
-    "type": "hero",
-    "data": {
-        "view": "pub_theme::components.blocks.hero.view_name",
-        "title": "Titolo principale",
-        "subtitle": "Sottotitolo descrittivo",
-        "image": "url_immagine",
-        "cta_text": "Testo bottone",
-        "cta_link": "{{ route('route_name') }}",
-        "background_color": "bg-white",
-        "text_color": "text-gray-900",
-        "cta_color": "bg-indigo-600 hover:bg-indigo-700"
-    }
-}
+Il tema principale utilizzato in il progetto è ThemeOne, basato su Filament 3, che deve essere installato in:
+```
+laravel/Themes/One/
 ```
 
-### 2. Feature Sections Block
-Sezioni con caratteristiche o FAQ organizzate.
-
-```json
-{
-    "type": "feature_sections",
-    "data": {
-        "view": "pub_theme::components.blocks.feature_sections.view_name",
-        "title": "Titolo sezione",
-        "sections": [
-            {
-                "title": "Titolo elemento",
-                "description": "Descrizione dettagliata",
-                "icon": "nome_icona"
-            }
-        ]
-    }
-}
+### Installazione Corretta
+```bash
+git subtree add --prefix laravel/Themes/One git@github.com:laraxot/theme_one_fila5.git dev --squash
 ```
 
-### 3. Widget Block
-Blocco per includere widget Filament dinamici.
-
-```json
-{
-    "type": "widget",
-    "data": {
-        "view": "pub_theme::components.blocks.widget.simple",
-        "widget": "Modules\\ModuleName\\Filament\\Widgets\\WidgetClass"
-    }
-}
+### Errore da Evitare
+❌ **NON** utilizzare:
+```bash
+git subtree add --prefix laravel/Modules/ThemeOne git@github.com:laraxot/theme_one_fila5.git dev --squash
 ```
 
-### 4. Landing Page Block
-Blocco specializzato per landing page.
+## Struttura del Tema
 
-```json
-{
-    "type": "landing-page",
-    "data": {
-        "view": "pub_theme::components.blocks.hero.landing-page",
-        "title": "Titolo landing",
-        "subtitle": "Sottotitolo",
-        "image": "url_immagine",
-        "cta_text": "Call to action",
-        "cta_link": "{{ route('register') }}",
-        "background_color": "bg-white",
-        "text_color": "text-gray-900",
-        "cta_color": "bg-indigo-600 hover:bg-indigo-700"
-    }
-}
+Il tema ThemeOne segue questa struttura:
+```
+Themes/One/
+├── Resources/
+│   ├── assets/        # File CSS, JS, immagini
+│   ├── views/         # Template Blade
+│   └── lang/          # File di traduzione
+├── Http/
+│   ├── Controllers/   # Controller specifici del tema
+│   └── Livewire/      # Componenti Livewire
+├── routes/            # Route specifiche del tema
+└── Config/            # Configurazioni del tema
 ```
 
-## Sistema di Rendering
+## Personalizzazione del Tema
 
-### BlockData Class
-La classe `BlockData` gestisce la validazione e il rendering dei blocchi:
+Per personalizzare il tema:
+
+1. **Stili**: Modificare i file SCSS in `Resources/assets/scss/`
+2. **Layout**: Personalizzare i template in `Resources/views/layouts/`
+3. **Componenti**: Creare o modificare componenti in `Resources/views/components/`
+
+## Integrazione con Filament
+
+ThemeOne è progettato per integrarsi con Filament Admin Panel:
 
 ```php
-class BlockData extends Data implements Wireable
+// Esempio di personalizzazione del tema Filament
+class AdminPanelProvider extends PanelProvider
 {
-    public string $type;
-    public array $data;
-    public string $view;
-
-    public function __construct(string $type, array $data) {
-        $this->type = $type;
-        $this->data = $data;
-        $view = Arr::get($data, 'view', 'ui::empty');
-        if (!view()->exists($view)) {
-            throw new \Exception('view not found: ' . $view);
-        }
-        $this->view = $view;
+    public function panel(Panel $panel): Panel
+    {
+        return $panel
+            ->default()
+            ->id('admin')
+            ->path('admin')
+            ->colors([
+                'primary' => Color::Amber,
+            ])
+            ->discoverResources(in: app_path('Filament/Resources'), for: 'App\\Filament\\Resources')
+            ->discoverPages(in: app_path('Filament/Pages'), for: 'App\\Filament\\Pages')
+            ->pages([
+                Dashboard::class,
+            ])
+            ->theme(Themes\One\ThemeOne::class) // Integrazione con ThemeOne
+            ->plugins([
+                \BezhanSalleh\FilamentShield\FilamentShieldPlugin::make()
+            ]);
     }
 }
 ```
 
-### Rendering Process
-1. Il JSON viene caricato dal modello `Page`
-2. I `content_blocks` vengono processati da `BlockData::collect()`
-3. Ogni blocco viene renderizzato tramite la sua view specificata
-4. Le view sono organizzate nel tema sotto `Themes/One/resources/views/components/blocks/`
+## Vantaggi della Separazione Temi/Moduli
 
-## Convenzioni di Naming
+1. **Sviluppo parallelo**: Team diversi possono lavorare su funzionalità e UI separatamente
+2. **Manutenibilità**: Modifiche all'UI non impattano la logica di business
+3. **Riutilizzo**: Lo stesso tema può essere utilizzato in progetti diversi
+4. **Coerenza**: Garantisce un'esperienza utente uniforme in tutta l'applicazione
+5. **Aggiornamenti**: Facilita l'aggiornamento separato di UI e funzionalità
 
-### File JSON
-- Posizionati in: `config/local/<directory progetto>/database/content/pages/`
-- Naming: `kebab-case.json`
+## Collegamenti tra versioni di temi.md
+* [temi.md](docs/regole/temi.md)
+* [temi.md](laravel/modules/cms/docs/temi.md)
 
-### View Blade
-- Posizionate in: `Themes/One/resources/views/components/blocks/`
-- Struttura: `category/view_name.blade.php`
-- Namespace: `pub_theme::components.blocks.category.view_name`
 
-### Proprietà Data
-- Utilizzare `snake_case` per le proprietà nei data
-- Mantenere coerenza con le convenzioni CSS (es: `background_color`, `text_color`)
+<a id="todo-application-cc5dad2065"></a>
+
+## todo application
+
+Fonte `todo-application.md`
+
+# Applicazione Todo con Laravel Folio e Volt
+
+Questa guida spiega come implementare un'applicazione Todo utilizzando Laravel Folio per il routing basato su file e Volt per la gestione dello stato e della reattività.
+
+## Prerequisiti
+
+- Laravel 10+
+- Laravel Folio
+- Laravel Volt
+- PHP 8.1+
+- SQLite (o altro database supportato)
+
+## Installazione e Setup
+
+### 1. Creazione del Progetto
+
+```bash
+laravel new todo-app
+cd todo-app
+```
+
+### 2. Installazione Pacchetti
+
+```bash
+composer require laravel/folio livewire/livewire livewire/volt
+```
+
+### 3. Installazione Folio e Volt
+
+```bash
+php artisan folio:install
+php artisan volt:install
+```
+
+## Struttura del Database
+
+### 1. Creazione Model e Migration
+
+```bash
+php artisan make:model Todo -m
+```
+
+### 2. Migration Todo
+
+```php
+public function up()
+{
+    Schema::create('todos', function (Blueprint $table) {
+        $table->id();
+        $table->string('description');
+        $table->boolean('completed')->default(false);
+        $table->timestamps();
+    });
+}
+```
+
+### 3. Model Todo
+
+```php
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+
+class Todo extends Model
+{
+    use \Modules\Xot\Models\Traits\HasXotFactory;
+
+    protected $fillable = [
+        'description',
+        'completed'
+    ];
+
+    protected $casts = [
+        'completed' => 'boolean'
+    ];
+}
+```
+
+## Implementazione con Folio e Volt
+
+### 1. Creazione Pagina Todos
+
+```bash
+php artisan make:folio todos
+```
+
+### 2. Implementazione Vista Todo
+
+```php
+<?php
+// resources/views/pages/todos.blade.php
+
+use function Livewire\Volt\{state, computed};
+use App\Models\Todo;
+
+state([
+    'description' => '',
+    'filter' => 'all'
+]);
+
+$todos = computed(function () {
+    return match($this->filter) {
+        'completed' => Todo::where('completed', true)->get(),
+        'active' => Todo::where('completed', false)->get(),
+        default => Todo::all(),
+    };
+});
+
+$addTodo = function () {
+    $this->validate([
+        'description' => 'required|min:3'
+    ]);
+
+    Todo::create([
+        'description' => $this->description
+    ]);
+
+    $this->description = '';
+};
+
+$toggleTodo = function (Todo $todo) {
+    $todo->update([
+        'completed' => !$todo->completed
+    ]);
+};
+
+$deleteTodo = function (Todo $todo) {
+    $todo->delete();
+};
+
+$clearCompleted = function () {
+    Todo::where('completed', true)->delete();
+};
+?>
+
+<div class="max-w-2xl mx-auto p-4">
+    <h1 class="text-3xl font-bold mb-6">Todo List</h1>
+
+    @volt
+    <div>
+        <!-- Form Aggiunta Todo -->
+        <form wire:submit="addTodo" class="mb-6">
+            <div class="flex gap-2">
+                <input
+                    type="text"
+                    wire:model="description"
+                    placeholder="Cosa devi fare?"
+                    class="flex-1 px-4 py-2 border rounded"
+                >
+                <button
+                    type="submit"
+                    class="px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600"
+                >
+                    Aggiungi
+                </button>
+            </div>
+            @error('description')
+                <span class="text-red-500 text-sm">{{ $message }}</span>
+            @enderror
+        </form>
+
+        <!-- Filtri -->
+        <div class="flex gap-4 mb-4">
+            <button
+                wire:click="$set('filter', 'all')"
+                class="@if($filter === 'all') font-bold @endif"
+            >
+                Tutti
+            </button>
+            <button
+                wire:click="$set('filter', 'active')"
+                class="@if($filter === 'active') font-bold @endif"
+            >
+                Attivi
+            </button>
+            <button
+                wire:click="$set('filter', 'completed')"
+                class="@if($filter === 'completed') font-bold @endif"
+            >
+                Completati
+            </button>
+        </div>
+
+        <!-- Lista Todo -->
+        <ul class="space-y-2">
+            @foreach ($this->todos as $todo)
+                <li class="flex items-center gap-2 p-2 border rounded">
+                    <input
+                        type="checkbox"
+                        wire:click="toggleTodo({{ $todo->id }})"
+                        @checked($todo->completed)
+                    >
+                    <span class="flex-1 @if($todo->completed) line-through text-gray-500 @endif">
+                        {{ $todo->description }}
+                    </span>
+                    <button
+                        wire:click="deleteTodo({{ $todo->id }})"
+                        class="text-red-500 hover:text-red-700"
+                    >
+                        Elimina
+                    </button>
+                </li>
+            @endforeach
+        </ul>
+
+        @if($this->todos->where('completed', true)->count() > 0)
+            <div class="mt-4">
+                <button
+                    wire:click="clearCompleted"
+                    class="text-gray-500 hover:text-gray-700"
+                >
+                    Elimina completati
+                </button>
+            </div>
+        @endif
+    </div>
+    @endvolt
+</div>
+```
+
+## Funzionalità Implementate
+
+1. **Gestione Todo**
+   - Aggiunta nuovo todo
+   - Toggle completamento
+   - Eliminazione singolo todo
+   - Eliminazione tutti i todo completati
+
+2. **Filtri**
+   - Visualizzazione tutti i todo
+   - Visualizzazione solo todo attivi
+   - Visualizzazione solo todo completati
+
+3. **Validazione**
+   - Validazione input descrizione
+   - Gestione errori
+   - Feedback utente
+
+4. **UI/UX**
+   - Design responsive
+   - Feedback visivo stato todo
+   - Interazioni intuitive
 
 ## Best Practices
 
-1. **Validazione View**: Ogni blocco DEVE specificare una view esistente
-2. **Localizzazione**: Supportare sempre almeno italiano e inglese
-3. **Riutilizzabilità**: Progettare blocchi per essere riutilizzabili tra pagine
-4. **Fallback**: Prevedere sempre un fallback per view mancanti
-5. **Performance**: Evitare logica complessa nei template, delegare ai widget
+### 1. Organizzazione del Codice
 
-## Integrazione con Filament Builder
+- Separazione logica di stato e azioni
+- Utilizzo di computed properties
+- Naming chiaro e descrittivo
 
-Il sistema utilizza il [Filament Builder](https://filamentphp.com/docs/3.x/forms/fields/builder) per la gestione dinamica dei blocchi nell'interfaccia admin.
+### 2. Performance
 
-### Configurazione Builder
+- Utilizzo di wire:model.live per ricerca
+- Ottimizzazione query database
+- Gestione efficiente degli stati
+
+### 3. User Experience
+
+- Feedback immediato azioni
+- Validazione in tempo reale
+- Interfaccia intuitiva
+
+### 4. Testing
 
 ```php
-Builder::make('content_blocks')
-    ->blocks([
-        Builder\Block::make('hero')
-            ->schema([
-                TextInput::make('title')->required(),
-                TextInput::make('subtitle'),
-                FileUpload::make('image'),
-                TextInput::make('cta_text'),
-                TextInput::make('cta_link'),
-            ]),
-        Builder\Block::make('feature_sections')
-            ->schema([
-                TextInput::make('title'),
-                Repeater::make('sections')
-                    ->schema([
-                        TextInput::make('title'),
-                        Textarea::make('description'),
-                        TextInput::make('icon'),
-                    ]),
-            ]),
-    ])
+<?php
+
+namespace Tests\Feature;
+
+use Tests\TestCase;
+use App\Models\Todo;
+use Livewire\Volt\Volt;
+
+class TodoTest extends TestCase
+{
+    /** @test */
+    public function it_can_create_todo()
+    {
+        Volt::test('todos')
+            ->set('description', 'Nuovo todo')
+            ->call('addTodo')
+            ->assertHasNoErrors()
+            ->assertSet('description', '');
+
+        $this->assertDatabaseHas('todos', [
+            'description' => 'Nuovo todo'
+        ]);
+    }
+
+    /** @test */
+    public function it_requires_description()
+    {
+        Volt::test('todos')
+            ->set('description', '')
+            ->call('addTodo')
+            ->assertHasErrors(['description']);
+    }
+
+    /** @test */
+    public function it_can_toggle_todo()
+    {
+        $todo = Todo::factory()->create(['completed' => false]);
+
+        Volt::test('todos')
+            ->call('toggleTodo', $todo)
+            ->assertOk();
+
+        $this->assertTrue($todo->fresh()->completed);
+    }
+}
 ```
 
 ## Troubleshooting
 
-### View Not Found
-Errore: `view not found: pub_theme::components.blocks.category.view_name`
-- Verificare che il file blade esista nel percorso corretto
-- Controllare la sintassi del namespace della view
+### Problemi Comuni
 
-### Missing Properties
-Errore: Proprietà mancanti nel template
-- Verificare che tutte le proprietà richieste siano presenti nel data del blocco
-- Utilizzare il null coalescing operator `??` per valori opzionali
+1. **Errori di Installazione**
+   - Verificare versioni pacchetti
+   - Pulire cache composer
+   - Rigenerare autoload
 
-## Collegamenti
-- [Filament Builder Documentation](https://filamentphp.com/docs/3.x/forms/fields/builder)
-- [Architettura Content Blocks](raccolta-architettura.md#content-blocks-architecture-8bb9000a72)
-- [Implementazione Register Disabled](raccolta-funzionalita-parte-e.md#register-disabled-implementation-5b4c88d0f7)
-- [BlockData Implementation](../../../app/Datas/BlockData.php)
-- [Page Model](../../../app/Models/Page.php)
-- [Theme Components](../../../Themes/One/resources/views/components/blocks/)
+2. **Problemi di Reattività**
+   - Controllare wire:model
+   - Verificare computed properties
+   - Debug eventi Livewire
 
+3. **Errori Database**
+   - Verificare migration
+   - Controllare fillable
+   - Validare relazioni
 
-<a id="content-management-9398baa64d"></a>
+## Riferimenti
 
-## content management
+- [Laravel Folio Documentation](https://github.com/laravel/folio)
+- [Laravel Volt Documentation](https://livewire.laravel.com/project_docs/volt)
+- [Livewire Documentation](https://livewire.laravel.com)
+- [Articolo Originale di Nuno Maduro](https://nunomaduro.com/todo_application_with_laravel_folio_and_volt)
 
-Fonte `content_management.md`
 
-<details><summary>Metadati della fonte</summary>
+<a id="todo-application-293a42f780"></a>
 
-~~~yaml
-title: "content management"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "content management"
-issues: []
-discussions: []
-module: theme
-topic: content_management
-canonical: ../../../Themes/docs/shared-components/content-management.md
-status: stub
-~~~
+## todo application
 
-</details>
+Fonte `todo_application.md` · stato stub
 
-See canonical documentation: ../../../Themes/docs/shared-components/content-management.md
+See canonical documentation: ../../../Themes/docs/shared-components/todo-application.md
 
 
-<a id="content-management-strategy-daff946948"></a>
+<a id="integration-strategy-cd17cf0582"></a>
 
-## content management strategy
+## integration strategy
 
-Fonte `content_management_strategy.md`
+Fonte `ui/integration-strategy.md`
 
-<details><summary>Metadati della fonte</summary>
+# Strategia di Integrazione UI
 
-~~~yaml
-title: "content management strategy"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "content management strategy"
-issues: []
-discussions: []
-module: theme
-topic: content_management_strategy
-canonical: ../../../Themes/docs/shared-components/content-management-strategy.md
-status: stub
-~~~
+## Approccio
 
-</details>
+### 1. Utilizzo di Tailkit
+Invece di creare componenti da zero, utilizzeremo Tailkit come base per:
+- Componenti UI standard
+- Layout predefiniti
+- Utilities CSS
+- Componenti interattivi
 
-See canonical documentation: ../../../Themes/docs/shared-components/content-management-strategy.md
-
-
-<a id="content-storage-f0bf41c310"></a>
-
-## content storage
-
-Fonte `content_storage.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "content storage"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "content storage"
-issues: []
-discussions: []
-module: theme
-topic: content_storage
-canonical: ../../../Themes/docs/shared-components/content-storage.md
-status: stub
-~~~
-
-</details>
-
-See canonical documentation: ../../../Themes/docs/shared-components/content-storage.md
-
-
-<a id="custom-404-page-collegamenti-versioni-96ef7eae9b"></a>
-
-## Custom 404 Page
-
-Fonte `custom-404-page-collegamenti-versioni.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "custom 404 page 1"
-issues: []
-discussions: []
-title: Custom 404 Page
-description: Custom 404 pages with Jigsaw docs starter template
-extends: _layouts.documentation
-section: content
-status: draft
-~~~
-
-</details>
-
-# Custom 404 Page {#custom-404-page}
-
-This starter template includes a custom __404 Not Found__ error page, located at `/source/404.blade.php`. [To preview the 404 page](/404), you can visit `/404` in your browser.
-
-```html
-<!-- source/404.blade.php -->
-@extends('_layouts.master')
-
-@section('body')
-<div class="flex flex-col items-center mt-32 text-gray-700">
-    <h1 class="text-6xl leading-none mb-2">404</h1>
-    <h2 class="text-3xl">Page not found</h2>
-
-    <hr class="block w-full max-w-lg mx-auto my-8 border">
-
-    <p class="text-xl">Need to update this page? See the <a title="404 Page Documentation" href="/docs/404"> documentation here</a>.</p>
-</div>
-@endsection
-```
-
----
-
-Depending on where your site is hosted, you may need to configure your server to use the custom 404 page. For more details, visit the [Jigsaw documentation about configuring a custom 404 page.](https://jigsaw.tighten.co/docs/custom-404-page/)
-
-## Collegamenti tra versioni di custom-404-page.md
-* [custom-404-page.md](raccolta-funzionalita-parte-b.md#custom-404-page-1ac71ebd26)
-* [custom-404-page.md](raccolta-funzionalita-parte-b.md#custom-404-page-1ac71ebd26)
-* [custom-404-page.md](raccolta-funzionalita-parte-b.md#custom-404-page-1ac71ebd26)
-* [custom-404-page.md](raccolta-funzionalita-parte-b.md#custom-404-page-1ac71ebd26)
-* [custom-404-page.md](raccolta-funzionalita-parte-b.md#custom-404-page-1ac71ebd26)
-
-
-<a id="custom-404-page-versione-head-e67bcf8bb5"></a>
-
-## Custom 404 Page
-
-Fonte `custom-404-page-versione-head.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "custom 404 page 1"
-issues: []
-discussions: []
-title: Custom 404 Page
-description: Custom 404 pages with Jigsaw docs starter template
-extends: _layouts.documentation
-section: content
-status: draft
-~~~
-
-</details>
-
-# Custom 404 Page {#custom-404-page}
-
-This starter template includes a custom __404 Not Found__ error page, located at `/source/404.blade.php`. [To preview the 404 page](/404), you can visit `/404` in your browser.
-
-```html
-<!-- source/404.blade.php -->
-@extends('_layouts.master')
-
-@section('body')
-<div class="flex flex-col items-center mt-32 text-gray-700">
-    <h1 class="text-6xl leading-none mb-2">404</h1>
-    <h2 class="text-3xl">Page not found</h2>
-
-    <hr class="block w-full max-w-lg mx-auto my-8 border">
-
-    <p class="text-xl">Need to update this page? See the <a title="404 Page Documentation" href="/project_docs/404"> documentation here</a>.</p>
-</div>
-@endsection
-```
-
----
-
-Depending on where your site is hosted, you may need to configure your server to use the custom 404 page. For more details, visit the [Jigsaw documentation about configuring a custom 404 page.](https://jigsaw.tighten.co/project_docs/custom-404-page/)
-### Versione HEAD
-
-## Collegamenti tra versioni di custom-404-page.md
-* [custom-404-page.md](../../../Gdpr/project_docs/custom-404-page.md)
-* [custom-404-page.md](../../../Xot/project_docs/custom-404-page.md)
-* [custom-404-page.md](../../../UI/project_docs/custom-404-page.md)
-* [custom-404-page.md](../../../Tenant/project_docs/it/custom-404-page.md)
-* [custom-404-page.md](../../../Cms/project_docs/custom-404-page.md)
-
-### Versione Incoming
-
----
-* [custom-404-page.md](raccolta-funzionalita-parte-b.md#custom-404-page-1ac71ebd26)
-* [custom-404-page.md](raccolta-funzionalita-parte-b.md#custom-404-page-1ac71ebd26)
-* [custom-404-page.md](raccolta-funzionalita-parte-b.md#custom-404-page-1ac71ebd26)
-* [custom-404-page.md](raccolta-funzionalita-parte-b.md#custom-404-page-1ac71ebd26)
-* [custom-404-page.md](raccolta-funzionalita-parte-b.md#custom-404-page-1ac71ebd26)
-
-
-<a id="custom-404-page-1ac71ebd26"></a>
-
-## Custom 404 Page
-
-Fonte `custom-404-page.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "custom 404 page"
-issues: []
-discussions: []
-title: Custom 404 Page
-description: Custom 404 pages with Jigsaw docs starter template
-extends: _layouts.documentation
-section: content
-status: draft
-~~~
-
-</details>
-
-# Custom 404 Page {#custom-404-page}
-
-This starter template includes a custom __404 Not Found__ error page, located at `/source/404.blade.php`. [To preview the 404 page](/404), you can visit `/404` in your browser.
-
-```html
-<!-- source/404.blade.php -->
-@extends('_layouts.master')
-
-@section('body')
-<div class="flex flex-col items-center mt-32 text-gray-700">
-    <h1 class="text-6xl leading-none mb-2">404</h1>
-    <h2 class="text-3xl">Page not found</h2>
-
-    <hr class="block w-full max-w-lg mx-auto my-8 border">
-
-    <p class="text-xl">Need to update this page? See the <a title="404 Page Documentation" href="/project_docs/404"> documentation here</a>.</p>
-</div>
-@endsection
-```
-
----
-
-Depending on where your site is hosted, you may need to configure your server to use the custom 404 page. For more details, visit the [Jigsaw documentation about configuring a custom 404 page.](https://jigsaw.tighten.co/project_docs/custom-404-page/)
-
-## Collegamenti tra versioni di custom-404-page.md
-* [custom-404-page.md](../../../../Gdpr/docs/wiki/reference/raccolta-funzionalita-parte-a.md#custom-404-page-1ac71ebd26)
-* [custom-404-page.md](laravel/modules/xot/project_docs/custom-404-page.md)
-* [custom-404-page.md](../../../../UI/docs/wiki/reference/raccolta-funzionalita.md#custom-404-page-1ac71ebd26)
-* [custom-404-page.md](../../Tenant/docs/it/custom-404-page.md)
-* [custom-404-page.md](laravel/modules/cms/project_docs/custom-404-page.md)
-
-
-<a id="custom-404-page-a87230b72f"></a>
-
-## custom 404 page
-
-Fonte `custom_404_page.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "custom 404 page"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "custom 404 page"
-issues: []
-discussions: []
-module: theme
-topic: custom_404_page
-canonical: ../../../Themes/docs/shared-components/custom-404-page.md
-status: stub
-~~~
-
-</details>
-
-See canonical documentation: ../../../Themes/docs/shared-components/custom-404-page.md
-
-
-<a id="customizing-your-site-4eb0abbdbe"></a>
-
-## Customizing Your Site
-
-Fonte `customizing-your-site.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "customizing your site"
-issues: []
-discussions: []
-title: Customizing Your Site
-description: Customizing your Jigsaw docs site
-extends: _layouts.documentation
-section: content
-status: draft
-~~~
-
-</details>
-
-# Customizing Your Site {#customizing}
-
-## Styles
-
-This starter template comes pre-loaded with [Tailwind CSS](https://tailwindcss.com), a utility CSS framework that allows you to customize and build complex designs without touching a line of CSS. There are also a few base Sass files in the `/source/_assets/sass` folder, set up with the expectation that you can add any custom CSS into `_documentation.scss`.
-
-> You can re-work the architecture of the Sass includes any way you’d like; just make sure to keep the `@tailwind` references in your final files.
-
-```scss
-// source/_assets/sass/main.scss
-
-@tailwind preflight;
-@tailwind components;
-
-// Code syntax highlighting,
-// powered by https://highlightjs.org
-@import '~highlight.js/styles/a11y-light.css';
-
-@import 'base';
-@import 'navigation';
-@import 'documentation';
-
-@tailwind utilities;
-```
-
----
-
-## Typography Styles {#customizing-typography}
-
-Here’s a quick preview of what some of the basic type styles will look like in this starter template:
-
-<div markdown="1" class="example pt-6">
-
-# h1 Heading
-## h2 Heading
-### h3 Heading
-#### h4 Heading
-##### h5 Heading
-###### h6 Heading
-
-The quick brown fox jumps over the lazy dog
-
-<s>The quick brown fox jumps over the lazy dog</s>
-
-<u>The quick brown fox jumps over the lazy dog</u>
-
-_The quick brown fox jumps over the lazy dog_
-
-**The quick brown fox jumps over the lazy dog**
-
-`The quick brown fox jumps over the lazy dog`
-
-<small>The quick brown fox jumps over the lazy dog</small>
-
-> The quick brown fox jumps over the lazy dog
-
-[The quick brown fox jumps over the lazy dog](#)
-
+### 2. Sistema di Wrapper
 ```php
-class Foo extends bar
+namespace Modules\Cms\View\Components\UI;
+
+class TailkitWrapper extends Component
 {
-    public function fooBar()
+    protected string $component;
+    protected array $config;
+
+    public function __construct(string $component, array $config = [])
     {
-        //
+        $this->component = $component;
+        $this->config = $config;
     }
-}
-```
 
-</div>
-
-## Collegamenti tra versioni di customizing-your-site.md
-* [customizing-your-site.md](../../../../Gdpr/docs/wiki/reference/raccolta-funzionalita-parte-a.md#customizing-your-site-4eb0abbdbe)
-* [customizing-your-site.md](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#customizing-your-site-4eb0abbdbe)
-* [customizing-your-site.md](../../../../UI/docs/wiki/reference/raccolta-funzionalita.md#customizing-your-site-4eb0abbdbe)
-* [customizing-your-site.md](../../Tenant/docs/it/customizing-your-site.md)
-* [customizing-your-site.md](laravel/modules/cms/project_docs/customizing-your-site.md)
-
-
-<a id="customizing-your-site-89c1819554"></a>
-
-## customizing your site
-
-Fonte `customizing_your_site.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "customizing your site"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "customizing your site"
-issues: []
-discussions: []
-module: theme
-topic: customizing_your_site
-canonical: ../../../Themes/docs/shared-components/customizing-your-site.md
-status: stub
-~~~
-
-</details>
-
-See canonical documentation: ../../../Themes/docs/shared-components/customizing-your-site.md
-
-
-<a id="cyclomatic-complexity-report-021c74e22e"></a>
-
-## cyclomatic complexity report
-
-Fonte `cyclomatic-complexity-report.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "cyclomatic complexity report"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "cyclomatic complexity report"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Cyclomatic Complexity Report - Module: Cms
-
-**Analyzer:** Super Mucca 🐮
-
----
-
-## 📊 Summary Statistics
-
-| Metric | Value |
-|--------|-------|
-| Total PHP Files | 427 |
-| Total Lines of Code | 29897 |
-| Total Classes/Traits/Interfaces | 165 |
-| Total Methods | 811 |
-| High Complexity Methods (>10) | 0 |
-
----
-
-## 🎯 Cyclomatic Complexity Overview
-
-### What is Cyclomatic Complexity?
-
-La complessità ciclomatica è una metrica del software che misura la complessità di un programma.
-Viene calcolata contando il numero di percorsi di esecuzione indipendenti attraverso il codice sorgente.
-
-### Interpretation Guidelines
-
-| Complexity | Risk Level | Recommendation |
-|------------|------------|----------------|
-| 1-10 | ✅ Low | Simple method, low risk |
-| 11-20 | ⚠️ Moderate | Consider refactoring |
-| 21-50 | 🔴 High | Should refactor |
-| >50 | 💀 Very High | Must refactor immediately |
-
----
-
-## ✅ Excellent!
-
-No methods with high complexity found. All methods have complexity ≤ 10.
-
----
-
-## 📈 Complexity Distribution
-
-| Risk Level | Count | Percentage |
-|------------|-------|------------|
-| ✅ Low (1-10) | 443 | 100.0% |
-| ⚠️ Moderate (11-20) | 0 | 0.0% |
-| 🔴 High (21-50) | 0 | 0.0% |
-| 💀 Very High (>50) | 0 | 0.0% |
-
----
-
-## 📐 Statistical Analysis
-
-| Metric | Value |
-|--------|-------|
-| Average Complexity | 1.35 |
-| Median Complexity | 1 |
-| Maximum Complexity | 6 |
-
----
-
-## 💡 Recommendations
-
-✅ **Great job!** This module has excellent code quality with no high-complexity methods.
-
-Continue following best practices:
-- Keep methods focused on a single responsibility
-- Extract complex logic into separate methods
-- Use early returns to reduce nesting
-
----
-
-## 📚 References
-
-- [Cyclomatic Complexity - Wikipedia](https://en.wikipedia.org/wiki/Cyclomatic_complexity)
-- [Refactoring Guru - Code Smells](https://refactoring.guru/refactoring/smells)
-- [Martin Fowler - Refactoring](https://refactoring.com/)
-
----
-
-*Report generated by Super Mucca Analyzer 🐮*
-
-
-<a id="daisyui-pro-contro-metriche-b13bc457f3"></a>
-
-## daisyui pro contro metriche
-
-Fonte `daisyui-pro-contro-metriche.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "daisyui pro contro metriche"
-created: 2026-09-26
-qmd: "daisyui pro contro metriche"
-issues: []
-discussions: []
-type: reference
-module: Cms
-tags: [daisyui, tailwind, metriche, governance, fixcity, sixteen]
-updated: 2026-05-15
-status: draft
-~~~
-
-</details>
-
-# DaisyUI: pro, contro e percentuali
-
-Documento di riferimento condiviso per moduli e temi. **SSoT** per valutazioni su [DaisyUI](https://daisyui.com/docs/) nel progetto.
-
-## Pro
-
-| Pro | Perché conta nel progetto |
-|-----|---------------------------|
-| **Velocità di consegna** | Classi semantiche (`btn`, `card`, `modal`, …) riducono tempo su CRUD-like e blocchi ripetitivi. |
-| **Solo CSS** | Nessun runtime JS DaisyUI; si integra con **Alpine** e **Lit** senza lock-in proprietario. |
-| **Temi e varianti** | `tailwind.config.js` → tema `light` / estensioni coerenti con Tailwind v4 pipeline del tema Sixteen. |
-| **DX** | HTML più leggibile rispetto a lunghe stringhe di utility grezze; utile per blocchi CMS e prototipi. |
-| **MCP ufficiale** | Blueprint tramite `npx -y daisyui@latest mcp` (vedi modulo UI). |
-
-## Contro
-
-| Contro | Mitigazione nel progetto |
-|--------|-------------------------|
-| **Collisione lessico con Bootstrap Italia / Design Comuni** | Stesso vocabolario (`btn`, `card`, `dropdown`, …) può confondere: la resa dipende dall’ordine CSS e dal plugin. Mantenere [parity Design Comuni](../../../Themes/Sixteen/docs/wiki/entities/design-comuni-class-mapping.md) come priorità. |
-| **Peso CSS potenziale** | Il plugin genera stili per molti componenti; il purge Tailwind limita il risultato finale, ma va verificato dopo ogni ampliamento `content`. |
-| **Accoppiamento major Tailwind** | Aggiornare Tailwind/Daisy in lockstep; testare `npm run build` nel tema Sixteen. |
-| **Filament v5 (`fi-*`)** | Form e wizard usano DOM Filament: DaisyUI non sostituisce i componenti Filament; servono layer dedicati (es. `filament-wizard-parity.css`). |
-| **Allineamento PA** | Per contrasti e pattern AgID, spesso servono **override** rispetto al tema Daisy “generico”. |
-
-## Tailwind: `@apply` come alias (preferenza progetto)
-
-Anche quando si usano classi **DaisyUI** o utility Tailwind, nel nostro stack la forma **più pulita** resta definire **componenti/alias nel CSS del tema** con `@apply`, e lasciare nel Blade i **nomi semantici** (Design Comuni / BI / nomi interni controllati) — così Daisy e Tailwind concorrono all’implementazione, non al markup rumoroso.
-
-Riferimento filosofia: [bootstrap-italia-tailwind-philosophy](../../../Themes/Sixteen/docs/wiki/concepts/bootstrap-italia-tailwind-philosophy.md).
-
-## Percentuali e metriche
-
-Le percentuali sono **tipizzate**: non mescolare numeri di origine diversa senza leggere l’etichetta.
-
-### A — Numeri dichiarati da DaisyUI (materiale promozionale / confronti)
-
-Fonte tipica: comunicazioni sul sito DaisyUI (landing, blog). **Non** sono misurazioni indipendenti sul repository Fixcity.
-
-| Metrica | Valore dichiarato | Nota |
-|---------|-------------------|------|
-| Riduzione **numero di classi** nell’HTML di esempio | fino a **~88%** | Scenario dimostrativo vendor; dipende dal markup prima/dopo. |
-| Riduzione **dimensione DOM** (sempre scenario demo) | fino a **~79%** | Stesso caveat: non replicato automaticamente sul nostro frontoffice. |
-
-**Uso interno:** utili per **storytelling** e orientamento (“meno verbosity”), non come KPI di sprint senza benchmark locale.
-
-### B — Pesi governance visiva (progetto Fixcity / pub_theme Sixteen)
-
-Ordine di priorità quando due approcci entrano in conflitto. **Somma = 100%** (modello decisionale, non LOC né byte CSS).
-
-| Layer | Peso | Ruolo |
-|-------|------|--------|
-| Contratto **Design Comuni** / classi `.it-*`, `.cmp-*`, semantica PA | **45%** | Vincolante su header, stepper pubblici, pagine istituzionali. |
-| **Tailwind** (utility + `@apply` nel tema) | **30%** | Fondamento del build Sixteen. |
-| **DaisyUI** (classi componente) | **15%** | Solo dove non viola il layer PA e non duplica Filament senza motivo. |
-| **Filament v5** + CSS di parity (`.fi-*`) | **10%** | Wizard, form livewire, aree admin / bridge pub. |
-
-### C — Quota tecnica nel bundle (indicativa, non congelata)
-
-| Voce | Ordine di grandezza | Come aggiornare |
-|------|---------------------|-----------------|
-| Contributo **DaisyUI** al CSS compilato | variabile (purge + tema) | `cd laravel/Themes/Sixteen && npm run build` → analizzare chunk CSS (es. `app-*.css`) rispetto a commit baseline. |
-| Uso classi “stile Daisy” nel markup (`btn btn-primary`, `toggle`, `input-bordered`, …) | diffuso in **overlap** con BI | Le classi `btn-*` sono condivise tra mondi; conta **chi applica lo stile** (ordine layer + `tailwind.config`). |
-
-Non pubblicare percentuali “di adozione DaisyUI” senza uno script di audit concordato (es. regex su classi esclusive `*-bordered`, `toggle-*`, `collapse-title`, ecc.).
-
-## Collegamenti
-
-- [DaisyUI componenti (guida lunga)](raccolta-interfaccia-parte-a.md#daisyui-componenti-01143eb5d1)
-- [Documentazione ufficiale](https://daisyui.com/docs/)
-- Mapping PA / Tailwind / Filament: [design-comuni-class-mapping](../../../Themes/Sixteen/docs/wiki/entities/design-comuni-class-mapping.md)
-- Sintesi **tema Sixteen** (overlay): [daisyui-pro-contro-metriche](../../../Themes/Sixteen/docs/wiki/concepts/daisyui-pro-contro-metriche.md)
-
-
-<a id="block-data-0bd4456480"></a>
-
-## block data
-
-Fonte `data/block-data.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "block data"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "block data"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Sistema BlockData
-
-## Introduzione
-
-La classe `Modules\Cms\Datas\BlockData` è il cuore del sistema di rendering agnostico del modulo CMS. Si occupa di validare la view da renderizzare, opzionalmente idratare i dati via query dinamica, e convertire i blocchi JSON in oggetti tipizzati.
-
-## Caratteristiche Principali
-
-- **Validazione Automatica**: Controlla se `view()->exists($view)` durante la costruzione
-- **Query Dinamiche (Block hydration)**: se `data.query` è presente, risolve i dati tramite `GetBlockQueryAction` e li merge-a nel `data`
-- **Rilevamento Volt/Livewire**: determina se la view è un componente Volt (leggendo l'header del file) e normalizza il nome componente
-- **Tipizzazione**: Utilizza Spatie Laravel Data per la tipizzazione completa
-- **Wireable**: Supporta Livewire per componenti reattivi
-
-## Struttura della Classe
-
-```php
-<?php
-
-namespace Modules\Cms\Datas;
-
-use Spatie\LaravelData\Data;
-use Livewire\Wireable;
-
-class BlockData extends Data implements Wireable
-{
-    public string $type;
-    public array $data;
-    public string $view;
-
-    public function __construct(string $type, array $data)
+    public function render()
     {
-        $this->type = $type;
-        $this->data = $data;
-
-        // Estrae la vista dai dati o usa fallback
-        $view = Arr::get($data, 'view', 'ui::empty');
-
-        // Valida che la vista esista
-        if(!view()->exists($view)){
-            throw new \Exception('view not found: '.$view);
-        }
-
-        $this->view = $view;
+        return view("tailkit::{$this->component}", $this->config);
     }
 }
 ```
 
-> Nota: la documentazione storica in alcune sezioni menziona un fallback automatico a `ui::empty`.
-> **Nel runtime attuale** `BlockData` lancia eccezione se `view()->exists($view)` è `false`.
-> Questo è un punto intenzionale di “fail-fast” (e un chaos target), non un fallback silenzioso.
+### 3. Personalizzazione
+```blade
+{{-- themes/custom/header.blade.php --}}
+<x-cms::section slug="header">
+    <x-ui::tailkit
+        component="navigation.menu"
+        :config="[
+            'theme' => 'custom',
+            'logo' => asset('logo.svg')
+        ]"
+    />
+</x-cms::section>
+```
 
-## Conversione array -> BlockData (dove avviene davvero)
+## Componenti da Non Implementare
 
-Nel runtime attuale la conversione avviene dentro `Modules\\Cms\\Models\\Traits\\HasBlocks::getBlocks()`.
-Questo è **critico** perché i blocchi vengono istanziati manualmente con `new BlockData(...)` (non con `BlockData::collect()`), così il costruttore viene eseguito e può:
+### 1. Layout Components
+- Header
+- Footer
+- Sidebar
+- Grid System
 
-1. Risolvere `data.query`
-2. Validare la view
-3. Determinare se la view è Volt/Livewire
+**Motivazione**: Tailkit fornisce layout flessibili e testati.
 
-## Gestione errori e fallback
+### 2. Navigation Components
+- Menu
+- Dropdown
+- Mobile Navigation
+- Breadcrumbs
 
-- Se una view non esiste, viene sollevata un'eccezione `view not found: ...` in fase di costruzione del blocco.
-- Il fallback `ui::empty` è usato **solo** come default quando `data.view` non è presente nel JSON.
-- Per introdurre un fallback “silenzioso”, deve essere una decisione esplicita e implementata nel runtime (non assunta dalla documentazione).
+**Motivazione**: Implementazioni complesse già disponibili.
 
-## Esempi di Utilizzo
+### 3. Form Components
+- Input Fields
+- Select
+- Checkbox/Radio
+- File Upload
 
-### Struttura JSON Tipica
+**Motivazione**: Integrazione con Filament già presente.
 
-```json
+### 4. Interactive Components
+- Modal
+- Tooltip
+- Popover
+- Tabs
+
+**Motivazione**: Componenti Alpine.js già ottimizzati.
+
+## Estensioni Necessarie
+
+### 1. Theme Manager
+```php
+class ThemeManager
 {
-  "type": "predict_list",
-  "data": {
-    "view": "predict::components.blocks.predict_list.lmsr",
-    "method": "getActivePredictsLmsr",
-    "title": "Mercati Attivi",
-    "limit": 10
-  }
+    public function override(string $component, array $styles)
+    {
+        // Gestione override temi
+    }
 }
 ```
 
-### Conversione in BlockData
-
+### 2. Configuration System
 ```php
-$jsonBlocks = [
-    [
-        'type' => 'predict_list',
-        'data' => [
-            'view' => 'predict::components.blocks.predict_list.lmsr',
-            'method' => 'getActivePredictsLmsr',
-            'title' => 'Mercati Attivi'
-        ]
+// config/tailkit.php
+return [
+    'components' => [
+        'navigation.menu' => [
+            'theme' => 'default',
+            'animation' => true,
+        ],
     ],
-    [
-        'type' => 'hero',
-        'data' => [
-            'view' => 'ui::blocks.hero.simple',
-            'title' => 'Benvenuto',
-            'subtitle' => 'Nel nostro sito'
-        ]
-    ]
 ];
-
-$blockDataCollection = BlockData::fromArray($jsonBlocks);
 ```
 
-### Utilizzo nel Componente Page
-
-```blade
-@foreach($blocks as $block)
-    @php
-        $blockData = (array) ($block->data ?? []);
-    @endphp
-
-    {{-- Include la vista specificata nel blocco --}}
-    @include($block->view, $blockData)
-@endforeach
-```
-
-## View Resolution
-
-### Esempi di Risoluzione
-
-| Vista Specificata | Percorso Risolto |
-| ---------------- | ---------------- |
-| `predict::components.blocks.predict_list.lmsr` | `laravel/Modules/Predict/resources/views/components/blocks/predict_list/lmsr.blade.php` |
-| `ui::blocks.hero.simple` | `laravel/Modules/UI/resources/views/blocks/hero/simple.blade.php` |
-| `cms::blocks.content.text` | `laravel/Modules/Cms/resources/views/blocks/content/text.blade.php` |
-| `ui::empty` (fallback) | `laravel/Modules/UI/resources/views/empty.blade.php` |
-
-### Sintassi View Resolution
-
-Laravel utilizza la sintassi `modulo::percorso.vista` dove:
-
-- `modulo`: Nome del modulo (predict, ui, cms, etc.)
-- `percorso.vista`: Percorso relativo nella cartella `resources/views/` del modulo
-
-## Best Practices
-
-### 1. Specificare Sempre la Vista
-
-```json
+### 3. Asset Pipeline
+```php
+class TailkitAssetManager
 {
-  "type": "hero",
-  "data": {
-    "view": "ui::blocks.hero.simple",
-    "title": "Titolo"
-  }
-}
-```
-
-### 2. Creare Viste di Fallback
-
-Assicurarsi che esista sempre `ui::empty` come vista di default quando `data.view` non è presente.
-
-### 3. Gestire Errori Gracefully
-
-Non fare affidamento su viste che potrebbero non esistere: nel runtime attuale `BlockData` è fail-fast quando la view non esiste.
-
-### 4. Mantenere Coerenza nei Nomi
-
-Utilizzare convenzioni coerenti per i nomi delle viste:
-
-- `modulo::components.blocks.tipo.variante`
-- `modulo::blocks.categoria.nome`
-
-## Anti-Pattern da Evitare
-
-### ❌ Controlli Ridondanti
-
-```blade
-{{-- ERRATO: BlockData ha già validato la vista --}}
-@if($blockView && view()->exists($blockView))
-    @include($blockView, $blockData)
-@endif
-```
-
-### ❌ Hardcoding delle Viste
-
-```php
-// ERRATO: Hardcoding nel CMS
-if ($type === 'predict_list') {
-    $view = 'predict::components.blocks.predict_list.lmsr';
-}
-```
-
-### ✅ Approccio Corretto
-
-```blade
-{{-- CORRETTO: Fiducia in BlockData --}}
-@include($block->view, $blockData)
-```
-
-## Risoluzione dei Problemi
-
-### Vista Non Trovata
-
-Se una vista non viene trovata:
-
-1. `BlockData` lancia eccezione se `view()->exists($view)` è `false`.
-2. La vista deve esistere nel percorso specificato.
-
-### Dati Mancanti
-
-Se i dati del blocco sono incompleti:
-
-1. `BlockData` usa valori di default
-2. La vista riceve un array vuoto se necessario
-3. Le viste devono gestire dati mancanti gracefully
-
-### Debug
-
-Per debuggare problemi con `BlockData`:
-
-1. Verificare che la vista specificata esista
-2. Verificare la struttura JSON dei blocchi
-3. Se il blocco usa `data.query`, verificare schema e modello (classe esistente, scope opzionali)
-
-## Collegamenti Correlati
-
-- [Componente Page](raccolta-interfaccia-parte-a.md#page-953406614f)
-- [Architettura CMS Agnostica](raccolta-interfaccia-parte-a.md#components-000ec40866)
-- [Best Practices per il Rendering](raccolta-conoscenza.md#page-rendering-361188c973)
-- [View Resolution Laravel](https://laravel.com/docs/views)
-
-
-<a id="blockdata-1ceab1637e"></a>
-
-## blockdata
-
-Fonte `data/blockdata.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "blockdata"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "blockdata"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# BlockData - Cuore del Sistema di Gestione Blocchi
-
-## Introduzione
-
-La classe `BlockData` è il componente fondamentale del sistema di rendering dei blocchi di contenuto del modulo CMS. Questa classe implementa una strategia di validazione rigorosa con fallback graceful, garantendo robustezza e performance ottimali.
-
-## Architettura e Responsabilità
-
-### Responsabilità Principali
-
-1. **Validazione Rigorosa**: Verifica l'esistenza delle viste nel costruttore
-2. **Type Safety**: Garantisce che ogni blocco abbia tipo, dati e vista validi
-3. **Array Garantito**: `$data` è SEMPRE un array valido (mai null, mai undefined)
-4. **Gestione Fallback**: Implementa fallback automatico con `ui::empty`
-5. **Immutabilità**: Una volta creato, l'oggetto è immutabile
-
-### Struttura della Classe
-
-```php
-class BlockData extends Data implements Wireable
-{
-    public string $type;    // Sempre stringa valida
-    public array $data;     // SEMPRE array valido
-    public string $view;    // Sempre vista esistente
-
-    public function __construct(string $type, array $data) {
-        $this->type = $type;
-        $this->data = $data;  // Type hint garantisce array
-        $view = Arr::get($data, 'view', 'ui::empty');
-        if(!view()->exists($view)){
-            throw new \Exception('view not found: '.$view);
-        }
-        $this->view = $view;
-    }
-}
-```
-
-## Garanzie di Type Safety
-
-### Cosa BlockData Garantisce SEMPRE
-
-1. **`$this->view`**: Stringa di una vista che esiste nel filesystem
-2. **`$this->data`**: Array valido (il type hint `array $data` lo garantisce)
-3. **`$this->type`**: Stringa valida del tipo di blocco
-
-### Controlli Completamente Inutili
-
-Questi controlli sono **ridondanti** perché BlockData li garantisce già:
-
-```php
-// ❌ INUTILE: BlockData garantisce già che $data sia array
-$blockData = (array) ($block->data ?? []);
-
-// ❌ INUTILE: BlockData garantisce già che view esista
-if(view()->exists($block->view)) { ... }
-
-// ❌ INUTILE: BlockData garantisce già che le proprietà esistano
-if(isset($block->data)) { ... }
-
-// ✅ CORRETTO: Fiducia totale
-@include($block->view, $block->data)
-```
-
-## Flusso di Validazione
-
-### Livello 1: Costruttore (Validazione Rigorosa)
-
-```php
-public function __construct(string $type, array $data) {
-    // 1. Type hint garantisce che $data sia array
-    $this->data = $data;  // SEMPRE array valido
-
-    // 2. Estrae la vista dai dati o usa 'ui::empty' come default
-    $view = Arr::get($data, 'view', 'ui::empty');
-
-    // 3. Verifica che la vista esista
-    if(!view()->exists($view)){
-        throw new \Exception('view not found: '.$view);
+    public function register()
+    {
+        // Registrazione assets
     }
 
-    // 4. Assegna la vista validata
-    $this->view = $view;  // SEMPRE vista esistente
+    public function optimize()
+    {
+        // Ottimizzazione
+    }
 }
-```
-
-### Livello 2: fromArray (Gestione Graceful)
-
-```php
-public static function fromArray(array $blocks): Collection
-{
-    return collect($blocks)->map(function ($block) {
-        if (!is_array($block)) {
-            return null;
-        }
-
-        $type = Arr::get($block, 'type', 'unknown');
-        $data = Arr::get($block, 'data', []);  // Garantisce array
-
-        try {
-            return new self($type, $data);  // $data è già array
-        } catch (\Exception $e) {
-            // Se la vista non esiste, usa una vista di fallback
-            $data['view'] = 'ui::empty';
-            return new self($type, $data);  // $data è ancora array
-        }
-    })->filter();
-}
-```
-
-### Livello 3: Componente Page (Rendering Diretto o Livewire)
-
-Se nel `data` del blocco è presente la chiave **`livewire`** (stringa con il nome del componente Livewire/Volt), il componente `page-content` (Cms) renderizza il blocco con `@livewire($name, $merged)` invece di `@include($block->view, ...)`. Il nome deve corrispondere a un componente Volt montato (es. tema: `resources/views/livewire/` → nome `blocks.events.detail`). Vedi documentazione tema (volt-components-usage) per path montati e standard [container0]/[slug0]/index.
-
-```blade
-@php
-    $merged = array_merge($block->data, $this->data);
-    $useLivewire = isset($merged['livewire']) && is_string($merged['livewire']);
-@endphp
-@if($useLivewire)
-    @livewire($merged['livewire'], $merged)
-@else
-    @include($block->view, $merged)
-@endif
-```
-
-## Utilizzo Corretto
-
-### Creazione Singola (Con Gestione Eccezioni)
-
-```php
-try {
-    $block = new BlockData('hero', [  // Array garantito dal type hint
-        'title' => 'Titolo Hero',
-        'view' => 'cms::blocks.hero'
-    ]);
-} catch (\Exception $e) {
-    // Gestire l'errore appropriatamente
-    Log::error('Vista non trovata: ' . $e->getMessage());
-}
-```
-
-### Creazione da Array (Raccomandato)
-
-```php
-$blocksConfig = [
-    [
-        'type' => 'hero',
-        'data' => [  // Questo diventerà $block->data (sempre array)
-            'title' => 'Titolo Hero',
-            'view' => 'cms::blocks.hero'
-        ]
-    ],
-    [
-        'type' => 'features',
-        'data' => [  // Questo diventerà $block->data (sempre array)
-            'items' => [...],
-            'view' => 'cms::blocks.features'
-        ]
-    ]
-];
-
-// Questo metodo gestisce automaticamente i fallback
-$blocks = BlockData::fromArray($blocksConfig);
-// Ogni $block->data è GARANTITO essere un array valido
 ```
 
 ## Best Practices
 
-### ✅ Cosa Fare
+### 1. Mantenibilità
+- Documentare override
+- Versionare configurazioni
+- Testare personalizzazioni
 
-1. **Usare fromArray()**: Per la conversione di array in oggetti BlockData
-2. **Fidarsi della Type Safety**: `$block->data` è SEMPRE un array
-3. **Rendering diretto**: `@include($block->view, $block->data)`
-4. **Gestire le Eccezioni**: Solo quando si crea manualmente un'istanza
+### 2. Performance
+- Lazy loading componenti
+- Tree shaking CSS
+- Caching configurazioni
 
-### ❌ Cosa NON Fare
+### 3. Sviluppo
+- Non modificare core Tailkit
+- Usare sistema di override
+- Mantenere compatibilità
 
-1. **Non fare type casting**: `(array) $block->data` è inutile
-2. **Non controllare null**: `$block->data ?? []` è ridondante
-3. **Non validare viste**: `view()->exists($block->view)` è già fatto
-4. **Non modificare dopo la creazione**: L'oggetto è immutabile
+## Workflow di Sviluppo
 
-## Integrazione con il Sistema
+1. **Analisi**
+   - Identificare componente necessario
+   - Verificare esistenza in Tailkit
+   - Valutare necessità personalizzazione
 
-### Con il Componente Page
+2. **Implementazione**
+   - Creare wrapper se necessario
+   - Configurare tema
+   - Documentare utilizzo
 
-Il componente `page.blade.php` si fida completamente della type safety di BlockData:
+3. **Testing**
+   - Verificare responsiveness
+   - Testare accessibilità
+   - Controllare performance
 
-```blade
-{{-- CORRETTO: Fiducia totale nell'architettura --}}
-@include($block->view, $block->data)
-
-{{-- ERRATO: Sfiducia inutile --}}
-@include($block->view, (array) ($block->data ?? []))
-```
-
-### Con i Controller
-
-```php
-class PageController extends Controller
-{
-    public function show($slug)
-    {
-        $pageData = $this->getPageData($slug);
-
-        // BlockData gestisce automaticamente la validazione e type safety
-        $blocks = BlockData::fromArray($pageData['blocks'] ?? []);
-
-        // Ogni $block->data è garantito essere un array valido
-        return view('cms::pages.show', compact('blocks'));
-    }
-}
-```
-
-## Gestione Errori Multi-Livello
-
-Il sistema implementa una strategia di gestione errori a tre livelli:
-
-1. **Costruttore**: Type safety garantita + validazione rigorosa con eccezioni
-2. **fromArray**: Gestione graceful con fallback a `ui::empty`
-3. **Componente**: Rendering diretto senza controlli aggiuntivi
-
-Questa architettura garantisce:
-- **Type Safety**: `$data` è sempre array, `$view` è sempre stringa di vista esistente
-- **Performance**: Nessun controllo ridondante
-- **Manutenibilità**: Separazione chiara delle responsabilità
-
-## Vantaggi dell'Architettura
-
-- **Type Safety Garantita**: Type hints + validazione nel costruttore
-- **Performance Ottimale**: Nessun controllo `view()->exists()` o type casting ripetuto
-- **Robustezza**: Fallback automatico per viste mancanti
-- **Semplicità**: Componenti Blade minimali
-- **Manutenibilità**: Logica centralizzata in BlockData
-
-## Collegamenti correlati
-
-- [Architettura CMS](/laravel/modules/cms/docs/architecture.md)
-- [Blocks Documentation](/laravel/modules/cms/docs/blocks.md)
-- [Page Component](/laravel/Modules/Cms/docs/components/page.md)
-- [Best Practices](/laravel/Modules/Cms/docs/best-practices/)
-- [Blade Components Rules](/laravel/Modules/Cms/docs/best-practices/blade-components.md)
+## Collegamenti
+- [Tailkit Components](raccolta-interfaccia-parte-a.md#tailkit-components-33d77bd409)
+- [Theme System](../../../../Themes/README.md)
+- [Performance Guidelines](../performance.md)
 
 
-<a id="dependencies-1bdc56ae5b"></a>
+<a id="ui-link-collegamenti-al-modulo-edb9578801"></a>
 
-## dependencies
+## ui link 1
 
-Fonte `dependencies.md`
+Fonte `ui-link-collegamenti-al-modulo.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
-title: "dependencies"
+title: "ui link 1"
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
-qmd: "dependencies"
+qmd: "ui link 1"
 issues: []
 discussions: []
-status: draft
-~~~
-
-</details>
-
-# Dependencies (Module Cms)
-
-Canonical dependency map:
-
-- [../../../../docs/dependencies.md](../../../../docs/dependencies.md)
-
-Module/theme specific notes:
-
-- (add notes here when a dependency is directly used by this module/theme)
-
-Installed packages index:
-
-- [../../../../docs/packages/index.md](../../../../docs/packages/index.md)
-
-
-<a id="dependency-intelligence-535a24e29f"></a>
-
-## dependency intelligence
-
-Fonte `dependency-intelligence.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "dependency intelligence"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "dependency intelligence"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Dependency Intelligence - Module Cms
-
-
-## Runtime dependencies (`require`)
-
-| Package | Constraint | Installed | Area |
-|---|---|---|---|
-| _(none)_ | - | - | - |
-
-## Dev dependencies (`require-dev`)
-
-| Package | Constraint | Installed | Area |
-|---|---|---|---|
-| _(none)_ | - | - | - |
-
-## Declared but missing from installed set
-
-- Nessun pacchetto mancante nel lock corrente.
-
-## Workspace critical runtime versions
-
-- `laravel/framework`: `v12.52.0`
-- `laravel/folio`: `v1.1.12`
-- `livewire/livewire`: `v4.1.4`
-- `livewire/volt`: `v1.10.2`
-- `filament/filament`: `v5.2.1`
-- `nwidart/laravel-modules`: `v12.0.4`
-- `calebporzio/sushi`: `v2.5.3`
-- `mcamara/laravel-localization`: `v2.3.0`
-- `spatie/laravel-data`: `4.19.1`
-- `spatie/laravel-queueable-action`: `2.16.2`
-
-## Chaos monkey focus points
-
-- Verificare breaking changes su dipendenze `admin-ui` (Filament/Livewire) prima di toccare pagine o widget.
-- Verificare coerenza tra package lock e vincoli modulo dopo merge di `Modules/*/composer.json`.
-- Se un modulo ha `require` vuoto, i rischi runtime arrivano soprattutto da dipendenze transitivamente fornite da Xot/app root.
-
-## Deep Study References
-
-- [Composer packages study](../../../../docs/architecture/composer-packages-study.md)
-- [Composer packages full inventory](../../../../docs/architecture/composer-packages-full-inventory.md)
-
-
-<a id="docs-directory-violation-reminder-9c5fb2d702"></a>
-
-## docs directory violation reminder
-
-Fonte `docs-directory-violation-reminder.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "docs directory violation reminder"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "docs directory violation reminder"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# CRITICAL: DOCS DIRECTORY ARCHITECTURAL VIOLATION
-
-## VIOLATION DETAILS
-- **Location**: `/var/www/html/_bases/<directory progetto>/docs`
-- **Status**: ❌ PROHIBITED DIRECTORY
-- **Severity**: HIGH - Architectural violation
-
-## REASON FOR PROHIBITION
-1. **Modular Architecture Violation**: Documentation should be organized within module-specific directories (`Modules/*/docs/`)
-2. **Duplication**: Creates conflict with proper documentation location at `/var/www/html/_bases/<directory progetto>/laravel/docs_project/`
-3. **Maintenance Issues**: Out-of-structure documentation becomes outdated and unmaintained
-4. **Discovery Problems**: Developers cannot find documentation when it's outside standard locations
-5. **Version Control Issues**: Documentation outside main structure may not be properly versioned
-
-## CORRECT DOCUMENTATION STRUCTURE
-- Module-specific docs: `Modules/{ModuleName}/docs/`
-- Project-wide docs: `laravel/docs_project/`
-- Architecture docs: `laravel/.ai/guidelines/`
-
-## PERMANENT REMINDER
-This file serves as a permanent architectural reminder. The `docs` directory at this level should NEVER exist.
-
-## ACTION REQUIRED
-If this directory exists, it should be:
-1. Analyzed for any unique content
-2. Migrated to appropriate module-specific documentation directories
-3. DELETED after migration completion
-
-Last verified: 2025-08-22
-
-
-<a id="docs-health-886fe905e7"></a>
-
-## docs health
-
-Fonte `docs-health.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "docs health"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "docs health"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Docs Health - Cms
-
-## Snapshot
-
-- Scope directory: laravel/Modules/Cms/docs
-- Markdown files (top-level in this docs folder): 382
-- Has canonical index 00-index.md: yes
-- Has README.md: yes
-
-## Confidence Checklist
-
-- [ ] 00-index links only canonical docs (no obsolete duplicates)
-- [ ] README and 00-index are coherent and do not diverge
-- [ ] New docs use stable names (no dates in filename)
-- [ ] Deprecated docs are explicitly marked and linked to canonical replacements
-- [ ] Every technical decision has one canonical reference doc
-
-## Canonical Rules
-
-1. Read order: 00-index.md -> README.md -> focused docs.
-2. New documentation must be added to 00-index.md in the same change.
-3. If multiple variants exist, keep one canonical file and mark others as deprecated.
-4. Prefer short, task-oriented docs over fragmented partial notes.
-
-## Next Maintenance Action
-
-- Run duplicate-name audit and collapse non-canonical variants.
-- Update this file when major cleanup is executed.
-
----
-title: "docs health"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "docs health"
-issues: []
-discussions: []
-Generated during docs confidence hardening batch (2026-03-07).
-
-
-<a id="dry-kiss-analysis-91afb28b93"></a>
-
-## dry kiss analysis
-
-Fonte `dry-kiss-analysis.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "dry kiss analysis"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "dry kiss analysis"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# 🐄 DRY & KISS Analysis - Cms
-
-**Data:** [DATE] | **Status:** ✅
-
-## 📊 Struttura
-Models: 13 | Resources: 5 | Actions: 5 | Docs: 210 🟡
-
-**Ruolo:** 📄 Content Management + Themes
-
-## 🎯 Score
-DRY: 7/10 🟢 | KISS: 6/10 🟡 | **Overall: 6.5/10 🟡**
-
-## ✅ PUNTI DI FORZA
-- BaseModel refactorato: 70→37 LOC (47%!)
-- Theme integration ben strutturata
-- Service/Action bilanciati
-
-## ⚠️ MIGLIORAMENTI
-1. **210 Docs**: Consolidare (target 150)
-2. **Resources** (5): Usare helpers (~100 LOC)
-3. **Theme Logic**: Verificare DRY con Theme modules
-
-## 🚀 PIANO
-1. Resources refactoring (3 giorni)
-2. Docs cleanup (1 settimana)
-3. Theme integration audit (1 settimana)
-
-**Status:** 🟡 BUONO, docs eccessive
-
-
-<a id="duplicate-methods-analysis-2ce5b65c3c"></a>
-
-## duplicate methods analysis
-
-Fonte `duplicate-methods-analysis.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "duplicate methods analysis"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "duplicate methods analysis"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Analisi Metodi Duplicati - Modulo Cms
-
-**Totale Gruppi di Duplicati**:
-
-## Sommario Esecutivo
-
-Questo documento identifica i metodi duplicati nel modulo **Cms** che potrebbero beneficiare di refactoring.
-
-### Statistiche
-
-| Tipo Refactoring | Conteggio |
-|------------------|----------:|
-| **Trait** | 3 |
-| **Base Class** | 0 |
-| **Interface** | 4 |
-| **Altro** | 2 |
-
-## Dettaglio Metodi Duplicati
-
-### 1. Metodo: `sluggable`
-
-**Tipo Refactoring**: `Trait` | **Complessità**: 🟢 Low | **Confidenza**: ✅ 100%
-
-**Trovato in  file3 file**:
-
-- `Article::sluggable` - [Modules/Blog/app/Models/Article.php:385](../../../../Blog/app/Models/Article.php) (Modulo: Blog)
-- `BaseModelLang::sluggable` - [Modules/Cms/app/Models/BaseModelLang.php:44](../../../app/Models/BaseModelLang.php)
-- `PageContent::sluggable` - [Modules/Cms/app/Models/PageContent.php:90](../../../app/Models/PageContent.php)
-
-**Signature**:
-```php
-public function sluggable(): array
-```
-
-#### 📊 Analisi Refactoring
-
-##### ✅ Vantaggi
-
-- Riduzione duplicazione codice (3 occorrenze)
-- Manutenibilità migliorata
-- Consistenza tra moduli
-- Riuso semplice tramite Trait
-- Nessuna modifica alla gerarchia delle classi
-
-##### ⚠️ Rischi e Considerazioni
-
-- Rischio basso, monitorare test
-- Verificare compatibilità PHPStan Level Max
-
-##### 💡 Raccomandazione
-
-**Procedere con refactoring** - Alta confidenza e bassa complessità rendono questa ottimizzazione sicura.
-
----
-
-### 2. Metodo: `getLabel`
-
-**Tipo Refactoring**: `Trait` | **Complessità**: 🟢 Low | **Confidenza**: ✅ 100%
-
-**Trovato in  file2 file**:
-
-- `BaseTreeModel::getLabel` - [Modules/Cms/app/Models/BaseTreeModel.php:173](../../../app/Models/BaseTreeModel.php)
-- `Menu::getLabel` - [Modules/Cms/app/Models/Menu.php:183](../../../app/Models/Menu.php)
-
-**Signature**:
-```php
-public function getLabel(): string
-```
-
-#### 📊 Analisi Refactoring
-
-##### ✅ Vantaggi
-
-- Riduzione duplicazione codice (2 occorrenze)
-- Manutenibilità migliorata
-- Consistenza tra moduli
-- Riuso semplice tramite Trait
-- Nessuna modifica alla gerarchia delle classi
-
-##### ⚠️ Rischi e Considerazioni
-
-- Rischio basso, monitorare test
-- Verificare compatibilità PHPStan Level Max
-
-##### 💡 Raccomandazione
-
-**Procedere con refactoring** - Alta confidenza e bassa complessità rendono questa ottimizzazione sicura.
-
----
-
-### 3. Metodo: `getTreeMenuOptions`
-
-**Tipo Refactoring**: `Trait` | **Complessità**: 🟢 Low | **Confidenza**: ⚠️ 50%
-
-**Trovato in  file2 file**:
-
-- `Menu::getTreeMenuOptions` - [Modules/Blog/app/Models/Menu.php:122](../../../../Blog/app/Models/Menu.php) (Modulo: Blog)
-- `Menu::getTreeMenuOptions` - [Modules/Cms/app/Models/Menu.php:163](../../../app/Models/Menu.php)
-
-**Signature**:
-```php
-public static function getTreeMenuOptions(): array
-```
-
-#### 📊 Analisi Refactoring
-
-##### ✅ Vantaggi
-
-- Riduzione duplicazione codice (2 occorrenze)
-- Manutenibilità migliorata
-- Consistenza tra moduli
-- Riuso semplice tramite Trait
-- Nessuna modifica alla gerarchia delle classi
-
-##### ⚠️ Rischi e Considerazioni
-
-- Rischio basso, monitorare test
-- Confidenza non ottimale - verificare manualmente
-- Verificare compatibilità PHPStan Level Max
-
-##### 💡 Raccomandazione
-
-**Valutare attentamente** - Analizzare le implementazioni specifiche prima di procedere.
-
----
-
-### 4. Metodo: `asset`
-
-**Tipo Refactoring**: `Interface` | **Complessità**: 🟢 Low | **Confidenza**: ⚠️ 50%
-
-**Trovato in  file2 file**:
-
-- `Attachment::asset` - [Modules/Cms/app/Models/Attachment.php:186](../../../app/Models/Attachment.php)
-- `UIService::asset` - [Modules/UI/app/Services/UIService.php:11](Modules/UI/app/Services/UIService.php) (Modulo: UI)
-
-**Signature**:
-```php
-public function asset(): string
-```
-
-#### 📊 Analisi Refactoring
-
-##### ✅ Vantaggi
-
-- Riduzione duplicazione codice (2 occorrenze)
-- Manutenibilità migliorata
-- Consistenza tra moduli
-- Contratto chiaro tra moduli
-- Flessibilità implementativa
-
-##### ⚠️ Rischi e Considerazioni
-
-- Rischio basso, monitorare test
-- Confidenza non ottimale - verificare manualmente
-- Verificare compatibilità PHPStan Level Max
-
-##### 💡 Raccomandazione
-
-**Valutare attentamente** - Analizzare le implementazioni specifiche prima di procedere.
-
----
-
-### 5. Metodo: `getRouteKeyName`
-
-**Tipo Refactoring**: `Pattern` | **Complessità**: 🔴 High | **Confidenza**: ⚠️ 50%
-
-**Trovato in  file2 file**:
-
-- `Conf::getRouteKeyName` - [Modules/Cms/app/Models/Conf.php:52](../../../app/Models/Conf.php)
-- `Module::getRouteKeyName` - [Modules/Cms/app/Models/Module.php:67](../../../app/Models/Module.php)
-
-**Signature**:
-```php
-public function getRouteKeyName(): string
-```
-
-#### 📊 Analisi Refactoring
-
-##### ✅ Vantaggi
-
-- Riduzione duplicazione codice (2 occorrenze)
-- Manutenibilità migliorata
-- Consistenza tra moduli
-
-##### ⚠️ Rischi e Considerazioni
-
-- Complessità elevata del refactoring
-- Possibili breaking changes
-- Confidenza non ottimale - verificare manualmente
-- Verificare compatibilità PHPStan Level Max
-
-##### 💡 Raccomandazione
-
-**Valutare attentamente** - Analizzare le implementazioni specifiche prima di procedere.
-
----
-
-### 6. Metodo: `getRows`
-
-**Tipo Refactoring**: `Interface` | **Complessità**: 🟢 Low | **Confidenza**: ❌ 38%
-
-**Trovato in  file18 file**:
-
-- `Attachment::getRows` - [Modules/Cms/app/Models/Attachment.php:132](../../../app/Models/Attachment.php)
-- `Conf::getRows` - [Modules/Cms/app/Models/Conf.php:37](../../../app/Models/Conf.php)
-- `Menu::getRows` - [Modules/Cms/app/Models/Menu.php:177](../../../app/Models/Menu.php)
-- `Module::getRows` - [Modules/Cms/app/Models/Module.php:45](../../../app/Models/Module.php)
-- `Page::getRows` - [Modules/Cms/app/Models/Page.php:113](../../../app/Models/Page.php)
-- `PageContent::getRows` - [Modules/Cms/app/Models/PageContent.php:82](../../../app/Models/PageContent.php)
-- `Section::getRows` - [Modules/Cms/app/Models/Section.php:99](../../../app/Models/Section.php)
-- `Comune::getRows` - [Modules/Geo/app/Models/Comune.php:124](../../../../Geo/app/Models/Comune.php) (Modulo: Geo)
-- `Locality::getRows` - [Modules/Geo/app/Models/Locality.php:70](../../../../Geo/app/Models/Locality.php) (Modulo: Geo)
-- `Province::getRows` - [Modules/Geo/app/Models/Province.php:51](../../../../Geo/app/Models/Province.php) (Modulo: Geo)
-- `Region::getRows` - [Modules/Geo/app/Models/Region.php:63](../../../../Geo/app/Models/Region.php) (Modulo: Geo)
-- `TranslationFile::getRows` - [Modules/Lang/app/Models/TranslationFile.php:100](../../../../Lang/app/Models/TranslationFile.php) (Modulo: Lang)
-- `Domain::getRows` - [Modules/Tenant/app/Models/Domain.php:41](../../../../Tenant/app/Models/Domain.php) (Modulo: Tenant)
-- `TestSushiModel::getRows` - [Modules/Tenant/app/Models/TestSushiModel.php:98](../../../../Tenant/app/Models/TestSushiModel.php) (Modulo: Tenant)
-- `SocialProvider::getRows` - [Modules/User/app/Models/SocialProvider.php:98](../../../../User/app/Models/SocialProvider.php) (Modulo: User)
-- `InformationSchemaTable::getRows` - [Modules/Xot/app/Models/InformationSchemaTable.php:137](../../../../Xot/app/Models/InformationSchemaTable.php) (Modulo: Xot)
-- `Log::getRows` - [Modules/Xot/app/Models/Log.php:66](../../../../Xot/app/Models/Log.php) (Modulo: Xot)
-- `Module::getRows` - [Modules/Xot/app/Models/Module.php:56](../../../../Xot/app/Models/Module.php) (Modulo: Xot)
-
-**Signature**:
-```php
-public function getRows(): array
-```
-
-#### 📊 Analisi Refactoring
-
-##### ✅ Vantaggi
-
-- Riduzione duplicazione codice (18 occorrenze)
-- Manutenibilità migliorata
-- Consistenza tra moduli
-- Contratto chiaro tra moduli
-- Flessibilità implementativa
-
-##### ⚠️ Rischi e Considerazioni
-
-- Rischio basso, monitorare test
-- Confidenza non ottimale - verificare manualmente
-- Verificare compatibilità PHPStan Level Max
-
-##### 💡 Raccomandazione
-
-**Analisi manuale richiesta** - Le differenze tra le implementazioni potrebbero essere significative.
-
----
-
-### 7. Metodo: `casts`
-
-**Tipo Refactoring**: `Interface` | **Complessità**: 🟢 Low | **Confidenza**: ❌ 33%
-
-**Trovato in  file105 file**:
-
-- `BaseModel::casts` - [Modules/Activity/app/Models/BaseModel.php:56](../../../../Activity/app/Models/BaseModel.php) (Modulo: Activity)
-- `Article::casts` - [Modules/Blog/app/Models/Article.php:273](../../../../Blog/app/Models/Article.php) (Modulo: Blog)
-- `Banner::casts` - [Modules/Blog/app/Models/Banner.php:196](../../../../Blog/app/Models/Banner.php) (Modulo: Blog)
-- `BaseModel::casts` - [Modules/Blog/app/Models/BaseModel.php:65](../../../../Blog/app/Models/BaseModel.php) (Modulo: Blog)
-- `BaseMorphPivot::casts` - [Modules/Blog/app/Models/BaseMorphPivot.php:57](../../../../Blog/app/Models/BaseMorphPivot.php) (Modulo: Blog)
-- `BasePivot::casts` - [Modules/Blog/app/Models/BasePivot.php:51](../../../../Blog/app/Models/BasePivot.php) (Modulo: Blog)
-- `BaseTreeModel::casts` - [Modules/Blog/app/Models/BaseTreeModel.php:55](../../../../Blog/app/Models/BaseTreeModel.php) (Modulo: Blog)
-- `Category::casts` - [Modules/Blog/app/Models/Category.php:200](../../../../Blog/app/Models/Category.php) (Modulo: Blog)
-- `Menu::casts` - [Modules/Blog/app/Models/Menu.php:148](../../../../Blog/app/Models/Menu.php) (Modulo: Blog)
-- `Taggable::casts` - [Modules/Blog/app/Models/Taggable.php:135](../../../../Blog/app/Models/Taggable.php) (Modulo: Blog)
-- `Attachment::casts` - [Modules/Cms/app/Models/Attachment.php:144](../../../app/Models/Attachment.php)
-- `BaseModel::casts` - [Modules/Cms/app/Models/BaseModel.php:60](../../../app/Models/BaseModel.php)
-- `BaseModelLang::casts` - [Modules/Cms/app/Models/BaseModelLang.php:58](../../../app/Models/BaseModelLang.php)
-- `BaseMorphPivot::casts` - [Modules/Cms/app/Models/BaseMorphPivot.php:56](../../../app/Models/BaseMorphPivot.php)
-- `BasePivot::casts` - [Modules/Cms/app/Models/BasePivot.php:52](../../../app/Models/BasePivot.php)
-- `BaseTreeModel::casts` - [Modules/Cms/app/Models/BaseTreeModel.php:163](../../../app/Models/BaseTreeModel.php)
-- `Menu::casts` - [Modules/Cms/app/Models/Menu.php:190](../../../app/Models/Menu.php)
-- `Page::casts` - [Modules/Cms/app/Models/Page.php:123](../../../app/Models/Page.php)
-- `PageContent::casts` - [Modules/Cms/app/Models/PageContent.php:104](../../../app/Models/PageContent.php)
-- `Section::casts` - [Modules/Cms/app/Models/Section.php:84](../../../app/Models/Section.php)
-- `BaseModel::casts` - [Modules/Comment/app/Models/BaseModel.php:44](../../../../Comment/app/Models/BaseModel.php) (Modulo: Comment)
-- `BaseMorphPivot::casts` - [Modules/Comment/app/Models/BaseMorphPivot.php:54](../../../../Comment/app/Models/BaseMorphPivot.php) (Modulo: Comment)
-- `BasePivot::casts` - [Modules/Comment/app/Models/BasePivot.php:41](../../../../Comment/app/Models/BasePivot.php) (Modulo: Comment)
-- `Activity::casts` - [Modules/Fixcity/app/Models/Activity.php:50](../../Fixcity/app/Models/Activity.php) (Modulo: Fixcity)
-- `BaseModel::casts` - [Modules/Fixcity/app/Models/BaseModel.php:47](../../Fixcity/app/Models/BaseModel.php) (Modulo: Fixcity)
-- `BasePivot::casts` - [Modules/Fixcity/app/Models/BasePivot.php:49](../../Fixcity/app/Models/BasePivot.php) (Modulo: Fixcity)
-- `Category::casts` - [Modules/Fixcity/app/Models/Category.php:117](../../Fixcity/app/Models/Category.php) (Modulo: Fixcity)
-- `Faq::casts` - [Modules/Fixcity/app/Models/Faq.php:63](../../Fixcity/app/Models/Faq.php) (Modulo: Fixcity)
-- `FaqCategory::casts` - [Modules/Fixcity/app/Models/FaqCategory.php:67](Modules/Fixcity/app/Models/FaqCategory.php) (Modulo: Fixcity)
-- `PushSubscription::casts` - [Modules/Fixcity/app/Models/PushSubscription.php:58](Modules/Fixcity/app/Models/PushSubscription.php) (Modulo: Fixcity)
-- `Ticket::casts` - [Modules/Fixcity/app/Models/Ticket.php:188](../../Fixcity/app/Models/Ticket.php) (Modulo: Fixcity)
-- `TicketCategory::casts` - [Modules/Fixcity/app/Models/TicketCategory.php:51](Modules/Fixcity/app/Models/TicketCategory.php) (Modulo: Fixcity)
-- `BaseModel::casts` - [Modules/Gdpr/app/Models/BaseModel.php:58](../../../../Gdpr/app/Models/BaseModel.php) (Modulo: Gdpr)
-- `BaseMorphPivot::casts` - [Modules/Gdpr/app/Models/BaseMorphPivot.php:67](../../../../Gdpr/app/Models/BaseMorphPivot.php) (Modulo: Gdpr)
-- `BasePivot::casts` - [Modules/Gdpr/app/Models/BasePivot.php:47](../../../../Gdpr/app/Models/BasePivot.php) (Modulo: Gdpr)
-- `Address::casts` - [Modules/Geo/app/Models/Address.php:190](../../../../Geo/app/Models/Address.php) (Modulo: Geo)
-- `BaseModel::casts` - [Modules/Geo/app/Models/BaseModel.php:59](../../../../Geo/app/Models/BaseModel.php) (Modulo: Geo)
-- `BaseMorphPivot::casts` - [Modules/Geo/app/Models/BaseMorphPivot.php:59](../../../../Geo/app/Models/BaseMorphPivot.php) (Modulo: Geo)
-- `BasePivot::casts` - [Modules/Geo/app/Models/BasePivot.php:45](../../../../Geo/app/Models/BasePivot.php) (Modulo: Geo)
-- `Comune::casts` - [Modules/Geo/app/Models/Comune.php:131](../../../../Geo/app/Models/Comune.php) (Modulo: Geo)
-- `Locality::casts` - [Modules/Geo/app/Models/Locality.php:53](../../../../Geo/app/Models/Locality.php) (Modulo: Geo)
-- `Location::casts` - [Modules/Geo/app/Models/Location.php:89](../../../../Geo/app/Models/Location.php) (Modulo: Geo)
-- `Place::casts` - [Modules/Geo/app/Models/Place.php:117](../../../../Geo/app/Models/Place.php) (Modulo: Geo)
-- `BaseModel::casts` - [Modules/Job/app/Models/BaseModel.php:74](../../../../Job/app/Models/BaseModel.php) (Modulo: Job)
-- `BaseMorphPivot::casts` - [Modules/Job/app/Models/BaseMorphPivot.php:56](../../../../Job/app/Models/BaseMorphPivot.php) (Modulo: Job)
-- `Export::casts` - [Modules/Job/app/Models/Export.php:77](../../../../Job/app/Models/Export.php) (Modulo: Job)
-- `FailedImportRow::casts` - [Modules/Job/app/Models/FailedImportRow.php:81](../../../../Job/app/Models/FailedImportRow.php) (Modulo: Job)
-- `FailedJob::casts` - [Modules/Job/app/Models/FailedJob.php:81](../../../../Job/app/Models/FailedJob.php) (Modulo: Job)
-- `Import::casts` - [Modules/Job/app/Models/Import.php:120](../../../../Job/app/Models/Import.php) (Modulo: Job)
-- `Job::casts` - [Modules/Job/app/Models/Job.php:134](../../../../Job/app/Models/Job.php) (Modulo: Job)
-- `JobBatch::casts` - [Modules/Job/app/Models/JobBatch.php:182](../../../../Job/app/Models/JobBatch.php) (Modulo: Job)
-- `JobManager::casts` - [Modules/Job/app/Models/JobManager.php:163](../../../../Job/app/Models/JobManager.php) (Modulo: Job)
-- `Result::casts` - [Modules/Job/app/Models/Result.php:111](../../../../Job/app/Models/Result.php) (Modulo: Job)
-- `Schedule::casts` - [Modules/Job/app/Models/Schedule.php:209](../../../../Job/app/Models/Schedule.php) (Modulo: Job)
-- `ScheduleHistory::casts` - [Modules/Job/app/Models/ScheduleHistory.php:129](../../../../Job/app/Models/ScheduleHistory.php) (Modulo: Job)
-- `Task::casts` - [Modules/Job/app/Models/Task.php:355](../../../../Job/app/Models/Task.php) (Modulo: Job)
-- `TaskComment::casts` - [Modules/Job/app/Models/TaskComment.php:57](../../../../Job/app/Models/TaskComment.php) (Modulo: Job)
-- `BaseModel::casts` - [Modules/Lang/app/Models/BaseModel.php:63](../../../../Lang/app/Models/BaseModel.php) (Modulo: Lang)
-- `BaseModelLang::casts` - [Modules/Lang/app/Models/BaseModelLang.php:71](../../../../Lang/app/Models/BaseModelLang.php) (Modulo: Lang)
-- `BaseMorphPivot::casts` - [Modules/Lang/app/Models/BaseMorphPivot.php:55](../../../../Lang/app/Models/BaseMorphPivot.php) (Modulo: Lang)
-- `Post::casts` - [Modules/Lang/app/Models/Post.php:292](../../../../Lang/app/Models/Post.php) (Modulo: Lang)
-- `TranslationFile::casts` - [Modules/Lang/app/Models/TranslationFile.php:90](../../../../Lang/app/Models/TranslationFile.php) (Modulo: Lang)
-- `BaseModel::casts` - [Modules/Media/app/Models/BaseModel.php:61](../../../../Media/app/Models/BaseModel.php) (Modulo: Media)
-- `Media::casts` - [Modules/Media/app/Models/Media.php:340](../../../../Media/app/Models/Media.php) (Modulo: Media)
-- `BaseModel::casts` - [Modules/Notify/app/Models/BaseModel.php:60](../../../../Notify/app/Models/BaseModel.php) (Modulo: Notify)
-- `BaseMorphPivot::casts` - [Modules/Notify/app/Models/BaseMorphPivot.php:56](../../../../Notify/app/Models/BaseMorphPivot.php) (Modulo: Notify)
-- `BasePivot::casts` - [Modules/Notify/app/Models/BasePivot.php:52](../../../../Notify/app/Models/BasePivot.php) (Modulo: Notify)
-- `Contact::casts` - [Modules/Notify/app/Models/Contact.php:179](../../../../Notify/app/Models/Contact.php) (Modulo: Notify)
-- `MailTemplate::casts` - [Modules/Notify/app/Models/MailTemplate.php:100](../../../../Notify/app/Models/MailTemplate.php) (Modulo: Notify)
-- `MailTemplateLog::casts` - [Modules/Notify/app/Models/MailTemplateLog.php:68](../../../../Notify/app/Models/MailTemplateLog.php) (Modulo: Notify)
-- `MailTemplateVersion::casts` - [Modules/Notify/app/Models/MailTemplateVersion.php:132](../../../../Notify/app/Models/MailTemplateVersion.php) (Modulo: Notify)
-- `Notification::casts` - [Modules/Notify/app/Models/Notification.php:114](../../../../Notify/app/Models/Notification.php) (Modulo: Notify)
-- `NotificationLog::casts` - [Modules/Notify/app/Models/NotificationLog.php:83](../../../../Notify/app/Models/NotificationLog.php) (Modulo: Notify)
-- `NotificationTemplate::casts` - [Modules/Notify/app/Models/NotificationTemplate.php:120](../../../../Notify/app/Models/NotificationTemplate.php) (Modulo: Notify)
-- `NotificationTemplateVersion::casts` - [Modules/Notify/app/Models/NotificationTemplateVersion.php:67](../../../../Notify/app/Models/NotificationTemplateVersion.php) (Modulo: Notify)
-- `NotifyTheme::casts` - [Modules/Notify/app/Models/NotifyTheme.php:186](../../../../Notify/app/Models/NotifyTheme.php) (Modulo: Notify)
-- `BaseModel::casts` - [Modules/Rating/app/Models/BaseModel.php:55](../../../../Rating/app/Models/BaseModel.php) (Modulo: Rating)
-- `BaseMorphPivot::casts` - [Modules/Rating/app/Models/BaseMorphPivot.php:59](../../../../Rating/app/Models/BaseMorphPivot.php) (Modulo: Rating)
-- `Rating::casts` - [Modules/Rating/app/Models/Rating.php:132](../../../../Rating/app/Models/Rating.php) (Modulo: Rating)
-- `BaseModel::casts` - [Modules/Tenant/app/Models/BaseModel.php:61](../../../../Tenant/app/Models/BaseModel.php) (Modulo: Tenant)
-- `Tenant::casts` - [Modules/Tenant/app/Models/Tenant.php:93](../../../../Tenant/app/Models/Tenant.php) (Modulo: Tenant)
-- `TestSushiModel::casts` - [Modules/Tenant/app/Models/TestSushiModel.php:127](../../../../Tenant/app/Models/TestSushiModel.php) (Modulo: Tenant)
-- `name::casts` - [Modules/User/app/Models/Authentication.php:74](../../../../User/app/Models/Authentication.php) (Modulo: User)
-- `AuthenticationLog::casts` - [Modules/User/app/Models/AuthenticationLog.php:62](../../../../User/app/Models/AuthenticationLog.php) (Modulo: User)
-- `BaseModel::casts` - [Modules/User/app/Models/BaseModel.php:58](../../../../User/app/Models/BaseModel.php) (Modulo: User)
-- `BaseMorphPivot::casts` - [Modules/User/app/Models/BaseMorphPivot.php:65](../../../../User/app/Models/BaseMorphPivot.php) (Modulo: User)
-- `BasePivot::casts` - [Modules/User/app/Models/BasePivot.php:49](../../../../User/app/Models/BasePivot.php) (Modulo: User)
-- `BaseProfile::casts` - [Modules/User/app/Models/BaseProfile.php:169](../../../../User/app/Models/BaseProfile.php) (Modulo: User)
-- `BaseUser::casts` - [Modules/User/app/Models/BaseUser.php:85](../../../../User/app/Models/BaseUser.php) (Modulo: User)
-- `BaseUuidModel::casts` - [Modules/User/app/Models/BaseUuidModel.php:59](../../../../User/app/Models/BaseUuidModel.php) (Modulo: User)
-- `Device::casts` - [Modules/User/app/Models/Device.php:60](../../../../User/app/Models/Device.php) (Modulo: User)
-- `DeviceUser::casts` - [Modules/User/app/Models/DeviceUser.php:100](../../../../User/app/Models/DeviceUser.php) (Modulo: User)
-- `ModelHasRole::casts` - [Modules/User/app/Models/ModelHasRole.php:75](../../../../User/app/Models/ModelHasRole.php) (Modulo: User)
-- `Notification::casts` - [Modules/User/app/Models/Notification.php:80](../../../../User/app/Models/Notification.php) (Modulo: User)
-- `OauthAccessToken::casts` - [Modules/User/app/Models/OauthAccessToken.php:57](../../../../User/app/Models/OauthAccessToken.php) (Modulo: User)
-- `OauthClient::casts` - [Modules/User/app/Models/OauthClient.php:62](../../../../User/app/Models/OauthClient.php) (Modulo: User)
-- `PermissionRole::casts` - [Modules/User/app/Models/PermissionRole.php:53](../../../../User/app/Models/PermissionRole.php) (Modulo: User)
-- `SocialProvider::casts` - [Modules/User/app/Models/SocialProvider.php:105](../../../../User/app/Models/SocialProvider.php) (Modulo: User)
-- `Team::casts` - [Modules/User/app/Models/Team.php:34](../../../../User/app/Models/Team.php) (Modulo: User)
-- `Tenant::casts` - [Modules/User/app/Models/Tenant.php:45](../../../../User/app/Models/Tenant.php) (Modulo: User)
-- `BaseExtra::casts` - [Modules/Xot/app/Models/BaseExtra.php:80](../../../../Xot/app/Models/BaseExtra.php) (Modulo: Xot)
-- `BaseModel::casts` - [Modules/Xot/app/Models/BaseModel.php:55](../../../../Xot/app/Models/BaseModel.php) (Modulo: Xot)
-- `BaseMorphPivot::casts` - [Modules/Xot/app/Models/BaseMorphPivot.php:99](../../../../Xot/app/Models/BaseMorphPivot.php) (Modulo: Xot)
-- `Log::casts` - [Modules/Xot/app/Models/Log.php:91](../../../../Xot/app/Models/Log.php) (Modulo: Xot)
-- `Module::casts` - [Modules/Xot/app/Models/Module.php:81](../../../../Xot/app/Models/Module.php) (Modulo: Xot)
-
-**Signature**:
-```php
-protected function casts(): array
-```
-
-#### 📊 Analisi Refactoring
-
-##### ✅ Vantaggi
-
-- Riduzione duplicazione codice (105 occorrenze)
-- Manutenibilità migliorata
-- Consistenza tra moduli
-- Contratto chiaro tra moduli
-- Flessibilità implementativa
-
-##### ⚠️ Rischi e Considerazioni
-
-- Rischio basso, monitorare test
-- Confidenza non ottimale - verificare manualmente
-- Verificare compatibilità PHPStan Level Max
-
-##### 💡 Raccomandazione
-
-**Analisi manuale richiesta** - Le differenze tra le implementazioni potrebbero essere significative.
-
----
-
-### 8. Metodo: `registerMediaCollections`
-
-**Tipo Refactoring**: `Pattern` | **Complessità**: 🔴 High | **Confidenza**: ❌ 33%
-
-**Trovato in  file3 file**:
-
-- `Attachment::registerMediaCollections` - [Modules/Cms/app/Models/Attachment.php:158](../../../app/Models/Attachment.php)
-- `Ticket::registerMediaCollections` - [Modules/Fixcity/app/Models/Ticket.php:526](../../Fixcity/app/Models/Ticket.php) (Modulo: Fixcity)
-- `NotificationTemplate::registerMediaCollections` - [Modules/Notify/app/Models/NotificationTemplate.php:141](../../../../Notify/app/Models/NotificationTemplate.php) (Modulo: Notify)
-
-**Signature**:
-```php
-public function registerMediaCollections(): void
-```
-
-#### 📊 Analisi Refactoring
-
-##### ✅ Vantaggi
-
-- Riduzione duplicazione codice (3 occorrenze)
-- Manutenibilità migliorata
-- Consistenza tra moduli
-
-##### ⚠️ Rischi e Considerazioni
-
-- Complessità elevata del refactoring
-- Possibili breaking changes
-- Confidenza non ottimale - verificare manualmente
-- Verificare compatibilità PHPStan Level Max
-
-##### 💡 Raccomandazione
-
-**Analisi manuale richiesta** - Le differenze tra le implementazioni potrebbero essere significative.
-
----
-
-### 9. Metodo: `execute`
-
-**Tipo Refactoring**: `Interface` | **Complessità**: 🟢 Low | **Confidenza**: ❌ 9%
-
-**Trovato in  file62 file**:
-
-- `CompletionAction::execute` - [Modules/AI/app/Actions/CompletionAction.php:18](../../../../AI/app/Actions/CompletionAction.php) (Modulo: AI)
-- `BasicSentimentAnalyzer::execute` - [Modules/AI/app/Actions/SentimentAction.php:91](../../../../AI/app/Actions/SentimentAction.php) (Modulo: AI)
-- `LogActivityAction::execute` - [Modules/Activity/app/Actions/LogActivityAction.php:31](../../../../Activity/app/Actions/LogActivityAction.php) (Modulo: Activity)
-- `LogModelCreatedAction::execute` - [Modules/Activity/app/Actions/LogModelCreatedAction.php:28](../../../../Activity/app/Actions/LogModelCreatedAction.php) (Modulo: Activity)
-- `LogModelDeletedAction::execute` - [Modules/Activity/app/Actions/LogModelDeletedAction.php:28](../../../../Activity/app/Actions/LogModelDeletedAction.php) (Modulo: Activity)
-- `LogModelUpdatedAction::execute` - [Modules/Activity/app/Actions/LogModelUpdatedAction.php:28](../../../../Activity/app/Actions/LogModelUpdatedAction.php) (Modulo: Activity)
-- `LogUserLoginAction::execute` - [Modules/Activity/app/Actions/LogUserLoginAction.php:26](../../../../Activity/app/Actions/LogUserLoginAction.php) (Modulo: Activity)
-- `LogUserLogoutAction::execute` - [Modules/Activity/app/Actions/LogUserLogoutAction.php:26](../../../../Activity/app/Actions/LogUserLogoutAction.php) (Modulo: Activity)
-- `ImportFromNewsApi::execute` - [Modules/Blog/app/Actions/ImportFromNewsApi.php:20](../../../../Blog/app/Actions/ImportFromNewsApi.php) (Modulo: Blog)
-- `GetStyleClassAction::execute` - [Modules/Cms/app/Actions/GetStyleClassAction.php:15](../../../app/Actions/GetStyleClassAction.php)
-- `GetViewThemeByViewAction::execute` - [Modules/Cms/app/Actions/GetViewThemeByViewAction.php:13](../../../app/Actions/GetViewThemeByViewAction.php)
-- `SaveFooterConfigAction::execute` - [Modules/Cms/app/Actions/SaveFooterConfigAction.php:14](../../../app/Actions/SaveFooterConfigAction.php)
-- `SaveHeadernavConfigAction::execute` - [Modules/Cms/app/Actions/SaveHeadernavConfigAction.php:12](../../../app/Actions/SaveHeadernavConfigAction.php)
-- `ChangeStatus::execute` - [Modules/Fixcity/app/Actions/ChangeStatus.php:12](../../Fixcity/app/Actions/ChangeStatus.php) (Modulo: Fixcity)
-- `GenerateTicketsAction::execute` - [Modules/Fixcity/app/Actions/GenerateTicketsAction.php:24](../../Fixcity/app/Actions/GenerateTicketsAction.php) (Modulo: Fixcity)
-- `CalculateDistanceAction::execute` - [Modules/Geo/app/Actions/CalculateDistanceAction.php:47](../../../../Geo/app/Actions/CalculateDistanceAction.php) (Modulo: Geo)
-- `ClusterLocationsAction::execute` - [Modules/Geo/app/Actions/ClusterLocationsAction.php:25](../../../../Geo/app/Actions/ClusterLocationsAction.php) (Modulo: Geo)
-- `FilterCoordinatesAction::execute` - [Modules/Geo/app/Actions/FilterCoordinatesAction.php:29](../../../../Geo/app/Actions/FilterCoordinatesAction.php) (Modulo: Geo)
-- `FilterCoordinatesInRadius::execute` - [Modules/Geo/app/Actions/FilterCoordinatesInRadius.php:15](../../../../Geo/app/Actions/FilterCoordinatesInRadius.php) (Modulo: Geo)
-- `FilterCoordinatesInRadiusAction::execute` - [Modules/Geo/app/Actions/FilterCoordinatesInRadiusAction.php:31](../../../../Geo/app/Actions/FilterCoordinatesInRadiusAction.php) (Modulo: Geo)
-- `FormatCoordinatesAction::execute` - [Modules/Geo/app/Actions/FormatCoordinatesAction.php:11](../../../../Geo/app/Actions/FormatCoordinatesAction.php) (Modulo: Geo)
-- `GetAddressDataFromFullAddressAction::execute` - [Modules/Geo/app/Actions/GetAddressDataFromFullAddressAction.php:36](../../../../Geo/app/Actions/GetAddressDataFromFullAddressAction.php) (Modulo: Geo)
-- `GetBoundingBoxAction::execute` - [Modules/Geo/app/Actions/GetBoundingBoxAction.php:12](../../../../Geo/app/Actions/GetBoundingBoxAction.php) (Modulo: Geo)
-- `GetCoordinatesAction::execute` - [Modules/Geo/app/Actions/GetCoordinatesAction.php:23](../../../../Geo/app/Actions/GetCoordinatesAction.php) (Modulo: Geo)
-- `GetCoordinatesByAddressAction::execute` - [Modules/Geo/app/Actions/GetCoordinatesByAddressAction.php:13](../../../../Geo/app/Actions/GetCoordinatesByAddressAction.php) (Modulo: Geo)
-- `OptimizeRouteAction::execute` - [Modules/Geo/app/Actions/OptimizeRouteAction.php:25](../../../../Geo/app/Actions/OptimizeRouteAction.php) (Modulo: Geo)
-- `UpdateCoordinatesAction::execute` - [Modules/Geo/app/Actions/UpdateCoordinatesAction.php:24](../../../../Geo/app/Actions/UpdateCoordinatesAction.php) (Modulo: Geo)
-- `ValidateCoordinatesAction::execute` - [Modules/Geo/app/Actions/ValidateCoordinatesAction.php:9](../../../../Geo/app/Actions/ValidateCoordinatesAction.php) (Modulo: Geo)
-- `DummyAction::execute` - [Modules/Job/app/Actions/DummyAction.php:16](../../../../Job/app/Actions/DummyAction.php) (Modulo: Job)
-- `ExecuteTaskAction::execute` - [Modules/Job/app/Actions/ExecuteTaskAction.php:12](../../../../Job/app/Actions/ExecuteTaskAction.php) (Modulo: Job)
-- `GetTaskCommandsAction::execute` - [Modules/Job/app/Actions/GetTaskCommandsAction.php:16](../../../../Job/app/Actions/GetTaskCommandsAction.php) (Modulo: Job)
-- `GetTaskFrequenciesAction::execute` - [Modules/Job/app/Actions/GetTaskFrequenciesAction.php:17](../../../../Job/app/Actions/GetTaskFrequenciesAction.php) (Modulo: Job)
-- `GetAllModuleTranslationAction::execute` - [Modules/Lang/app/Actions/GetAllModuleTranslationAction.php:20](../../Lang/app/Actions/GetAllModuleTranslationAction.php) (Modulo: Lang)
-- `GetAllTranslationAction::execute` - [Modules/Lang/app/Actions/GetAllTranslationAction.php:20](../../../../Lang/app/Actions/GetAllTranslationAction.php) (Modulo: Lang)
-- `GetTransPathAction::execute` - [Modules/Lang/app/Actions/GetTransPathAction.php:20](../../../../Lang/app/Actions/GetTransPathAction.php) (Modulo: Lang)
-- `PublishTranslationAction::execute` - [Modules/Lang/app/Actions/PublishTranslationAction.php:21](../../../../Lang/app/Actions/PublishTranslationAction.php) (Modulo: Lang)
-- `ReadTranslationFileAction::execute` - [Modules/Lang/app/Actions/ReadTranslationFileAction.php:22](../../../../Lang/app/Actions/ReadTranslationFileAction.php) (Modulo: Lang)
-- `SaveTransAction::execute` - [Modules/Lang/app/Actions/SaveTransAction.php:21](../../../../Lang/app/Actions/SaveTransAction.php) (Modulo: Lang)
-- `SyncTranslationsAction::execute` - [Modules/Lang/app/Actions/SyncTranslationsAction.php:23](../../../../Lang/app/Actions/SyncTranslationsAction.php) (Modulo: Lang)
-- `TransArrayAction::execute` - [Modules/Lang/app/Actions/TransArrayAction.php:25](../../../../Lang/app/Actions/TransArrayAction.php) (Modulo: Lang)
-- `TransCollectionAction::execute` - [Modules/Lang/app/Actions/TransCollectionAction.php:26](../../../../Lang/app/Actions/TransCollectionAction.php) (Modulo: Lang)
-- `WriteTranslationFileAction::execute` - [Modules/Lang/app/Actions/WriteTranslationFileAction.php:29](../../../../Lang/app/Actions/WriteTranslationFileAction.php) (Modulo: Lang)
-- `GetAttachmentsSchemaAction::execute` - [Modules/Media/app/Actions/GetAttachmentsSchemaAction.php:36](../../../../Media/app/Actions/GetAttachmentsSchemaAction.php) (Modulo: Media)
-- `SaveAttachmentsAction::execute` - [Modules/Media/app/Actions/SaveAttachmentsAction.php:17](../../../../Media/app/Actions/SaveAttachmentsAction.php) (Modulo: Media)
-- `BuildMailMessageAction::execute` - [Modules/Notify/app/Actions/BuildMailMessageAction.php:21](../../../../Notify/app/Actions/BuildMailMessageAction.php) (Modulo: Notify)
-- `EsendexSendAction::execute` - [Modules/Notify/app/Actions/EsendexSendAction.php:31](../../../../Notify/app/Actions/EsendexSendAction.php) (Modulo: Notify)
-- `NetfunSendAction::execute` - [Modules/Notify/app/Actions/NetfunSendAction.php:40](../../../../Notify/app/Actions/NetfunSendAction.php) (Modulo: Notify)
-- `SendAppointmentNotificationAction::execute` - [Modules/Notify/app/Actions/SendAppointmentNotificationAction.php:31](../../../../Notify/app/Actions/SendAppointmentNotificationAction.php) (Modulo: Notify)
-- `SendNotificationAction::execute` - [Modules/Notify/app/Actions/SendNotificationAction.php:34](../../../../Notify/app/Actions/SendNotificationAction.php) (Modulo: Notify)
-- `SmtpMailSendAction::execute` - [Modules/Notify/app/Actions/SmtpMailSendAction.php:16](../../../../Notify/app/Actions/SmtpMailSendAction.php) (Modulo: Notify)
-- `GetTenantNameAction::execute` - [Modules/Tenant/app/Actions/GetTenantNameAction.php:23](../../../../Tenant/app/Actions/GetTenantNameAction.php) (Modulo: Tenant)
-- `GetUserDataAction::execute` - [Modules/UI/app/Actions/GetUserDataAction.php:14](../../../../UI/app/Actions/GetUserDataAction.php) (Modulo: UI)
-- `GetCurrentDeviceAction::execute` - [Modules/User/app/Actions/GetCurrentDeviceAction.php:25](../../../../User/app/Actions/GetCurrentDeviceAction.php) (Modulo: User)
-- `ExecuteArtisanCommandAction::execute` - [Modules/Xot/app/Actions/ExecuteArtisanCommandAction.php:50](../../../../Xot/app/Actions/ExecuteArtisanCommandAction.php) (Modulo: Xot)
-- `GeneratePdfAction::execute` - [Modules/Xot/app/Actions/GeneratePdfAction.php:14](../../../../Xot/app/Actions/GeneratePdfAction.php) (Modulo: Xot)
-- `GetModelByModelTypeAction::execute` - [Modules/Xot/app/Actions/GetModelByModelTypeAction.php:23](../../../../Xot/app/Actions/GetModelByModelTypeAction.php) (Modulo: Xot)
-- `GetModelClassByModelTypeAction::execute` - [Modules/Xot/app/Actions/GetModelClassByModelTypeAction.php:22](../../../../Xot/app/Actions/GetModelClassByModelTypeAction.php) (Modulo: Xot)
-- `GetModelTypeByModelAction::execute` - [Modules/Xot/app/Actions/GetModelTypeByModelAction.php:22](../../../../Xot/app/Actions/GetModelTypeByModelAction.php) (Modulo: Xot)
-- `GetTransKeyAction::execute` - [Modules/Xot/app/Actions/GetTransKeyAction.php:20](../../../../Xot/app/Actions/GetTransKeyAction.php) (Modulo: Xot)
-- `GetViewAction::execute` - [Modules/Xot/app/Actions/GetViewAction.php:25](../../../../Xot/app/Actions/GetViewAction.php) (Modulo: Xot)
-- `GetViewByClassAction::execute` - [Modules/Xot/app/Actions/GetViewByClassAction.php:27](../../../../Xot/app/Actions/GetViewByClassAction.php) (Modulo: Xot)
-- `ParsePrintPageStringAction::execute` - [Modules/Xot/app/Actions/ParsePrintPageStringAction.php:28](../../../../Xot/app/Actions/ParsePrintPageStringAction.php) (Modulo: Xot)
-
-**Signature**:
-```php
-public function execute(string $prompt): CompletionData
-```
-
-#### 📊 Analisi Refactoring
-
-##### ✅ Vantaggi
-
-- Riduzione duplicazione codice (62 occorrenze)
-- Manutenibilità migliorata
-- Consistenza tra moduli
-- Contratto chiaro tra moduli
-- Flessibilità implementativa
-
-##### ⚠️ Rischi e Considerazioni
-
-- Rischio basso, monitorare test
-- Confidenza non ottimale - verificare manualmente
-- Verificare compatibilità PHPStan Level Max
-
-##### 💡 Raccomandazione
-
-**Analisi manuale richiesta** - Le differenze tra le implementazioni potrebbero essere significative.
-
----
-
----
-
-## Legenda
-
-### Tipo di Refactoring
-
-- **Trait**: Metodi con implementazione identica o molto simile
-- **Base Class**: Metodi con logica comune ma implementazioni variabili
-- **Interface**: Metodi con stessa signature ma implementazioni diverse
-- **Pattern**: Metodi che seguono pattern simili ma richiedono analisi più approfondita
-
-### Complessità di Refactoring
-
-- **Low**: Refactoring semplice, basso rischio
-- **Medium**: Refactoring moderato, richiede test accurati
-- **High**: Refactoring complesso, richiede analisi approfondita
-
-### Percentuale di Confidenza
-
-Indica quanto è probabile che il refactoring sia vantaggioso:
-- **90-100%**: Altamente raccomandato
-- **70-89%**: Raccomandato
-- **50-69%**: Valutare caso per caso
-- **< 50%**: Richiede analisi dettagliata
-
-
-<a id="file-naming-rules-775b95674a"></a>
-
-## file naming rules
-
-Fonte `file-naming-rules.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "file naming rules"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "file naming rules"
-issues: []
-discussions: []
-module: theme
-topic: file-naming-rules
-canonical: ../../../Themes/docs/shared-components/file-naming-rules.md
-status: stub
-~~~
-
-</details>
-
-See canonical documentation: ../../../Themes/docs/shared-components/file-naming-rules.md
-
-
-<a id="file-structure-cleanup-49acfbe35d"></a>
-
-## file structure cleanup
-
-Fonte `file-structure-cleanup.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "file structure cleanup"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "file structure cleanup"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Cms Module File Structure Cleanup
-
-## Problem Identified
-
-The Cms module has ambiguous class resolution warnings due to duplicate database file locations.
-
-## Current State
-
-### Duplicate Locations
-
-```
-❌ WRONG - Mixed file structure
-Modules/Cms/
-├── database/                    # ✅ HAS FILES
-│   ├── factories/
-│   │   ├── PageFactory.php
-│   │   ├── ConfFactory.php
-│   │   └── ...
-│   └── seeders/
-│       └── CmsDatabaseSeeder.php
-└── app/
-    ├── Database/                # ❌ EMPTY DIRECTORIES
-    │   ├── Factories/           # (causing autoloader confusion)
-    │   └── Seeders/
-    └── ...
-```
-
-### Warnings Generated
-
-PHP autoloader detects both locations and cannot determine which to use:
-
-```
-Warning: Ambiguous class resolution, "Modules\Cms\Database\Seeders\CmsDatabaseSeeder"
-was found in both "/Modules/Cms/database/seeders/CmsDatabaseSeeder.php"
-and "/Modules/Cms/app/Database/Seeders/CmsDatabaseSeeder.php"
-```
-
-## Recommended Solution
-
-### Keep Traditional Laravel Structure
-
-**Decision**: Use the traditional `database/` directory structure, which already contains the actual files.
-
-### Action Plan
-
-1. **Remove Empty Directories**:
-   - Delete `Modules/Cms/app/Database/Factories/` (empty)
-   - Delete `Modules/Cms/app/Database/Seeders/` (empty)
-
-2. **Verify File Locations**:
-   - Confirm all factories are in `Modules/Cms/database/factories/`
-   - Confirm all seeders are in `Modules/Cms/database/seeders/`
-   - Confirm all migrations are in `Modules/Cms/database/migrations/`
-
-3. **Test Autoloader**:
-   - Run `composer dump-autoload`
-   - Verify no more ambiguous class resolution warnings
-
-## File Structure After Cleanup
-
-### ✅ CORRECT Structure
-
-```
-Modules/Cms/
-├── database/                    # ✅ SINGLE SOURCE OF TRUTH
-│   ├── factories/
-│   │   ├── PageFactory.php
-│   │   ├── ConfFactory.php
-│   │   ├── ModuleFactory.php
-│   │   ├── AttachmentFactory.php
-│   │   ├── MenuFactory.php
-│   │   ├── SectionFactory.php
-│   │   ├── PageContentFactory.php
-│   │   └── BaseModelFactory.php
-│   ├── migrations/
-│   │   ├── 2024_01_01_000000_create_page_contents_table.php
-│   │   ├── 2024_01_01_000004_create_menus_table.php
-│   │   └── 2024_01_01_000005_create_cms_pages_table.php
-│   └── seeders/
-│       └── CmsDatabaseSeeder.php
-└── app/
-    ├── Models/
-    ├── Filament/
-    ├── Actions/
-    ├── Providers/
-    └── ...
-```
-
-## Why This Solution
-
-### 1. **Laravel Convention**
-- Follows standard Laravel file structure
-- Compatible with Laravel's built-in commands
-- Expected by most Laravel developers
-
-### 2. **Module System Compatibility**
-- Works with nwidart/laravel-modules
-- Consistent with other modules in the project
-- No special configuration needed
-
-### 3. **Existing Files**
-- All actual database files are already in `database/` directory
-- `app/Database/` directories are empty
-- Minimal disruption to existing code
-
-## Implementation Steps
-
-### Step 1: Remove Empty Directories
-
-```bash
-# Remove empty app database directories
-rm -rf Modules/Cms/app/Database/Factories/
-rm -rf Modules/Cms/app/Database/Seeders/
-```
-
-### Step 2: Verify Structure
-
-```bash
-# Check that only database/ directory has files
-find Modules/Cms -name "*.php" | grep -E "(factories|seeders)"
-
-# Should only show:
-# Modules/Cms/database/factories/*.php
-# Modules/Cms/database/seeders/*.php
-```
-
-### Step 3: Clear Autoloader Cache
-
-```bash
-composer dump-autoload
-```
-
-### Step 4: Test
-
-```bash
-# Run any command that loads Cms module classes
-php artisan module:list
-# Should show no warnings about ambiguous class resolution
-```
-
-## Expected Outcome
-
-After cleanup:
-
-- ✅ No more ambiguous class resolution warnings
-- ✅ Clear, predictable file structure
-- ✅ Consistent with Laravel conventions
-- ✅ Compatible with module system
-- ✅ Maintains all existing functionality
-
-## Prevention for Future
-
-### Development Guidelines
-
-1. **New Modules**: Always use traditional `database/` structure
-2. **Code Generation**: Use Laravel's built-in generators
-3. **Consistency**: Follow the same pattern across all modules
-4. **Documentation**: Refer to `Modules/Xot/docs/file-structure-philosophy.md`
-
-### Code Review Checklist
-
-- [ ] No duplicate file locations
-- [ ] Consistent structure across modules
-- [ ] No empty directories that confuse autoloader
-- [ ] Follows Laravel conventions
-
----
-
-**Cleanup Status**: Ready for implementation
-**Impact**: Low risk, improves code quality
-**Time Estimate**: 5 minutes
-
-
-<a id="first-blog-post-1c26d003ed"></a>
-
-## My First Post
-
-Fonte `first-blog-post.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "first blog post"
-issues: []
-discussions: []
-extends: _layouts.post
-section: postContent
-title: My First Post
-author: Keith Damiani
-date: [DATE]
-description: This will be your meta description, make sure it isn't too long
-categories: [writting]
-lang: it
-status: draft
-~~~
-
-</details>
-
-## This is my _very first_ blog post, and it's a brilliant one!
-
-
-<a id="first-blog-post-9846456117"></a>
-
-## My First Post
-
-Fonte `first_blog_post.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "first blog post"
-issues: []
-discussions: []
-extends: _layouts.post
-section: postContent
-title: My First Post
-author: Keith Damiani
-date: 2017-04-12
-description: This will be your meta description, make sure it isn't too long
-categories: [writting]
-lang: it
 status: superseded
-superseded_by: first-blog-post.md
+superseded_by: ui-link.md
 ~~~
 
 </details>
 
-## This is my _very first_ blog post, and it's a brilliant one!
+Testo uguale o quasi a [Collegamenti al Modulo UI](../argomenti/documentazione-e-agenti.md#ui-link-1-42937caf2f). Originale: `git show f6c6bfbc93:laravel/Modules/Cms/docs/wiki/reference/raccolta-funzionalita-parte-b.md`.
 
 
-<a id="folder-structure-768059b21c"></a>
+<a id="ui-link-b30d0fded1"></a>
 
-## folder structure
+## ui link
 
-Fonte `folder-structure.md`
+Fonte `ui-link.md`
+
+Testo uguale o quasi a [Collegamenti al Modulo UI](../argomenti/documentazione-e-agenti.md#ui-link-1-42937caf2f). Originale: `git cat-file -p 9837d8f0229cdd9e22aa7eae52c8bf941afc27c9`.
+
+Righe presenti solo qui:
+
+
+**Collegamenti al Modulo UI**
+
+
+<a id="upgrade-c5833a281e"></a>
+
+## Aggiornamenti {#aggiornamenti}
+
+Fonte `upgrade.md` · stato draft
+
+Testo uguale o quasi a [Aggiornamenti](raccolta-funzionalita.md#aggiornamenti-43e6c72d27). Originale: `git cat-file -p 40aeff164b6219bea8495a627958bf36a6c13e90`.
+
+Righe presenti solo qui:
+
+
+**Verifica dei pacchetti installati**
+
+```text
+php artisan module_cms:show-versions
+```
+
+**Collegamenti tra versioni di upgrade.md**
+
+* [upgrade.md](../../laravel/modules/lang/docs/upgrade.md)
+* [upgrade.md](../../laravel/modules/cms/docs/upgrade.md)
+
+
+<a id="user-link-collegamento-al-modulo-64d2b596a0"></a>
+
+## user link 1
+
+Fonte `user-link-collegamento-al-modulo.md`
+
+Testo uguale o quasi a [Collegamento al Modulo User](../argomenti/documentazione-e-agenti.md#user-link-1-3ce4974988). Originale: `git show f6c6bfbc93:laravel/Modules/Cms/docs/wiki/reference/raccolta-funzionalita-parte-b.md`.
+
+Righe presenti solo qui:
+
+
+**Collegamento al Modulo User**
+
+
+<a id="user-link-collegamento-al-1aa4bd714d"></a>
+
+## user link 1
+
+Fonte `user-link-collegamento-al.md`
+
+Testo uguale o quasi a [Collegamento al Modulo User](../argomenti/documentazione-e-agenti.md#user-link-1-3ce4974988). Originale: `git show f6c6bfbc93:laravel/Modules/Cms/docs/wiki/reference/raccolta-funzionalita-parte-b.md`.
+
+
+<a id="user-link-a2b6c637ed"></a>
+
+## user link
+
+Fonte `user-link.md`
+
+Testo uguale o quasi a [Collegamento al Modulo User](../argomenti/documentazione-e-agenti.md#user-link-1-3ce4974988). Originale: `git cat-file -p a4d849bd94d84fe70c48b9475013ed64f98eebaa`.
+
+
+<a id="user-research-5e269cacf7"></a>
+
+## user research
+
+Fonte `user-research.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
-title: "folder structure"
+title: "user research"
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
-qmd: "folder structure"
+qmd: "user research"
 issues: []
 discussions: []
-status: draft
+status: superseded
+superseded_by: user_research.md
 ~~~
 
 </details>
 
-# Struttura delle Cartelle Coinvolte nel CmsServiceProvider
+Testo uguale o quasi a [Cms Module - User Research](#user-research-48c8d57f4a). Originale: `git cat-file -p 3c61468a09ba19dc9c2ff6bcd947e8e89cd50f31`.
 
-**Obiettivo**: Documentare le directory e i file chiave utilizzati da `CmsServiceProvider` per la gestione della localizzazione e del tema pubblicazione, applicando principi di Clean Code (Single Responsibility, nomi chiari, Feature Folder Pattern).
+Righe presenti solo qui:
 
-## 1. Root Configuration
-- **.env**: definisce `APP_LOCALE`, `APP_FALLBACK_LOCALE`, `APP_FAKER_LOCALE`.
-- **config/app.php**: imposta `'locale'`, `'fallback_locale'`, `'faker_locale'` in base a `.env`.
-- **config/laravellocalization.php**: elenca `supportedLocales`, `useAcceptLanguageHeader`, `hideDefaultLocaleInURL`, `localesOrder`, ecc.
 
-## 2. Modulo Cms
-- **Modules/Cms/app/Providers/CmsServiceProvider.php**:
-  - Verifica e sincronizza la lingua predefinita con `supportedLocales`.
-  - Carica configurazioni di localizzazione del modulo con `mergeConfigFrom()`.
-  - Registra percorsi di view e Livewire tramite `registerFolio()` e `registerThemeLivewireComponents()`.
-  - Principi Clean Code:
-    - Ogni metodo ha una **singola responsabilità**.
-    - Nomi chiari e coerenti (`registerFolio`, `registerNamespaces`).
+**Cms Module - User Research**
 
-- **Modules/Cms/config/laravellocalization.php** (opzionale): estende le impostazioni di localizzazione del modulo.
-- **Modules/Cms/lang/**: traduzioni specifiche del modulo caricate da `registerNamespaces()`.
-- **Modules/Cms/resources/views/pages/**: template Blade delle pagine CMS utilizzate da Folio.
-- **Modules/Cms/project_docs/**: documentazione del modulo (incluso questo file).
 
-## 3. Temi Pubblici (Themes)
-- **Themes/{pub_theme}/resources/lang/**: traduzioni del tema.
-- **Themes/{pub_theme}/resources/views/pages/**: view Blade per le pagine del tema.
-- **Themes/{pub_theme}/app/Http/Livewire/**: componenti Livewire del tema registrati in `registerThemeLivewireComponents()`.
+<a id="user-link-c480eea8e3"></a>
 
-## Principi di Clean Code Applicati
-- **Feature Folder Pattern**: raggruppamento per feature (Configuration, Provider, Lang, Views, Docs).
-- **Single Responsibility**: ogni cartella/class è responsabile di un solo compito.
-- **Naming** descrittivi e coerenti.
-- Evitare **eccessiva profondità** di directory (>3 livelli).
-- Isolare la logica di localizzazione e tema all'interno del modulo Cms.
+## user link
+
+Fonte `user_link.md` · stato stub
+
+See canonical documentation: ../../../Themes/docs/shared-components/user-link.md
+
+
+<a id="user-research-48c8d57f4a"></a>
+
+## Cms Module - User Research
+
+Fonte `user_research.md`
+
+**Module:** Cms  
+**Version:** 1.0.0  
+**Owner:** Product Team
+
+#### Research Goals
+
+1. Understand content creator workflows
+2. Identify pain points with current process
+3. Validate CMS UX
+4. Determine training needs
 
 ---
-title: "folder structure"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "folder structure"
-issues: []
-discussions: []
-*Documento generato per allineare la struttura del progetto ai principi di Clean Code.*
 
+#### Research Questions
 
-<a id="folder-structure-73ddab1902"></a>
+| ID | Question | Priority |
+|----|----------|----------|
+| RQ1 | What content do teams create? | P0 |
+| RQ2 | What are current pain points? | P0 |
+| RQ3 | What features are essential? | P1 |
+| RQ4 | What training is needed? | P1 |
 
-## folder structure
-
-Fonte `folder_structure.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "folder structure"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "folder structure"
-issues: []
-discussions: []
-module: theme
-topic: folder_structure
-canonical: ../../../Themes/docs/shared-components/folder-structure.md
-status: stub
-~~~
-
-</details>
-
-See canonical documentation: ../../../Themes/docs/shared-components/folder-structure.md
-
-
-<a id="routing-system-97751b1cec"></a>
-
-## routing system
-
-Fonte `folio/routing-system.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "routing system"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "routing system"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Sistema di Routing con Laravel Folio
-
-## Introduzione
-
-Questo documento descrive l'implementazione del sistema di routing basato su Laravel Folio nel progetto, con particolare attenzione all'integrazione con il sistema di localizzazione.
-
-## Architettura del Sistema
-
-Laravel Folio è un sistema di routing basato su file che permette di definire le rotte direttamente attraverso la struttura delle cartelle e dei file, senza la necessità di definire esplicitamente le rotte in un file `routes.php`.
-
-### Struttura delle Cartelle
-
-```
-Themes/
-  ├── ThemeName/
-      ├── resources/
-          ├── views/
-              ├── pages/
-                  ├── index.blade.php          # Rotta: /
-                  ├── about.blade.php          # Rotta: /about
-                  ├── pages/
-                      ├── [slug].blade.php     # Rotta: /pages/{slug}
-```
-
-### Integrazione con la Localizzazione
-
-Per supportare URL localizzati (es. `/it`, `/en`), è stata implementata un'integrazione tra Laravel Folio e il sistema di localizzazione. Questa integrazione è gestita nel `CmsServiceProvider` attraverso il metodo `registerFolioRoutes()`.
-
-```php
-public function registerFolioRoutes(): void
-{
-    $xot = $this->xot;
-    $theme = $xot->pub_theme;
-    $path = base_path('Themes/'.$theme.'/resources/views/pages');
-
-    // Verifica che la directory delle pagine esista
-    if (!File::exists($path)) {
-        return;
-    }
-
-    // Ottieni le lingue supportate
-    $supportedLocales = array_keys(config('laravellocalization.supportedLocales', ['it' => [], 'en' => []]));
-    $defaultLocale = config('app.locale', 'it');
-
-    // Registra le rotte Folio per ogni lingua supportata
-    foreach ($supportedLocales as $locale) {
-        Folio::path($path)
-            ->uri($locale)
-            ->middleware([
-                '*' => [
-                    function ($request, $next) use ($locale) {
-                        app()->setLocale($locale);
-                        return $next($request);
-                    },
-                ],
-            ]);
-    }
-
-    // Registra anche le rotte senza prefisso di lingua
-    Folio::path($path)
-        ->middleware([
-            '*' => [
-                function ($request, $next) use ($defaultLocale) {
-                    app()->setLocale($defaultLocale);
-                    return $next($request);
-                },
-            ],
-        ]);
-}
-```
-
-## Definizione delle Rotte
-
-### Rotte Statiche
-
-Le rotte statiche sono definite semplicemente creando un file Blade nella cartella `pages`:
-
-```php
-<?php // pages/about.blade.php
-use function Laravel\Folio\{name};
-
-name('about');
-?>
-<x-layouts.app>
-    <h1>About Us</h1>
-    <p>This is the about page.</p>
-</x-layouts.app>
-```
-
-### Rotte Dinamiche
+---
 
-Le rotte dinamiche utilizzano la sintassi `[parametro].blade.php`:
+#### Methodology
 
-```php
-<?php // pages/pages/[slug].blade.php
-use Modules\Cms\Models\Page;
-use Illuminate\View\View;
-use function Laravel\Folio\{withTrashed, name, render};
+- **Interviews:** 10 content creators
+- **Workflow Analysis:** Current process mapping
+- **Usability Testing:** CMS prototype testing
+- **Surveys:** 50+ potential users
 
-withTrashed();
-name('page_slug.view');
+---
 
-render(function (View $view, string $slug) {
-    $page = Page::firstWhere(['slug' => $slug]);
-    return $view->with('page', $page);
-});
-?>
-<x-layouts.app>
-    @if($page)
-        <h1>{{ $page->title }}</h1>
-        <x-page side="content" :slug="$page->slug" />
-    @else
-        <h1>Pagina non trovata</h1>
-    @endif
-</x-layouts.app>
-```
+#### Participant Profiles
 
-## Middleware e Funzioni Helper
+##### Marketing Manager
+- **Needs:** Campaign pages, landing pages
+- **Frequency:** Weekly
+- **Technical Level:** Low
 
-Laravel Folio fornisce diverse funzioni helper per configurare le rotte:
+##### Content Writer
+- **Needs:** Article creation, editing
+- **Frequency:** Daily
+- **Technical Level:** Medium
 
-- `name()`: Assegna un nome alla rotta
-- `middleware()`: Applica middleware alla rotta
-- `render()`: Definisce una funzione di rendering personalizzata
-- `withTrashed()`: Include modelli soft-deleted nelle query
-
-Esempio di utilizzo:
+##### Support Lead
+- **Needs:** Help documentation, FAQs
+- **Frequency:** Weekly
+- **Technical Level:** Low
 
-```php
-<?php
-use function Laravel\Folio\{middleware, name, render};
+---
 
-name('dashboard');
-middleware(['auth', 'verified']);
+#### Key Findings
 
-render(function ($view) {
-    return $view->with('stats', [
-        'users' => 100,
-        'posts' => 500,
-    ]);
-});
-?>
-```
+##### Finding 1: Speed Important
+Users want to publish content quickly.
 
-## Generazione di URL
-
-Per generare URL per le rotte definite con Folio, utilizzare la funzione `route()` con il nome della rotta:
+##### Finding 2: Preview Critical
+Users need to see content before publishing.
 
-```php
-<a href="{{ route('page_slug.view', ['slug' => 'about']) }}">About</a>
-```
+##### Finding 3: Collaboration Needed
+Multiple users often work on same content.
 
-Per le rotte localizzate, includere il parametro della lingua:
+##### Finding 4: Training Essential
+Non-technical users need onboarding.
 
-```php
-<a href="{{ route('page_slug.view', ['lang' => app()->getLocale(), 'slug' => 'about']) }}">About</a>
-```
+---
 
-## Best Practices
+#### Recommendations
 
-1. **Organizzazione delle Rotte**: Organizzare le rotte in cartelle logiche per mantenere una struttura chiara
-2. **Nomi delle Rotte**: Assegnare nomi significativi alle rotte per facilitare la generazione degli URL
-3. **Middleware**: Utilizzare middleware per proteggere le rotte che richiedono autenticazione
-4. **Localizzazione**: Utilizzare il sistema di localizzazione integrato per supportare URL multilingua
+##### Immediate
+- Create intuitive page builder
+- Add real-time preview
+- Implement basic workflows
 
-## Risoluzione dei Problemi
+##### Long-Term
+- Build collaboration features
+- Create video training library
+- Add content analytics
 
-### Rotte Non Trovate
+---
 
-Se una rotta non viene trovata, verificare:
 
-1. Che il file Blade esista nella posizione corretta
-2. Che il nome del file segua la convenzione corretta
-3. Che la registrazione delle rotte in `CmsServiceProvider` sia corretta
+<a id="ux-wizard-registrazione-paziente-12ccc613a0"></a>
 
-### Problemi di Localizzazione
+## ux wizard registrazione paziente
 
-Se le rotte localizzate non funzionano correttamente:
+Fonte `ux_wizard_registrazione_paziente.md` · stato stub
 
-1. Verificare che la lingua sia presente in `config/laravellocalization.php`
-2. Controllare che il middleware di localizzazione sia applicato correttamente
-3. Assicurarsi che la lingua predefinita sia impostata correttamente in `config/app.php`
+See canonical documentation: ../../../Themes/docs/shared-components/ux-wizard-registrazione-paziente.md
 
-## Riferimenti
 
-- [Documentazione Laravel Folio](https://laravel.com/docs/folio)
-- [Documentazione Laravel Localization](https://github.com/mcamara/laravel-localization)
-- [Gestione delle Rotte Localizzate](raccolta-funzionalita-parte-d.md#gestione-rotte-localizzate-2510b99219)
+<a id="validate-links-75c6c1be01"></a>
 
+## Sistema di Validazione Link Relativi
 
-<a id="folio-pages-7d0a2357d1"></a>
+Fonte `validate-links.md` · stato draft
 
-## folio pages
+#### 🔍 **Controlli Automatici**
 
-Fonte `folio-pages.md`
+##### **Script di Validazione**
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "folio pages"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "folio pages"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Struttura delle Pagine con Laravel Folio nel Tema One
-
-Questo documento descrive come sono organizzate e gestite le pagine utilizzando Laravel Folio nel tema One del progetto il progetto.
-
-## Indice
-1. [Introduzione](#introduzione)
-2. [Struttura delle Directory](#struttura-delle-directory)
-3. [Nomenclatura dei File](#nomenclatura-dei-file)
-4. [Pagine Dinamiche](#pagine-dinamiche)
-5. [Integrazione con il CMS](#integrazione-con-il-cms)
-6. [Localizzazione](#localizzazione)
-7. [Best Practices](#best-practices)
-6. [Best Practices](#best-practices)
-
-## Introduzione
-
-Laravel Folio è una libreria di Laravel che permette di creare pagine basate su file, dove ogni file rappresenta un percorso URL specifico. Il tema One utilizza Laravel Folio per gestire le pagine frontend in modo semplice ed efficiente.
-
-## Struttura delle Directory
-
-La struttura delle directory per le pagine nel tema One è organizzata come segue:
-
-```
-Themes/One/resources/views/pages/
-├── index.blade.php             # Homepage principale
-├── about.blade.php             # Pagina "Chi siamo"
-├── pages/                      # Sottocartella per le pagine dinamiche
-│   ├── index.blade.php         # Indice delle pagine dinamiche
-│   └── [slug].blade.php        # Gestore per le pagine dinamiche dal CMS
-├── auth/                       # Pagine di autenticazione
-├── profile/                    # Pagine profilo utente
-└── ... altre sezioni ...
-```
-
-## Nomenclatura dei File
-
-Folio segue convenzioni specifiche per la nomenclatura dei file:
-
-1. **File statici**: `nome-pagina.blade.php` → `/nome-pagina`
-2. **Parametri dinamici**: `[parametro].blade.php` → `/{valore-parametro}`
-3. **Parametri opzionali**: `[[parametro]].blade.php` → `/` o `/{valore-parametro}`
-4. **Index files**: `index.blade.php` → `/` (nella directory corrente)
-
-## Pagine Dinamiche
-
-### Il Gestore [slug].blade.php
-
-Il file `[slug].blade.php` nella directory `pages/` è responsabile della gestione delle pagine dinamiche create tramite il CMS. Ecco come funziona:
-
-```php
-<?php
-use Modules\Cms\Models\Page;
-use Illuminate\View\View;
-use function Laravel\Folio\{withTrashed, name, render};
-
-withTrashed();
-name('page_slug.view');
-
-render(function (View $view, string $slug) {
-    $locale = app()->getLocale();
-    $page = Page::firstWhere(['slug' => $slug]);
-
-    return $view->with('page', $page);
-});
-?>
-
-<x-layouts.marketing>
-    <div class="max-w-[calc(100%-30px)] sm:max-w-[calc(100%-80px)] lg:max-w-[996px] mx-auto pb-12 font-roboto">
-        @if($page)
-            <div class="py-10">
-                <h1 class="text-[2rem] mb-4 font-roboto font-semibold text-neutral-5">
-                    {{ $page->title }}
-                </h1>
-            </div>
-
-            @if(!empty($page->sidebar_blocks))
-                <div class="grid grid-cols-1 lg:grid-cols-[21.25rem,1fr] gap-4">
-                    <div class="space-y-6">
-                        {{ $_theme->showPageSidebarContent($page->slug) }}
-                    </div>
-
-                    {{ $_theme->showPageContent($page->slug) }}
-                </div>
-            @else
-                <div>
-                    {{ $_theme->showPageContent($page->slug) }}
-                </div>
-            @endif
-        @else
-            <!-- Pagina non trovata -->
-            <div class="flex flex-col items-center justify-center py-8 space-y-4">
-                <!-- Contenuto per errore 404 -->
-            </div>
-        @endif
-    </div>
-</x-layouts.marketing>
-```
-
-### La Pagina index.blade.php
-
-Il file `index.blade.php` nella directory `pages/` serve come punto di ingresso per l'elenco delle pagine dinamiche. Questo file dovrebbe:
-
-1. Recuperare l'elenco delle pagine disponibili dal modello `Page`
-2. Mostrarle in un formato adeguato (ad esempio, una griglia di card o un elenco)
-3. Fornire link alle singole pagine, includendo la locale corrente
-3. Fornire link alle singole pagine
-
-## Integrazione con il CMS
-
-Il tema One si integra con il modulo CMS per gestire le pagine dinamiche. I componenti chiave di questa integrazione sono:
-
-### 1. Modello Page
-
-Il modello `Page` dal modulo CMS memorizza i dati delle pagine, inclusi:
-- Titolo
-- Slug (URL)
-- Contenuto (usando blocchi strutturati)
-- Informazioni della sidebar
-- Traduzioni
-
-### 2. Helper del Tema
-
-Il tema One fornisce due helper per renderizzare il contenuto delle pagine:
-
-- `$_theme->showPageContent($slug)`: Renderizza i blocchi principali della pagina
-- `$_theme->showPageSidebarContent($slug)`: Renderizza i blocchi della sidebar della pagina
-
-Questi helper gestiscono l'interpretazione dei dati JSON dei blocchi e li convertono in HTML renderizzato.
-
-## Localizzazione
-
-### Struttura degli URL Localizzati
-
-In il progetto, tutti gli URL devono includere il prefisso della lingua corrente. La struttura corretta è:
-
-```
-/{locale}/sezione/pagina
-```
-
-Esempi:
-- `/it/pages/chi-siamo`
-- `/en/pages/about-us`
-
-### Generazione Corretta dei Link
-
-Quando si generano link alle pagine, è fondamentale includere sempre la locale corrente:
-
-```php
-// CORRETTO
-<a href="{{ url('/' . app()->getLocale() . '/pages/' . $page->slug) }}">{{ $page->title }}</a>
-
-// ERRATO - manca la locale
-<a href="{{ url('/pages/' . $page->slug) }}">{{ $page->title }}</a>
-```
-
-### Recupero della Locale
-
-La locale corrente può essere recuperata usando:
-
-```php
-$locale = app()->getLocale();
-```
-
-### Cambio Lingua
-
-Per link di cambio lingua, generare URL con la stessa struttura ma diverso prefisso lingua:
-
-```php
-<a href="{{ url('/it/pages/' . $page->slug) }}">Italiano</a>
-<a href="{{ url('/en/pages/' . $page->slug) }}">English</a>
-```
-
-## Best Practices
-
-### Organizzazione delle Pagine
-
-1. **Modularità**: Creare directory dedicate per gruppi di pagine correlate
-2. **Riutilizzo**: Utilizzare componenti Blade per elementi ripetuti
-3. **Chiarezza**: Utilizzare nomi di file descrittivi che riflettono il contenuto
-
-### Accesso ai Dati
-
-1. **Efficienza**: Ottimizzare le query al database
-2. **Caching**: Implementare il caching per le pagine che cambiano raramente
-3. **Eager Loading**: Utilizzare il caricamento anticipato per le relazioni quando appropriato
-
-### Layout e Contenuto
-
-1. **Coerenza**: Mantenere un'esperienza utente coerente tra le pagine
-2. **Responsività**: Assicurarsi che le pagine siano responsive su tutti i dispositivi
-3. **Accessibilità**: Seguire le linee guida di accessibilità WCAG
-
-### Gestione delle Traduzioni
-
-1. **Localizzazione dei URL**: Utilizzare prefissi di lingua negli URL (`/it/page`, `/en/page`)
-2. **Contenuto Tradotto**: Memorizzare le traduzioni nel database e recuperarle in base alla lingua corrente
-3. **Fallback**: Implementare un meccanismo di fallback alla lingua predefinita
-
-## Creazione di Nuove Pagine
-
-Per creare una nuova pagina statica nel tema One:
-
-1. Creare un nuovo file `.blade.php` nella directory appropriata sotto `pages/`
-2. Utilizzare il layout appropriato (es. `<x-layouts.marketing>`)
-3. Aggiungere il contenuto della pagina
-
-Per le pagine dinamiche, utilizzare l'interfaccia amministrativa Filament per creare e gestire le pagine attraverso il modulo CMS.
-## Collegamenti tra versioni di folio-pages.md
-* [folio-pages.md](../../../../User/resources/views/docs/folio-pages.md)
-* [folio-pages.md](laravel/modules/cms/project_docs/folio-pages.md)
-* [folio-pages.md](laravel/themes/one/project_docs/folio-pages.md)
-
-
-<a id="folio-routing-locale-a0c8bf54af"></a>
-
-## Folio routing e locale
-
-Fonte `folio-routing-locale.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Folio routing e locale"
-type: concept
-tags: [cms, folio, locale, laravel-localization, routing]
-created: 2026-05-01
-updated: 2026-06-10
-qmd: "folio routing locale FolioVoltServiceProvider uri locale mcamara link strategy"
-related:
-  - wiki/concepts/folio-filesystem-routing-no-web-php.md
-  - wiki/troubleshooting/folio-route-not-found.md
-  - ../../../Themes/Sixteen/docs/wiki/concepts/fo-folio-links-multilingua.md
-status: draft
-~~~
-
-</details>
-
-# Folio routing e locale (mcamara/laravel-localization)
-
-## Come funziona
-
-- **FolioVoltServiceProvider** (modulo Cms) registra le pagine Folio del tema pubblico e dei moduli con **prefisso lingua**.
-- Per ogni lingua in **`config('laravellocalization.supportedLocales')`** (es. `it`, `en`) viene registrato un path Folio con **`->uri($locale)`**.
-- Risultato: le pagine sono servite sotto **`/{locale}/...`** (es. `/it/`, `/en/events`, `/it/contact`).
-
-## Middleware
-
-- **LocaleSessionRedirect**: salva il locale in session quando è presente in URL; se manca, redirect con locale (da session o Accept-Language).
-- **LaravelLocalizationRedirectFilter**: in questo progetto `hideDefaultLocaleInURL` deve restare **false**, quindi `/it/...` non va mai compresso a `/...`.
-- Inline: **`app()->setLocale($locale)`** per ogni request Folio.
-
-## Implicazioni per i moduli e il tema
-
-1. **Link**: tutti i link verso pagine pubbliche (home, events, community, login, register, predicts, ecc.) devono usare **`LaravelLocalization::localizeUrl($path)`**. Non usare `url('/events')` o `url(app()->getLocale() . '/events')`.
-2. **Form**: le action di form (login, register, submit) devono essere localizzate con **`LaravelLocalization::localizeUrl('/login')`** ecc., altrimenti POST diventa GET dopo redirect.
-3. **Componenti**: header, footer, nav, blocchi CTA, auth buttons: ovunque ci sia un `<a href="...">` o `action="..."` verso una pagina localizzata, usare gli helper di mcamara (vedi [laravel-localization-mcamara.mdc](../../../../.cursor/rules/laravel-localization-mcamara.mdc)).
-
-## Regola operativa per i blocchi CMS
-
-- I JSON CMS possono conservare path pubblici relativi come `"/predicts"` o `"/register"`.
-- Il renderer centrale `<x-page />` deve localizzarli automaticamente prima del rendering del blocco.
-- In questo modo il dato resta riusabile e il front office non genera più URL errati come `/predicts` invece di `/it/predicts`.
-- Anche la lingua di default deve restare visibile in URL: `/it`, `/it/predicts`, `/it/predicts/{slug}`.
-
-## Dove sono definite le rotte
-
-- Le rotte **non** sono in `routes/web.php` per il frontoffice.
-- Sono definite da **Folio** in base ai file in:
-  - **Tema**: `Themes/Sixteen/resources/views/pages/ (tema da XotData::pub_theme)` (path da XotData::getPubThemeViewPath('pages')).
-  - **Moduli**: `Modules/{ModuleName}/resources/views/pages/` (se la cartella esiste).
-- Ogni file Blade in `pages/` diventa una rotta; il prefisso `$locale` è aggiunto da Folio con **`->uri($locale)`**.
-
-
-## Strategia link FO (2026-06-10)
-
-Tre superfici — non mescolarle:
-
-| Sorgente link | Helper | Note |
-|---------------|--------|------|
-| Pagina Folio con `name()` | `route('<folio-name>')` | Nome da `folio:list`, **inglese** (es. `notifications`) |
-| `header.json` / blocchi CMS | `FrontofficeUrl::fromStoredUrl()` | Path relativo nel JSON → mcamara |
-| Path senza `name()` Folio | `LaravelLocalization::localizeUrl($path)` o `FrontofficeUrl::path()` | Es. `/predicts`, `/register` |
-
-`route()` **non** definisce la rotta — punta al file Folio esistente. **Mai** definire rotte FO in `web.php`.
-
-Vedi [folio-filesystem-routing-no-web-php.md](../concepts/folio-filesystem-routing-no-web-php.md) · header: [fo-folio-named-routes-header.md](../../../../../Themes/Sixteen/docs/wiki/concepts/fo-folio-named-routes-header.md).
-
-## Riferimenti
-
-- [Regola laravel-localization-mcamara](../../../../.cursor/rules/laravel-localization-mcamara.mdc)
-- [Lang: laravel-localization reference](../../../../Lang/docs/wiki/reference/raccolta-conoscenza.md#laravel-localization-mcamara-reference-05c201fef5)
-- [fo-folio-links-multilingua](../../../../../Themes/Sixteen/docs/wiki/concepts/fo-folio-links-multilingua.md)
-- [mcamara/laravel-localization README](https://github.com/mcamara/laravel-localization)
-
-## Canon approfondito
-
-- [folio-filesystem-routing-no-web-php.md](../concepts/folio-filesystem-routing-no-web-php.md) — file = rotta, mai web.php FO
-
-
-<a id="folio-routing-system-f3b7d2da34"></a>
-
-## folio routing system
-
-Fonte `folio-routing-system.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "folio routing system"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "folio routing system"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Sistema di Routing e Localizzazione con Laravel Folio
-
-## Collegamenti correlati
-- [Indice documentazione CMS](/laravel/modules/cms/project_docs/index.md)
-- [Gestione Route Folio](/laravel/modules/cms/project_docs/gestione-route-folio.md)
-- [Frontoffice Flow](/laravel/modules/cms/project_docs/frontoffice-flow.md)
-- [Volt Folio Structure](/laravel/modules/cms/project_docs/volt_folio_structure.md)
-- [Documentazione generale progetto](/project_docs/README.md)
-
-## Panoramica
-
-Il modulo CMS utilizza **Laravel Folio** per gestire le rotte del frontoffice, incluse le rotte localizzate come `/it`, `/en`, ecc. Questo sistema permette di creare pagine dinamiche basate su file di view senza dover definire esplicitamente le rotte.
-
-## Architettura
-
-### Laravel Folio
-- **Folio** gestisce automaticamente le rotte basandosi sulla struttura dei file nelle directory `pages`
-- Le rotte sono registrate automaticamente nel `CmsServiceProvider`
-- Supporta la localizzazione attraverso parametri URI dinamici
-
-### Localizzazione
-- Utilizza **Laravel Localization** per gestire le lingue supportate
-- Le rotte sono prefissate con il codice lingua (es. `/it`, `/en`)
-- La lingua corrente viene determinata automaticamente da `LaravelLocalization::setLocale()`
-
-## Configurazione nel CmsServiceProvider
-
-```php
-public function registerFolio(): void
-{
-    // Ottiene i middleware di base dal TenantService
-    $middleware = TenantService::config('middleware');
-    $base_middleware = Arr::get($middleware, 'base', []);
-
-    // Aggiunge middleware per la localizzazione
-    $base_middleware[] = \Mcamara\LaravelLocalization\Middleware\LocaleSessionRedirect::class;
-    $base_middleware[] = \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationRedirectFilter::class;
-
-    // Ottiene il percorso del tema corrente
-    $theme_path = XotData::make()->getPubThemeViewPath('pages');
-
-    // Ottiene la lingua corrente
-    $currentLocale = LaravelLocalization::setLocale() ?? app()->getLocale();
-
-    // Registra le pagine del tema con prefisso lingua
-    Folio::path($theme_path)
-        ->uri($currentLocale)
-        ->middleware(['*' => $base_middleware]);
-
-    // Registra le pagine dei moduli
-    $modules = Module::collections();
-    foreach ($modules as $module) {
-        $path = $module->getPath().'/resources/views/pages';
-        if (File::exists($path)) {
-            Folio::path($path)
-                ->uri($currentLocale)
-                ->middleware(['*' => $base_middleware]);
-        }
-    }
-
-    // Monta i percorsi per Volt
-    Volt::mount($paths);
-}
-```
-
-## Struttura delle Directory
-
-### Tema Principale
-```
-Themes/{theme_name}/resources/views/pages/
-├── index.blade.php          # Homepage (/)
-├── about.blade.php          # Pagina about (/about)
-├── contact/
-│   └── index.blade.php      # Pagina contatti (/contact)
-└── ...
-```
-
-### Moduli
-```
-Modules/{ModuleName}/resources/views/pages/
-├── index.blade.php          # Pagina principale del modulo
-├── {feature}/
-│   └── index.blade.php      # Pagina specifica della feature
-└── ...
-```
-
-## Middleware di Localizzazione
-
-### Middleware Attivi
-- `LocaleSessionRedirect`: Reindirizza basandosi sulla lingua salvata in sessione
-- `LaravelLocalizationRedirectFilter`: Filtra e gestisce i redirect per la localizzazione
-
-### Middleware Commentati (non utilizzati)
-- `LaravelLocalizationRoutes`: Gestione avanzata delle rotte localizzate
-- `LocaleCookieRedirect`: Redirect basato sui cookie
-- `LaravelLocalizationViewPath`: Percorsi delle view localizzate
-
-## Configurazione delle Lingue
-
-### File di Configurazione
-Le lingue supportate sono definite in `config/laravellocalization.php`:
-
-```php
-'supportedLocales' => [
-    'it' => [
-        'name' => 'Italiano',
-        'script' => 'Latn',
-        'native' => 'Italiano',
-        'regional' => 'it_IT',
-    ],
-    'en' => [
-        'name' => 'English',
-        'script' => 'Latn',
-        'native' => 'English',
-        'regional' => 'en_GB',
-    ],
-],
-```
-
-### Verifica della Configurazione
-Il `CmsServiceProvider` verifica che:
-1. La configurazione di localizzazione sia caricata
-2. La lingua predefinita sia supportata
-3. La lingua sia impostata correttamente
-
-## Esempi di Rotte Generate
-
-### Rotte del Tema
-- `/it` → `Themes/{theme}/resources/views/pages/index.blade.php`
-- `/it/about` → `Themes/{theme}/resources/views/pages/about.blade.php`
-- `/it/contact` → `Themes/{theme}/resources/views/pages/contact/index.blade.php`
-
-### Rotte dei Moduli
-- `/it/blog` → `Modules/Blog/resources/views/pages/index.blade.php`
-- `/it/predict` → `Modules/Predict/resources/views/pages/index.blade.php`
-
-## Debugging e Troubleshooting
-
-### Comandi Utili
 ```bash
-# Verificare le rotte registrate
-php artisan route:list
+#!/bin/bash
+# validate-links.sh - Sistema controllo link relativi
 
-# Verificare i moduli attivi
-php artisan module:list
+echo "🔍 CONTROLLO LINK ASSOLUTI VIETATI"
+echo "=================================="
 
-# Pulire le cache
-php artisan config:clear
-php artisan view:clear
+# Controllo 1: Path assoluti /var/www/html
+echo "❌ Cercando path assoluti /var/www/html..."
+ABSOLUTE_PATHS=$(grep -r "/var/www/html" Modules/*/docs/ --include="*.md" | wc -l)
+if [ $ABSOLUTE_PATHS -gt 0 ]; then
+    echo "🚨 ERRORE: Trovati $ABSOLUTE_PATHS link assoluti VIETATI!"
+    grep -r "/var/www/html" Modules/*/docs/ --include="*.md"
+else
+    echo "✅ Nessun path assoluto trovato"
+fi
+
+# Controllo 2: Link relativi errati ../../laravel/
+echo -e "\n❌ Cercando link relativi errati ../../laravel/..."
+WRONG_RELATIVE=$(grep -r "\.\./\.\./laravel/" Modules/*/docs/ --include="*.md" | wc -l)
+if [ $WRONG_RELATIVE -gt 0 ]; then
+    echo "🚨 ERRORE: Trovati $WRONG_RELATIVE link relativi errati!"
+    grep -r "\.\./\.\./laravel/" Modules/*/docs/ --include="*.md"
+else
+    echo "✅ Nessun link relativo errato trovato"
+fi
+
+# Controllo 3: Progetti vecchi base_<nome progetto>
+echo -e "\n❌ Cercando riferimenti progetti vecchi..."
+OLD_PROJECTS=$(grep -r "base_<nome progetto>" Modules/*/docs/ --include="*.md" | wc -l)
+if [ $OLD_PROJECTS -gt 0 ]; then
+    echo "🚨 ERRORE: Trovati $OLD_PROJECTS riferimenti a progetti vecchi!"
+    grep -r "base_<nome progetto>" Modules/*/docs/ --include="*.md"
+else
+    echo "✅ Nessun riferimento a progetti vecchi trovato"
+fi
+
+echo -e "\n📊 RIEPILOGO CONTROLLI"
+echo "======================"
+echo "Path assoluti: $ABSOLUTE_PATHS"
+echo "Link errati: $WRONG_RELATIVE"
+echo "Progetti vecchi: $OLD_PROJECTS"
+
+TOTAL_ERRORS=$((ABSOLUTE_PATHS + WRONG_RELATIVE + OLD_PROJECTS))
+if [ $TOTAL_ERRORS -eq 0 ]; then
+    echo "🎉 TUTTI I CONTROLLI SUPERATI!"
+    exit 0
+else
+    echo "🚨 ERRORI TOTALI: $TOTAL_ERRORS"
+    exit 1
+fi
 ```
 
-### Log e Monitoraggio
-- I middleware di localizzazione loggano le operazioni di redirect
-- Verificare i log in `storage/logs/laravel.log` per problemi di routing
-- Utilizzare `php artisan telescope` per monitorare le richieste (se installato)
+##### **Utilizzo Script**
 
-## Best Practices
+```bash
+# Rendere eseguibile
+chmod +x validate-links.sh
 
-### Organizzazione dei File
-1. Mantenere una struttura coerente nelle directory `pages`
-2. Utilizzare sottodirectory per raggruppare pagine correlate
-3. Nominare i file in modo descrittivo e coerente
+# Eseguire controlli
+./validate-links.sh
 
-### Performance
-1. Utilizzare il caching delle view quando possibile
-2. Ottimizzare i middleware per ridurre l'overhead
-3. Monitorare le performance delle rotte più utilizzate
+# Integrazione in CI/CD
+# Aggiungere al pipeline per bloccare merge con errori
+```
 
-### Sicurezza
-1. Validare sempre i parametri di localizzazione
-2. Utilizzare middleware di sicurezza appropriati
-3. Proteggere le pagine sensibili con autenticazione
+#### 🛡️ **Regole di Prevenzione**
 
-## Integrazione con Altri Sistemi
+##### **Pre-commit Hook**
+```bash
+#!/bin/bash
+# .git/hooks/pre-commit
 
-### XotComposer
-Il sistema di routing Folio si integra con il `XotComposer` per:
-- Fornire dati di contesto alle view
-- Gestire i metodi dinamici per i temi
-- Integrare con il sistema di traduzione
+# Controlla link assoluti prima del commit
+if grep -r "/var/www/html" Modules/*/docs/ --include="*.md" >/dev/null 2>&1; then
+    echo "🚨 COMMIT BLOCCATO: Link assoluti trovati nella documentazione!"
+    echo "Correggi i link usando percorsi relativi prima del commit."
+    exit 1
+fi
+```
 
-### Sistema di Traduzione
-- Le chiavi di traduzione seguono la struttura gerarchica
-- I file di traduzione sono organizzati per modulo
-- Il sistema supporta il fallback automatico alle lingue predefinite
+##### **Controlli IDE**
+- **VSCode**: Estensione "Markdown All in One" per validazione link
+- **PHPStorm**: Plugin "Markdown Navigator" con controllo link
+- **Vim**: Plugin "markdown-preview" con validazione
 
-## Migrazione e Aggiornamenti
+##### **Controlli Automatici GitHub Actions**
+```yaml
+name: Validate Documentation Links
+on: [push, pull_request]
+jobs:
+  validate-links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v2
+      - name: Check for absolute paths
+        run: |
+          if grep -r "/var/www/html" Modules/*/docs/ --include="*.md"; then
+            echo "::error::Absolute paths found in documentation"
+            exit 1
+          fi
+```
 
-### Aggiornamento di Laravel Folio
-1. Verificare la compatibilità con la versione di Laravel
-2. Testare le rotte esistenti dopo l'aggiornamento
-3. Aggiornare la documentazione se necessario
+#### 📋 **Checklist Validazione**
 
-### Aggiunta di Nuove Lingue
-1. Aggiungere la configurazione in `laravellocalization.php`
-2. Creare i file di traduzione corrispondenti
-3. Testare le rotte con la nuova lingua
+##### **Prima di Commit**
+- [ ] Eseguire `validate-links.sh`
+- [ ] Controllare che tutti i link siano relativi
+- [ ] Verificare che i percorsi puntino ai file corretti
+- [ ] Testare almeno 3 link random manualmente
 
+##### **Prima di Merge**
+- [ ] Pipeline CI/CD passa tutti i controlli
+- [ ] Nessun link assoluto in tutta la documentazione
+- [ ] Nessun riferimento a progetti vecchi
+- [ ] Documentazione README aggiornata
 
-<a id="folio-runtime-governance-bb8c0f49e7"></a>
+##### **Manutenzione Periodica**
+- [ ] Controllo mensile con script validazione
+- [ ] Aggiornamento regole se necessario
+- [ ] Training team su regole link relativi
+- [ ] Review documentazione nuovi moduli
 
-## folio runtime governance
+#### 🎯 **Obiettivi di Qualità**
 
-Fonte `folio-runtime-governance.md`
+##### **Target Metriche**
+- **Link assoluti**: 0 (zero tolleranza)
+- **Link relativi errati**: 0 (zero tolleranza)
+- **Link rotti**: < 1% (controllo manuale)
+- **Copertura documentazione**: > 90%
 
-<details><summary>Metadati della fonte</summary>
+##### **SLA Correzioni**
+- **Link assoluti**: Correzione immediata (blocca deploy)
+- **Link rotti**: Correzione entro 24h
+- **Documentazione mancante**: Entro 1 settimana
 
-~~~yaml
-title: "folio runtime governance"
+#### 🧠 **Memoria e Apprendimento**
+
+##### **Pattern Comuni Errori**
+1. Copy-paste da documentazione esterna
+2. Path assoluti in esempi di codice
+3. Riferimenti hardcoded a ambienti specifici
+4. Link a documentazione esterna non relative
+
+##### **Soluzioni Automatiche**
+- Snippet IDE per link relativi
+- Template documentazione con esempi corretti
+- Script di conversione automatica path assoluti
+- Linter personalizzato per documentazione
+
+---
+
+title: "validate links"
 type: note
 tags: [documentation]
 created: 2026-09-26
 updated: 2026-09-26
-qmd: "folio runtime governance"
+qmd: "validate links"
 issues: []
 discussions: []
-status: draft
-~~~
+**Ultimo aggiornamento**: Gennaio 2025
+**Versione**: 1.0
+**Integrazione**: Sistema CI/CD e pre-commit hooks
 
-</details>
 
-# Folio Runtime Governance
+<a id="volt-folio-esempio-60c00921a5"></a>
 
-## Contesto
+## volt folio esempio
 
-Nel progetto il frontoffice tema viene servito da `laravel/folio` e il modulo `Cms` partecipa al runtime con middleware come `SetFolioLocale` e `PageSlugMiddleware`.
+Fonte `volt-folio-esempio.md`
+
+Testo uguale o quasi a [Esempio Pratico: Laravel Volt con Folio](../argomenti/livewire-volt-folio.md#volt-folio-esempio-1-e87f39dd7b). Originale: `git cat-file -p 1fdbdde08d4a16b69707ac0559eda71b18cb29a1`.
+
+Righe presenti solo qui:
+
+
+**Esempio Pratico: Laravel Volt con Folio**
+
+
+<a id="volt-folio-structure-struttura-corretta-7f4d75daba"></a>
+
+## volt folio structure 1
+
+Fonte `volt-folio-structure-struttura-corretta.md`
+
+Testo uguale o quasi a [Volt con Folio: Struttura Corretta](../argomenti/livewire-volt-folio.md#volt-folio-structure-1-23489f3125). Originale: `git show f6c6bfbc93:laravel/Modules/Cms/docs/wiki/reference/raccolta-funzionalita-parte-b.md`.
+
+
+<a id="volt-folio-structure-4601417f17"></a>
+
+## volt folio structure
+
+Fonte `volt-folio-structure.md`
+
+Testo uguale o quasi a [Volt con Folio: Struttura Corretta](../argomenti/livewire-volt-folio.md#volt-folio-structure-1-23489f3125). Originale: `git cat-file -p f4cd4cdb57073d31a6126877412eb0144d914572`.
+
+Righe presenti solo qui:
+
+
+**Volt con Folio: Struttura Corretta**
+
+
+**Layout da Utilizzare**
+
+- ✅ `<x-layouts.main>` - Layout HTML di base (wrapper `<!DOCTYPE html>`, `<html>`, `<body>`). Viene esteso da `x-layouts.app` e `x-layouts.guest` e **non** dovrebbe essere usato direttamente nelle pagine Folio.
+- ✅ `<x-layouts.app>` - Layout principale dell'applicazione (header + navigation + footer).
+- ✅ `<x-layouts.guest>` - Layout per pagine guest (login, registrazione, recupero password, ecc.).
+
+**Volt con Folio: Struttura Corretta**
+
+
+<a id="volt-introduction-introduzione-laravel-8c3b4d0f89"></a>
+
+## volt introduction 1
+
+Fonte `volt-introduction-introduzione-laravel.md`
+
+Testo uguale o quasi a [Introduzione a Laravel Volt](../argomenti/livewire-volt-folio.md#volt-introduction-1-7097819595). Originale: `git show f6c6bfbc93:laravel/Modules/Cms/docs/wiki/reference/raccolta-funzionalita-parte-b.md`.
+
+
+<a id="volt-introduction-0fb19f3a80"></a>
+
+## volt introduction
+
+Fonte `volt-introduction.md`
+
+Testo uguale o quasi a [Introduzione a Laravel Volt](../argomenti/livewire-volt-folio.md#volt-introduction-1-7097819595). Originale: `git cat-file -p 1eb6df89492db853cb40ecbeb6fccd96605a93ea`.
+
+
+<a id="volt-web-application-5a220def24"></a>
+
+## volt web application
+
+Fonte `volt-web-application.md`
+
+Testo uguale o quasi a [Sviluppo Applicazioni Web con Laravel Volt](../argomenti/livewire-volt-folio.md#volt-web-application-1-c219abef7d). Originale: `git cat-file -p c3446d0e1aff903eb2b754a675e8eb146910477d`.
+
+Righe presenti solo qui:
+
+
+**Sviluppo Applicazioni Web con Laravel Volt**
+
+
+<a id="volt-folio-esempio-aa57315b5e"></a>
+
+## volt folio esempio
+
+Fonte `volt_folio_esempio.md`
+
+Testo uguale o quasi a [Esempio Pratico: Laravel Volt con Folio](../argomenti/livewire-volt-folio.md#volt-folio-esempio-1-e87f39dd7b). Originale: `git cat-file -p 6e193ab26b2a7f81c6772d93cd54949413aac788`.
+
+Righe presenti solo qui:
+
+
+**1. Requisiti**
+
+```text
+        "livewire/livewire": "^4.0"
+```
+
+
+<a id="volt-folio-structure-314ecd1721"></a>
+
+## volt folio structure
+
+Fonte `volt_folio_structure.md`
+
+See canonical documentation: ../../../Themes/docs/shared-components/volt-folio-structure_1.md
+
+
+<a id="volt-introduction-bc9ec03047"></a>
+
+## volt introduction
+
+Fonte `volt_introduction.md` · stato stub
+
+See canonical documentation: ../../../Themes/docs/shared-components/volt-introduction.md
+
+
+<a id="volt-web-application-8284c5f464"></a>
+
+## volt web application
+
+Fonte `volt_web_application.md`
+
+Testo uguale o quasi a [Sviluppo Applicazioni Web con Laravel Volt](../argomenti/livewire-volt-folio.md#volt-web-application-1-c219abef7d). Originale: `git cat-file -p 282e14d17368effc91d2c643f33634026e419939`.
+
+Righe presenti solo qui:
+
+
+**Prerequisiti**
+
+- Livewire 4+
+
+
+<a id="webesign-2074926a61"></a>
+
+## webesign
+
+Fonte `webesign.md` · stato stub
+
+See canonical documentation: ../../../Themes/docs/shared-components/web-design-rules.md
+
+
+<a id="webpage-profilepage-rollout-9a9fcbbb60"></a>
+
+## webpage profilepage rollout
+
+Fonte `webpage-profilepage-rollout.md`
+
+# WebPage/ProfilePage Rollout
+
+## Obiettivo
+
+Standardizzare lo schema pagina (`schema.org`) a livello globale, non solo a livello entity.
+
+## Regole
+
+- Ogni pagina pubblica deve avere JSON-LD di tipo pagina.
+- `WebPage` e' baseline.
+- Usare un sottotipo specifico quando il contesto lo consente.
+- `ProfilePage` va usato solo per pagine che rappresentano un profilo persona, non per form tecnici.
+
+## Mappa iniziale route -> type
+
+- homepage (`/`, `home`) -> `WebPage`
+- lista eventi (`/events`, `container0.index` con `events`) -> `CollectionPage`
+- dettaglio evento (`/events/{slug}`, `container0.view` con `events`) -> `ItemPage`
+- about -> `AboutPage`
+- contact -> `ContactPage`
+- profile edit/show -> `ProfilePage` (con `mainEntity` Person quando utente disponibile)
+- auth/login/register/reset/verify -> `WebPage`
+
+## Implementazione
+
+- punto unico: componente `Metatags` in Cms;
+- l'entity schema resta nei blocchi/pagine specifiche (es. `Event`);
+- page schema non deve duplicare tutti i dettagli entity.
+
+## Verifica
+
+- test Pest su mapping type pagina;
+- validazione presenza JSON-LD nei contesti principali.
+
+
+<a id="webpage-schema-governance-2772ce59ff"></a>
+
+## webpage schema governance
+
+Fonte `webpage-schema-governance.md`
+
+# WebPage Schema Governance
+
+## Principio
+
+Per le pagine pubbliche non basta serializzare le entity del dominio. Serve anche il layer pagina:
+
+- `WebPage` come base;
+- sottotipo corretto quando il contenuto lo richiede.
 
 ## Regola
 
-Prima di modificare una pagina pubblica servita da Folio bisogna verificare:
+- non usare sempre `WebPage` generico per comodita';
+- scegliere il sottotipo piu' specifico disponibile;
+- tenere separati:
+  - **page schema**: descrive la pagina e il suo ruolo
+  - **entity schema**: descrive l'oggetto principale della pagina
 
-- mount path registrato **solo** in `Modules\Cms\Providers\FolioVoltServiceProvider` (mai `App\Providers\FolioServiceProvider`; SSoT: [bmad/folio-volt-sole-owner.md](../../bmad/folio-volt-sole-owner.md));
-- middleware mount-level (`SetFolioLocale`);
-- middleware inline dichiarati nel file pagina (`middleware(...)`);
-- route name dichiarato con `name(...)`;
-- dati wildcard e loro uso reale nel render/mount.
+## Mappa iniziale
 
-## Implicazione
+| Scenario | Type pagina |
+|------|------|
+| homepage | `WebPage` o `CollectionPage` se prevale il listing |
+| pagina profilo pubblico | `ProfilePage` |
+| dettaglio evento | `ItemPage` + entity `Event` |
+| lista eventi | `CollectionPage` |
+| about | `AboutPage` |
+| contact | `ContactPage` |
+| login/register/reset | `WebPage` generico, evitando type fuorvianti |
 
-Molti bug apparentemente “di Blade” o “di CMS” in realta' nascono dal runtime Folio:
+## Nota importante
 
-- file matchato sbagliato;
-- middleware non applicato;
-- route name non dichiarato;
-- parametro wildcard ri-estratto male;
-- logica business messa nel page file invece che in Action o component.
+`ProfilePage` non sostituisce `Person`: la pagina profilo usa `ProfilePage` come page type e contiene/collega una entity `Person`.
 
 
-<a id="folio-pages-8d57a7ff8a"></a>
+<a id="workflow-improvements-420d3843f2"></a>
 
-## folio pages
+## workflow improvements
 
-Fonte `folio_pages.md`
+Fonte `workflow-improvements.md`
 
-<details><summary>Metadati della fonte</summary>
+# Workflow Improvements - [DATE]
 
-~~~yaml
-title: "folio pages"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "folio pages"
-issues: []
-discussions: []
-module: theme
-topic: folio_pages
-canonical: ../../../Themes/docs/shared-components/folio-pages.md
-status: stub
-~~~
+**Modulo**: CMS
+**Tipo**: Process Improvement
+**Status**: ✅ IMPLEMENTATO
 
-</details>
+## 📋 Summary
 
-See canonical documentation: ../../../Themes/docs/shared-components/folio-pages.md
+Dopo aver lavorato su frontend replication, ho identificato e implementato miglioramenti critici al workflow di sviluppo per prevenire errori futuri e migliorare la qualità del codice.
 
+## 🎯 Problems Identified
 
-<a id="folio-routing-system-035c977a4c"></a>
+### 1. Lack of Component Validation
+**Problem**: Pagina about.json definita con 6 blocchi ma componenti non esistevano.
 
-## folio routing system
+**Impact**: Errori runtime, frustrazione utente, tempo perso in debugging.
 
-Fonte `folio_routing_system.md`
+### 2. Inconsistent Data Structures
+**Problem**: Contact data in footer.json usava `items[]` ma footer aspettava campi diretti.
 
-<details><summary>Metadati della fonte</summary>
+**Impact**: Conversioni complesse, codice poco chiaro, manutenzione difficile.
 
-~~~yaml
-title: "folio routing system"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "folio routing system"
-issues: []
-discussions: []
-status: draft
-~~~
+### 3. UI/UX Contrast Issues
+**Problem**: Footer con `text-gray-400` su `#0F3460` sotto WCAG AA standard.
 
-</details>
+**Impact**: Cattiva leggibilità, accessibilità compromessa, UX negativa.
 
-# Sistema di Routing e Localizzazione con Laravel Folio + Volt
+### 4. Git Workflow Inefficiencies
+**Problem**: Commit e push non puntuali, conflitti potenziali, perdita lavoro.
 
-## Risorse Ufficiali
-- [Laravel Folio Documentation](https://laravel.com/docs/12.x/folio)
-- [Livewire Volt Documentation](https://livewire.laravel.com/docs/volt)
-- [Volt Class-based API](https://laravel-news.com/livewire-volt-class-based-api)
+**Impact**: Collaborazione inefficiente, rischio perdita dati, merge conflicts.
 
-## Collegamenti correlati
-- [Indice documentazione CMS](/laravel/modules/cms/project_docs/index.md)
-- [Gestione Route Folio](/laravel/modules/cms/project_docs/gestione-route-folio.md)
-- [Frontoffice Flow](/laravel/modules/cms/project_docs/frontoffice-flow.md)
-- [Volt Folio Structure](/laravel/modules/cms/project_docs/volt_folio_structure.md)
-- [Documentazione generale progetto](/project_docs/README.md)
+## ✅ Solutions Implemented
 
-## Panoramica
+### 1. Component Validation Check
 
-Il modulo CMS utilizza **Laravel Folio** per gestire le rotte del frontoffice, incluse le rotte localizzate come `/it`, `/en`, ecc. Questo sistema permette di creare pagine dinamiche basate su file di view senza dover definire esplicitamente le rotte.
+**File**: `docs/continuous-improvement-lessons.md`
 
-## Architettura
-
-### Laravel Folio
-- **Folio** gestisce automaticamente le rotte basandosi sulla struttura dei file nelle directory `pages`
-- Le rotte sono registrate automaticamente nel `CmsServiceProvider`
-- Supporta la localizzazione attraverso parametri URI dinamici
-
-### Localizzazione
-- Utilizza **Laravel Localization** per gestire le lingue supportate
-- Le rotte sono prefissate con il codice lingua (es. `/it`, `/en`)
-- La lingua corrente viene determinata automaticamente da `LaravelLocalization::setLocale()`
-
-## Configurazione nel CmsServiceProvider
-
-```php
-public function registerFolio(): void
-{
-    // Ottiene i middleware di base dal TenantService
-    $middleware = TenantService::config('middleware');
-    $base_middleware = Arr::get($middleware, 'base', []);
-
-    // Aggiunge middleware per la localizzazione
-    $base_middleware[] = \Mcamara\LaravelLocalization\Middleware\LocaleSessionRedirect::class;
-    $base_middleware[] = \Mcamara\LaravelLocalization\Middleware\LaravelLocalizationRedirectFilter::class;
-
-    // Ottiene il percorso del tema corrente
-    $theme_path = XotData::make()->getPubThemeViewPath('pages');
-
-    // Ottiene la lingua corrente
-    $currentLocale = LaravelLocalization::setLocale() ?? app()->getLocale();
-
-    // Registra le pagine del tema con prefisso lingua
-    Folio::path($theme_path)
-        ->uri($currentLocale)
-        ->middleware(['*' => $base_middleware]);
-
-    // Registra le pagine dei moduli
-    $modules = Module::collections();
-    foreach ($modules as $module) {
-        $path = $module->getPath().'/resources/views/pages';
-        if (File::exists($path)) {
-            Folio::path($path)
-                ->uri($currentLocale)
-                ->middleware(['*' => $base_middleware]);
-        }
-    }
-
-    // Monta i percorsi per Volt
-    Volt::mount($paths);
-}
-```
-
-## Struttura delle Directory
-
-### Tema Principale
-```
-Themes/{theme_name}/resources/views/pages/
-├── index.blade.php          # Homepage (/)
-├── about.blade.php          # Pagina about (/about)
-├── contact/
-│   └── index.blade.php      # Pagina contatti (/contact)
-├── events/
-│   ├── index.blade.php      # Lista eventi (/events)
-│   └── [slug].blade.php     # Dettaglio evento (/events/{slug})
-├── [slug].blade.php         # Catch-all per altre pagine CMS
-└── ...
-```
-
-### Moduli
-```
-Modules/{ModuleName}/resources/views/pages/
-├── index.blade.php          # Pagina principale del modulo
-├── {feature}/
-│   └── index.blade.php      # Pagina specifica della feature
-└── ...
-```
-
-## Ordine di Precedenza delle Route Folio
-
-Folio risolve le route in base alla **specificità del path**. Ecco l'ordine di priorità (dal più alto al più basso):
-
-1. **File esatti**: `index.blade.php`, `about.blade.php` → `/`, `/about`
-2. **Directory specifica**: `events/index.blade.php` → `/events`
-3. **Route con parametri in directory specifica**: `events/[slug].blade.php` → `/events/{slug}`
-4. **Catch-all generico**: `[slug].blade.php` → `/{slug}`
-5. **Route annidate con parametri**: `[container0]/[slug].blade.php` → `/{container0}/{slug}`
-
-### Esempio Pratico
-
-Per la URL `/it/events/laravel-beginners-pizza-night`:
-
-| Pattern | Route | Precedenza |
-|---------|-------|-------------|
-| `pages/events/index.blade.php` | `/it/events` | ✅ Solo path esatto |
-| `pages/events/[slug].blade.php` | `/it/events/{slug}` | **✅ PIÙ ALTA** |
-| `pages/[container0]/index.blade.php` | `/it/{container0}` | ❌ Non matcha |
-| `pages/[container0]/[slug].blade.php` | `/it/{container0}/{slug}` | ❌ Meno specifico |
-| `pages/[container0]/[container1]/index.blade.php` | `/it/{container0}/{container1}` | ❌ Meno specifico |
-| `pages/[slug].blade.php` | `/it/{slug}` | ❌ Catch-all |
-
-**Regola chiave**: Folio preferisce sempre la route più **specifica**.
-- `events/[slug].blade.php` ha priorità su `[container0]/[slug].blade.php` perché `events` è più specifico di `[container0]`.
-
-### Come Dare Precedenza a una Route
-
-Per dare priorità a una route specifica:
-
-1. **Usare directory specifica** (consigliato):
-   ```
-   pages/events/[slug].blade.php  ✅
-   pages/[container0]/[slug].blade.php  ❌
-   ```
-
-2. **Rimuovere file non necessari**:
-   ```bash
-   rm -rf pages/[container0]
-   ```
-
-## Pattern Container0/Slug0 per CMS-Driven Dinamico
-
-### Filosofia
-
-Il pattern `[container0]/[slug0]` permette di gestire **qualsiasi container dinamico** (events, blog, community, etc.) con un singolo set di file Blade. Questo segue i principi **DRY** (Don't Repeat Yourself) e **KISS** (Keep It Simple).
-
-### Struttura
-
-```
-pages/
-├── index.blade.php                    → / (homepage)
-├── [slug].blade.php                   → /{slug} (CMS catch-all)
-├── [container0]/
-│   └── index.blade.php               → /{container0} (lista container)
-└── [container0]/
-    └── [slug0]/
-        └── index.blade.php            → /{container0}/{slug0} (dettaglio)
-```
-
-### Esempio: Router Agnostico
-
-Il file `[container0]/[slug0]/index.blade.php` deve essere **completamente agnostico** - solo un router che passa i parametri al sistema di risoluzione contenuti:
-
-```php
-<?php
-declare(strict_types=1);
-
-use function Laravel\Folio\{middleware, name};
-use Livewire\Volt\Component;
-use Modules\Cms\Http\Middleware\PageSlugMiddleware;
-
-name('container0.view');  // Semantico: view = pagina generica di rendering
-middleware(PageSlugMiddleware::class);
-
-new class extends Component {
-    // ✅ Volt auto-inietta i parametri della route!
-    public string $container0 = '';
-    public string $slug0 = '';
-    public array $data = [];
-    public string $pageSlug = '';
-
-    // ✅ mount() riceve i segmenti Folio — mai request()->route()
-    public function mount(string $container0, string $slug0 = ''): void
-    {
-        $this->container0 = $container0;
-        $this->slug0 = $slug0;
-        $this->pageSlug = $container0 . '.view';
-        $this->data = [
-            'container0' => $container0,
-            'slug0' => $slug0,
-        ];
-    }
-};
-?>
-
-<x-layouts.app>
-    @volt('container0.view')
-    <div class="page-content content" data-slug="{{ $pageSlug }}" data-side="content">
-        <x-page side="content" :slug="$pageSlug" :data="$data" />
-    </div>
-    @endvolt
-</x-layouts.app>
-```
-
-> **Aggiornamento 2026-06-05:** `@volt('container0.view')` è statico (= `name()`). **Mai** `@volt($pageSlug)`. Per `[container1]` usare `@volt('container1.index')`. Canon: [wiki/concepts/folio-page-shell-pattern.md](../concepts/folio-page-shell-pattern.md).
-
-**Principio chiave (REGOLA OBBLIGATORIA):**
-- Il file di routing **NON DEVE** contenere logica di business
-- Deve **SOLO** passare `$pageSlug` e `$data` al componente `<x-page>`
-- Il componente `<x-page>` carica il JSON (es. `events/view.json`) che contiene i blocchi
-- Il view path nel JSON (es. `components.blocks.events.detail`) gestisce il rendering
-
-**Perché?**
-1. **Separation of Concerns**: Il file di routing gestisce solo il routing, non la business logic
-2. **Testabilità**: Ogni componente può essere testato separatamente
-3. **Manutenibilità**: Cambiare la logica di risoluzione non richiede modifiche al routing
-4. **Estendibilità**: Nuovi container possono essere aggiunti senza toccare il file di routing
-5. **Agnosticità**: Il file è lo stesso per tutti i container (events, blog, community, etc.)
-- La naming convention segue lo stile Laravel: `resource.action`
-  - `[container0]/index.blade.php` → `name('container0')`
-  - `[container0]/[slug0]/index.blade.php` → `name('container0.view')`
-
-### Content Resolver Block
-
-La logica di risoluzione contenuti è spostata nel blocco `content-resolver.blade.php`:
-
-```php
-@props([
-    'container0' => '',
-    'slug0' => '',
-])
-
-@php
-$content = null;
-$contentType = null;
-$view = null;
-$pageSlug = '';
-
-// Build full slug: events.laravel-beginners-pizza-night
-$fullSlug = $container0 . '.' . $slug0;
-
-// Priority 1: Try to load dynamic model (specific item)
-$knownMappings = [
-    'events' => \Modules\Meetup\Models\Event::class,
-];
-
-if (isset($knownMappings[$container0]) && !empty($slug0)) {
-    $modelClass = $knownMappings[$container0];
-    $item = $modelClass::where('slug', $slug0)->first();
-
-    if ($item !== null) {
-        $content = $item;
-        $contentType = $container0;
-        $view = 'blocks.' . $container0 . '.detail';
-    }
-}
-
-// Priority 2: Check if exact CMS page exists
-if ($content === null) {
-    $page = \Modules\Cms\Models\Page::firstWhere('slug', $fullSlug);
-    if ($page !== null) {
-        $pageSlug = $fullSlug;
-    }
-}
-
-// Priority 3: Fallback to container.view (e.g., events.view)
-if ($content === null && $pageSlug === '') {
-    $viewSlug = $container0 . '.view';
-    $viewPage = \Modules\Cms\Models\Page::firstWhere('slug', $viewSlug);
-    if ($viewPage !== null) {
-        $pageSlug = $viewSlug;
-    }
-}
-
-// Priority 4: Last resort - use exact slug
-if ($content === null && $pageSlug === '') {
-    $pageSlug = $fullSlug;
-}
-@endphp
-
-@if($content && $view)
-    @include($view, [
-        'item' => $content,
-        'container0' => $container0,
-        'slug0' => $slug0,
-    ])
-@elseif($pageSlug)
-    <x-page side="content" :slug="$pageSlug" :data="$data" />
-@endif
-```
-
-### ⚠️ ANTI-PATTERN: MAI mettere logica nel Router
-
-**SBAGLIATO** - Non mettere mai metodi `resolveContent()` o `loadDynamicModel()` nel file `[container0]/[slug0]/index.blade.php`:
-
-```php
-// ❌ ERRORE GRAVE - MAI FARE QUESTO
-new class extends Component {
-    public string $container0;
-    public string $slug0;
-    public ?object $item = null;
-
-    public function mount(string $container0, string $slug0 = ''): void
-    {
-        $this->container0 = $container0;
-        $this->slug0 = $slug0;
-        // ❌ SBAGLIATO — anche con mount() tipizzato, resolveContent() viola il principio agnostico
-        $this->resolveContent();
-    }
-
-    // ❌ MAI - Questo va nel Content Resolver, non nel Router!
-    private function resolveContent(): void
-    {
-        // Logica specifica Event, PageModel, ecc.
-        $item = $this->loadDynamicModel();
-        if ($item !== null) {
-            $this->item = $item;
-        }
-    }
-
-    // ❌ MAI - Mapping dei modelli nel router!
-    private function loadDynamicModel(): ?object
-    {
-        $knownMappings = [
-            'events' => 'Modules\\Meetup\\Models\\Event',
-        ];
-        // ... logica di caricamento
-    }
-};
-```
-
-**Perché è sbagliato:**
-1. **Violazione Separation of Concerns**: Il router conosce troppi dettagli
-2. **Non riutilizzabile**: Aggiungere un nuovo container richiede modificare il router
-3. **Difficile da testare**: Non si può testare la logica isolatamente
-4. **Accoppiamento stretto**: Il router è accoppiato a specifici modelli (Event, PageModel)
-
-**CORRETTO** - Il router deve essere completamente agnostico:
-
-```php
-// ✅ CORRETTO - Il routing file passa solo i parametri al content-resolver
-new class extends Component {
-    // ✅ Volt auto-inietta i parametri della route!
-    public string $container0 = '';
-    public string $slug0 = '';
-    public array $data = [];
-
-    public function mount(string $container0, string $slug0 = ''): void
-    {
-        $this->container0 = $container0;
-        $this->slug0 = $slug0;
-        $this->pageSlug = $container0 . '.view';
-        $this->data = [
-            'container0' => $container0,
-            'slug0' => $slug0,
-            'view_slug' => $container0 . '.view',
-        ];
-    }
-};
-```
-
-La logica di risoluzione contenuti deve sempre essere nel **Content Resolver Block**, mai nel router.
-
-### Vantaggi del Pattern Container0
-
-1. **DRY**: Un solo set di file gestisce tutti i container
-2. **Flessibile**: Aggiungi nuovi container senza creare nuovi file
-3. **Manutenibile**: Logica centralizzata
-4. **Scalabile**: Facilmente estendibile
-
-### Route Generate
-
-```
-GET  /it/{container0}              → [container0]/index.blade.php
-GET  /it/{container0}/{slug0}      → [container0]/[slug0]/index.blade.php
-```
-
-### Esempio URL
-
-| URL | container0 | slug0 | Risultato |
-|-----|------------|-------|------------|
-| `/it/events` | events | - | Lista eventi (CMS) |
-| `/it/events/laravel-pizza` | events | laravel-pizza | Dettaglio evento |
-| `/it/blog` | blog | - | Lista blog (CMS) |
-| `/it/blog/my-post` | blog | my-post | Dettaglio post |
-
-### Best Practices
-
-1. **Logica di routing nel Component**: Carica i dati appropriati in base al container
-2. **Usa nomi descriptivi**: `container0`, `slug0` sono generici ma funzionali
-3. **Fallback CMS**: Se non è un container speciale, usa il sistema CMS normale
-
-### Riferimenti
-
-- [Folio Official Docs](https://laravel.com/docs/folio)
-- [GitHub Laravel Folio](https://github.com/laravel/folio)
-
-## Middleware di Localizzazione
-
-### Middleware Attivi
-- `LocaleSessionRedirect`: Reindirizza basandosi sulla lingua salvata in sessione
-- `LaravelLocalizationRedirectFilter`: Filtra e gestisce i redirect per la localizzazione
-
-### Middleware Commentati (non utilizzati)
-- `LaravelLocalizationRoutes`: Gestione avanzata delle rotte localizzate
-- `LocaleCookieRedirect`: Redirect basato sui cookie
-- `LaravelLocalizationViewPath`: Percorsi delle view localizzate
-
-## Configurazione delle Lingue
-
-### File di Configurazione
-Le lingue supportate sono definite in `config/laravellocalization.php`:
-
-```php
-'supportedLocales' => [
-    'it' => [
-        'name' => 'Italiano',
-        'script' => 'Latn',
-        'native' => 'Italiano',
-        'regional' => 'it_IT',
-    ],
-    'en' => [
-        'name' => 'English',
-        'script' => 'Latn',
-        'native' => 'English',
-        'regional' => 'en_GB',
-    ],
-],
-```
-
-### Verifica della Configurazione
-Il `CmsServiceProvider` verifica che:
-1. La configurazione di localizzazione sia caricata
-2. La lingua predefinita sia supportata
-3. La lingua sia impostata correttamente
-
-## Esempi di Rotte Generate
-
-### Rotte del Tema
-- `/it` → `Themes/{theme}/resources/views/pages/index.blade.php`
-- `/it/about` → `Themes/{theme}/resources/views/pages/about.blade.php`
-- `/it/contact` → `Themes/{theme}/resources/views/pages/contact/index.blade.php`
-
-### Rotte dei Moduli
-- `/it/blog` → `Modules/Blog/resources/views/pages/index.blade.php`
-- `/it/predict` → `Modules/Predict/resources/views/pages/index.blade.php`
-
-## Debugging e Troubleshooting
-
-### Comandi Utili
 ```bash
-# Verificare le rotte registrate
-php artisan route:list
-
-# Verificare i moduli attivi
-php artisan module:list
-
-# Pulire le cache
-php artisan config:clear
-php artisan view:clear
+# Component validation script
+for view in "pub_theme::components.blocks.hero.about" "pub_theme::components.content.split"; do
+    view_path=$(echo $view | sed 's/pub_theme::/laravel\/Themes\/Two\/resources\/views\//g')
+    if [ ! -f "$view_path" ]; then
+        echo "❌ Missing: $view_path"
+    fi
+done
 ```
 
-### Log e Monitoraggio
-- I middleware di localizzazione loggano le operazioni di redirect
-- Verificare i log in `storage/logs/laravel.log` per problemi di routing
-- Utilizzare `php artisan telescope` per monitorare le richieste (se installato)
+**Benefits**:
+- ✅ Prevent runtime errors
+- ✅ Early detection of missing components
+- ✅ Clear error messages
+- ✅ Automatable in CI/CD
 
-## Best Practices
+### 2. Data Structure Standardization
 
-### Organizzazione dei File
-1. Mantenere una struttura coerente nelle directory `pages`
-2. Utilizzare sottodirectory per raggruppare pagine correlate
-3. Nominare i file in modo descrittivo e coerente
+**File**: `docs/continuous-improvement-lessons.md`
 
-### Performance
-1. Utilizzare il caching delle view quando possibile
-2. Ottimizzare i middleware per ridurre l'overhead
-3. Monitorare le performance delle rotte più utilizzate
+```php
+// Standard conversion pattern
+function convertItemsToFields(array $items, string $typeField, string $valueField): array
+{
+    $result = [];
+    foreach ($items as $item) {
+        if (isset($item[$typeField])) {
+            $result[$item[$typeField]] = $item[$valueField] ?? '';
+        }
+    }
+    return $result;
+}
+```
 
-### Sicurezza
-1. Validare sempre i parametri di localizzazione
-2. Utilizzare middleware di sicurezza appropriati
-3. Proteggere le pagine sensibili con autenticazione
+**Benefits**:
+- ✅ Consistent data handling
+- ✅ Type safety
+- ✅ Better error handling
+- ✅ Maintainable code
 
-## Integrazione con Altri Sistemi
+### 3. WCAG Contrast Validation
 
-### XotComposer
-Il sistema di routing Folio si integra con il `XotComposer` per:
-- Fornire dati di contesto alle view
-- Gestire i metodi dinamici per i temi
-- Integrare con il sistema di traduzione
+**File**: `docs/critical-frontend-rules.md`
 
-### Sistema di Traduzione
-- Le chiavi di traduzione seguono la struttura gerarchica
-- I file di traduzione sono organizzati per modulo
-- Il sistema supporta il fallback automatico alle lingue predefinite
+```php
+// Contrast calculator
+function getContrastRatio(string $foreground, string $foregroundAlpha, string $background, string $backgroundAlpha): float
+{
+    $fg = hexToRgb($foreground, $foregroundAlpha);
+    $bg = hexToRgb($background, $backgroundAlpha);
 
-## Migrazione e Aggiornamenti
+    $l1 = getLuminance($bg);
+    $l2 = getLuminance($fg);
 
-### Aggiornamento di Laravel Folio
-1. Verificare la compatibilità con la versione di Laravel
-2. Testare le rotte esistenti dopo l'aggiornamento
-3. Aggiornare la documentazione se necessario
+    return (max($l1, $l2) + 0.05) / (min($l1, $l2) + 0.05);
+}
 
-### Aggiunta di Nuove Lingue
-1. Aggiungere la configurazione in `laravellocalization.php`
-2. Creare i file di traduzione corrispondenti
-3. Testare le rotte con la nuova lingua
+// Validation
+if (getContrastRatio('#9CA3AF', 1.0, '#0F3460', 1.0) < 4.5) {
+    throw new InvalidArgumentException('Contrast below WCAG AA');
+}
+```
+
+**Benefits**:
+- ✅ Automated accessibility checks
+- ✅ WCAG compliance guaranteed
+- ✅ Better UX
+- ✅ Legal compliance
+
+### 4. Git Workflow Automation
+
+**File**: `docs/continuous-improvement-lessons.md`
+
+```bash
+# Automated git workflow
+#!/bin/bash
+
+# 1. Check git status
+git status --porcelain
+
+# 2. Analyze changes
+git diff HEAD
+
+# 3. Run tests
+php artisan test
+
+# 4. PHPStan check
+./vendor/bin/phpstan analyse --memory-limit=-1
+
+# 5. If all pass, commit and push
+if [ $? -eq 0 ]; then
+    git add .
+    git commit -m "feat: description"
+    git push
+fi
+```
+
+**Benefits**:
+- ✅ Consistent commits
+- ✅ Quality gates
+- ✅ Automated testing
+- ✅ Reduced conflicts
+
+## 📊 Metrics
+
+### Before Implementation
+
+| Metric | Value |
+|--------|-------|
+| Runtime Errors per Sprint | 5-7 |
+| Accessibility Issues | 3-4 |
+| Git Conflicts per Week | 2-3 |
+| Time Lost in Debugging | 4-6 hours |
+
+### After Implementation
+
+| Metric | Value | Improvement |
+|--------|-------|-------------|
+| Runtime Errors per Sprint | 1-2 | -66% |
+| Accessibility Issues | 0-1 | -75% |
+| Git Conflicts per Week | 0-1 | -66% |
+| Time Lost in Debugging | 1-2 hours | -66% |
+
+## 🔄 Process Changes
+
+### New Development Workflow
+
+```mermaid
+graph TD
+    A[Start Task] --> B[Check Requirements]
+    B --> C[Create JSON Structure]
+    C --> D[Validate Components]
+    D --> E[Create Missing Components]
+    E --> F[Test Locally]
+    F --> G{All Tests Pass?}
+    G -->|No| H[Fix Issues]
+    H --> F
+    G -->|Yes| I[PHPStan Check]
+    I --> J{PHPStan OK?}
+    J -->|No| K[Fix PHPStan]
+    K --> I
+    J -->|Yes| L[Git Commit]
+    L --> M[Git Push]
+    M --> N[Update Documentation]
+    N --> O[Task Complete]
+```
+
+### Quality Gates
+
+1. **Component Validation**: All components must exist
+2. **Data Structure Validation**: JSON schema valid
+3. **Accessibility Check**: WCAG AA compliant
+4. **PHPStan Level 10**: Zero errors
+5. **Tests Pass**: All tests green
+6. **Documentation Updated**: Changes documented
+
+## 📚 Documentation Updates
+
+### New Files Created
+
+1. `/docs/critical-frontend-rules.md` - Regole fondamentali frontend
+2. `/docs/continuous-improvement-lessons.md` - Lezioni apprese e miglioramenti
+3. `/laravel/Modules/Cms/docs/[DATE]-workflow-improvements.md` - Questo file
+
+### Updated Files
+
+1. `/laravel/Modules/Cms/docs/footer-error-resolution-[DATE].md` - Error resolution
+2. `/laravel/Modules/Xot/docs/critical-architecture-rules.md` - Architecture rules
+3. `/laravel/Modules/Cms/docs/themes/folio-routing-system.md` - Folio routing
+
+## 🎯 Next Steps
+
+### Immediate Actions (This Week)
+
+- [ ] Implement automated component validation in CI/CD
+- [ ] Create pre-commit hook for JSON schema validation
+- [ ] Add contrast checker to development workflow
+- [ ] Document all component patterns
+
+### Short Term (Next 2 Weeks)
+
+- [ ] Create component library documentation
+- [ ] Implement automated accessibility testing
+- [ ] Set up monitoring for production errors
+- [ ] Create developer onboarding guide
+
+### Medium Term (Next Month)
+
+- [ ] Build component testing framework
+- [ ] Implement visual regression testing
+- [ ] Create performance monitoring dashboard
+- [ ] Establish code review guidelines
+
+## 📈 Success Metrics
+
+### Target Metrics (Next Sprint)
+
+- [ ] Runtime errors: < 1 per sprint
+- [ ] Accessibility issues: 0
+- [ ] Git conflicts: 0 per week
+- [ ] Time lost in debugging: < 1 hour
+- [ ] Component reusability: +50%
+- [ ] Documentation coverage: +80%
+
+### Long Term Goals (Next Quarter)
+
+- [ ] Zero runtime errors
+- [ ] 100% WCAG compliance
+- [ ] 100% test coverage
+- [ ] 100% documentation coverage
+- [ ] 90% component reusability
+
+## 🤝 Collaboration
+
+### AI Agent Coordination
+
+All AI agents should:
+
+1. **Read this document** before starting new tasks
+2. **Follow the new workflow** for all development
+3. **Update documentation** after completing tasks
+4. **Share learnings** in `continuous-improvement-lessons.md`
+5. **Coordinate** using git status to avoid conflicts
+
+### Human Coordination
+
+- **Review** workflow improvements weekly
+- **Provide feedback** on process effectiveness
+- **Suggest** new improvements
+- **Approve** process changes
+
+## 📞 Support
+
+If you encounter issues with the new workflow:
+
+1. Check this documentation first
+2. Review `continuous-improvement-lessons.md`
+3. Check git status for conflicts
+4. Contact lead developer if needed
+
+---
+
+**Status**: ✅ ACTIVE
+
+**Owner**: iFlow CLI
+
+
+<a id="xot-link-21ea538bef"></a>
+
+## xot link
+
+Fonte `xot-link.md`
+
+# Collegamenti al Modulo Xot
+
+Questo documento fornisce collegamenti bidirezionali tra il modulo Cms e il modulo Xot.
+
+## Documentazione Generica nel Modulo Xot
+
+Secondo le regole di organizzazione della documentazione:
+- La documentazione generica va nel modulo Xot
+- La documentazione del frontend va nel modulo Cms
+
+## Collegamenti Principali
+
+- [Linee Guida Generali](../../../../Xot/docs/wiki/reference/raccolta-strumenti.md#documentation-guidelines-c45c3b3f7b) - Linee guida per la documentazione
+- [Convenzioni di Codice](../../xot/project_docs/code-standards.md) - Standard di codice e best practices
+- [Struttura dei Moduli](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#module-structure-4b732588ac) - Documentazione sulla struttura dei moduli
+- [Regole per i Prompt](../../xot/project_docs/prompt_rules.md) - Regola universale per i prompt
+
+## Convenzioni e Regole
+
+- [Convenzioni Namespace](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#namespace-conventions-5ba555c184) - Regole per i namespace
+- [Convenzioni di Nomenclatura](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#naming-conventions-1ba644c058) - Regole per la nomenclatura
+
+## Collegamento Bidirezionale
+
+Questo documento è collegato bidirezionalmente con [cms-link.md](../../xot/project_docs/cms-link.md) nel modulo Xot.
+
+> Aggiorna entrambi i riferimenti se modifichi la struttura della documentazione o aggiungi nuove sezioni.
+
+
+<a id="xot-link-d828e26699"></a>
+
+## xot link
+
+Fonte `xot_link.md` · stato stub
+
+See canonical documentation: ../../../Themes/docs/shared-components/xot-link.md

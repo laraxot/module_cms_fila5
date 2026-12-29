@@ -10,11 +10,11 @@ return [
         ],
         'stats' => [
             'tooltip' => '',
-            'label' => 'stats',
+            'label' => 'Statistiche',
         ],
         'number' => [
             'tooltip' => '',
-            'label' => 'number',
+            'label' => 'Numero',
         ],
         'label' => [
             'tooltip' => '',
@@ -36,13 +36,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Stats',
+            'label' => 'Crea stats',
         ],
         'edit' => [
-            'label' => 'Modifica Stats',
+            'label' => 'Modifica stats',
         ],
         'delete' => [
-            'label' => 'Elimina Stats',
+            'label' => 'Elimina stats',
         ],
     ],
 ];

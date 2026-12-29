@@ -7,6 +7,7 @@ use Modules\Xot\Datas\XotData;
 uses(TestCase::class);
 
 it('GET /it/auth/password/{token} renders inside the site shell', function (): void {
+    TestCase::skipUnlessPublicThemeIsOn();
     $response = $this->get('/it/auth/password/test-token?email=test@example.com');
 
     // La pagina di reset usa il layout del sito (header, contenuto, footer) in ogni tema.

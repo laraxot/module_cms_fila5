@@ -142,14 +142,14 @@ return [
             'description' => '',
         ],
         'success_message' => [
-            'label' => 'Messaggio Successo',
+            'label' => 'Messaggio successo',
             'placeholder' => 'Operazione completata con successo',
             'helper_text' => 'Messaggio mostrato quando un\'operazione ha successo',
             'tooltip' => '',
             'description' => '',
         ],
         'error_message' => [
-            'label' => 'Messaggio Errore',
+            'label' => 'Messaggio errore',
             'placeholder' => 'Si è verificato un errore',
             'helper_text' => 'Messaggio mostrato in caso di errore',
             'tooltip' => '',

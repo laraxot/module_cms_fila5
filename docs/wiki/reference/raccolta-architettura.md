@@ -3,19 +3,20 @@ title: "Cms · Architettura"
 type: reference
 qmd: "Cms Architettura indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Cms · Architettura
 
 Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vanno confrontate con le decisioni e i contratti correnti.
 
-- [Page Resolution Pipeline — Cms Module](#page-resolution-pipeline-553d1953e7) · `actions/page-resolution-pipeline.md`
+- [Page Resolution Pipeline — Cms Module](#page-resolution-pipeline-553d1953e7) · `actions/page-resolution-pipeline.md` · stato active
 - [architectural zen](#architectural-zen-e591d2abad) · `architectural-zen.md`
 - [file placement rules](#file-placement-rules-cc25ecd14b) · `architecture/file-placement-rules.md`
 - [folder structure](#folder-structure-2068f4ca68) · `architecture/folder-structure.md`
-- [homepage structure](#homepage-structure-7686686dd9) · `architecture/homepage-structure.md`
-- [structure](#structure-21124eb80b) · `architecture/structure.md`
+- [Struttura della Homepage](#homepage-structure-7686686dd9) · `architecture/homepage-structure.md` · stato draft
+- [Struttura del Modulo CMS](#structure-21124eb80b) · `architecture/structure.md` · stato draft
 - [architecture xotdata pattern 1](#architecture-xotdata-pattern-errore-critico-risolto-3988141bac) · `architecture-xotdata-pattern-errore-critico-risolto.md`
 - [architecture xotdata pattern 1](#architecture-xotdata-pattern-errore-critico-34ddabc298) · `architecture-xotdata-pattern-errore-critico.md`
 - [architecture xotdata pattern](#architecture-xotdata-pattern-b7011985da) · `architecture-xotdata-pattern.md`
@@ -26,14 +27,14 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [actions](#actions-1de9eded91) · `blocks/actions.md`
 - [content blocks architecture 1](#content-blocks-architecture-nome-progetto-82f7ab523e) · `content-blocks-architecture-nome-progetto.md`
 - [content blocks architecture 1](#content-blocks-architecture-saluteora-architettura-9146b02565) · `content-blocks-architecture-saluteora-architettura.md`
-- [content blocks architecture](#content-blocks-architecture-38a93a2e35) · `content-blocks-architecture.md`
-- [content_blocks_architecture (superseded)](#content-blocks-architecture-8bb9000a72) · `content_blocks_architecture.md`
+- [Architettura Content Blocks - ](#content-blocks-architecture-38a93a2e35) · `content-blocks-architecture.md` · stato active
+- [content_blocks_architecture (superseded)](#content-blocks-architecture-8bb9000a72) · `content_blocks_architecture.md` · stato superseded
 - [Database Structure Refactor — Lowercase Folder Compliance](#database-structure-refactor-62bf9309fc) · `database-structure-refactor.md`
 - [class loading issues](#class-loading-issues-f81b35fdc3) · `errors/class-loading-issues.md`
 - [event detail no event found data merge gap](#event-detail-no-event-found-data-merge-gap-92cb6dfc33) · `errors/event-detail-no-event-found-data-merge-gap.md`
 - [header null data error](#header-null-data-error-724542fcdf) · `errors/header-null-data-error.md`
 - [folio localization architecture](#folio-localization-architecture-2cb65ca9c7) · `folio-localization-architecture.md`
-- [architecture](#architecture-177dd4024e) · `frontoffice/architecture.md`
+- [Architettura Frontend](#architecture-177dd4024e) · `frontoffice/architecture.md` · stato draft
 - [homepage architecture](#homepage-architecture-50786ca7d0) · `homepage-architecture.md`
 - [json content system architecture](#json-content-system-architecture-f61bd22d79) · `json-content-system-architecture.md`
 - [migration](#migration-dff413a0dc) · `migration.md`
@@ -49,7 +50,7 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 
 ## Page Resolution Pipeline — Cms Module
 
-Fonte `actions/page-resolution-pipeline.md`
+Fonte `actions/page-resolution-pipeline.md` · stato active
 
 <details><summary>Metadati della fonte</summary>
 
@@ -78,7 +79,7 @@ status: active
 
 **Perché:** le pagine pubbliche non hanno controller; Folio del tema passa `(container0, slug0)` e Cms decide *cosa* renderizzare (modello, pagina JSON, fallback). Senza questa pipeline il tema dovrebbe conoscere il dominio.
 
-Indice: [../00-INDEX.md](../../00-index.md) · scopo: [../scopo.md](raccolta-funzionalita-parte-f.md#scopo-5d013d0bdc).
+Indice: [../00-INDEX.md](../../00-index.md) · scopo: [../scopo.md](raccolta-funzionalita-parte-a.md#scopo-5d013d0bdc).
 
 Questo modulo non usa `web.php` né `Http\Controllers` per servire pagine pubbliche: le rotte
 `[container0]/[slug0]` sono Folio pages nel tema attivo. Le Actions qui documentate sono
@@ -157,9 +158,19 @@ multilingua.
 
 ## See also
 
-- [content-blocks-architecture.md](raccolta-architettura.md#content-blocks-architecture-38a93a2e35) — composizione blocchi
-- [safe.md](raccolta-funzionalita-parte-e.md#safe-5d1df0d7f5) — I/O tipizzato su JSON/filesystem
-- [Lang — ResolveLocalizedBlockData / i18n](../../../../Lang/docs/wiki/reference/raccolta-funzionalita-parte-d.md#scopo-5d013d0bdc)
+- [content-blocks-architecture.md](#content-blocks-architecture-38a93a2e35) — composizione blocchi
+- [safe.md](raccolta-funzionalita-parte-a.md#safe-5d1df0d7f5) — I/O tipizzato su JSON/filesystem
+- [Lang — ResolveLocalizedBlockData / i18n](../../../../Lang/docs/wiki/reference/raccolta-funzionalita-parte-b.md#scopo-5d013d0bdc)
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+   e infine un tentativo per convenzione (`Modules\{Container}\Models\{Singular}`,
+   `App\Models\{Singular}`). Il caso `container0 === 'profile'` ha una risoluzione
+   dedicata (`resolvePublicProfileItem`) che prova `User` e poi profili di modulo.
+~~~~~~
+
+</details>
 
 
 <a id="architectural-zen-e591d2abad"></a>
@@ -167,22 +178,6 @@ multilingua.
 ## architectural zen
 
 Fonte `architectural-zen.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "architectural zen"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "architectural zen"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Architectural Zen: Content and Workflow
 
@@ -238,22 +233,6 @@ To see changes in the browser, follow this strict sequence:
 ## file placement rules
 
 Fonte `architecture/file-placement-rules.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "file placement rules"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "file placement rules"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # File placement rules
 
@@ -318,100 +297,29 @@ Correct location: `bashscripts/data/generate_test_data.php`
 
 Fonte `architecture/folder-structure.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [folder structure](raccolta-funzionalita.md#folder-structure-768059b21c), [Implementazione del Selettore di Lingua e Avatar Utente nell'Header](../argomenti/header-e-navigazione.md#header-language-avatar-implementation-2-5a372bd311). Originale: `git cat-file -p 3b55d24948d2c548c1ccf1075298bb57b0372b11`.
 
-~~~yaml
-title: "folder structure"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "folder structure"
-issues: []
-discussions: []
-status: draft
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Struttura delle Cartelle Coinvolte nel CmsServiceProvider
+**2. Modulo Cms**
 
-**Obiettivo**: Documentare le directory e i file chiave utilizzati da `CmsServiceProvider` per la gestione della localizzazione e del tema pubblicazione, applicando principi di Clean Code (Single Responsibility, nomi chiari, Feature Folder Pattern).
-
-## 1. Root Configuration
-- **.env**: definisce `APP_LOCALE`, `APP_FALLBACK_LOCALE`, `APP_FAKER_LOCALE`.
-- **config/app.php**: imposta `'locale'`, `'fallback_locale'`, `'faker_locale'` in base a `.env`.
-- **config/laravellocalization.php**: elenca `supportedLocales`, `useAcceptLanguageHeader`, `hideDefaultLocaleInURL`, `localesOrder`, ecc.
-
-## 2. Modulo Cms
-- **Modules/Cms/app/Providers/CmsServiceProvider.php**:
-  - Verifica e sincronizza la lingua predefinita con `supportedLocales`.
-  - Carica configurazioni di localizzazione del modulo con `mergeConfigFrom()`.
-  - Registra percorsi di view e Livewire tramite `registerFolio()` e `registerThemeLivewireComponents()`.
-  - Principi Clean Code:
-    - Ogni metodo ha una **singola responsabilità**.
-    - Nomi chiari e coerenti (`registerFolio`, `registerNamespaces`).
-
-- **Modules/Cms/config/laravellocalization.php** (opzionale): estende le impostazioni di localizzazione del modulo.
-- **Modules/Cms/lang/**: traduzioni specifiche del modulo caricate da `registerNamespaces()`.
-- **Modules/Cms/resources/views/pages/**: template Blade delle pagine CMS utilizzate da Folio.
 - **Modules/Cms/docs/**: documentazione del modulo (incluso questo file).
-
-## 3. Temi Pubblici (Themes)
-- **Themes/{pub_theme}/resources/lang/**: traduzioni del tema.
-- **Themes/{pub_theme}/resources/views/pages/**: view Blade per le pagine del tema.
-- **Themes/{pub_theme}/app/Http/Livewire/**: componenti Livewire del tema registrati in `registerThemeLivewireComponents()`.
-
-## Principi di Clean Code Applicati
-- **Feature Folder Pattern**: raggruppamento per feature (Configuration, Provider, Lang, Views, Docs).
-- **Single Responsibility**: ogni cartella/class è responsabile di un solo compito.
-- **Naming** descrittivi e coerenti.
-- Evitare **eccessiva profondità** di directory (>3 livelli).
-- Isolare la logica di localizzazione e tema all'interno del modulo Cms.
-
----
-title: "folder structure"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "folder structure"
-issues: []
-discussions: []
-*Documento generato per allineare la struttura del progetto ai principi di Clean Code.*
 
 
 <a id="homepage-structure-7686686dd9"></a>
 
-## homepage structure
+## Struttura della Homepage
 
-Fonte `architecture/homepage-structure.md`
+Fonte `architecture/homepage-structure.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "homepage structure"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "homepage structure"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Struttura della Homepage
-
-## Scopo
+#### Scopo
 
 Questo documento descrive il flusso reale della homepage di test usata per la parity con Design Comuni: ` /it/tests/homepage `.
 
 Non descrive la vecchia homepage di `Themes/One`, ma la pipeline attiva su `Sixteen` + Cms.
 
-## Architettura reale
+#### Architettura reale
 
 La homepage di test e' composta da quattro livelli:
 
@@ -424,9 +332,9 @@ La homepage di test e' composta da quattro livelli:
 4. **JSON locale di contenuto**
    - struttura della pagina e dati dei blocchi
 
-## File principali
+#### File principali
 
-### Route / page entry
+##### Route / page entry
 - `laravel/Themes/Sixteen/resources/views/pages/tests/[slug].blade.php`
 
 Questo file gestisce gli URL `/it/tests/*` e costruisce lo slug Cms in forma `tests.<slug>`.
@@ -438,12 +346,12 @@ la pagina indice usa `tests.index.json`.
 L'unica eccezione è `pages/tests/index.blade.php`, riservata al catalogo
 `/it/tests`; non è il renderer della homepage.
 
-### Content source
+##### Content source
 - `laravel/config/local/fixcity/database/content/pages/tests.homepage.json`
 
 Questo file contiene la composizione della homepage di test: sezioni, ordine, contenuti e configurazioni dei blocchi.
 
-### Rendering layer
+##### Rendering layer
 - `laravel/Modules/Cms/app/View/Components/Page.php`
 - `laravel/Modules/Cms/app/Datas/BlockData.php`
 
@@ -453,7 +361,7 @@ Questi componenti si occupano di:
 - preparare i dati per la view finale
 - delegare il rendering ai componenti del tema attivo
 
-## Flusso runtime
+#### Flusso runtime
 
 ```text
 /it/tests/homepage
@@ -465,67 +373,57 @@ Questi componenti si occupano di:
   -> CSS/JS del tema Sixteen
 ```
 
-## Responsabilita per layer
+#### Responsabilita per layer
 
-### Cms
+##### Cms
 Responsabile di:
 - struttura della pagina
 - elenco e ordine dei blocchi
 - dati associati ai blocchi
 - contratto CMS-driven della homepage
 
-### Theme Sixteen
+##### Theme Sixteen
 Responsabile di:
 - layout pubblico
 - resa visuale finale
 - tipografia, spacing, dimensioni, allineamenti
 - behaviour JS leggero necessario alla parity visuale
 
-## Parity con Design Comuni
+#### Parity con Design Comuni
 
 Per il lavoro corrente, la distinzione e' fondamentale:
 
 - se la differenza riguarda la **struttura del body**, controllare prima il JSON e il routing Folio
 - se la differenza riguarda la **resa visiva**, lavorare in `Themes/Sixteen/resources/css/app.css` e `Themes/Sixteen/resources/js/app.js`
 
-## Documenti collegati
+#### Documenti collegati
 
-### Cms
-- [../design-comuni-homepage.md](raccolta-interfaccia-parte-a.md#design-comuni-homepage-2a31d35a15)
+##### Cms
+- [../design-comuni-homepage.md](raccolta-interfaccia.md#design-comuni-homepage-2a31d35a15)
 - [../00-index.md](../../00-index.md)
 
-### Theme Sixteen
-- [../../../../Themes/Sixteen/docs/design-comuni/00-index.md](../../../../Themes/Sixteen/docs/design-comuni/00-index.md)
+##### Theme Sixteen
+- [../../../../Themes/Sixteen/docs/design-comuni/00-index.md](../../../../../Themes/Sixteen/docs/design-comuni/00-index.md)
+- [../../../../Themes/Sixteen/docs/design-comuni/homepage-structure-diff-2026-04-02.md](../../../../../Themes/Sixteen/docs/design-comuni/homepage-structure-diff-2026-04-02.md)
+- [../../../../Themes/Sixteen/docs/design-comuni/work-plan.md](../../../../../Themes/Sixteen/docs/design-comuni/work-plan.md)
+- [../../../../Themes/Sixteen/docs/design-comuni/screenshots/homepage-visual-pass-2026-04-02.md](../../../../../Themes/Sixteen/docs/design-comuni/screenshots/homepage-visual-pass-2026-04-02.md)
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
 - [../../../../Themes/Sixteen/docs/design-comuni/homepage-structure-diff.md](../../../../Themes/Sixteen/docs/design-comuni/homepage-structure-diff.md)
-- [../../../../Themes/Sixteen/docs/design-comuni/work-plan.md](../../../../Themes/Sixteen/docs/design-comuni/work-plan.md)
-- [../../../../Themes/Sixteen/docs/design-comuni/screenshots/homepage-visual-pass-2026-04-02.md](../../../../Themes/Sixteen/docs/design-comuni/screenshots/homepage-visual-pass-2026-04-02.md)
+~~~~~~
+
+</details>
 
 
 <a id="structure-21124eb80b"></a>
 
-## structure
+## Struttura del Modulo CMS
 
-Fonte `architecture/structure.md`
+Fonte `architecture/structure.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "structure"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-11-23
-qmd: "structure"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Struttura del Modulo CMS
-
-## Directory Principali
+#### Directory Principali
 
 ```
 Modules/Cms/
@@ -548,7 +446,7 @@ Modules/Cms/
 └── docs/                  # Documentazione del modulo
 ```
 
-## Convenzioni
+#### Convenzioni
 
 1. **Namespace**
    - Tutte le classi devono usare il namespace `Modules\Cms`
@@ -589,7 +487,7 @@ Modules/Cms/
    - Devono usare il prefisso `cms::`
    - Devono supportare italiano e inglese
 
-## Spostamenti Necessari
+#### Spostamenti Necessari
 
 1. Spostare i contenuti da:
    - `View/` → `resources/views/`
@@ -612,33 +510,33 @@ Modules/Cms/
 5. Aggiornare i riferimenti nelle views
 6. Aggiornare i riferimenti nelle routes
 
-## Collegamenti Bidirezionali
-- [README](readme.md) - Documentazione principale del modulo
-- [Architettura](raccolta-architettura.md#architecture-177dd4024e) - Architettura del sistema CMS
-- [Struttura Moduli Laravel](raccolta-funzionalita-parte-f.md#struttura-moduli-laravel-0fbffcaeac) - Struttura standard dei moduli Laravel
+#### Collegamenti Bidirezionali
+- [README](../../architecture/README.md) - Documentazione principale del modulo
+- [Architettura](../../architecture/architecture.md) - Architettura del sistema CMS
+- [Struttura Moduli Laravel](raccolta-funzionalita-parte-b.md#struttura-moduli-laravel-0fbffcaeac) - Struttura standard dei moduli Laravel
 - [Namespace Moduli](namespace-moduli-laravel-<nome progetto>.md) - Convenzioni di namespace
-- [Struttura Route e Viste](raccolta-funzionalita-parte-f.md#struttura-route-e-viste-e3daab1f2c) - Organizzazione di route e viste
+- [Struttura Route e Viste](raccolta-funzionalita-parte-b.md#struttura-route-e-viste-e3daab1f2c) - Organizzazione di route e viste
 
-## Vedi Anche
+#### Vedi Anche
 - [Modulo Xot](../../../../Xot/docs/README.md) - Struttura base dei moduli
 - [Documentazione Laravel](https://laravel.com/docs/structure.html) - Struttura standard Laravel
-## Collegamenti tra versioni di structure.md
-* [structure.md](bashscripts/docs/structure.md)
-* [structure.md](../../../../Gdpr/docs/wiki/reference/raccolta-funzionalita-parte-c.md#structure-762facfb81)
-* [structure.md](../../../../Notify/docs/wiki/reference/raccolta-funzionalita.md#structure-762facfb81)
-* [structure.md](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#structure-762facfb81)
-* [structure.md](laravel/modules/xot/docs/base/structure.md)
-* [structure.md](../../../../Xot/docs/wiki/reference/raccolta-strumenti.md#structure-9779617b16)
-* [structure.md](../../../../User/docs/wiki/reference/raccolta-funzionalita.md#structure-762facfb81)
-* [structure.md](../../../../UI/docs/wiki/reference/raccolta-funzionalita-parte-c.md#structure-762facfb81)
-* [structure.md](../../../../Lang/docs/wiki/reference/raccolta-funzionalita-parte-d.md#structure-762facfb81)
-* [structure.md](../../../../Job/docs/wiki/reference/raccolta-funzionalita-parte-c.md#structure-762facfb81)
-* [structure.md](../../../../Media/docs/wiki/reference/raccolta-funzionalita-parte-b.md#structure-762facfb81)
-* [structure.md](../../../Tenant/docs/structure.md)
-* [structure.md](../../../../Activity/docs/wiki/reference/raccolta-funzionalita-parte-b.md#structure-762facfb81)
-* [structure.md](laravel/modules/cms/docs/structure.md)
-* [structure.md](raccolta-interfaccia-parte-c.md#structure-2200f7bb08)
-* [structure.md](raccolta-interfaccia-parte-a.md#structure-ea3521961a)
+#### Collegamenti tra versioni di structure.md
+* [structure.md](../../architecture/bashscripts/docs/structure.md)
+* [structure.md](../../architecture/laravel/modules/gdpr/docs/structure.md)
+* [structure.md](../../architecture/laravel/modules/notify/docs/structure.md)
+* [structure.md](../../architecture/laravel/modules/xot/docs/structure.md)
+* [structure.md](../../architecture/laravel/modules/xot/docs/base/structure.md)
+* [structure.md](../../architecture/laravel/modules/xot/docs/config/structure.md)
+* [structure.md](../../architecture/laravel/modules/user/docs/structure.md)
+* [structure.md](../../architecture/laravel/modules/ui/docs/structure.md)
+* [structure.md](../../architecture/laravel/modules/lang/docs/structure.md)
+* [structure.md](../../architecture/laravel/modules/job/docs/structure.md)
+* [structure.md](../../architecture/laravel/modules/media/docs/structure.md)
+* [structure.md](../../architecture/laravel/modules/tenant/docs/structure.md)
+* [structure.md](../../architecture/laravel/modules/activity/docs/structure.md)
+* [structure.md](../../architecture/laravel/modules/cms/docs/structure.md)
+* [structure.md](../../architecture/laravel/modules/cms/docs/themes/structure.md)
+* [structure.md](../../architecture/laravel/modules/cms/docs/components/structure.md)
 
 
 <a id="architecture-xotdata-pattern-errore-critico-risolto-3988141bac"></a>
@@ -647,202 +545,12 @@ Modules/Cms/
 
 Fonte `architecture-xotdata-pattern-errore-critico-risolto.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Architettura XotData Pattern - Errore Critico Risolto e Analisi Approfondita](../argomenti/dati.md#architecture-xotdata-pattern-1-5997714b26). Originale: `git show f6c6bfbc93:laravel/Modules/Cms/docs/wiki/reference/raccolta-architettura.md`.
 
-~~~yaml
-title: "architecture xotdata pattern 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "architecture xotdata pattern 1"
-issues: []
-discussions: []
-status: draft
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Architettura XotData Pattern - Errore Critico Risolto e Analisi Approfondita
-
-## 🚨 **Errore Grave Identificato e Risolto**
-
-### **Problema Architetturale Iniziale**
-Durante lo sviluppo del LoginTest è stato commesso un **errore architetturale grave**:
-
-```php
-// ❌ ERRORE CRITICO - ACCOPPIAMENTO DIRETTO VIETATO!
-use Modules\<main module>\Models\User;
-
-/** @var User $user */
-$user = User::factory()->create([...]);
-```
-
-### **Secondo Errore: Analisi Superficiale**
-Successivamente è stato commesso un **errore di analisi superficiale**:
-- **Mescolato** test di pagina con test di widget
-- **Ignorato** la struttura esistente di test già corretti
-- **Non approfondito** la comprensione del sistema prima di agire
-
-## 🧠 **Struttura Corretta del Sistema <main module>**
-
-### **Architettura di Autenticazione**
-```
-1. PAGINA LOGIN (/it/auth/login):
-   - Route: Laravel Folio automatico
-   - Template: laravel/Themes/One/resources/views/pages/auth/login.blade.php
-   - Component: Volt component inline
-   - Test: LoginTest.php (pagina/integrazione)
-
-2. WIDGET LOGIN (Livewire):
-   - Classe: Modules\User\Filament\Widgets\Auth\LoginWidget
-   - Metodo: login()
-   - Test: LoginWidgetTest.php (widget/unità)
-
-3. ALTRI COMPONENT:
-   - Modules\User\Http\Livewire\Auth\Login (componente Livewire)
-   - Modules\Cms\Http\Volt\LoginComponent (componente Volt)
-```
-
-### **Struttura Test Corretta**
-
-#### **Test Esistenti (Corretti)**
-```php
-// laravel/Modules/User/tests/Feature/Filament/Widgets/LoginWidgetTest.php
-- Test del widget Livewire LoginWidget
-- Test delle validazioni del form
-- Test dell'autenticazione via widget
-
-// laravel/Modules/Cms/tests/Feature/Auth/AuthenticationTest.php
-- Test dell'autenticazione Volt
-- Test della pagina /it/auth/login
-
-// laravel/Modules/Cms/tests/Unit/DashboardTest.php
-- Test delle rotte base
-- Test che /it/login renderizzi la vista corretta
-```
-
-#### **Correzione Necessaria**
-```php
-// LoginTest.php → SOLO test della pagina /it/auth/login
-// LoginWidgetTest.php → SOLO test del widget Livewire
-```
-
-## ✅ **Pattern XotData Corretto (Riconfermato)**
-
-### **Soluzione Implementata**
-```php
-// ✅ PATTERN CORRETTO
-use Modules\Xot\Contracts\UserContract;
-use Modules\Xot\Datas\XotData;
-
-// Helper function per ottenere classe User dinamica
-function getUserClass(): string
-{
-    return XotData::make()->getUserClass();
-}
-
-// Creazione utente via XotData pattern
-function createTestUser(array $attributes = []): UserContract
-{
-    $userClass = getUserClass();
-    $defaultData = [
-        'email' => fake()->unique()->safeEmail(),
-        'password' => Hash::make('password123'),
-        'name' => fake()->name(),
-    ];
-
-    $userData = array_merge($defaultData, $attributes);
-
-    /** @var UserContract&\Illuminate\Database\Eloquent\Model $user */
-    $user = $userClass::factory()->create($userData);
-
-    return $user;
-}
-```
-
-### **Vantaggi del Pattern XotData**
-1. **Disaccoppiamento**: Cms non conosce <main module>
-2. **Configurabilità**: User class dinamica da config
-3. **Multi-tenancy**: Supporto tenant differenti
-4. **Testabilità**: Test indipendenti dai moduli specifici
-
-## 📚 **Lezioni Apprese**
-
-### **Errori da NON Ripetere**
-1. **MAI** importare direttamente modelli tra moduli
-2. **MAI** fare analisi superficiali senza approfondire
-3. **MAI** ignorare la struttura esistente di test
-4. **MAI** mescolare test di integrazione con test di unità
-
-### **Approccio Corretto**
-1. **SEMPRE** studiare la documentazione esistente
-2. **SEMPRE** verificare test già implementati
-3. **SEMPRE** separare test di pagina da test di widget
-4. **SEMPRE** usare XotData per risoluzioni dinamiche
-5. **SEMPRE** fare analisi approfondita prima di agire
-
-### **Checklist Architetturale**
-- [ ] Test separati per pagina vs widget
-- [ ] Pattern XotData per creazione utenti
-- [ ] Nessun import diretto tra moduli
-- [ ] Struttura esistente rispettata e migliorata
-- [ ] Documentazione aggiornata e collegata
-
-## 🔄 **Processo di Correzione**
-
-### **Fase 1: Riconoscimento Errore**
-- Identificato accoppiamento diretto Cms → <main module>
-- Riconosciuto pattern XotData violato
-
-### **Fase 2: Analisi Superficiale (Errore)**
-- Mescolato test pagina/widget
-- Ignorato struttura esistente
-- Non approfondito comprensione sistema
-
-### **Fase 3: Analisi Approfondita (Correzione)**
-- Studio documentazione Folio/Volt
-- Verifica test esistenti
-- Comprensione struttura routing localizzato
-- Identificazione pattern corretti
-
-### **Fase 4: Implementazione Corretta**
-- Separazione LoginTest.php vs LoginWidgetTest.php
-- Pattern XotData mantenuto
-- Struttura esistente rispettata
-
-## 📖 **Documentazione di Riferimento**
-
-### **Pattern XotData**
-- [docs/xotdata-architecture-critical-error-fix.md](../../../docs/xotdata-architecture-critical-error-fix.md)
-- [laravel/Modules/Xot/docs/architecture-violations-and-fixes.md](../../../../Xot/docs/wiki/reference/raccolta-architettura.md#architecture-violations-and-fixes-e4e01d4eb6)
-
-### **Struttura Testing**
-- [laravel/Modules/User/tests/Feature/Filament/Widgets/LoginWidgetTest.php](../../../../User/tests/Feature/Filament/Widgets/LoginWidgetTest.php)
-- [laravel/Modules/Cms/tests/Feature/Auth/AuthenticationTest.php](../../../tests/Feature/Auth/AuthenticationTest.php)
-
-### **Sistema Folio/Volt**
-- [laravel/Themes/One/docs/folio-pages.md](../../../Themes/One/docs/folio-pages.md)
-- [laravel/Themes/One/docs/routing_with_folio_volt.md](../../../Themes/One/docs/routing_with_folio_volt.md)
-
-## 🎯 **Obiettivo Finale**
-
-**Test Structure Corretta**:
-```
-LoginTest.php → Pagina /it/auth/login (Folio/Volt)
-├── Rendering della pagina
-├── Validazione form
-├── Processo autenticazione
-└── Gestione errori
-
-LoginWidgetTest.php → Widget Livewire
-├── Rendering widget
-├── Validazione campi
-├── Metodi del widget
-└── Interazioni specifiche
-```
-
-*Ultimo aggiornamento: Dicembre 2024 - Analisi completa e correzione pattern*
+**Architettura XotData Pattern - Errore Critico Risolto e Analisi Approfondita**
 
 
 <a id="architecture-xotdata-pattern-errore-critico-34ddabc298"></a>
@@ -851,202 +559,7 @@ LoginWidgetTest.php → Widget Livewire
 
 Fonte `architecture-xotdata-pattern-errore-critico.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "architecture xotdata pattern 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "architecture xotdata pattern 1"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Architettura XotData Pattern - Errore Critico Risolto e Analisi Approfondita
-
-## 🚨 **Errore Grave Identificato e Risolto**
-
-### **Problema Architetturale Iniziale**
-Durante lo sviluppo del LoginTest è stato commesso un **errore architetturale grave**:
-
-```php
-// ❌ ERRORE CRITICO - ACCOPPIAMENTO DIRETTO VIETATO!
-use Modules\<main module>\Models\User;
-
-/** @var User $user */
-$user = User::factory()->create([...]);
-```
-
-### **Secondo Errore: Analisi Superficiale**
-Successivamente è stato commesso un **errore di analisi superficiale**:
-- **Mescolato** test di pagina con test di widget
-- **Ignorato** la struttura esistente di test già corretti
-- **Non approfondito** la comprensione del sistema prima di agire
-
-## 🧠 **Struttura Corretta del Sistema <main module>**
-
-### **Architettura di Autenticazione**
-```
-1. PAGINA LOGIN (/it/auth/login):
-   - Route: Laravel Folio automatico
-   - Template: laravel/Themes/One/resources/views/pages/auth/login.blade.php
-   - Component: Volt component inline
-   - Test: LoginTest.php (pagina/integrazione)
-
-2. WIDGET LOGIN (Livewire):
-   - Classe: Modules\User\Filament\Widgets\Auth\LoginWidget
-   - Metodo: login()
-   - Test: LoginWidgetTest.php (widget/unità)
-
-3. ALTRI COMPONENT:
-   - Modules\User\Http\Livewire\Auth\Login (componente Livewire)
-   - Modules\Cms\Http\Volt\LoginComponent (componente Volt)
-```
-
-### **Struttura Test Corretta**
-
-#### **Test Esistenti (Corretti)**
-```php
-// laravel/Modules/User/tests/Feature/Filament/Widgets/LoginWidgetTest.php
-- Test del widget Livewire LoginWidget
-- Test delle validazioni del form
-- Test dell'autenticazione via widget
-
-// laravel/Modules/Cms/tests/Feature/Auth/AuthenticationTest.php
-- Test dell'autenticazione Volt
-- Test della pagina /it/auth/login
-
-// laravel/Modules/Cms/tests/Unit/DashboardTest.php
-- Test delle rotte base
-- Test che /it/login renderizzi la vista corretta
-```
-
-#### **Correzione Necessaria**
-```php
-// LoginTest.php → SOLO test della pagina /it/auth/login
-// LoginWidgetTest.php → SOLO test del widget Livewire
-```
-
-## ✅ **Pattern XotData Corretto (Riconfermato)**
-
-### **Soluzione Implementata**
-```php
-// ✅ PATTERN CORRETTO
-use Modules\Xot\Contracts\UserContract;
-use Modules\Xot\Datas\XotData;
-
-// Helper function per ottenere classe User dinamica
-function getUserClass(): string
-{
-    return XotData::make()->getUserClass();
-}
-
-// Creazione utente via XotData pattern
-function createTestUser(array $attributes = []): UserContract
-{
-    $userClass = getUserClass();
-    $defaultData = [
-        'email' => fake()->unique()->safeEmail(),
-        'password' => Hash::make('password123'),
-        'name' => fake()->name(),
-    ];
-
-    $userData = array_merge($defaultData, $attributes);
-
-    /** @var UserContract&\Illuminate\Database\Eloquent\Model $user */
-    $user = $userClass::factory()->create($userData);
-
-    return $user;
-}
-```
-
-### **Vantaggi del Pattern XotData**
-1. **Disaccoppiamento**: Cms non conosce <main module>
-2. **Configurabilità**: User class dinamica da config
-3. **Multi-tenancy**: Supporto tenant differenti
-4. **Testabilità**: Test indipendenti dai moduli specifici
-
-## 📚 **Lezioni Apprese**
-
-### **Errori da NON Ripetere**
-1. **MAI** importare direttamente modelli tra moduli
-2. **MAI** fare analisi superficiali senza approfondire
-3. **MAI** ignorare la struttura esistente di test
-4. **MAI** mescolare test di integrazione con test di unità
-
-### **Approccio Corretto**
-1. **SEMPRE** studiare la documentazione esistente
-2. **SEMPRE** verificare test già implementati
-3. **SEMPRE** separare test di pagina da test di widget
-4. **SEMPRE** usare XotData per risoluzioni dinamiche
-5. **SEMPRE** fare analisi approfondita prima di agire
-
-### **Checklist Architetturale**
-- [ ] Test separati per pagina vs widget
-- [ ] Pattern XotData per creazione utenti
-- [ ] Nessun import diretto tra moduli
-- [ ] Struttura esistente rispettata e migliorata
-- [ ] Documentazione aggiornata e collegata
-
-## 🔄 **Processo di Correzione**
-
-### **Fase 1: Riconoscimento Errore**
-- Identificato accoppiamento diretto Cms → <main module>
-- Riconosciuto pattern XotData violato
-
-### **Fase 2: Analisi Superficiale (Errore)**
-- Mescolato test pagina/widget
-- Ignorato struttura esistente
-- Non approfondito comprensione sistema
-
-### **Fase 3: Analisi Approfondita (Correzione)**
-- Studio documentazione Folio/Volt
-- Verifica test esistenti
-- Comprensione struttura routing localizzato
-- Identificazione pattern corretti
-
-### **Fase 4: Implementazione Corretta**
-- Separazione LoginTest.php vs LoginWidgetTest.php
-- Pattern XotData mantenuto
-- Struttura esistente rispettata
-
-## 📖 **Documentazione di Riferimento**
-
-### **Pattern XotData**
-- [docs/xotdata-architecture-critical-error-fix.md](../../../../docs/xotdata-architecture-critical-error-fix.md)
-- [laravel/Modules/Xot/docs/architecture-violations-and-fixes.md](../../../../Xot/docs/wiki/reference/raccolta-architettura.md#architecture-violations-and-fixes-e4e01d4eb6)
-
-### **Struttura Testing**
-- [laravel/Modules/User/tests/Feature/Filament/Widgets/LoginWidgetTest.php](../../../../User/tests/Feature/Filament/Widgets/LoginWidgetTest.php)
-- [laravel/Modules/Cms/tests/Feature/Auth/AuthenticationTest.php](../../../tests/Feature/Auth/AuthenticationTest.php)
-
-### **Sistema Folio/Volt**
-- [laravel/Themes/One/docs/folio-pages.md](../../../themes/one/docs/folio-pages.md)
-- [laravel/Themes/One/docs/routing_with_folio_volt.md](../../../themes/one/docs/routing_with_folio_volt.md)
-
-## 🎯 **Obiettivo Finale**
-
-**Test Structure Corretta**:
-```
-LoginTest.php → Pagina /it/auth/login (Folio/Volt)
-├── Rendering della pagina
-├── Validazione form
-├── Processo autenticazione
-└── Gestione errori
-
-LoginWidgetTest.php → Widget Livewire
-├── Rendering widget
-├── Validazione campi
-├── Metodi del widget
-└── Interazioni specifiche
-```
-
-*
+Testo uguale o quasi a [Architettura XotData Pattern - Errore Critico Risolto e Analisi Approfondita](../argomenti/dati.md#architecture-xotdata-pattern-1-5997714b26), [architecture xotdata pattern 1](#architecture-xotdata-pattern-errore-critico-risolto-3988141bac). Originale: `git show f6c6bfbc93:laravel/Modules/Cms/docs/wiki/reference/raccolta-architettura.md`.
 
 
 <a id="architecture-xotdata-pattern-b7011985da"></a>
@@ -1055,226 +568,26 @@ LoginWidgetTest.php → Widget Livewire
 
 Fonte `architecture-xotdata-pattern.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Architettura XotData Pattern - Errore Critico Risolto e Analisi Approfondita](../argomenti/dati.md#architecture-xotdata-pattern-1-5997714b26), [architecture xotdata pattern 1](#architecture-xotdata-pattern-errore-critico-risolto-3988141bac). Originale: `git cat-file -p 7e3d12ba01b680bb3703516bca2c57c583db5a44`.
 
-~~~yaml
-title: "architecture xotdata pattern"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "architecture xotdata pattern"
-issues: []
-discussions: []
-status: draft
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Architettura XotData Pattern - Errore Critico Risolto e Analisi Approfondita
+**Pattern XotData**
 
-## 🚨 **Errore Grave Identificato e Risolto**
-
-### **Problema Architetturale Iniziale**
-Durante lo sviluppo del LoginTest è stato commesso un **errore architetturale grave**:
-
-```php
-// ❌ ERRORE CRITICO - ACCOPPIAMENTO DIRETTO VIETATO!
-use Modules\<main module>\Models\User;
-
-/** @var User $user */
-$user = User::factory()->create([...]);
-```
-
-### **Secondo Errore: Analisi Superficiale**
-Successivamente è stato commesso un **errore di analisi superficiale**:
-- **Mescolato** test di pagina con test di widget
-- **Ignorato** la struttura esistente di test già corretti
-- **Non approfondito** la comprensione del sistema prima di agire
-
-## 🧠 **Struttura Corretta del Sistema <main module>**
-
-### **Architettura di Autenticazione**
-```
-1. PAGINA LOGIN (/it/auth/login):
-   - Route: Laravel Folio automatico
-   - Template: laravel/Themes/One/resources/views/pages/auth/login.blade.php
-   - Component: Volt component inline
-   - Test: LoginTest.php (pagina/integrazione)
-
-2. WIDGET LOGIN (Livewire):
-   - Classe: Modules\User\Filament\Widgets\Auth\LoginWidget
-   - Metodo: login()
-   - Test: LoginWidgetTest.php (widget/unità)
-
-3. ALTRI COMPONENT:
-   - Modules\User\Http\Livewire\Auth\Login (componente Livewire)
-   - Modules\Cms\Http\Volt\LoginComponent (componente Volt)
-```
-
-### **Struttura Test Corretta**
-
-#### **Test Esistenti (Corretti)**
-```php
-// laravel/Modules/User/tests/Feature/Filament/Widgets/LoginWidgetTest.php
-- Test del widget Livewire LoginWidget
-- Test delle validazioni del form
-- Test dell'autenticazione via widget
-
-// laravel/Modules/Cms/tests/Feature/Auth/AuthenticationTest.php
-- Test dell'autenticazione Volt
-- Test della pagina /it/auth/login
-
-// laravel/Modules/Cms/tests/Unit/DashboardTest.php
-- Test delle rotte base
-- Test che /it/login renderizzi la vista corretta
-```
-
-#### **Correzione Necessaria**
-```php
-// LoginTest.php → SOLO test della pagina /it/auth/login
-// LoginWidgetTest.php → SOLO test del widget Livewire
-```
-
-## ✅ **Pattern XotData Corretto (Riconfermato)**
-
-### **Soluzione Implementata**
-```php
-// ✅ PATTERN CORRETTO
-use Modules\Xot\Contracts\UserContract;
-use Modules\Xot\Datas\XotData;
-
-// Helper function per ottenere classe User dinamica
-function getUserClass(): string
-{
-    return XotData::make()->getUserClass();
-}
-
-// Creazione utente via XotData pattern
-function createTestUser(array $attributes = []): UserContract
-{
-    $userClass = getUserClass();
-    $defaultData = [
-        'email' => fake()->unique()->safeEmail(),
-        'password' => Hash::make('password123'),
-        'name' => fake()->name(),
-    ];
-
-    $userData = array_merge($defaultData, $attributes);
-
-    /** @var UserContract&\Illuminate\Database\Eloquent\Model $user */
-    $user = $userClass::factory()->create($userData);
-
-    return $user;
-}
-```
-
-### **Vantaggi del Pattern XotData**
-1. **Disaccoppiamento**: Cms non conosce <main module>
-2. **Configurabilità**: User class dinamica da config
-3. **Multi-tenancy**: Supporto tenant differenti
-4. **Testabilità**: Test indipendenti dai moduli specifici
-
-## 📚 **Lezioni Apprese**
-
-### **Errori da NON Ripetere**
-1. **MAI** importare direttamente modelli tra moduli
-2. **MAI** fare analisi superficiali senza approfondire
-3. **MAI** ignorare la struttura esistente di test
-4. **MAI** mescolare test di integrazione con test di unità
-
-### **Approccio Corretto**
-1. **SEMPRE** studiare la documentazione esistente
-2. **SEMPRE** verificare test già implementati
-3. **SEMPRE** separare test di pagina da test di widget
-4. **SEMPRE** usare XotData per risoluzioni dinamiche
-5. **SEMPRE** fare analisi approfondita prima di agire
-
-### **Checklist Architetturale**
-- [ ] Test separati per pagina vs widget
-- [ ] Pattern XotData per creazione utenti
-- [ ] Nessun import diretto tra moduli
-- [ ] Struttura esistente rispettata e migliorata
-- [ ] Documentazione aggiornata e collegata
-
-## 🔄 **Processo di Correzione**
-
-### **Fase 1: Riconoscimento Errore**
-- Identificato accoppiamento diretto Cms → <main module>
-- Riconosciuto pattern XotData violato
-
-### **Fase 2: Analisi Superficiale (Errore)**
-- Mescolato test pagina/widget
-- Ignorato struttura esistente
-- Non approfondito comprensione sistema
-
-### **Fase 3: Analisi Approfondita (Correzione)**
-- Studio documentazione Folio/Volt
-- Verifica test esistenti
-- Comprensione struttura routing localizzato
-- Identificazione pattern corretti
-
-### **Fase 4: Implementazione Corretta**
-- Separazione LoginTest.php vs LoginWidgetTest.php
-- Pattern XotData mantenuto
-- Struttura esistente rispettata
-
-## 📖 **Documentazione di Riferimento**
-
-### **Pattern XotData**
-- [docs/xotdata-architecture-critical-error-fix.md](../../../../docs/project/xotdata-architecture-critical-error-fix.md)
 - [laravel/Modules/Xot/project_docs/architecture-violations-and-fixes.md](../../../../Xot/docs/wiki/reference/raccolta-architettura.md#architecture-violations-and-fixes-e4e01d4eb6)
 
-### **Struttura Testing**
-- [laravel/Modules/User/tests/Feature/Filament/Widgets/LoginWidgetTest.php](../../../../User/tests/Feature/Filament/Widgets/LoginWidgetTest.php)
-- [laravel/Modules/Cms/tests/Feature/Auth/AuthenticationTest.php](../../../tests/Feature/Auth/AuthenticationTest.php)
+**Sistema Folio/Volt**
 
-### **Sistema Folio/Volt**
 - [laravel/Themes/One/project_docs/folio-pages.md](../../../themes/one/project_docs/folio-pages.md)
 - [laravel/Themes/One/project_docs/routing_with_folio_volt.md](../../../themes/one/project_docs/routing_with_folio_volt.md)
-
-## 🎯 **Obiettivo Finale**
-
-**Test Structure Corretta**:
-```
-LoginTest.php → Pagina /it/auth/login (Folio/Volt)
-├── Rendering della pagina
-├── Validazione form
-├── Processo autenticazione
-└── Gestione errori
-
-LoginWidgetTest.php → Widget Livewire
-├── Rendering widget
-├── Validazione campi
-├── Metodi del widget
-└── Interazioni specifiche
-```
 
 
 <a id="architecture-xotdata-97b0383fed"></a>
 
 ## architecture xotdata
 
-Fonte `architecture-xotdata.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "architecture xotdata"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "architecture xotdata"
-issues: []
-discussions: []
-module: theme
-topic: architecture-xotdata
-canonical: ../../../Themes/docs/shared-components/architecture-xotdata-pattern.md
-status: stub
-~~~
-
-</details>
+Fonte `architecture-xotdata.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/architecture-xotdata-pattern.md
 
@@ -1313,22 +626,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/architecture
 ## block data flow
 
 Fonte `block-data-flow.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "block data flow"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "block data flow"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Block Data Flow Architecture
 
@@ -1400,22 +697,6 @@ The CMS module registers a `pub_theme` view namespace that dynamically points to
 ## blockdata implementation
 
 Fonte `blockdata-implementation.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "blockdata implementation"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "blockdata implementation"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # BlockData: Auto-Detection and Rendering
 
@@ -1538,22 +819,6 @@ $data = ['container0' => 'events', 'slug0' => '2025', 'container1' => 'talk', 's
 
 Fonte `blocks/actions.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "actions"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "actions"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Actions Block
 
 Il blocco Actions è utilizzato per creare gruppi di pulsanti o link di azione, con supporto per diversi stili e tipi di pulsanti.
@@ -1638,8 +903,8 @@ Builder::make('content')
 
 ## Collegamenti
 
-- [Documentazione Filament Forms](raccolta-interfaccia-parte-b.md#filament-forms-ba84d9ab89)
-- [UI Components](raccolta-interfaccia-parte-a.md#components-000ec40866)
+- [Documentazione Filament Forms](raccolta-interfaccia-parte-a.md#filament-forms-ba84d9ab89)
+- [UI Components](raccolta-interfaccia.md#components-000ec40866)
 - [Best Practices UX](../ui/ux-guidelines.md)
 - [Accessibilità](../ui/accessibility.md)
 
@@ -1650,170 +915,12 @@ Builder::make('content')
 
 Fonte `content-blocks-architecture-nome-progetto.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Architettura Content Blocks - <nome progetto>](../argomenti/contenuti-e-blocchi.md#content-blocks-architecture-1-baeb7aecd9). Originale: `git show f6c6bfbc93:laravel/Modules/Cms/docs/wiki/reference/raccolta-architettura.md`.
 
-~~~yaml
-title: "content blocks architecture 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "content blocks architecture 1"
-issues: []
-discussions: []
-status: draft
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Architettura Content Blocks - <nome progetto>
-
-## Panoramica Architetturale
-
-Il sistema Content Blocks di <nome progetto> implementa un'architettura modulare basata su:
-
-1. **Filament Builder** - Per la gestione dinamica dei blocchi nell'admin
-2. **JSON Configuration** - Per la persistenza della struttura delle pagine
-3. **Blade Components** - Per il rendering dei blocchi nel tema
-4. **Spatie Laravel Data** - Per la validazione e tipizzazione dei dati
-
-## Flusso di Dati
-
-```
-Admin Interface (Filament Builder)
-         ↓
-    JSON Storage (config/local/<nome progetto>/database/content/pages/)
-         ↓
-    Page Model (Modules/Cms/Models/Page.php)
-         ↓
-    BlockData Processing (Modules/Cms/Datas/BlockData.php)
-         ↓
-    Theme Rendering (Themes/One/resources/views/components/blocks/)
-         ↓
-    Final HTML Output
-```
-
-## Componenti Principali
-
-### 1. Configurazione JSON
-- **Posizione**: `config/local/<nome progetto>/database/content/pages/`
-- **Formato**: Struttura multilingua con content_blocks, sidebar_blocks, footer_blocks
-- **Validazione**: Ogni blocco deve specificare type, data e view valida
-
-### 2. BlockData (Spatie Laravel Data)
-```php
-class BlockData extends Data implements Wireable
-{
-    public string $type;     // Tipo di blocco (hero, feature_sections, widget, etc.)
-    public array $data;      // Dati specifici del blocco
-    public string $view;     // Vista Blade da renderizzare
-}
-```
-
-### 3. Sistema di View
-- **Namespace**: `pub_theme::components.blocks.category.view_name`
-- **Struttura**: Organizzate per categoria (hero, feature_sections, widget, etc.)
-- **Fallback**: Vista di default per blocchi non trovati
-
-## Integrazione con Filament
-
-### Builder Configuration
-Il sistema utilizza il Filament Builder per permettere la composizione dinamica delle pagine:
-
-```php
-Builder::make('content_blocks')
-    ->blocks([
-        Builder\Block::make('hero')
-            ->schema([/* campi specifici */]),
-        Builder\Block::make('feature_sections')
-            ->schema([/* campi specifici */]),
-        // Altri blocchi...
-    ])
-```
-
-### Vantaggi del Builder
-- **Drag & Drop**: Riordinamento intuitivo dei blocchi
-- **Validazione**: Controllo automatico dei dati inseriti
-- **Preview**: Anteprima dei blocchi durante la modifica
-- **Versioning**: Gestione delle versioni delle pagine
-
-## Pattern di Estensibilità
-
-### Aggiunta di Nuovi Blocchi
-1. Creare la vista Blade in `Themes/One/resources/views/components/blocks/category/`
-2. Aggiungere la configurazione nel Builder di Filament
-3. Documentare il nuovo tipo di blocco
-4. Testare il rendering e la validazione
-
-### Personalizzazione per Tenant
-- Ogni tenant può avere configurazioni JSON separate
-- Le viste possono essere sovrascritte per tenant specifici
-- Supporto per configurazioni multilingua
-
-## Best Practices Architetturali
-
-### 1. Separazione delle Responsabilità
-- **JSON**: Solo configurazione e dati
-- **BlockData**: Validazione e tipizzazione
-- **Blade Views**: Solo presentazione
-- **Filament Builder**: Solo interfaccia admin
-
-### 2. Principi SOLID
-- **Single Responsibility**: Ogni blocco ha un solo scopo
-- **Open/Closed**: Estensibile senza modificare il core
-- **Dependency Inversion**: Dipendenze tramite interfacce
-
-### 3. Performance
-- **Lazy Loading**: Caricamento on-demand delle viste
-- **Caching**: Cache delle configurazioni JSON
-- **Optimized Queries**: Query efficienti per il caricamento delle pagine
-
-## Sicurezza
-
-### Validazione Input
-- Tutti i dati passano attraverso BlockData per la validazione
-- Le viste sono controllate per esistenza prima del rendering
-- Sanitizzazione automatica dei dati nelle viste Blade
-
-### Controllo Accessi
-- Integrazione con il sistema di permessi di Filament
-- Controllo degli accessi basato sui ruoli utente
-- Audit trail delle modifiche alle pagine
-
-## Monitoraggio e Debug
-
-### Logging
-- Log degli errori di vista mancante
-- Tracciamento delle modifiche ai content_blocks
-- Performance monitoring per il rendering
-
-### Debug Tools
-- Dump dei dati BlockData per troubleshooting
-- Visualizzazione della struttura JSON
-- Validazione della sintassi delle viste
-
-## Roadmap Futura
-
-### Funzionalità Pianificate
-1. **Block Templates**: Template predefiniti per blocchi comuni
-2. **A/B Testing**: Supporto per test A/B sui blocchi
-3. **Analytics Integration**: Tracciamento delle interazioni con i blocchi
-4. **Advanced Caching**: Cache intelligente basata sui contenuti
-
-### Miglioramenti Tecnici
-1. **TypeScript Support**: Tipizzazione per l'interfaccia admin
-2. **API REST**: Esposizione dei content_blocks via API
-3. **GraphQL**: Query flessibili per i dati dei blocchi
-4. **Real-time Collaboration**: Editing collaborativo delle pagine
-
-## Collegamenti
-- [Documentazione Sistema Content Blocks](raccolta-funzionalita-parte-b.md#content-blocks-system-7505df7b83)
-- [Implementazione Register Disabled](raccolta-funzionalita-parte-e.md#register-disabled-implementation-5b4c88d0f7)
-- [Implementazione BlockData](../../../app/Datas/BlockData.php)
-- [Configurazione Builder](../../../app/Filament/Resources/PageResource.php)
-- [Theme Components](../../../Themes/One/resources/views/components/blocks/)
-
-*Ultimo aggiornamento: gennaio 2025*
+**Architettura Content Blocks - <nome progetto>**
 
 
 <a id="content-blocks-architecture-saluteora-architettura-9146b02565"></a>
@@ -1822,356 +929,61 @@ Builder::make('content_blocks')
 
 Fonte `content-blocks-architecture-saluteora-architettura.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "content blocks architecture 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "content blocks architecture 1"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Architettura Content Blocks - SaluteOra
-
-## Panoramica Architetturale
-
-Il sistema Content Blocks di SaluteOra implementa un'architettura modulare basata su:
-
-1. **Filament Builder** - Per la gestione dinamica dei blocchi nell'admin
-2. **JSON Configuration** - Per la persistenza della struttura delle pagine
-3. **Blade Components** - Per il rendering dei blocchi nel tema
-4. **Spatie Laravel Data** - Per la validazione e tipizzazione dei dati
-
-## Flusso di Dati
-
-```
-Admin Interface (Filament Builder)
-         ↓
-    JSON Storage (config/local/saluteora/database/content/pages/)
-         ↓
-    Page Model (Modules/Cms/Models/Page.php)
-         ↓
-    BlockData Processing (Modules/Cms/Datas/BlockData.php)
-         ↓
-    Theme Rendering (Themes/One/resources/views/components/blocks/)
-         ↓
-    Final HTML Output
-```
-
-## Componenti Principali
-
-### 1. Configurazione JSON
-- **Posizione**: `config/local/saluteora/database/content/pages/`
-- **Formato**: Struttura multilingua con content_blocks, sidebar_blocks, footer_blocks
-- **Validazione**: Ogni blocco deve specificare type, data e view valida
-
-### 2. BlockData (Spatie Laravel Data)
-```php
-class BlockData extends Data implements Wireable
-{
-    public string $type;     // Tipo di blocco (hero, feature_sections, widget, etc.)
-    public array $data;      // Dati specifici del blocco
-    public string $view;     // Vista Blade da renderizzare
-}
-```
-
-### 3. Sistema di View
-- **Namespace**: `pub_theme::components.blocks.category.view_name`
-- **Struttura**: Organizzate per categoria (hero, feature_sections, widget, etc.)
-- **Fallback**: Vista di default per blocchi non trovati
-
-## Integrazione con Filament
-
-### Builder Configuration
-Il sistema utilizza il Filament Builder per permettere la composizione dinamica delle pagine:
-
-```php
-Builder::make('content_blocks')
-    ->blocks([
-        Builder\Block::make('hero')
-            ->schema([/* campi specifici */]),
-        Builder\Block::make('feature_sections')
-            ->schema([/* campi specifici */]),
-        // Altri blocchi...
-    ])
-```
-
-### Vantaggi del Builder
-- **Drag & Drop**: Riordinamento intuitivo dei blocchi
-- **Validazione**: Controllo automatico dei dati inseriti
-- **Preview**: Anteprima dei blocchi durante la modifica
-- **Versioning**: Gestione delle versioni delle pagine
-
-## Pattern di Estensibilità
-
-### Aggiunta di Nuovi Blocchi
-1. Creare la vista Blade in `Themes/One/resources/views/components/blocks/category/`
-2. Aggiungere la configurazione nel Builder di Filament
-3. Documentare il nuovo tipo di blocco
-4. Testare il rendering e la validazione
-
-### Personalizzazione per Tenant
-- Ogni tenant può avere configurazioni JSON separate
-- Le viste possono essere sovrascritte per tenant specifici
-- Supporto per configurazioni multilingua
-
-## Best Practices Architetturali
-
-### 1. Separazione delle Responsabilità
-- **JSON**: Solo configurazione e dati
-- **BlockData**: Validazione e tipizzazione
-- **Blade Views**: Solo presentazione
-- **Filament Builder**: Solo interfaccia admin
-
-### 2. Principi SOLID
-- **Single Responsibility**: Ogni blocco ha un solo scopo
-- **Open/Closed**: Estensibile senza modificare il core
-- **Dependency Inversion**: Dipendenze tramite interfacce
-
-### 3. Performance
-- **Lazy Loading**: Caricamento on-demand delle viste
-- **Caching**: Cache delle configurazioni JSON
-- **Optimized Queries**: Query efficienti per il caricamento delle pagine
-
-## Sicurezza
-
-### Validazione Input
-- Tutti i dati passano attraverso BlockData per la validazione
-- Le viste sono controllate per esistenza prima del rendering
-- Sanitizzazione automatica dei dati nelle viste Blade
-
-### Controllo Accessi
-- Integrazione con il sistema di permessi di Filament
-- Controllo degli accessi basato sui ruoli utente
-- Audit trail delle modifiche alle pagine
-
-## Monitoraggio e Debug
-
-### Logging
-- Log degli errori di vista mancante
-- Tracciamento delle modifiche ai content_blocks
-- Performance monitoring per il rendering
-
-### Debug Tools
-- Dump dei dati BlockData per troubleshooting
-- Visualizzazione della struttura JSON
-- Validazione della sintassi delle viste
-
-## Roadmap Futura
-
-### Funzionalità Pianificate
-1. **Block Templates**: Template predefiniti per blocchi comuni
-2. **A/B Testing**: Supporto per test A/B sui blocchi
-3. **Analytics Integration**: Tracciamento delle interazioni con i blocchi
-4. **Advanced Caching**: Cache intelligente basata sui contenuti
-
-### Miglioramenti Tecnici
-1. **TypeScript Support**: Tipizzazione per l'interfaccia admin
-2. **API REST**: Esposizione dei content_blocks via API
-3. **GraphQL**: Query flessibili per i dati dei blocchi
-4. **Real-time Collaboration**: Editing collaborativo delle pagine
-
-## Collegamenti
-- [Documentazione Sistema Content Blocks](raccolta-funzionalita-parte-b.md#content-blocks-system-7505df7b83)
-- [Implementazione Register Disabled](raccolta-funzionalita-parte-e.md#register-disabled-implementation-5b4c88d0f7)
-- [Implementazione BlockData](../../../app/Datas/BlockData.php)
-- [Configurazione Builder](../../../app/Filament/Resources/PageResource.php)
-- [Theme Components](../../../Themes/One/resources/views/components/blocks/)
-
-*Ultimo aggiornamento: gennaio 2025*
+Testo uguale o quasi a [Architettura Content Blocks - <nome progetto>](../argomenti/contenuti-e-blocchi.md#content-blocks-architecture-1-baeb7aecd9). Originale: `git show f6c6bfbc93:laravel/Modules/Cms/docs/wiki/reference/raccolta-architettura.md`.
 
 
 <a id="content-blocks-architecture-38a93a2e35"></a>
 
-## content blocks architecture
+## Architettura Content Blocks - <main module>
 
-Fonte `content-blocks-architecture.md`
+Fonte `content-blocks-architecture.md` · stato active
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Architettura Content Blocks - <nome progetto>](../argomenti/contenuti-e-blocchi.md#content-blocks-architecture-1-baeb7aecd9). Originale: `git cat-file -p 543d504fc66be14a77e2cc05477f5b8749f9652c`.
 
-~~~yaml
-title: "content blocks architecture"
-type: note
-tags: [documentation, blocks, filament-builder]
-created: 2026-09-26
-updated: 2026-10-20
-qmd: "content blocks architecture filament builder json cms"
-issues: []
-discussions: []
-status: active
-related:
-  - ./00-index.md
-  - ./scopo.md
-  - ./wiki/concepts/header-nav-block-architecture.md
-  - ./wiki/concepts/headernavblock-filament-builder.md
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Architettura Content Blocks — Cms
+**Architettura Content Blocks — Cms**
 
-Indice: [00-INDEX.md](../../00-index.md) · scopo: [scopo.md](raccolta-funzionalita-parte-f.md#scopo-5d013d0bdc).
-
+Indice: [00-INDEX.md](../../00-index.md) · scopo: [scopo.md](raccolta-funzionalita-parte-a.md#scopo-5d013d0bdc).
 **Perché:** l'admin modifica struttura e copy senza deploy; il tema solo renderizza. Filament Builder è l'editor dello schema, non un form generico.
 
-## Panoramica Architetturale
+**Panoramica Architetturale**
 
 Il sistema Content Blocks implementa un'architettura modulare basata su:
 
-1. **Filament Builder** - Per la gestione dinamica dei blocchi nell'admin
-2. **JSON Configuration** - Per la persistenza della struttura delle pagine
-3. **Blade Components** - Per il rendering dei blocchi nel tema
-4. **Spatie Laravel Data** - Per la validazione e tipizzazione dei dati
+**Flusso di Dati**
 
-## Flusso di Dati
-
-```
-Admin Interface (Filament Builder)
-         ↓
+```text
     JSON Storage (config/local/<directory progetto>/database/content/pages/)
-         ↓
-    Page Model (Modules/Cms/Models/Page.php)
-         ↓
-    BlockData Processing (Modules/Cms/Datas/BlockData.php)
-         ↓
-    Theme Rendering (Themes/One/resources/views/components/blocks/)
-         ↓
-    Final HTML Output
 ```
 
-## Componenti Principali
+**1. Configurazione JSON**
 
-### 1. Configurazione JSON
 - **Posizione**: `config/local/<directory progetto>/database/content/pages/`
-- **Formato**: Struttura multilingua con content_blocks, sidebar_blocks, footer_blocks
-- **Validazione**: Ogni blocco deve specificare type, data e view valida
 
-### 2. BlockData (Spatie Laravel Data)
-```php
-class BlockData extends Data implements Wireable
-{
-    public string $type;     // Tipo di blocco (hero, feature_sections, widget, etc.)
-    public array $data;      // Dati specifici del blocco
-    public string $view;     // Vista Blade da renderizzare
-}
-```
+**Collegamenti**
 
-### 3. Sistema di View
-- **Namespace**: `pub_theme::components.blocks.category.view_name`
-- **Struttura**: Organizzate per categoria (hero, feature_sections, widget, etc.)
-- **Fallback**: Vista di default per blocchi non trovati
+- [00-INDEX.md](../../00-index.md) · [scopo.md](raccolta-funzionalita-parte-a.md#scopo-5d013d0bdc)
+- [actions/page-resolution-pipeline.md](#page-resolution-pipeline-553d1953e7)
+- [wiki/concepts/header-nav-block-architecture.md](../argomenti/contenuti-e-blocchi.md#header-nav-block-architecture-83f93f5e4f)
+- [wiki/concepts/headernavblock-filament-builder.md](../argomenti/contenuti-e-blocchi.md#headernavblock-filament-builder-9340ce5ce3)
+- [safe.md](raccolta-funzionalita-parte-a.md#safe-5d1df0d7f5)
 
-## Integrazione con Filament
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
 
-### Builder Configuration
-Il sistema utilizza il Filament Builder per permettere la composizione dinamica delle pagine:
+~~~~~~text
+Il sistema Content Blocks di <main module> implementa un'architettura modulare basata su:
+~~~~~~
 
-```php
-Builder::make('content_blocks')
-    ->blocks([
-        Builder\Block::make('hero')
-            ->schema([/* campi specifici */]),
-        Builder\Block::make('feature_sections')
-            ->schema([/* campi specifici */]),
-        // Altri blocchi...
-    ])
-```
-
-### Vantaggi del Builder
-- **Drag & Drop**: Riordinamento intuitivo dei blocchi
-- **Validazione**: Controllo automatico dei dati inseriti
-- **Preview**: Anteprima dei blocchi durante la modifica
-- **Versioning**: Gestione delle versioni delle pagine
-
-## Pattern di Estensibilità
-
-### Aggiunta di Nuovi Blocchi
-1. Creare la vista Blade in `Themes/One/resources/views/components/blocks/category/`
-2. Aggiungere la configurazione nel Builder di Filament
-3. Documentare il nuovo tipo di blocco
-4. Testare il rendering e la validazione
-
-### Personalizzazione per Tenant
-- Ogni tenant può avere configurazioni JSON separate
-- Le viste possono essere sovrascritte per tenant specifici
-- Supporto per configurazioni multilingua
-
-## Best Practices Architetturali
-
-### 1. Separazione delle Responsabilità
-- **JSON**: Solo configurazione e dati
-- **BlockData**: Validazione e tipizzazione
-- **Blade Views**: Solo presentazione
-- **Filament Builder**: Solo interfaccia admin
-
-### 2. Principi SOLID
-- **Single Responsibility**: Ogni blocco ha un solo scopo
-- **Open/Closed**: Estensibile senza modificare il core
-- **Dependency Inversion**: Dipendenze tramite interfacce
-
-### 3. Performance
-- **Lazy Loading**: Caricamento on-demand delle viste
-- **Caching**: Cache delle configurazioni JSON
-- **Optimized Queries**: Query efficienti per il caricamento delle pagine
-
-## Sicurezza
-
-### Validazione Input
-- Tutti i dati passano attraverso BlockData per la validazione
-- Le viste sono controllate per esistenza prima del rendering
-- Sanitizzazione automatica dei dati nelle viste Blade
-
-### Controllo Accessi
-- Integrazione con il sistema di permessi di Filament
-- Controllo degli accessi basato sui ruoli utente
-- Audit trail delle modifiche alle pagine
-
-## Monitoraggio e Debug
-
-### Logging
-- Log degli errori di vista mancante
-- Tracciamento delle modifiche ai content_blocks
-- Performance monitoring per il rendering
-
-### Debug Tools
-- Dump dei dati BlockData per troubleshooting
-- Visualizzazione della struttura JSON
-- Validazione della sintassi delle viste
-
-## Roadmap Futura
-
-### Funzionalità Pianificate
-1. **Block Templates**: Template predefiniti per blocchi comuni
-2. **A/B Testing**: Supporto per test A/B sui blocchi
-3. **Analytics Integration**: Tracciamento delle interazioni con i blocchi
-4. **Advanced Caching**: Cache intelligente basata sui contenuti
-
-### Miglioramenti Tecnici
-1. **TypeScript Support**: Tipizzazione per l'interfaccia admin
-2. **API REST**: Esposizione dei content_blocks via API
-3. **GraphQL**: Query flessibili per i dati dei blocchi
-4. **Real-time Collaboration**: Editing collaborativo delle pagine
-
-## Collegamenti
-- [00-INDEX.md](../../00-index.md) · [scopo.md](raccolta-funzionalita-parte-f.md#scopo-5d013d0bdc)
-- [actions/page-resolution-pipeline.md](raccolta-architettura.md#page-resolution-pipeline-553d1953e7)
-- [wiki/concepts/header-nav-block-architecture.md](../concepts/header-nav-block-architecture.md)
-- [wiki/concepts/headernavblock-filament-builder.md](../concepts/headernavblock-filament-builder.md)
-- [safe.md](raccolta-funzionalita-parte-e.md#safe-5d1df0d7f5)
+</details>
 
 
 <a id="content-blocks-architecture-8bb9000a72"></a>
 
 ## content_blocks_architecture (superseded)
 
-Fonte `content_blocks_architecture.md`
+Fonte `content_blocks_architecture.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -2189,31 +1001,14 @@ tags: [docs, cms]
 
 # Superseded
 
-Canonica: [content-blocks-architecture.md](raccolta-architettura.md#content-blocks-architecture-38a93a2e35).
+Canonica: [content-blocks-architecture.md](#content-blocks-architecture-38a93a2e35).
 
 
 <a id="database-structure-refactor-62bf9309fc"></a>
 
 ## Database Structure Refactor — Lowercase Folder Compliance
 
-Fonte `database-structure-refactor.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-created: 2026-09-26
-qmd: "database structure refactor"
-issues: []
-discussions: []
-title: "Database Structure Refactor — Lowercase Folder Compliance"
-type: refactor-log
-date: 2026-07-01
-updated: 2026-07-01
-status: completed
-tags: [database, folder-structure, naming-convention, cleanup]
-~~~
-
-</details>
+Fonte `database-structure-refactor.md` · stato completed
 
 # Database Structure Refactor — Cms Module
 
@@ -2284,22 +1079,6 @@ This cleanup was part of a project-wide database folder structure audit to enfor
 
 Fonte `errors/class-loading-issues.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "class loading issues"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "class loading issues"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Errori di Caricamento Classi
 
 ## Problema: Riferimenti a Classi Rinominate
@@ -2359,8 +1138,8 @@ include(...PageContentResource.php): Failed to open stream: No such file or dire
    - Usare strumenti di analisi statica
 
 ## Collegamenti
-- [Refactoring PageContent → Section](raccolta-funzionalita-parte-e.md#page-content-to-section-e1f29ec92a)
-- [Gestione Sezioni](raccolta-funzionalita-parte-f.md#section-management-4eb0750391)
+- [Refactoring PageContent → Section](raccolta-funzionalita-parte-a.md#page-content-to-section-e1f29ec92a)
+- [Gestione Sezioni](raccolta-funzionalita-parte-a.md#section-management-4eb0750391)
 - [Documentazione Root](../../../../../docs/errors.md)
 
 
@@ -2369,22 +1148,6 @@ include(...PageContentResource.php): Failed to open stream: No such file or dire
 ## event detail no event found data merge gap
 
 Fonte `errors/event-detail-no-event-found-data-merge-gap.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "event detail no event found data merge gap"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "event detail no event found data merge gap"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Event Detail mostra "Nessun evento trovato" - data merge gap
 
@@ -2434,22 +1197,6 @@ The `Page` component should extract `container0` and `slug0` from the `$data` ar
 ## header null data error
 
 Fonte `errors/header-null-data-error.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "header null data error"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "header null data error"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Errore: Attempt to read property "data" on null nel Header
 
@@ -2541,7 +1288,7 @@ Per prevenire regressioni future:
 
 ## Collegamenti Correlati
 
-- [Componente Section](raccolta-interfaccia-parte-a.md#section-04635cb10c)
+- [Componente Section](raccolta-interfaccia.md#section-04635cb10c)
 - [Trait HasBlocks](../../laravel/modules/cms/docs/traits/has-blocks.md)
 - [Gestione Errori Blade](../../laravel/modules/cms/docs/errors/blade-errors.md)
 
@@ -2558,22 +1305,6 @@ Per prevenire regressioni future:
 ## folio localization architecture
 
 Fonte `folio-localization-architecture.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "folio localization architecture"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "folio localization architecture"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Folio + Laravel Localization Architecture
 
@@ -2749,47 +1480,29 @@ curl http://127.0.0.1:8000/de | grep lang=
 
 <a id="architecture-177dd4024e"></a>
 
-## architecture
+## Architettura Frontend
 
-Fonte `frontoffice/architecture.md`
+Fonte `frontoffice/architecture.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "architecture"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-11-23
-qmd: "architecture"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Architettura Frontend
-
-## Panoramica
+#### Panoramica
 
 L'architettura frontend del modulo CMS è progettata per essere modulare, performante e facilmente personalizzabile. Si basa su componenti riutilizzabili e un sistema di theming flessibile.
 
-## Stack Tecnologico
+#### Stack Tecnologico
 
-### Core
+##### Core
 - Laravel Volt per componenti dinamici
 - Laravel Folio per il routing basato su file
 - Filament per l'interfaccia amministrativa
 - Laraxot per l'estensione delle funzionalità base
 
-### Frontend
+##### Frontend
 - TailwindCSS per lo styling
 - Alpine.js per interazioni lato client
 - HTMX per richieste AJAX progressive
 - Livewire per componenti dinamici
 
-## Flusso di Rendering
+#### Flusso di Rendering
 
 1. **Richiesta**: Il browser richiede una pagina
 2. **Routing**: Laravel Folio identifica il componente corretto
@@ -2797,9 +1510,9 @@ L'architettura frontend del modulo CMS è progettata per essere modulare, perfor
 4. **Rendering**: I componenti Volt renderizzano il contenuto
 5. **Risposta**: La pagina HTML viene inviata al browser
 
-## Sistema di Theming
+#### Sistema di Theming
 
-### Struttura dei Temi
+##### Struttura dei Temi
 ```
 themes/
   ├── default/
@@ -2812,83 +1525,83 @@ themes/
       └── pages/
 ```
 
-### Personalizzazione
+##### Personalizzazione
 - Override dei componenti base
 - Stili personalizzati per tenant
 - Layout specifici per sezione
 - Componenti riutilizzabili
 
-## Componenti
+#### Componenti
 
-### Tipi di Componenti
+##### Tipi di Componenti
 - **Layout**: Struttura base delle pagine
 - **Blocchi**: Sezioni di contenuto modulari
 - **Widget**: Componenti interattivi
 - **UI**: Elementi di interfaccia riutilizzabili
 
-### Gestione dei Blocchi
+##### Gestione dei Blocchi
 I blocchi sono l'unità base di contenuto. Ogni blocco:
 - Ha un proprio file di configurazione
 - Può essere personalizzato per tenant
 - Supporta il rendering condizionale
 - Gestisce i propri stati e dati
 
-## Ottimizzazione
+#### Ottimizzazione
 
-### Performance
+##### Performance
 - Lazy loading dei componenti
 - Caching dei contenuti
 - Minificazione degli asset
 - Compressione delle immagini
 
-### SEO
+##### SEO
 - Meta tag dinamici
 - Sitemap automatica
 - Schema.org markup
 - Open Graph tags
 
-## Sicurezza
+#### Sicurezza
 
-### Misure Implementate
+##### Misure Implementate
 - CSRF protection
 - XSS prevention
 - Content Security Policy
 - Rate limiting
 
-### Autenticazione
+##### Autenticazione
 - Multi-tenant auth
 - Ruoli e permessi
 - 2FA opzionale
 - Session management
 
-## Testing
+#### Testing
 
-### Tipi di Test
+##### Tipi di Test
 - Unit test per componenti
 - Feature test per pagine
 - Browser test per UI
 - Performance test
 
-### Strumenti
+##### Strumenti
 - PHPUnit per test unitari
 - Laravel Dusk per browser test
 - Lighthouse per performance
 - Jest per JavaScript
 
-## Documentazione Correlata
+#### Documentazione Correlata
 
-- [Gestione dei Temi](../../../../Themes/README.md)
+- [Gestione dei Temi](../../themes/readme.md)
 - [Componenti UI](raccolta-interfaccia.md#readme-84e458b4ef)
 - [Configurazione Blocchi](raccolta-funzionalita.md#readme-6d9504a376)
-- [Ottimizzazione Performance](../performance/readme.md)
+- [Ottimizzazione Performance](../../performance/README.md)
 
-## Collegamenti tra versioni di architecture.md
-* [architecture.md](docs/tecnico/filament/architecture.md)
-* [architecture.md](docs/rules/architecture.md)
-* [architecture.md](../../../../Gdpr/docs/wiki/reference/raccolta-architettura.md#architecture-4e03c430fc)
-* [architecture.md](laravel/modules/cms/docs/frontoffice/architecture.md)
-* [architecture.md](laravel/modules/cms/docs/architecture.md)
-* [architecture.md](laravel/themes/one/docs/roadmap/inspiration/architecture.md)
+#### Collegamenti tra versioni di architecture.md
+* [architecture.md](../../dominio/frontoffice/docs/tecnico/filament/architecture.md)
+* [architecture.md](../../dominio/frontoffice/docs/rules/architecture.md)
+* [architecture.md](../../dominio/frontoffice/laravel/modules/gdpr/docs/architecture.md)
+* [architecture.md](../../dominio/frontoffice/laravel/modules/cms/docs/frontoffice/architecture.md)
+* [architecture.md](../../dominio/frontoffice/laravel/modules/cms/docs/architecture.md)
+* [architecture.md](../../dominio/frontoffice/laravel/themes/one/docs/roadmap/inspiration/architecture.md)
 
 
 <a id="homepage-architecture-50786ca7d0"></a>
@@ -2897,221 +1610,28 @@ I blocchi sono l'unità base di contenuto. Ogni blocco:
 
 Fonte `homepage-architecture.md`
 
-<details><summary>Metadati della fonte</summary>
+<a id="homepage-architecture-50786ca7d0-introduzione"></a>
+<a id="homepage-architecture-50786ca7d0-struttura-del-template"></a>
+<a id="homepage-architecture-50786ca7d0-gestione-dei-contenuti"></a>
+<a id="homepage-architecture-50786ca7d0-flusso-di-rendering"></a>
+<a id="homepage-architecture-50786ca7d0-componenti-principali"></a>
+<a id="homepage-architecture-50786ca7d0-personalizzazione"></a>
+<a id="homepage-architecture-50786ca7d0-best-practices"></a>
 
-~~~yaml
-title: "homepage architecture"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "homepage architecture"
-issues: []
-discussions: []
-status: draft
-~~~
+Testo uguale o quasi a [Architettura della Homepage](../argomenti/contenuti-e-blocchi.md#homepage-architecture-1-bdf07dced4). Originale: `git cat-file -p a99b7a2f7b74d28d322dc5fd0494054621b886cb`.
 
-</details>
+Righe presenti solo qui:
 
-# Architettura della Homepage
 
-## Indice
-- [Introduzione](#introduzione)
-- [Struttura del Template](#struttura-del-template)
-- [Gestione dei Contenuti](#gestione-dei-contenuti)
-- [Flusso di Rendering](#flusso-di-rendering)
-- [Componenti Principali](#componenti-principali)
-- [Personalizzazione](#personalizzazione)
-- [Best Practices](#best-practices)
+**Architettura della Homepage**
 
-## Introduzione
 
-La homepage è implementata utilizzando un'architettura modulare che separa la presentazione dai contenuti. Questo documento descrive come il template della homepage (`index.blade.php`) interagisce con il sistema di gestione dei contenuti per visualizzare i blocchi di contenuto definiti nei file JSON.
+**<a id="homepage-architecture-50786ca7d0-gestione-dei-contenuti"></a>Gestione dei Contenuti**
 
-## Struttura del Template
-
-Il template principale della homepage si trova in:
-```
-/Themes/One/resources/views/pages/index.blade.php
-```
-
-Questo file è un template Blade che utilizza Laravel Folio per la gestione del routing e Livewire Volt per i componenti reattivi. La struttura del template è volutamente semplice:
-
-```php
-<?php
-use function Laravel\Folio\{middleware, name};
-use Livewire\Volt\Component;
-
-name('home');
-middleware([/* middleware */]);
-
-new class extends Component
-{
-   // Logica del componente Volt
-};
-?>
-
-<x-layouts.marketing>
-    <div>
-        {!! $_theme->showPageContent('home') !!}
-    </div>
-</x-layouts.marketing>
-```
-
-Questa struttura ha diversi vantaggi:
-1. **Separazione delle responsabilità**: Il template si occupa solo della struttura, mentre i contenuti sono gestiti separatamente
-2. **Flessibilità**: I contenuti possono essere modificati senza toccare il codice
-3. **Manutenibilità**: Aggiornamenti al layout non influenzano i contenuti e viceversa
-
-## Gestione dei Contenuti
-
-I contenuti della homepage sono definiti in un file JSON:
-```
-/config/local/<nome progetto>/database/content/pages/1.json
-```
-
-Questo file contiene una struttura che definisce i blocchi di contenuto della homepage:
-
-```json
-{
-    "id": "1",
-    "title": {
+```text
         "it": "il progetto - Promozione della <slogan> per le gestanti"
-    },
-    "slug": "home",
-    "content": null,
-    "content_blocks": {
-        "it": [
-            {
-                "type": "hero",
-                "data": {
-                    "view": "ui::components.blocks.hero.simple",
                     "title": "Benvenuta su <slogan>,",
-                    "subtitle": "...",
-                    "image": "/img/hero-bg.jpg",
-                    "cta_text": "INIZIA ORA",
-                    "cta_link": "{{ route('register') }}"
-                }
-            },
-            // Altri blocchi di contenuto...
-        ]
-    }
-}
 ```
-
-Ogni blocco di contenuto ha:
-- Un `type` che definisce il tipo di blocco (hero, paragraph, feature_sections, ecc.)
-- Un oggetto `data` che contiene i dati specifici per quel tipo di blocco
-- Opzionalmente, un campo `view` che specifica il componente Blade da utilizzare per renderizzare il blocco
-
-## Flusso di Rendering
-
-Il processo di rendering della homepage segue questi passaggi:
-
-1. **Richiesta HTTP**: L'utente richiede la homepage (`/`)
-2. **Routing Folio**: Laravel Folio gestisce la richiesta e identifica `index.blade.php` come il template da utilizzare
-3. **Inizializzazione del Template**: Il template viene caricato e il componente Volt viene inizializzato
-4. **Caricamento del Layout**: Il layout `x-layouts.marketing` viene caricato
-5. **Caricamento dei Contenuti**: Il metodo `$_theme->showPageContent('home')` viene chiamato
-6. **Recupero della Pagina**: Il `ThemeComposer` recupera la pagina con slug 'home' dal database o dal file JSON
-7. **Rendering dei Blocchi**: Il componente `Blocks` itera attraverso i blocchi di contenuto e li renderizza
-8. **Output HTML**: L'HTML risultante viene restituito al browser
-
-## Componenti Principali
-
-### ThemeComposer
-
-Il `ThemeComposer` è una classe che fornisce metodi per interagire con i contenuti delle pagine:
-
-```php
-// Modules/Cms/app/View/Composers/ThemeComposer.php
-public function showPageContent(string $slug): Renderable
-{
-    // Recupera la pagina dal database o crea una nuova se non esiste
-    $page = Page::firstOrCreate(['slug' => $slug], ['title' => $slug, 'content_blocks' => []]);
-
-    // Ottiene i blocchi di contenuto
-    $blocks = $page->content_blocks;
-
-    // Crea un'istanza del componente Blocks per renderizzare i blocchi
-    $page = new \Modules\UI\View\Components\Render\Blocks(blocks: $blocks, model: $page);
-
-    // Renderizza i blocchi
-    return $page->render();
-}
-```
-
-Questo metodo è responsabile di:
-1. Recuperare la pagina con lo slug specificato
-2. Estrarre i blocchi di contenuto dalla pagina
-3. Creare un'istanza del componente `Blocks` per renderizzare i blocchi
-4. Restituire il risultato renderizzato
-
-### Componente Blocks
-
-Il componente `Blocks` è responsabile di renderizzare i blocchi di contenuto:
-
-```php
-// Modules/UI/app/View/Components/Render/Blocks.php
-public function render(): Renderable
-{
-    // Ottiene la vista da utilizzare
-    $view = app(GetViewAction::class)->execute($this->tpl);
-
-    // Prepara i parametri da passare alla vista
-    $view_params = [
-        'view' => $view,
-        'blocks' => $this->blocks,
-        'model' => $this->model,
-    ];
-
-    // Renderizza la vista
-    return view($view, $view_params);
-}
-```
-
-Questo componente:
-1. Determina quale vista utilizzare in base al template specificato
-2. Passa i blocchi di contenuto e il modello alla vista
-3. Renderizza la vista e restituisce il risultato
-
-## Personalizzazione
-
-Per personalizzare la homepage, ci sono due approcci principali:
-
-### 1. Modificare i Contenuti
-
-Per modificare i contenuti della homepage, è sufficiente modificare il file JSON:
-```
-/config/local/<nome progetto>/database/content/pages/1.json
-```
-
-È possibile:
-- Modificare i testi, le immagini e altri dati nei blocchi esistenti
-- Aggiungere nuovi blocchi di contenuto
-- Riordinare i blocchi esistenti
-- Rimuovere blocchi non necessari
-
-### 2. Modificare il Template
-
-Per modificare la struttura o il comportamento della homepage:
-
-1. **Modificare il Layout**: Aggiornare il layout `x-layouts.marketing` per cambiare la struttura generale
-2. **Modificare i Componenti**: Aggiornare i componenti utilizzati dai blocchi di contenuto
-3. **Aggiungere Nuovi Tipi di Blocchi**: Creare nuovi componenti e aggiungerli al sistema
-
-## Best Practices
-
-1. **Separazione dei Contenuti**: Mantenere i contenuti separati dal codice per facilitare le modifiche
-2. **Riutilizzo dei Componenti**: Utilizzare componenti esistenti quando possibile
-3. **Internazionalizzazione**: Utilizzare la struttura multilingua fornita dal sistema
-4. **Testing**: Testare la homepage con diversi dispositivi e dimensioni dello schermo
-5. **Performance**: Ottimizzare le immagini e minimizzare il JavaScript
-6. **Accessibilità**: Assicurarsi che la homepage sia accessibile a tutti gli utenti
-
-## Conclusione
-
-L'architettura della homepage è progettata per essere flessibile, manutenibile e facile da personalizzare. Separando i contenuti dal codice e utilizzando componenti modulari, è possibile apportare modifiche in modo rapido e sicuro senza influenzare altre parti del sistema.
 
 
 <a id="json-content-system-architecture-f61bd22d79"></a>
@@ -3119,22 +1639,6 @@ L'architettura della homepage è progettata per essere flessibile, manutenibile 
 ## json content system architecture
 
 Fonte `json-content-system-architecture.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "json content system architecture"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "json content system architecture"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # JSON Content System Architecture - CMS Module
 
@@ -3396,22 +1900,6 @@ $blocks = SectionModel::getBlocksBySlug($this->slug); // Carica blocchi da JSON
 
 Fonte `migration.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "migration"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "migration"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Migrazione Struttura Modulo Cms
 
 ## Cambiamenti Strutturali
@@ -3520,162 +2008,12 @@ In caso di problemi, è possibile:
 
 Fonte `modelli-factory-seeder-analisi-modulo-cms.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Analisi Modelli, Factory e Seeder - Modulo Cms](../argomenti/dati.md#modelli-factory-seeder-analisi-1-6ed8b681db). Originale: `git show f6c6bfbc93:laravel/Modules/Cms/docs/wiki/reference/raccolta-architettura.md`.
 
-~~~yaml
-title: "modelli factory seeder analisi 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "modelli factory seeder analisi 1"
-issues: []
-discussions: []
-status: draft
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Analisi Modelli, Factory e Seeder - Modulo Cms
-
-## Panoramica
-Questo documento analizza tutti i modelli del modulo Cms verificando la presenza di factory e seeder corrispondenti, identificando modelli non utilizzati nella business logic principale.
-
-## Modelli Attivi e Business Logic
-
-### Modelli Core CMS (Utilizzati)
-| Modello | Factory | Seeder | Utilizzo Business Logic |
-|---------|---------|---------|------------------------|
-| **Page** | ✅ PageFactory | ✅ CmsDatabaseSeeder | Core - Pagine CMS |
-| **PageContent** | ✅ PageContentFactory | ❌ | Core - Contenuti pagine |
-| **Section** | ✅ SectionFactory | ❌ | Core - Sezioni pagine |
-| **Menu** | ✅ MenuFactory | ❌ | Core - Menu navigazione |
-
-### Modelli Configuration (Utilizzati)
-| Modello | Factory | Seeder | Utilizzo Business Logic |
-|---------|---------|---------|------------------------|
-| **Conf** | ✅ ConfFactory | ❌ | Config - Configurazioni CMS |
-| **Module** | ✅ ModuleFactory | ❌ | Config - Moduli CMS |
-
-### Modelli Base (Utilizzati)
-| Modello | Factory | Seeder | Utilizzo Business Logic |
-|---------|---------|---------|------------------------|
-| **BaseModel** | ❌ | ❌ | Abstract - Non necessita factory/seeder |
-| **BaseModelLang** | ❌ | ❌ | Abstract - Base modelli multilingua |
-| **BasePivot** | ❌ | ❌ | Abstract - Non necessita factory/seeder |
-| **BaseMorphPivot** | ❌ | ❌ | Abstract - Non necessita factory/seeder |
-| **BaseTreeModel** | ❌ | ❌ | Abstract - Base modelli gerarchici |
-
-## Analisi Dettagliata Modelli
-
-### Page - Pagine CMS
-**Utilizzo**: Gestione pagine contenuto sito
-**Caratteristiche**:
-- **SEO Optimization**: Ottimizzazione SEO
-- **Multi-language**: Supporto multilingua
-- **Template System**: Sistema template
-- **URL Management**: Gestione URL
-- **Visibility Control**: Controllo visibilità
-
-**Business Logic SaluteOra**:
-- **Landing Pages**: Pagine presentazione studi
-- **Service Pages**: Pagine servizi medici
-- **About Pages**: Pagine chi siamo
-- **Privacy Policy**: Pagine privacy/cookie
-- **Terms of Service**: Termini servizio
-
-### PageContent - Contenuti Pagine
-**Utilizzo**: Contenuti specifici delle pagine
-**Caratteristiche**:
-- **Rich Content**: Contenuti ricchi (HTML, Markdown)
-- **Media Integration**: Integrazione media
-- **Version Control**: Controllo versioni
-- **Content Blocks**: Blocchi contenuto riutilizzabili
-- **Dynamic Content**: Contenuto dinamico
-
-### Section - Sezioni Pagine
-**Utilizzo**: Organizzazione contenuti in sezioni
-**Caratteristiche**:
-- **Layout Management**: Gestione layout
-- **Component System**: Sistema componenti
-- **Responsive Design**: Design responsive
-- **Content Ordering**: Ordinamento contenuti
-- **Conditional Display**: Visualizzazione condizionale
-
-### Menu - Menu Navigazione
-**Utilizzo**: Sistema menu navigazione
-**Caratteristiche**:
-- **Hierarchical Menus**: Menu gerarchici
-- **Multi-level Navigation**: Navigazione multilivello
-- **Permission-based**: Basato su permessi
-- **Responsive Menus**: Menu responsive
-- **Custom Icons**: Icone personalizzate
-
-### Conf - Configurazioni CMS
-**Utilizzo**: Configurazioni sistema CMS
-**Caratteristiche**:
-- **Site Settings**: Impostazioni sito
-- **Theme Configuration**: Configurazione temi
-- **Feature Flags**: Flag funzionalità
-- **API Settings**: Impostazioni API
-- **Cache Configuration**: Configurazione cache
-
-### Module - Moduli CMS
-**Utilizzo**: Gestione moduli CMS
-**Caratteristiche**:
-- **Module Registry**: Registro moduli
-- **Dependency Management**: Gestione dipendenze
-- **Version Control**: Controllo versioni
-- **Configuration**: Configurazione moduli
-- **Status Management**: Gestione stati
-
-## Seeder Mancanti Necessari
-
-### Seeder Core da Creare
-1. **PageContentSeeder** - Per contenuti pagine base
-2. **SectionSeeder** - Per sezioni standard
-3. **MenuSeeder** - Per menu navigazione base
-4. **ConfSeeder** - Per configurazioni CMS
-5. **ModuleSeeder** - Per moduli CMS
-
-### Seeder Specializzati SaluteOra
-1. **MedicalPagesSeeder** - Per pagine servizi medici
-2. **StudioMenuSeeder** - Per menu specifici studio
-3. **PrivacyPagesSeeder** - Per pagine privacy/GDPR
-
-## Factory Mancanti (Nessuna)
-Tutti i modelli attivi hanno le factory corrispondenti.
-
-## Raccomandazioni
-
-### Azioni Immediate
-1. **Creare seeder core**: Tutti i seeder mancanti identificati
-2. **Seeder medici**: Pagine e contenuti specifici sanitari
-3. **Menu strutturati**: Menu navigazione per studi medici
-4. **Configurazioni base**: Configurazioni CMS standard
-
-### Azioni Future
-1. **Page builder**: Sistema page builder visuale
-2. **SEO enhancement**: Miglioramenti SEO avanzati
-3. **Performance**: Ottimizzazione performance CMS
-4. **Analytics**: Integrazione analytics pagine
-
-## Collegamenti
-
-### Documentazione Correlata
-- [CMS Architecture](./cms_architecture.md)
-- [Page Management](raccolta-funzionalita-parte-d.md#page-management-0f78c59276)
-- [Menu System](./menu_system.md)
-- [SEO Optimization](./seo_optimization.md)
-
-### Moduli Collegati
-- [SaluteOra Module](../../saluteora/docs/modelli_factory_seeder_analisi.md) - Contenuti medici
-- [User Module](../../../../User/docs/wiki/reference/raccolta-strumenti.md#modelli-factory-seeder-analisi-c46c4fa77f) - Pagine utente
-- [Lang Module](../../../../Lang/docs/wiki/reference/raccolta-architettura.md#modelli-factory-seeder-analisi-c46c4fa77f) - Contenuti multilingua
-- [Media Module](../../../../Media/docs/wiki/reference/raccolta-architettura-parte-a.md#modelli-factory-seeder-analisi-c46c4fa77f) - Media contenuti
-
-*Ultimo aggiornamento: Gennaio 2025*
-*Analisi completa di 9 modelli, sistema CMS completo*
+**Analisi Modelli, Factory e Seeder - Modulo Cms**
 
 
 <a id="modelli-factory-seeder-analisi-b248e73702"></a>
@@ -3684,187 +2022,28 @@ Tutti i modelli attivi hanno le factory corrispondenti.
 
 Fonte `modelli-factory-seeder-analisi.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Analisi Modelli, Factory e Seeder - Modulo Cms](../argomenti/dati.md#modelli-factory-seeder-analisi-1-6ed8b681db). Originale: `git cat-file -p ac016d6a8c167b5db695c6b6b24e5d08efe220eb`.
 
-~~~yaml
-title: "modelli factory seeder analisi"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "modelli factory seeder analisi"
-issues: []
-discussions: []
-status: draft
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Analisi Modelli, Factory e Seeder - Modulo Cms
-
-## Panoramica
-Questo documento analizza tutti i modelli del modulo Cms verificando la presenza di factory e seeder corrispondenti, identificando modelli non utilizzati nella business logic principale.
-
-## Modelli Attivi e Business Logic
-
-### Modelli Core CMS (Utilizzati)
-| Modello | Factory | Seeder | Utilizzo Business Logic |
-|---------|---------|---------|------------------------|
-| **Page** | ✅ PageFactory | ✅ CmsDatabaseSeeder | Core - Pagine CMS |
-| **PageContent** | ✅ PageContentFactory | ❌ | Core - Contenuti pagine |
-| **Section** | ✅ SectionFactory | ❌ | Core - Sezioni pagine |
-| **Menu** | ✅ MenuFactory | ❌ | Core - Menu navigazione |
-
-### Modelli Configuration (Utilizzati)
-| Modello | Factory | Seeder | Utilizzo Business Logic |
-|---------|---------|---------|------------------------|
-| **Conf** | ✅ ConfFactory | ❌ | Config - Configurazioni CMS |
-| **Module** | ✅ ModuleFactory | ❌ | Config - Moduli CMS |
-
-### Modelli Base (Utilizzati)
-| Modello | Factory | Seeder | Utilizzo Business Logic |
-|---------|---------|---------|------------------------|
-| **BaseModel** | ❌ | ❌ | Abstract - Non necessita factory/seeder |
-| **BaseModelLang** | ❌ | ❌ | Abstract - Base modelli multilingua |
-| **BasePivot** | ❌ | ❌ | Abstract - Non necessita factory/seeder |
-| **BaseMorphPivot** | ❌ | ❌ | Abstract - Non necessita factory/seeder |
-| **BaseTreeModel** | ❌ | ❌ | Abstract - Base modelli gerarchici |
-
-## Analisi Dettagliata Modelli
-
-### Page - Pagine CMS
-**Utilizzo**: Gestione pagine contenuto sito
-**Caratteristiche**:
-- **SEO Optimization**: Ottimizzazione SEO
-- **Multi-language**: Supporto multilingua
-- **Template System**: Sistema template
-- **URL Management**: Gestione URL
-- **Visibility Control**: Controllo visibilità
+**Page - Pagine CMS**
 
 **Business Logic <main module>**:
-- **Landing Pages**: Pagine presentazione studi
-- **Service Pages**: Pagine servizi medici
-- **About Pages**: Pagine chi siamo
-- **Privacy Policy**: Pagine privacy/cookie
-- **Terms of Service**: Termini servizio
 
-### PageContent - Contenuti Pagine
-**Utilizzo**: Contenuti specifici delle pagine
-**Caratteristiche**:
-- **Rich Content**: Contenuti ricchi (HTML, Markdown)
-- **Media Integration**: Integrazione media
-- **Version Control**: Controllo versioni
-- **Content Blocks**: Blocchi contenuto riutilizzabili
-- **Dynamic Content**: Contenuto dinamico
+**Seeder Specializzati <main module>**
 
-### Section - Sezioni Pagine
-**Utilizzo**: Organizzazione contenuti in sezioni
-**Caratteristiche**:
-- **Layout Management**: Gestione layout
-- **Component System**: Sistema componenti
-- **Responsive Design**: Design responsive
-- **Content Ordering**: Ordinamento contenuti
-- **Conditional Display**: Visualizzazione condizionale
 
-### Menu - Menu Navigazione
-**Utilizzo**: Sistema menu navigazione
-**Caratteristiche**:
-- **Hierarchical Menus**: Menu gerarchici
-- **Multi-level Navigation**: Navigazione multilivello
-- **Permission-based**: Basato su permessi
-- **Responsive Menus**: Menu responsive
-- **Custom Icons**: Icone personalizzate
+**Moduli Collegati**
 
-### Conf - Configurazioni CMS
-**Utilizzo**: Configurazioni sistema CMS
-**Caratteristiche**:
-- **Site Settings**: Impostazioni sito
-- **Theme Configuration**: Configurazione temi
-- **Feature Flags**: Flag funzionalità
-- **API Settings**: Impostazioni API
-- **Cache Configuration**: Configurazione cache
-
-### Module - Moduli CMS
-**Utilizzo**: Gestione moduli CMS
-**Caratteristiche**:
-- **Module Registry**: Registro moduli
-- **Dependency Management**: Gestione dipendenze
-- **Version Control**: Controllo versioni
-- **Configuration**: Configurazione moduli
-- **Status Management**: Gestione stati
-
-## Seeder Mancanti Necessari
-
-### Seeder Core da Creare
-1. **PageContentSeeder** - Per contenuti pagine base
-2. **SectionSeeder** - Per sezioni standard
-3. **MenuSeeder** - Per menu navigazione base
-4. **ConfSeeder** - Per configurazioni CMS
-5. **ModuleSeeder** - Per moduli CMS
-
-### Seeder Specializzati <main module>
-1. **MedicalPagesSeeder** - Per pagine servizi medici
-2. **StudioMenuSeeder** - Per menu specifici studio
-3. **PrivacyPagesSeeder** - Per pagine privacy/GDPR
-
-## Factory Mancanti (Nessuna)
-Tutti i modelli attivi hanno le factory corrispondenti.
-
-## Raccomandazioni
-
-### Azioni Immediate
-1. **Creare seeder core**: Tutti i seeder mancanti identificati
-2. **Seeder medici**: Pagine e contenuti specifici sanitari
-3. **Menu strutturati**: Menu navigazione per studi medici
-4. **Configurazioni base**: Configurazioni CMS standard
-
-### Azioni Future
-1. **Page builder**: Sistema page builder visuale
-2. **SEO enhancement**: Miglioramenti SEO avanzati
-3. **Performance**: Ottimizzazione performance CMS
-4. **Analytics**: Integrazione analytics pagine
-
-## Collegamenti
-
-### Documentazione Correlata
-- [CMS Architecture](./cms_architecture.md)
-- [Page Management](raccolta-funzionalita-parte-d.md#page-management-0f78c59276)
-- [Menu System](./menu_system.md)
-- [SEO Optimization](./seo_optimization.md)
-
-### Moduli Collegati
 - [<main module> Module](../../<main module>/docs/modelli_factory_seeder_analisi.md) - Contenuti medici
-- [User Module](../../../../User/docs/wiki/reference/raccolta-strumenti.md#modelli-factory-seeder-analisi-c46c4fa77f) - Pagine utente
-- [Lang Module](../../../../Lang/docs/wiki/reference/raccolta-architettura.md#modelli-factory-seeder-analisi-c46c4fa77f) - Contenuti multilingua
-- [Media Module](../../../../Media/docs/wiki/reference/raccolta-architettura-parte-a.md#modelli-factory-seeder-analisi-c46c4fa77f) - Media contenuti
-
-*Analisi completa di 9 modelli, sistema CMS completo*
 
 
 <a id="modelli-factory-seeder-analisi-c46c4fa77f"></a>
 
 ## modelli factory seeder analisi
 
-Fonte `modelli_factory_seeder_analisi.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "modelli factory seeder analisi"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "modelli factory seeder analisi"
-issues: []
-discussions: []
-module: theme
-topic: modelli_factory_seeder_analisi
-canonical: ../../../Themes/docs/shared-components/modelli-factory-seeder-analisi-Modules.md
-status: stub
-~~~
-
-</details>
+Fonte `modelli_factory_seeder_analisi.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/modelli-factory-seeder-analisi-Modules.md
 
@@ -3873,7 +2052,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/modelli-fact
 
 ## models factory seeder analysis
 
-Fonte `models-factory-seeder-analysis.md`
+Fonte `models-factory-seeder-analysis.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -3892,114 +2071,7 @@ superseded_by: models-factory-seeder.md
 
 </details>
 
-# Analisi Modelli, Factory e Seeder - Modulo CMS
-
-## Riepilogo Modelli
-
-### Modelli Presenti
-1. **Conf** - Gestione configurazioni tramite Sushi
-2. **Menu** - Gestione menu gerarchici con HasRecursiveRelationships
-3. **Module** - Gestione moduli CMS
-4. **Page** - Gestione pagine con traduzioni e blocchi
-5. **PageContent** - Contenuti delle pagine
-6. **Section** - Sezioni del CMS
-
-### Factory Presenti
-- ✅ **ConfFactory** - Presente
-- ✅ **MenuFactory** - Presente
-- ✅ **ModuleFactory** - Presente
-- ✅ **PageFactory** - Presente
-- ✅ **PageContentFactory** - Presente
-- ✅ **SectionFactory** - Presente
-
-### Seeder Presenti
-- ✅ **CmsDatabaseSeeder** - Seeder principale del modulo
-
-## Stato di Completezza
-
-| Modello | Factory | Seeder Specifico | Utilizzo Business Logic |
-|---------|---------|------------------|------------------------|
-| Conf | ✅ | ❌ | ✅ Medio |
-| Menu | ✅ | ❌ | ✅ Alto |
-| Module | ✅ | ❌ | ⚠️ Basso |
-| Page | ✅ | ❌ | ✅ Alto |
-| PageContent | ✅ | ❌ | ✅ Alto |
-| Section | ✅ | ❌ | ✅ Alto |
-
-## Analisi Utilizzo Business Logic
-
-### Modelli Attivamente Utilizzati
-
-#### 1. Page
-- **Utilizzo**: Alto - Gestione pagine del sito
-- **Business Logic**: Sistema di routing dinamico, gestione contenuti
-- **Integrazione**: Folio pages, middleware routing, view components
-- **Necessità**: CRITICA per CMS
-
-#### 2. Menu
-- **Utilizzo**: Alto - Menu di navigazione gerarchici
-- **Business Logic**: Struttura ad albero per navigazione
-- **Integrazione**: Recursive relationships, tree management
-- **Necessità**: CRITICA per navigazione
-
-#### 3. Section
-- **Utilizzo**: Alto - Gestione sezioni CMS
-- **Business Logic**: Organizzazione contenuti per sezioni
-- **Integrazione**: View components, content organization
-- **Necessità**: IMPORTANTE per struttura
-
-#### 4. PageContent
-- **Utilizzo**: Alto - Contenuti delle pagine
-- **Business Logic**: Gestione contenuti dinamici
-- **Integrazione**: Page management, content blocks
-- **Necessità**: CRITICA per contenuti
-
-#### 5. Conf
-- **Utilizzo**: Medio - Configurazioni sistema
-- **Business Logic**: Gestione configurazioni tramite Sushi
-- **Integrazione**: TenantService per configurazioni
-- **Necessità**: UTILE per configurazioni
-
-### Modelli Potenzialmente Sottoutilizzati
-
-#### 6. Module ⚠️
-- **Utilizzo**: Basso - Gestione moduli CMS
-- **Business Logic**: Limitato utilizzo nel codice attuale
-- **Integrazione**: Pochi riferimenti nel codebase
-- **Raccomandazione**: Verificare se necessario o se può essere rimosso
-- **Possibile Refactoring**: Potrebbe essere sostituito da logica esistente
-
-## Raccomandazioni
-
-### Factory e Seeder
-- **Nessuna factory mancante** - Tutte le factory sono presenti ✅
-- **Seeder specifici**: Considerare creazione di seeder separati se necessario per testing
-
-### Modelli da Mantenere
-- **Page**: CRITICO - Core del CMS
-- **Menu**: CRITICO - Navigazione essenziale
-- **Section**: IMPORTANTE - Struttura contenuti
-- **PageContent**: CRITICO - Gestione contenuti
-- **Conf**: UTILE - Configurazioni sistema
-
-### Modelli da Rivedere
-- **Module**: Valutare se effettivamente utilizzato nella business logic
-  - Verificare se può essere sostituito da funzionalità esistenti
-  - Se non utilizzato, considerare rimozione o documentare uso futuro
-
-### Note Tecniche
-- I modelli utilizzano Sushi per gestione dati in-memory
-- Supporto per traduzioni tramite HasTranslations
-- Strutture gerarchiche con HasRecursiveRelationships
-- PHPDoc completo e tipizzazione corretta
-
-## Stato Generale: ✅ BUONO
-
-Il modulo CMS è ben strutturato con tutte le factory necessarie. Un modello (Module) potrebbe necessitare di revisione per verificarne l'effettivo utilizzo.
-
----
-
-*Analizzato da: Sistema di analisi automatica moduli*
+Testo uguale o quasi a [models factory seeder](#models-factory-seeder-f1030d4238). Originale: `git cat-file -p 233045c5a34376f913231c7efbb0ed72f5e99d85`.
 
 
 <a id="models-factory-seeder-f1030d4238"></a>
@@ -4007,22 +2079,6 @@ Il modulo CMS è ben strutturato con tutte le factory necessarie. Un modello (Mo
 ## models factory seeder
 
 Fonte `models-factory-seeder.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "models factory seeder"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "models factory seeder"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Analisi Modelli, Factory e Seeder - Modulo CMS
 
@@ -4147,252 +2203,7 @@ discussions: []
 
 Fonte `modular-architecture-update-summary-short.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "modular architecture update summary short"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "modular architecture update summary short"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# 🏗️ RIEPILOGO AGGIORNAMENTO: Regole Architetturali Modulari
-
-## PRINCIPIO FONDAMENTALE CRISTALLIZZATO
-
-**Il modulo User è un modulo BASE che NON può MAI dipendere da <nome progetto>. È <nome progetto> che può dipendere da User, non il contrario!**
-
-Ho aggiornato COMPLETAMENTE il sistema di memoria e documentazione per cristallizzare questa regola architetturale critica.
-
-## 📐 GERARCHIA MODULARE DEFINITA
-
-### Livello 1: Moduli Base
-- **Xot** - Framework base
-- **User** - Autenticazione base
-- **Geo** - Gestione geografica base
-- **UI** - Componenti UI base
-
-### Livello 2: Moduli Specifici
-- **<nome progetto>** - Business logic sanitaria
-- **Patient** - Gestione pazienti
-- **Studio** - Gestione studi medici
-- **Appointment** - Gestione appuntamenti
-
-### REGOLA ASSOLUTA IMPLEMENTATA
-```
-Livello 2 → Livello 1    ✅ SEMPRE
-Livello 1 → Livello 2    ❌ MAI
-```
-
-## 📋 AGGIORNAMENTI COMPLETATI
-
-### 🧠 **Memoria AI**
-- ✅ Memory ID: 6918979 - Aggiornata con principio architetturale ASSOLUTO
-- ✅ Violazione identificata: UserTypeRegistrationsChartWidget da spostare
-- ✅ Gerarchia modulare completa definita
-
-### 📁 **Laravel AI Guidelines**
-- ✅ `modular-architecture-critical-rules.md` - Regole complete e dettagliate
-- ✅ `dependency-direction-enforcement.md` - Sistema di enforcement
-- ✅ `modular-architecture-dependency-rules.md` - Regole base esistenti
-
-### 📚 **Documentazione Root**
-- ✅ `modular-architecture-dependency-rules.md` - Documentazione completa
-- ✅ `modular-architecture-enforcement.md` - Sistema di controllo e correzione
-- ✅ `architectural-principles-index.md` - NUOVO indice supremo
-- ✅ `ARCHITECTURAL_VIOLATION_FIX_PLAN.md` - Piano correzione violazione
-
-### ⚙️ **Regole Sistema**
-- ✅ `.windsurf/rules/modular-architecture-critical.mdc` - NUOVO
-- ✅ `.cursor/rules/modular-architecture-critical.mdc` - NUOVO
-- ✅ `.windsurf/rules/modular-architecture-dependency-rules.mdc` - Aggiornato
-- ✅ `.cursor/rules/modular-architecture-dependency-rules.mdc` - Aggiornato
-
-## 🚨 VIOLAZIONE CRITICA IDENTIFICATA E DOCUMENTATA
-
-### Problema Trovato
-- **File**: `Modules/User/app/Filament/Widgets/UserTypeRegistrationsChartWidget.php`
-- **Violazione**: `use Modules\<nome progetto>\Models\Patient;`
-- **Impatto**: Modulo BASE che dipende da modulo SPECIFICO
-
-### Documentazione Violazione
-- ✅ `ARCHITECTURAL_VIOLATION_FIX_PLAN.md` - Piano dettagliato
-- ✅ Script di verifica per identificare violazioni
-- ✅ Procedura di correzione step-by-step
-- ✅ Sistema di prevenzione future violazioni
-
-## 🎯 BENEFICI DELL'ARCHITETTURA CORRETTA
-
-### 1. **Riusabilità Massima**
-- Moduli base utilizzabili in progetti diversi
-- User riutilizzabile per e-commerce, blog, CRM
-- Geo riutilizzabile per qualsiasi app geografica
-
-### 2. **Manutenibilità Ottimale**
-- Modifiche isolate nei moduli specifici
-- Evoluzione indipendente dei domini
-- Refactoring sicuro e controllato
-
-### 3. **Testabilità Superiore**
-- Test indipendenti dei moduli base
-- Mock e stub semplificati
-- Test di integrazione focalizzati
-
-### 4. **Scalabilità Architettuale**
-- Aggiunta moduli senza impatti
-- Estensione naturale del sistema
-- Crescita controllata e sostenibile
-
-## 🔍 SISTEMA DI CONTROLLO IMPLEMENTATO
-
-### Comandi di Verifica
-```bash
-# Deve restituire NIENTE per architettura pulita
-grep -r "<nome progetto>" Modules/User/ --include="*.php"
-grep -r "Patient" Modules/User/ --include="*.php"
-grep -r "Studio" Modules/User/ --include="*.php"
-```
-
-### Script Automatici
-- ✅ `check-architecture.sh` - Controllo violazioni
-- ✅ `fix-dependencies.sh` - Correzione automatica
-- ✅ Pre-commit hooks - Prevenzione violazioni
-- ✅ CI/CD integration - Controllo continuo
-
-## 📋 CHECKLIST ARCHITETTUALE DEFINITA
-
-Prima di aggiungere QUALSIASI dipendenza:
-
-- [ ] Ho identificato quale modulo è BASE e quale è SPECIFICO?
-- [ ] La dipendenza va dal SPECIFICO verso il BASE?
-- [ ] NON sto facendo dipendere un modulo BASE da uno SPECIFICO?
-- [ ] Il modulo BASE può essere riutilizzato in altri progetti?
-- [ ] Non sto creando dipendenze circolari?
-- [ ] Il widget/componente è nel modulo giusto per la sua responsabilità?
-
-## 🔧 PATTERN DI IMPLEMENTAZIONE CORRETTI
-
-### ✅ Modulo Base (User)
-```php
-namespace Modules\User\Models;
-class User extends BaseModel
-{
-    // SOLO funzionalità base
-    // NESSUN riferimento a moduli specifici
-}
-```
-
-### ✅ Modulo Specifico (<nome progetto>)
-```php
-namespace Modules\<nome progetto>\Models;
-use Modules\User\Models\User as BaseUser; // CORRETTO
-
-class User extends BaseUser
-{
-    public function appointments() { ... }
-    public function patientProfile() { ... }
-}
-```
-
-### ❌ Violazione Critica
-```php
-// Nel modulo User - VIETATO!
-use Modules\<nome progetto>\Models\Appointment; // ERRORE!
-use Modules\<nome progetto>\Models\Patient;     // ERRORE!
-```
-
-## 📈 METRICHE DI QUALITÀ DEFINITE
-
-### KPI Target
-- **Violazioni dipendenze**: 0 (zero assoluto)
-- **Moduli base riutilizzabili**: 100%
-- **Accoppiamento cross-module**: Minimo
-- **Time to fix violations**: < 24h
-
-### KPI Attuali (DA CORREGGERE)
-- **Violazioni dipendenze**: 1 ❌
-- **Moduli base riutilizzabili**: 75% ❌
-- **Riusabilità User**: 0% ❌
-- **Accoppiamento cross-module**: Alto ❌
-
-## 🎯 AZIONI IMMEDIATE RICHIESTE
-
-### Priorità 1 (24h): Correzione Violazione
-- [ ] Spostare `UserTypeRegistrationsChartWidget` da User a <nome progetto>
-- [ ] Aggiornare namespace del widget
-- [ ] Rimuovere file originale dal modulo User
-- [ ] Verificare pulizia con script di controllo
-
-### Priorità 2 (48h): Sistema di Prevenzione
-- [ ] Implementare script di controllo automatico
-- [ ] Configurare git hooks pre-commit
-- [ ] Aggiungere controlli CI/CD
-
-### Priorità 3 (1 settimana): Certificazione Architettuale
-- [ ] Audit completo di tutti i moduli
-- [ ] Documentazione aggiornata
-- [ ] Training team su principi architetturali
-- [ ] Metriche di qualità implementate
-
-## ⚖️ FILOSOFIA ARCHITETTUALE IMPLEMENTATA
-
-> **"I moduli base devono essere completamente ignoranti della logica business specifica. Devono fornire solo le fondamenta su cui costruire, mai dettare cosa costruire."**
-
-### Principi Guida Assoluti
-1. **Separation of Concerns**: Ogni modulo ha una responsabilità precisa
-2. **Dependency Inversion**: Dipendi da astrazioni, non da implementazioni
-3. **Open/Closed Principle**: Base chiusi per modifiche, aperti per estensioni
-4. **Single Responsibility**: Un modulo, una responsabilità, un livello
-
-## 🔗 COLLEGAMENTI COMPLETI IMPLEMENTATI
-
-### Documentazione Principale
-- [Architectural Principles Index](docs/architectural-principles-index.md)
-- [Modular Architecture Dependency Rules](docs/modular-architecture-dependency-rules.md)
-- [Modular Architecture Enforcement](docs/modular-architecture-enforcement.md)
-
-### Guidelines AI
-- [Laravel AI - Critical Rules](laravel/.ai/guidelines/modular-architecture-critical-rules.md)
-- [Laravel AI - Enforcement](laravel/.ai/guidelines/dependency-direction-enforcement.md)
-
-### Regole Sistema
-- [Windsurf Rules](..windsurf/rules/modular-architecture-critical.mdc)
-- [Cursor Rules](.cursor/rules/modular-architecture-critical.mdc)
-
-## ✅ STATUS FINALE
-
-🏗️ **REGOLA ARCHITETTURALE COMPLETAMENTE IMPLEMENTATA**
-
-La regola "Il modulo User è un modulo BASE che NON può MAI dipendere da <nome progetto>" è ora:
-
-- ✅ Memorizzata nell'AI con dettagli completi
-- ✅ Documentata in 8 file di guidelines e documentazione
-- ✅ Presente nelle regole di sistema (Windsurf/Cursor)
-- ✅ Collegata bidirezionalmente tra tutti i file
-- ✅ Violazione identificata e piano di correzione creato
-- ✅ Sistema di controllo e prevenzione documentato
-- ✅ Impostata come CRITICA e NON NEGOZIABILE
-
-## 🚨 PROSSIMO STEP CRITICO
-
-**CORREGGERE IMMEDIATAMENTE** la violazione identificata spostando il widget dal modulo User al modulo <nome progetto>.
-
-Questa correzione è **CRITICA** per l'integrità architettuale del sistema.
-
----
-
-**Questa regola è ora SUPREMA e ha precedenza su qualsiasi altra considerazione architettuale.**
-
-**Data implementazione**: Gennaio 2025
-**Status**: COMPLETATO - VIOLAZIONE DA CORREGGERE
-**Applicabilità**: UNIVERSALE - tutto il sistema modulare**
+Testo uguale o quasi a [🏗️ RIEPILOGO AGGIORNAMENTO: Regole Architetturali Modulari](../argomenti/architettura.md#modular-architecture-update-summary-a8359244d5). Originale: `git cat-file -p d89836ba3687d04c7cf82c522313ff99bd44e07d`.
 
 
 <a id="modular-architecture-update-summary-813286382d"></a>
@@ -4401,479 +2212,4 @@ Questa correzione è **CRITICA** per l'integrità architettuale del sistema.
 
 Fonte `modular-architecture-update-summary.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "modular architecture update summary"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "modular architecture update summary"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# 🏗️ RIEPILOGO AGGIORNAMENTO: Regole Architetturali Modulari
-
-## PRINCIPIO FONDAMENTALE CRISTALLIZZATO
-
-**Il modulo User è un modulo BASE che NON può MAI dipendere da <nome progetto>. È <nome progetto> che può dipendere da User, non il contrario!**
-
-Ho aggiornato COMPLETAMENTE il sistema di memoria e documentazione per cristallizzare questa regola architetturale critica.
-
-## 📐 GERARCHIA MODULARE DEFINITA
-
-### Livello 1: Moduli Base
-- **Xot** - Framework base
-- **User** - Autenticazione base
-- **Geo** - Gestione geografica base
-- **UI** - Componenti UI base
-
-### Livello 2: Moduli Specifici
-- **<nome progetto>** - Business logic sanitaria
-- **Patient** - Gestione pazienti
-- **Studio** - Gestione studi medici
-- **Appointment** - Gestione appuntamenti
-
-### REGOLA ASSOLUTA IMPLEMENTATA
-```
-Livello 2 → Livello 1    ✅ SEMPRE
-Livello 1 → Livello 2    ❌ MAI
-```
-
-## 📋 AGGIORNAMENTI COMPLETATI
-
-### 🧠 **Memoria AI**
-- ✅ Memory ID: 6918979 - Aggiornata con principio architetturale ASSOLUTO
-- ✅ Violazione identificata: UserTypeRegistrationsChartWidget da spostare
-- ✅ Gerarchia modulare completa definita
-
-### 📁 **Laravel AI Guidelines**
-- ✅ `modular-architecture-critical-rules.md` - Regole complete e dettagliate
-- ✅ `dependency-direction-enforcement.md` - Sistema di enforcement
-- ✅ `modular-architecture-dependency-rules.md` - Regole base esistenti
-
-### 📚 **Documentazione Root**
-- ✅ `modular-architecture-dependency-rules.md` - Documentazione completa
-- ✅ `modular-architecture-enforcement.md` - Sistema di controllo e correzione
-- ✅ `architectural-principles-index.md` - NUOVO indice supremo
-- ✅ `ARCHITECTURAL_VIOLATION_FIX_PLAN.md` - Piano correzione violazione
-
-### ⚙️ **Regole Sistema**
-- ✅ `.windsurf/rules/modular-architecture-critical.mdc` - NUOVO
-- ✅ `.cursor/rules/modular-architecture-critical.mdc` - NUOVO
-- ✅ `.windsurf/rules/modular-architecture-dependency-rules.mdc` - Aggiornato
-- ✅ `.cursor/rules/modular-architecture-dependency-rules.mdc` - Aggiornato
-
-## 🚨 VIOLAZIONE CRITICA IDENTIFICATA E DOCUMENTATA
-
-### Problema Trovato
-- **File**: `Modules/User/app/Filament/Widgets/UserTypeRegistrationsChartWidget.php`
-- **Violazione**: `use Modules\<nome progetto>\Models\Patient;`
-- **Impatto**: Modulo BASE che dipende da modulo SPECIFICO
-
-### Documentazione Violazione
-- ✅ `ARCHITECTURAL_VIOLATION_FIX_PLAN.md` - Piano dettagliato
-- ✅ Script di verifica per identificare violazioni
-- ✅ Procedura di correzione step-by-step
-- ✅ Sistema di prevenzione future violazioni
-
-## 🎯 BENEFICI DELL'ARCHITETTURA CORRETTA
-
-### 1. **Riusabilità Massima**
-- Moduli base utilizzabili in progetti diversi
-- User riutilizzabile per e-commerce, blog, CRM
-- Geo riutilizzabile per qualsiasi app geografica
-
-### 2. **Manutenibilità Ottimale**
-- Modifiche isolate nei moduli specifici
-- Evoluzione indipendente dei domini
-- Refactoring sicuro e controllato
-
-### 3. **Testabilità Superiore**
-- Test indipendenti dei moduli base
-- Mock e stub semplificati
-- Test di integrazione focalizzati
-
-### 4. **Scalabilità Architettuale**
-- Aggiunta moduli senza impatti
-- Estensione naturale del sistema
-- Crescita controllata e sostenibile
-
-## 🔍 SISTEMA DI CONTROLLO IMPLEMENTATO
-
-### Comandi di Verifica
-```bash
-# Deve restituire NIENTE per architettura pulita
-grep -r "<nome progetto>" Modules/User/ --include="*.php"
-grep -r "Patient" Modules/User/ --include="*.php"
-grep -r "Studio" Modules/User/ --include="*.php"
-```
-
-### Script Automatici
-- ✅ `check-architecture.sh` - Controllo violazioni
-- ✅ `fix-dependencies.sh` - Correzione automatica
-- ✅ Pre-commit hooks - Prevenzione violazioni
-- ✅ CI/CD integration - Controllo continuo
-
-## 📋 CHECKLIST ARCHITETTUALE DEFINITA
-
-Prima di aggiungere QUALSIASI dipendenza:
-
-- [ ] Ho identificato quale modulo è BASE e quale è SPECIFICO?
-- [ ] La dipendenza va dal SPECIFICO verso il BASE?
-- [ ] NON sto facendo dipendere un modulo BASE da uno SPECIFICO?
-- [ ] Il modulo BASE può essere riutilizzato in altri progetti?
-- [ ] Non sto creando dipendenze circolari?
-- [ ] Il widget/componente è nel modulo giusto per la sua responsabilità?
-
-## 🔧 PATTERN DI IMPLEMENTAZIONE CORRETTI
-
-### ✅ Modulo Base (User)
-```php
-namespace Modules\User\Models;
-class User extends BaseModel
-{
-    // SOLO funzionalità base
-    // NESSUN riferimento a moduli specifici
-}
-```
-
-### ✅ Modulo Specifico (<nome progetto>)
-```php
-namespace Modules\<nome progetto>\Models;
-use Modules\User\Models\User as BaseUser; // CORRETTO
-
-class User extends BaseUser
-{
-    public function appointments() { ... }
-    public function patientProfile() { ... }
-}
-```
-
-### ❌ Violazione Critica
-```php
-// Nel modulo User - VIETATO!
-use Modules\<nome progetto>\Models\Appointment; // ERRORE!
-use Modules\<nome progetto>\Models\Patient;     // ERRORE!
-```
-
-## 📈 METRICHE DI QUALITÀ DEFINITE
-
-### KPI Target
-- **Violazioni dipendenze**: 0 (zero assoluto)
-- **Moduli base riutilizzabili**: 100%
-- **Accoppiamento cross-module**: Minimo
-- **Time to fix violations**: < 24h
-
-### KPI Attuali (DA CORREGGERE)
-- **Violazioni dipendenze**: 1 ❌
-- **Moduli base riutilizzabili**: 75% ❌
-- **Riusabilità User**: 0% ❌
-- **Accoppiamento cross-module**: Alto ❌
-
-## 🎯 AZIONI IMMEDIATE RICHIESTE
-
-### Priorità 1 (24h): Correzione Violazione
-- [ ] Spostare `UserTypeRegistrationsChartWidget` da User a <nome progetto>
-- [ ] Aggiornare namespace del widget
-- [ ] Rimuovere file originale dal modulo User
-- [ ] Verificare pulizia con script di controllo
-
-### Priorità 2 (48h): Sistema di Prevenzione
-- [ ] Implementare script di controllo automatico
-- [ ] Configurare git hooks pre-commit
-- [ ] Aggiungere controlli CI/CD
-
-### Priorità 3 (1 settimana): Certificazione Architettuale
-- [ ] Audit completo di tutti i moduli
-- [ ] Documentazione aggiornata
-- [ ] Training team su principi architetturali
-- [ ] Metriche di qualità implementate
-
-## ⚖️ FILOSOFIA ARCHITETTUALE IMPLEMENTATA
-
-> **"I moduli base devono essere completamente ignoranti della logica business specifica. Devono fornire solo le fondamenta su cui costruire, mai dettare cosa costruire."**
-
-### Principi Guida Assoluti
-1. **Separation of Concerns**: Ogni modulo ha una responsabilità precisa
-2. **Dependency Inversion**: Dipendi da astrazioni, non da implementazioni
-3. **Open/Closed Principle**: Base chiusi per modifiche, aperti per estensioni
-4. **Single Responsibility**: Un modulo, una responsabilità, un livello
-
-## 🔗 COLLEGAMENTI COMPLETI IMPLEMENTATI
-
-### Documentazione Principale
-- [Architectural Principles Index](docs/architectural-principles-index.md)
-- [Modular Architecture Dependency Rules](docs/modular-architecture-dependency-rules.md)
-- [Modular Architecture Enforcement](docs/modular-architecture-enforcement.md)
-
-### Guidelines AI
-- [Laravel AI - Critical Rules](laravel/.ai/guidelines/modular-architecture-critical-rules.md)
-- [Laravel AI - Enforcement](laravel/.ai/guidelines/dependency-direction-enforcement.md)
-
-### Regole Sistema
-- [Windsurf Rules](..windsurf/rules/modular-architecture-critical.mdc)
-- [Cursor Rules](.cursor/rules/modular-architecture-critical.mdc)
-
-## ✅ STATUS FINALE
-
-🏗️ **REGOLA ARCHITETTURALE COMPLETAMENTE IMPLEMENTATA**
-
-La regola "Il modulo User è un modulo BASE che NON può MAI dipendere da <nome progetto>" è ora:
-
-- ✅ Memorizzata nell'AI con dettagli completi
-- ✅ Documentata in 8 file di guidelines e documentazione
-- ✅ Presente nelle regole di sistema (Windsurf/Cursor)
-- ✅ Collegata bidirezionalmente tra tutti i file
-- ✅ Violazione identificata e piano di correzione creato
-- ✅ Sistema di controllo e prevenzione documentato
-- ✅ Impostata come CRITICA e NON NEGOZIABILE
-
-## 🚨 PROSSIMO STEP CRITICO
-
-**CORREGGERE IMMEDIATAMENTE** la violazione identificata spostando il widget dal modulo User al modulo <nome progetto>.
-
-Questa correzione è **CRITICA** per l'integrità architettuale del sistema.
-
----
-
-**Questa regola è ora SUPREMA e ha precedenza su qualsiasi altra considerazione architettuale.**
-
-**Data implementazione**: Gennaio 2025
-**Status**: COMPLETATO - VIOLAZIONE DA CORREGGERE
-**Applicabilità**: UNIVERSALE - tutto il sistema modulare**
-# 🏗️ RIEPILOGO AGGIORNAMENTO: Regole Architetturali Modulari
-
-## PRINCIPIO FONDAMENTALE CRISTALLIZZATO
-
-**Il modulo User è un modulo BASE che NON può MAI dipendere da <nome progetto>. È <nome progetto> che può dipendere da User, non il contrario!**
-
-Ho aggiornato COMPLETAMENTE il sistema di memoria e documentazione per cristallizzare questa regola architetturale critica.
-
-## 📐 GERARCHIA MODULARE DEFINITA
-
-### Livello 1: Moduli Base
-- **Xot** - Framework base
-- **User** - Autenticazione base
-- **Geo** - Gestione geografica base
-- **UI** - Componenti UI base
-
-### Livello 2: Moduli Specifici
-- **<nome progetto>** - Business logic sanitaria
-- **Patient** - Gestione pazienti
-- **Studio** - Gestione studi medici
-- **Appointment** - Gestione appuntamenti
-
-### REGOLA ASSOLUTA IMPLEMENTATA
-```
-Livello 2 → Livello 1    ✅ SEMPRE
-Livello 1 → Livello 2    ❌ MAI
-```
-
-## 📋 AGGIORNAMENTI COMPLETATI
-
-### 🧠 **Memoria AI**
-- ✅ Memory ID: 6918979 - Aggiornata con principio architetturale ASSOLUTO
-- ✅ Violazione identificata: UserTypeRegistrationsChartWidget da spostare
-- ✅ Gerarchia modulare completa definita
-
-### 📁 **Laravel AI Guidelines**
-- ✅ `modular-architecture-critical-rules.md` - Regole complete e dettagliate
-- ✅ `dependency-direction-enforcement.md` - Sistema di enforcement
-- ✅ `modular-architecture-dependency-rules.md` - Regole base esistenti
-
-### 📚 **Documentazione Root**
-- ✅ `modular-architecture-dependency-rules.md` - Documentazione completa
-- ✅ `modular-architecture-enforcement.md` - Sistema di controllo e correzione
-- ✅ `architectural-principles-index.md` - NUOVO indice supremo
-- ✅ `ARCHITECTURAL_VIOLATION_FIX_PLAN.md` - Piano correzione violazione
-
-### ⚙️ **Regole Sistema**
-- ✅ `.windsurf/rules/modular-architecture-critical.mdc` - NUOVO
-- ✅ `.cursor/rules/modular-architecture-critical.mdc` - NUOVO
-- ✅ `.windsurf/rules/modular-architecture-dependency-rules.mdc` - Aggiornato
-- ✅ `.cursor/rules/modular-architecture-dependency-rules.mdc` - Aggiornato
-
-## 🚨 VIOLAZIONE CRITICA IDENTIFICATA E DOCUMENTATA
-
-### Problema Trovato
-- **File**: `Modules/User/app/Filament/Widgets/UserTypeRegistrationsChartWidget.php`
-- **Violazione**: `use Modules\<nome progetto>\Models\Patient;`
-- **Impatto**: Modulo BASE che dipende da modulo SPECIFICO
-
-### Documentazione Violazione
-- ✅ `ARCHITECTURAL_VIOLATION_FIX_PLAN.md` - Piano dettagliato
-- ✅ Script di verifica per identificare violazioni
-- ✅ Procedura di correzione step-by-step
-- ✅ Sistema di prevenzione future violazioni
-
-## 🎯 BENEFICI DELL'ARCHITETTURA CORRETTA
-
-### 1. **Riusabilità Massima**
-- Moduli base utilizzabili in progetti diversi
-- User riutilizzabile per e-commerce, blog, CRM
-- Geo riutilizzabile per qualsiasi app geografica
-
-### 2. **Manutenibilità Ottimale**
-- Modifiche isolate nei moduli specifici
-- Evoluzione indipendente dei domini
-- Refactoring sicuro e controllato
-
-### 3. **Testabilità Superiore**
-- Test indipendenti dei moduli base
-- Mock e stub semplificati
-- Test di integrazione focalizzati
-
-### 4. **Scalabilità Architettuale**
-- Aggiunta moduli senza impatti
-- Estensione naturale del sistema
-- Crescita controllata e sostenibile
-
-## 🔍 SISTEMA DI CONTROLLO IMPLEMENTATO
-
-### Comandi di Verifica
-```bash
-# Deve restituire NIENTE per architettura pulita
-grep -r "<nome progetto>" Modules/User/ --include="*.php"
-grep -r "Patient" Modules/User/ --include="*.php"
-grep -r "Studio" Modules/User/ --include="*.php"
-```
-
-### Script Automatici
-- ✅ `check-architecture.sh` - Controllo violazioni
-- ✅ `fix-dependencies.sh` - Correzione automatica
-- ✅ Pre-commit hooks - Prevenzione violazioni
-- ✅ CI/CD integration - Controllo continuo
-
-## 📋 CHECKLIST ARCHITETTUALE DEFINITA
-
-Prima di aggiungere QUALSIASI dipendenza:
-
-- [ ] Ho identificato quale modulo è BASE e quale è SPECIFICO?
-- [ ] La dipendenza va dal SPECIFICO verso il BASE?
-- [ ] NON sto facendo dipendere un modulo BASE da uno SPECIFICO?
-- [ ] Il modulo BASE può essere riutilizzato in altri progetti?
-- [ ] Non sto creando dipendenze circolari?
-- [ ] Il widget/componente è nel modulo giusto per la sua responsabilità?
-
-## 🔧 PATTERN DI IMPLEMENTAZIONE CORRETTI
-
-### ✅ Modulo Base (User)
-```php
-namespace Modules\User\Models;
-class User extends BaseModel
-{
-    // SOLO funzionalità base
-    // NESSUN riferimento a moduli specifici
-}
-```
-
-### ✅ Modulo Specifico (<nome progetto>)
-```php
-namespace Modules\<nome progetto>\Models;
-use Modules\User\Models\User as BaseUser; // CORRETTO
-
-class User extends BaseUser
-{
-    public function appointments() { ... }
-    public function patientProfile() { ... }
-}
-```
-
-### ❌ Violazione Critica
-```php
-// Nel modulo User - VIETATO!
-use Modules\<nome progetto>\Models\Appointment; // ERRORE!
-use Modules\<nome progetto>\Models\Patient;     // ERRORE!
-```
-
-## 📈 METRICHE DI QUALITÀ DEFINITE
-
-### KPI Target
-- **Violazioni dipendenze**: 0 (zero assoluto)
-- **Moduli base riutilizzabili**: 100%
-- **Accoppiamento cross-module**: Minimo
-- **Time to fix violations**: < 24h
-
-### KPI Attuali (DA CORREGGERE)
-- **Violazioni dipendenze**: 1 ❌
-- **Moduli base riutilizzabili**: 75% ❌
-- **Riusabilità User**: 0% ❌
-- **Accoppiamento cross-module**: Alto ❌
-
-## 🎯 AZIONI IMMEDIATE RICHIESTE
-
-### Priorità 1 (24h): Correzione Violazione
-- [ ] Spostare `UserTypeRegistrationsChartWidget` da User a <nome progetto>
-- [ ] Aggiornare namespace del widget
-- [ ] Rimuovere file originale dal modulo User
-- [ ] Verificare pulizia con script di controllo
-
-### Priorità 2 (48h): Sistema di Prevenzione
-- [ ] Implementare script di controllo automatico
-- [ ] Configurare git hooks pre-commit
-- [ ] Aggiungere controlli CI/CD
-
-### Priorità 3 (1 settimana): Certificazione Architettuale
-- [ ] Audit completo di tutti i moduli
-- [ ] Documentazione aggiornata
-- [ ] Training team su principi architetturali
-- [ ] Metriche di qualità implementate
-
-## ⚖️ FILOSOFIA ARCHITETTUALE IMPLEMENTATA
-
-> **"I moduli base devono essere completamente ignoranti della logica business specifica. Devono fornire solo le fondamenta su cui costruire, mai dettare cosa costruire."**
-
-### Principi Guida Assoluti
-1. **Separation of Concerns**: Ogni modulo ha una responsabilità precisa
-2. **Dependency Inversion**: Dipendi da astrazioni, non da implementazioni
-3. **Open/Closed Principle**: Base chiusi per modifiche, aperti per estensioni
-4. **Single Responsibility**: Un modulo, una responsabilità, un livello
-
-## 🔗 COLLEGAMENTI COMPLETI IMPLEMENTATI
-
-### Documentazione Principale
-- [Architectural Principles Index](docs/architectural-principles-index.md)
-- [Modular Architecture Dependency Rules](docs/modular-architecture-dependency-rules.md)
-- [Modular Architecture Enforcement](docs/modular-architecture-enforcement.md)
-
-### Guidelines AI
-- [Laravel AI - Critical Rules](laravel/.ai/guidelines/modular-architecture-critical-rules.md)
-- [Laravel AI - Enforcement](laravel/.ai/guidelines/dependency-direction-enforcement.md)
-
-### Regole Sistema
-- [Windsurf Rules](..windsurf/rules/modular-architecture-critical.mdc)
-- [Cursor Rules](.cursor/rules/modular-architecture-critical.mdc)
-
-## ✅ STATUS FINALE
-
-🏗️ **REGOLA ARCHITETTURALE COMPLETAMENTE IMPLEMENTATA**
-
-La regola "Il modulo User è un modulo BASE che NON può MAI dipendere da <nome progetto>" è ora:
-
-- ✅ Memorizzata nell'AI con dettagli completi
-- ✅ Documentata in 8 file di guidelines e documentazione
-- ✅ Presente nelle regole di sistema (Windsurf/Cursor)
-- ✅ Collegata bidirezionalmente tra tutti i file
-- ✅ Violazione identificata e piano di correzione creato
-- ✅ Sistema di controllo e prevenzione documentato
-- ✅ Impostata come CRITICA e NON NEGOZIABILE
-
-## 🚨 PROSSIMO STEP CRITICO
-
-**CORREGGERE IMMEDIATAMENTE** la violazione identificata spostando il widget dal modulo User al modulo <nome progetto>.
-
-Questa correzione è **CRITICA** per l'integrità architettuale del sistema.
-
----
-
-**Questa regola è ora SUPREMA e ha precedenza su qualsiasi altra considerazione architettuale.**
-
-**Data implementazione**: Gennaio 2025
-**Status**: COMPLETATO - VIOLAZIONE DA CORREGGERE
-**Applicabilità**: UNIVERSALE - tutto il sistema modulare**
+Testo uguale o quasi a [🏗️ RIEPILOGO AGGIORNAMENTO: Regole Architetturali Modulari](../argomenti/architettura.md#modular-architecture-update-summary-a8359244d5). Originale: `git cat-file -p 6445f8675a3686df6ef39b8038847c32cc241910`.

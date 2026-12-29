@@ -6,6 +6,8 @@ namespace Modules\Cms\Filament\Resources\PageContentResource\Schemas;
 
 use Filament\Infolists\Components\TextEntry;
 use Filament\Schemas\Components\Component;
+use Modules\Cms\Filament\Fields\PageContentBuilder;
+use Modules\Cms\Models\PageContent;
 use Modules\Xot\Filament\Resources\Schemas\XotBaseResourceInfolist;
 
 class PageContentInfolist extends XotBaseResourceInfolist
@@ -18,7 +20,11 @@ class PageContentInfolist extends XotBaseResourceInfolist
         return [
             'name' => TextEntry::make('name'),
             'slug' => TextEntry::make('slug'),
-            'blocks' => TextEntry::make('blocks'),
+            'blocks' => TextEntry::make('blocks')
+                ->state(static fn (PageContent $record): array => PageContentBuilder::blockLabels($record->blocks))
+                ->badge()
+                ->placeholder('—')
+                ->columnSpanFull(),
         ];
     }
 }

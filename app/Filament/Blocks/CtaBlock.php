@@ -13,11 +13,11 @@ class CtaBlock extends XotBaseBlock
     public static function getBlockSchema(): array
     {
         return [
-            TextInput::make('title')->label('Title')->required(),
-            Textarea::make('description')->label('Description')->required(),
-            TextInput::make('button_text')->label('Testo Pulsante')->required(),
+            TextInput::make('title')->label(__('cms::hardcoded_ui.title'))->required(),
+            Textarea::make('description')->label(__('cms::hardcoded_ui.description'))->required(),
+            TextInput::make('button_text')->label(__('cms::hardcoded_ui.button_text'))->required(),
             TextInput::make('button_link')
-                ->label('Link Pulsante')
+                ->label(__('cms::hardcoded_ui.button_link'))
                 ->required()
                 ->url(),
         ];

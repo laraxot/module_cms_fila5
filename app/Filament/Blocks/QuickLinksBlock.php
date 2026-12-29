@@ -22,7 +22,7 @@ final class QuickLinksBlock extends XotBaseBlock
                     TextInput::make('target')
                         ->label(\trans_string('cms::blocks.quick_links.fields.target'))
                         ->default('_self')
-                        ->helperText('Usa "_blank" per aprire in una nuova finestra, "_self" per la stessa finestra'),
+                        ->helperText(__('cms::hardcoded_ui.quick_links_target_help')),
                 ])
                 ->collapsible()
                 ->defaultItems(0)

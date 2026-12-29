@@ -11,7 +11,7 @@ updated: 2026-11-26
 
 # ValidatePageMiddlewareAction
 
-Contratto di comportamento (regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`). Sorgente:
+Contratto di comportamento (regola: `Modules/Xot/docs/adr/rules/action-behavioral-contract.md`). Sorgente:
 `app/Actions/ValidatePageMiddlewareAction.php`. Perché esiste: [ADR 0004](../adr/0004-page-middleware-allowlist.md).
 Chiamante in produzione: `PageSlugMiddleware::middlewaresOrRefuse()` (`app/Http/Middleware/PageSlugMiddleware.php:94`);
 la usa anche il test `tests/Unit/Content/PageJsonMiddlewareAllowlistTest.php` per controllare i JSON del repository.

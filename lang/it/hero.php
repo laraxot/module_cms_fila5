@@ -10,31 +10,31 @@ return [
         ],
         'subtitle' => [
             'tooltip' => '',
-            'label' => 'subtitle',
+            'label' => 'Sottotitolo',
         ],
         'image' => [
             'tooltip' => '',
-            'label' => 'image',
+            'label' => 'Immagine',
         ],
         'cta_text' => [
             'tooltip' => '',
-            'label' => 'cta_text',
+            'label' => 'Testo dell\'invito all\'azione',
         ],
         'cta_link' => [
             'tooltip' => '',
-            'label' => 'cta_link',
+            'label' => 'Collegamento dell\'invito all\'azione',
         ],
         'background_color' => [
             'tooltip' => '',
-            'label' => 'background_color',
+            'label' => 'Colore di sfondo',
         ],
         'text_color' => [
             'tooltip' => '',
-            'label' => 'text_color',
+            'label' => 'Colore del testo',
         ],
         'cta_color' => [
             'tooltip' => '',
-            'label' => 'cta_color',
+            'label' => 'Colore dell\'invito all\'azione',
         ],
     ],
     'label' => 'Hero',
@@ -52,13 +52,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Hero',
+            'label' => 'Crea hero',
         ],
         'edit' => [
-            'label' => 'Modifica Hero',
+            'label' => 'Modifica hero',
         ],
         'delete' => [
-            'label' => 'Elimina Hero',
+            'label' => 'Elimina hero',
         ],
     ],
 ];

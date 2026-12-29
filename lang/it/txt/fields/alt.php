@@ -7,7 +7,7 @@ declare(strict_types=1);
 // File: lang/it/txt/fields/alt.php
 // Cms txt.fields.alt — LangServiceProvider SSoT.
 return [
-    'label' => 'Testo Alternativo',
+    'label' => 'Testo alternativo',
     'placeholder' => 'Descrizione immagine per accessibilità',
     'helper_text' => 'Testo letto dagli screen reader per utenti non vedenti',
     'tooltip' => '',

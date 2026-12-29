@@ -76,14 +76,14 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Azione',
+            'label' => 'Crea azione',
             'icon' => 'heroicon-o-plus',
             'color' => 'primary',
             'tooltip' => 'Crea una nuova azione CMS',
             'modal' => [
-                'heading' => 'Crea Nuova Azione',
+                'heading' => 'Crea nuova azione',
                 'description' => 'Configura una nuova azione per il CMS',
-                'confirm' => 'Crea Azione',
+                'confirm' => 'Crea azione',
                 'cancel' => 'Annulla',
             ],
             'messages' => [
@@ -92,12 +92,12 @@ return [
             ],
         ],
         'edit' => [
-            'label' => 'Modifica Azione',
+            'label' => 'Modifica azione',
             'icon' => 'heroicon-o-pencil',
             'color' => 'warning',
             'tooltip' => 'Modifica l\'azione selezionata',
             'modal' => [
-                'heading' => 'Modifica Azione',
+                'heading' => 'Modifica azione',
                 'description' => 'Aggiorna le impostazioni dell\'azione',
                 'confirm' => 'Salva modifiche',
                 'cancel' => 'Annulla',
@@ -108,12 +108,12 @@ return [
             ],
         ],
         'delete' => [
-            'label' => 'Elimina Azione',
+            'label' => 'Elimina azione',
             'icon' => 'heroicon-o-trash',
             'color' => 'danger',
             'tooltip' => 'Elimina l\'azione selezionata',
             'modal' => [
-                'heading' => 'Elimina Azione',
+                'heading' => 'Elimina azione',
                 'description' => 'Sei sicuro di voler eliminare questa azione? Questa operazione è irreversibile.',
                 'confirm' => 'Elimina',
                 'cancel' => 'Annulla',
@@ -132,7 +132,7 @@ return [
     ],
     'sections' => [
         'basic_info' => [
-            'label' => 'Informazioni Base',
+            'label' => 'Informazioni base',
             'description' => 'Configurazione base dell\'azione',
             'icon' => 'heroicon-o-information-circle',
         ],

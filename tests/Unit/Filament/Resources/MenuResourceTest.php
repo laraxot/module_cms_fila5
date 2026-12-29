@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 use Filament\Forms\Components\Field;
+use Filament\Forms\Components\Radio;
 use Modules\Cms\Filament\Resources\MenuResource;
 use Modules\Cms\Filament\Resources\MenuResource\Schemas\MenuForm;
 use Modules\Cms\Models\Menu;
@@ -51,6 +52,30 @@ describe('MenuResource', function (): void {
 
         Assert::assertTrue($hasTitle);
         Assert::assertTrue($hasItems);
+    });
+
+    test('menu link targets keep their values and are translated in each locale', function (): void {
+        $original = app()->getLocale();
+        try {
+            foreach ([
+                'it' => ['_self' => 'Scheda corrente', '_blank' => 'Nuova scheda o finestra'],
+                'en' => ['_self' => 'Current tab', '_blank' => 'New tab or window'],
+                'de' => ['_self' => 'Aktueller Tab', '_blank' => 'Neuer Tab oder neues Fenster'],
+            ] as $locale => $expected) {
+                app()->setLocale($locale);
+                $target = null;
+                foreach (app(MenuForm::class)->getFormSchema() as $field) {
+                    if ($field instanceof Radio && $field->getName() === 'target') {
+                        $target = $field;
+                        break;
+                    }
+                }
+                Assert::assertInstanceOf(Radio::class, $target);
+                Assert::assertSame($expected, $target->getOptions());
+            }
+        } finally {
+            app()->setLocale($original);
+        }
     });
 
     test('menu resource extends XotBaseResource', function (): void {

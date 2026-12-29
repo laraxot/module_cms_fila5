@@ -19,12 +19,13 @@ uses(TestCase::class);
 it('can create a cms page via factory', function (): void {
     $page = PageFactory::new()->createOne([
         'title' => 'Home Page',
-        'slug' => 'home',
+        // Mai `home`: la pagina finisce nei JSON del tenant e i test sulla homepage la prendevano per quella vera.
+        'slug' => 'cms-models-pagina',
         'content' => 'Welcome to our website',
     ]);
 
     Assert::assertInstanceOf(Page::class, $page);
-    Assert::assertSame('home', $page->slug);
+    Assert::assertSame('cms-models-pagina', $page->slug);
     Assert::assertSame('Welcome to our website', $page->content);
 });
 

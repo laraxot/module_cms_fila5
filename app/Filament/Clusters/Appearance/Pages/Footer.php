@@ -9,6 +9,7 @@ use Filament\Forms\Components\ColorPicker;
 use Filament\Forms\Components\FileUpload;
 use Filament\Forms\Components\Select;
 use Filament\Notifications\Notification;
+use Filament\Schemas\Components\Section;
 use Filament\Schemas\Schema;
 use Filament\Support\Exceptions\Halt;
 use Illuminate\Support\Arr;
@@ -18,6 +19,7 @@ use Modules\Cms\Filament\Clusters\Appearance;
 use Modules\Tenant\Actions\Config\GetTenantConfigValueAction;
 use Modules\Xot\Actions\Filament\Block\GetViewBlocksOptionsByTypeAction;
 use Modules\Xot\Filament\Pages\XotBasePage;
+use Modules\Xot\Filament\Traits\SuperAdminOnlyTrait;
 use Webmozart\Assert\Assert;
 
 /**
@@ -27,6 +29,8 @@ use Webmozart\Assert\Assert;
  */
 class Footer extends XotBasePage
 {
+    use SuperAdminOnlyTrait;
+
     /**
      * Dati dominio footer (tenant config), separati dallo stato form Livewire.
      */
@@ -58,18 +62,19 @@ class Footer extends XotBasePage
 
         return $schema
             ->components([
-                ColorPicker::make('background_color'),
-                FileUpload::make('background'),
-                ColorPicker::make('overlay_color'),
-                Select::make('view')->options($options),
-                /*
-                 * RadioImage::make('_tpl')
-                 * ->options($options)
-                 * ->columnSpanFull()
-                 * ,
-                 */
+                Section::make('background')->description(__('cms::footer.sections.background.description'))->schema([
+                    ColorPicker::make('background_color'),
+                    ColorPicker::make('overlay_color'),
+                    // Solo immagini raster: il file finisce su un disco servito dal web, dove HTML e SVG eseguono script.
+                    FileUpload::make('background')
+                        ->acceptedFileTypes(['image/png', 'image/jpeg', 'image/gif', 'image/webp'])
+                        ->maxSize(5120)
+                        ->columnSpanFull(),
+                ])->columns(2),
+                Section::make('layout')->description(__('cms::footer.sections.layout.description'))->schema([
+                    Select::make('view')->options($options),
+                ]),
             ])
-            ->columns(2)
             ->statePath('data');
     }
 

@@ -4,10 +4,12 @@ declare(strict_types=1);
 
 return [
     'navigation' => [
+        'label' => 'Percorso di navigazione',
+        'icon' => 'heroicon-o-chevron-double-right',
         'name' => 'breadcrumb',
         'plural' => 'breadcrumbs',
         'group' => [
-            'name' => 'Sito',
+            'name' => 'Generale',
         ],
     ],
     'fields' => [
@@ -125,8 +127,8 @@ return [
             'tooltip' => '',
         ],
     ],
-    'label' => 'Breadcrumb',
-    'plural_label' => 'Breadcrumb (Plurale)',
+    'label' => 'Percorso di navigazione',
+    'plural_label' => 'Percorso di navigazione',
     'messages' => [
         'saved' => 'Impostazioni salvate',
         'error' => 'Errore durante il salvataggio',

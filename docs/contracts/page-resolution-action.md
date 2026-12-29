@@ -12,7 +12,7 @@ updated: 2026-11-26
 # GetPageAction
 
 Contratto di comportamento della risoluzione CMS per le rotte Folio `[container0]/[slug0]` (regola:
-`Modules/Xot/docs/rules/action-behavioral-contract.md`). Sorgente: `app/Actions/GetPageAction.php`. Perché esiste:
+`Modules/Xot/docs/adr/rules/action-behavioral-contract.md`). Sorgente: `app/Actions/GetPageAction.php`. Perché esiste:
 [ADR 0002](../adr/0002-container0-model-allowlist.md) e [ADR 0001](../adr/0001-cms-owns-page-resolution.md). Chiamanti:
 `Modules\Cms\View\Components\Page::resolveDynamicContext()` (`app/View/Components/Page.php:99`) e
 `PageSlugMiddleware::rejectLegacyProfileRoutes()` (`app/Http/Middleware/PageSlugMiddleware.php:60`). Il vecchio file

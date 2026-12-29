@@ -95,4 +95,8 @@ return [
         'no_blocks' => 'No blocks configured for this section',
         'no_translation' => 'No translation available for the current language',
     ],
+    'table' => [
+        'empty_heading' => 'No sections',
+        'empty_description' => 'There are no sections to show: create the first section.',
+    ],
 ];

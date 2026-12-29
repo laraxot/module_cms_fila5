@@ -1,4 +1,6 @@
 ---
+created: 2026-12-16
+updated: 2026-12-28
 title: "http://192.168.1.40:8000/ risponde 400 «Oops! An Error Occurred»: l'host non e' APP_URL e l'ambiente non e' local"
 status: review
 date: 2026-12-10

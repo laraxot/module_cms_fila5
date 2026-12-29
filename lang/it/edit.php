@@ -86,7 +86,7 @@ return [
             'description' => '',
         ],
         'alt' => [
-            'label' => 'Testo Alternativo',
+            'label' => 'Testo alternativo',
             'placeholder' => 'Descrizione immagine',
             'helper_text' => 'Testo alternativo per accessibilità',
             'tooltip' => '',
@@ -173,7 +173,7 @@ return [
             'description' => '',
         ],
         'button_text' => [
-            'label' => 'Testo Pulsante',
+            'label' => 'Testo pulsante',
             'placeholder' => 'Clicca qui',
             'helper_text' => 'Testo visualizzato sul pulsante',
             'tooltip' => '',
@@ -229,7 +229,7 @@ return [
             'description' => '',
         ],
         'company_name' => [
-            'label' => 'Nome Azienda',
+            'label' => 'Nome azienda',
             'placeholder' => 'La Tua Azienda S.r.l.',
             'helper_text' => 'Ragione sociale dell\'azienda',
             'tooltip' => '',

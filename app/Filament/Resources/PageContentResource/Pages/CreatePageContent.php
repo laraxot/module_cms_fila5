@@ -5,11 +5,12 @@ declare(strict_types=1);
 namespace Modules\Cms\Filament\Resources\PageContentResource\Pages;
 
 use Modules\Cms\Filament\Resources\PageContentResource;
-use Modules\Xot\Filament\Resources\Pages\XotBaseCreateRecord;
+use Modules\Lang\Filament\Resources\Pages\LangBaseCreateRecord;
 
-class CreatePageContent extends XotBaseCreateRecord
+/**
+ * Pagina traducibile come le altre del modulo: senza, il form riceveva l'array delle lingue («[object Object]»).
+ */
+class CreatePageContent extends LangBaseCreateRecord
 {
-    // use Translatable; // Temporaneamente commentato per compatibilità Filament 4.x
-
     protected static string $resource = PageContentResource::class;
 }

@@ -11,4 +11,11 @@ use Modules\Xot\Filament\Clusters\XotBaseCluster;
  *
  * ⚠️ IMPORTANTE: Estende XotBaseCluster, MAI Filament\Clusters\Cluster direttamente!
  */
-class Appearance extends XotBaseCluster {}
+class Appearance extends XotBaseCluster
+{
+    /** Senza, Filament usa il nome della classe («Appearance»). */
+    public static function getClusterBreadcrumb(): ?string
+    {
+        return static::getNavigationLabel();
+    }
+}

@@ -12,8 +12,7 @@ updated: 2026-12-24
 Ogni file `type: contract` descrive una Action o una superficie del modulo con le sei
 sezioni canoniche (`Input`, `Output`, `Invarianti`, `Effetti collaterali`, `Errori`,
 `Non fa`) e il marker `action: <FQCN>` nella frontmatter. La classe rimanda al file con
-`@contract docs/contracts/<file>.md` nel docblock. L'inventario machine-readable e'
-in [index.md](index.md); il formato e' descritto in [README.md](README.md).
+`@contract docs/contracts/<file>.md` nel docblock. Il formato e' descritto in [README.md](README.md).
 
 ## Risoluzione pagine e meta
 
