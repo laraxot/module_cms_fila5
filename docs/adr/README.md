@@ -1,6 +1,8 @@
 ---
-title: "Architecture Decision Records — Cms"
+title: "ADR del modulo Cms"
 type: index
+tags: [adr, decisioni, cms]
+created: 2026-11-18
 module: Cms
 updated: 2026-12-29
 ---
